@@ -1,0 +1,47 @@
+# HEA_v7 HV-high advanced SHAP panel — example configuration
+# Paths are relative to project_root; use absolute paths for portability across machines.
+
+project_root: "C:/Users/user/Desktop/科研小论文/hea_v7"
+task_name: "HV-high"
+evidence_line: "strengthening_benefit"
+task_id: "performance_hv_high_cls"
+
+# Model and data paths (relative to project_root)
+model_path: "models/feature_optimized_mainline_v2_refreeze_completion/performance_hv_high_cls__v2_refreeze_candidate.joblib"
+X_data_path: "data/features/performance_hv_high_cls/X_all_active.parquet"
+
+# SHAP: if recompute_from_frozen_model=false, load from shap_values_path
+recompute_from_frozen_model: true
+shap_values_path: null
+
+# Feature filtering
+include_groups:
+  - composition
+  - physical_descriptor
+  - active_thermo
+  - mechanism_proxy
+exclude_groups:
+  - context
+
+# Visualization
+top_n_features: 10
+dependence_grid: "2x2"  # "2x2" for main text, "3x2" for SI
+n_explain_samples: 1500
+random_state: 42
+figure_width: 10.8
+figure_height: 6.6
+
+# Dependence features — by display label (must match features in model)
+dependence_features:
+  - "r_at mean"
+  - "r_met mean"
+  - "FCC prox."
+  - "VEC"
+
+# Output
+output_dir: "manuscript/figures/shap_code_pool_examples/hv_high"
+dpi: 1200
+formats:
+  - svg
+  - pdf
+  - png

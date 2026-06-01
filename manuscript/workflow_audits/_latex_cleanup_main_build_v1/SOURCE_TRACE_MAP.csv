@@ -1,0 +1,7 @@
+item,source_path,usage
+main LaTeX file,manuscript/latex/main_elsevier.tex,Confirmed active project main file and section/table inputs
+Introduction source,manuscript/latex/sections/01_introduction.tex,Confirmed retained source and citation commands
+Bibliography build output,manuscript/latex/main_elsevier.bbl,Confirmed BibTeX output order and citation keys
+LaTeX log,manuscript/latex/main_elsevier.log,Checked final undefined-citation and layout warnings
+BibTeX log,manuscript/latex/main_elsevier.blg,Checked missing database entries and duplicate-key warnings
+Compiled PDF,manuscript/latex/main_elsevier.pdf,Checked extracted text for visible citation markers and layout issues

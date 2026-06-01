@@ -1,0 +1,5 @@
+inset,source,columns,filter,real,outputs,overlap_risk,caveat
+feature_subset,Methods 3.2 source pack,"task,n_features",none,True,svg/pdf/png,medium,"Baseline 180 from active manifests; compact S2 thumbnail, not full figure"
+pareto_projection,08_PARETO_FRONT_ASSIGNMENT.csv,"O1,O4,pareto_front_rank,Fe-Ti",none,True,svg/pdf/png,high,"S2 thumbnail uses O4 vs O1 (inverted axes from main text), fewer annotations"
+profile_consensus,09_REFERENCE_PROFILE_SCALARIZATION.csv,"profile_name,profile_score",VC matched only,True,svg/pdf/png,medium,"S2 thumbnail: no cell values, compact colormap, simplified labels"
+vc_composition_matrix,PROJECT_HANDOFF_LOG.md VC table,"Fe,Co,Ni,Cr,Al,Ti",none,True,svg/pdf/png,medium,"S2 thumbnail: compact, no value annotations beyond integers"

@@ -1,0 +1,16 @@
+asset,source_file,column,usage
+Feature subsets,02_MODEL_FAMILIES_AND_HYPERPARAMETERS.csv,task,Bar labels
+Feature subsets,02_MODEL_FAMILIES_AND_HYPERPARAMETERS.csv,n_features,Bar values
+Pareto scatter,08_PARETO_FRONT_ASSIGNMENT.csv,Fe/Co/Ni/Cr/Al/Ti,VC composition matching
+Pareto scatter,08_PARETO_FRONT_ASSIGNMENT.csv,O1 (strengthening benefit),X-axis
+Pareto scatter,08_PARETO_FRONT_ASSIGNMENT.csv,O4 (phase compatibility),Y-axis
+Pareto scatter,08_PARETO_FRONT_ASSIGNMENT.csv,pareto_front_rank,Front vs dominated
+VC matrix,PROJECT_HANDOFF_LOG.md,VC nominal at.% compositions,Heatmap values
+Profile consensus,09_REFERENCE_PROFILE_SCALARIZATION.csv,candidate_id_or_row,VC matching
+Profile consensus,09_REFERENCE_PROFILE_SCALARIZATION.csv,profile_name,Heatmap columns
+Profile consensus,09_REFERENCE_PROFILE_SCALARIZATION.csv,profile_score,Heatmap values
+Dataset coverage,02_TASK_STATISTICS_FINAL_TABLE.csv,task,Bar labels
+Dataset coverage,02_TASK_STATISTICS_FINAL_TABLE.csv,total_n,Total bar lengths
+Dataset coverage,02_TASK_STATISTICS_FINAL_TABLE.csv,positive_n,Positive subset bars
+Model workbench,final_hyperparameter_provenance_table.csv,task,Task labels
+Model workbench,final_hyperparameter_provenance_table.csv,estimator_class,Estimator labels

@@ -1,0 +1,547 @@
+\documentclass[UTF8]{ctexart}
+\usepackage{enumitem}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{url}
+\setlist[itemize]{leftmargin=2em,itemsep=0.25em,topsep=0.25em}
+
+\begin{document}
+
+\section*{hea\_v7 全文写作逻辑规划骨架}
+
+本文件是 Framework\_v2\_final 的 LaTeX 规划骨架，只记录各节应写内容、逻辑链、引用计划、图表位置和 claim 边界。它不是正式正文，不改写现有 manuscript section 文件，不生成新科学结果。
+
+\subsection*{Section 1: Introduction}
+\paragraph{Section function}
+引言负责把 FeCoNiCrAlTi 高熵合金候选设计放入 HEA/MPEA、材料机器学习和激光熔覆验证的交叉背景中，明确本文不是单一性能最大化研究，而是面向 316L 激光熔覆验证的多目标协同筛选研究。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：HEA/MPEA 提供巨大的成分设计空间，但成分--组织--性能关系复杂，单靠经验试错难以高效定位可验证候选。
+  \item 现有不足：已有 HEA 机器学习研究支持性能或相类别预测，但常规单指标排序不足以同时处理硬度、强度、塑性、相兼容性和适用域问题。
+  \item 本文处理方式：提出以多任务预测信号和适用域信息共同驱动的 collaborative prioritization，把输出定义为 validation-priority compositions。
+  \item 需要的证据：HEA 基础文献、强塑性权衡文献、HEA/材料机器学习文献、激光熔覆 HEA 涂层文献和 L1$_2$ 验证动机文献。
+  \item 不能过度 claim 的边界：不把候选写成已被全局证明的最佳成分，不把 phase-support 写成相含量定量模型，不把计划验证写成已完成实验结论。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item HEA/MPEA 概念和设计空间：use \cite{Yeh2004_HEA,Cantor2004_Equiatomic,Miracle2017_CriticalReview,George2019_NatRev}.
+  \item 强度--塑性/韧性权衡和 HEA 机械行为背景：use \cite{Gludovatz2014_CantorToughness,Li2016_TRIPHEA,Zhang2014_Progress}.
+  \item ML-assisted HEA 设计和材料机器学习基准：use \cite{Wen2019_HEAML,Zhou2019_PhaseML,Giles2022_RHEA,Dunn2020_Matbench}.
+  \item 小数据与主动/适用域式材料设计逻辑：use \cite{ZhangLing2018_SmallData,Lookman2019_ActiveLearning,Ling2017_MLMaterialsDesign}.
+  \item 激光熔覆 HEA 涂层验证路线：use \cite{Gong2023_LaserCladdingOverview,Liu2025_MLCladdingStrengthDuctility,Feng2025_CoatingML}.
+  \item Al/Ti 相关析出强化验证动机：use \cite{He2016_PrecipitationHEA}. 
+  \item % TODO: verify/add BibTeX before citing: FeCoNiCrAlTi 或 CoCrFeNi-Al-Ti 体系中 L1$_2$/gamma-prime 相关直接文献。
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 1: Collaborative screening framework.
+  \item Purpose: 在引言末尾引出全文主线，说明本文从数据基础、协同筛选引擎、CAND 路线和质量保证层展开。
+  \item Main text or Supplementary: Main text.
+  \item Required input artifacts/data: Figure 1 final image/caption, Framework\_v2\_final lock, CAND shortlist, claim-boundary table.
+  \item Risk if shown in main text: 如果图注或正文过早写成实验已证实，会压缩后续 Results 中实验验证的逻辑空间。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不写成模型已经确定最终最佳合金。
+  \item 不写成激光熔覆结果已经完成验证。
+  \item Allowed wording: validation-priority compositions, data-informed candidate space, laser-cladding validation route, applicability-domain indicators.
+\end{itemize}
+
+\subsection*{Section 2: Multi-objective collaborative screening framework}
+\paragraph{Section function}
+本节是全文概念核心，解释为什么 FeCoNiCrAlTi 候选发现应组织成多目标协同优先级筛选，而不是单一硬度或强度排序。该节承接 Fig. 1，但不承担完整 Methods 或 Results 功能。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：硬度、强度、塑性安全、相兼容性和适用域可靠性之间存在共同约束，单一预测目标无法完整表达实验优先级。
+  \item 现有不足：材料 ML 文献常强调单模型性能或单任务发现，本文需要建立能服务后续 316L 激光熔覆验证的筛选框架。
+  \item 本文处理方式：Fig. 1(a) 建立知识引导数据基础，Fig. 1(b) 将五类预测信号汇入协同优先级引擎，Fig. 1(c) 输出 CAND 优先验证路线。
+  \item 需要的证据：已完成的 final innovation seal 模型组成、CAND shortlist、适用域/claim-boundary 表和已核查文献。
+  \item 不能过度 claim 的边界：该节只说明框架和优先级逻辑，不写最终实验性能结论。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item 多信号材料设计和小数据适用域逻辑：use \cite{Lookman2019_ActiveLearning,Dunn2020_Matbench,ZhangLing2018_SmallData}.
+  \item 描述符层级和特征工程基础：use \cite{Ward2016_GeneralPurposeDescriptors,Ward2018_Matminer,Wen2019_HEAML}.
+  \item phase-compatibility support 的分类/兼容性背景：use \cite{Zhou2019_PhaseML,Huang2019_PhasePredictionHEA,Troparevsky2015_SinglePhaseCriteria}.
+  \item CAND 进入 316L 激光熔覆验证路线：use \cite{Gong2023_LaserCladdingOverview,Liu2025_MLCladdingStrengthDuctility}.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 1: panels (a)--(c) and quality-assurance layer.
+  \item Purpose: 作为 Section 2 的叙事锚点，说明数据基础、任务信号、候选空间和验证路线之间的关系。
+  \item Main text or Supplementary: Main text.
+  \item Required input artifacts/data: \path{manuscript/latex/figures/fig1_framework/fig1_framework.jpg}, Section 2 caption, CAND shortlist.
+  \item Risk if shown in main text: 需要避免把 phase-support 或 applicability cues 写成实验确认结果。
+  \item Table 1: Signal--role--model/evidence mapping.
+  \item Purpose: 将硬度、强度、塑性、相兼容性和适用域信号映射到模型/证据角色。
+  \item Main text or Supplementary: Main text if compact; full version可放 Supplementary。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不写成单分数最大化方案。
+  \item 不写成 phase-support 可以给出相含量。
+  \item Allowed wording: collaborative prioritization, phase-compatibility support, applicability-domain indicators, descriptor interpretation.
+\end{itemize}
+
+\subsection*{Section 3.1: Data foundation and task-role design}
+\paragraph{Section function}
+本小节说明正式 ML 工作流的数据基础、任务定义和任务角色，强调数据治理和任务分工服务于协同筛选，而不是堆砌模型流程。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：HEA 文献数据存在来源、标签和性能尺度差异，必须先进行数据 harmonization 才能支持任务级建模。
+  \item 现有不足：如果不区分回归信号、分类 gate 和辅助 phase-support，模型结果容易被误读成同一类证据。
+  \item 本文处理方式：将 HV regression、HV-high、YS-high、UTS-high、EL-good 和 phase-risk/phase-support 分配到不同筛选角色。
+  \item 需要的证据：final model composition、claim-boundary table、feature/release audit、benchmark summaries。
+  \item 不能过度 claim 的边界：任务角色是筛选证据角色，不是实验验证结论。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item 数据驱动材料建模和描述符管线背景：use \cite{Ward2016_GeneralPurposeDescriptors,Ward2018_Matminer,Dunn2020_Matbench}.
+  \item HEA 相分类/相兼容性背景：use \cite{Zhou2019_PhaseML,Huang2019_PhasePredictionHEA,Guo2011_VEC,Zhang2008_SolidSolutionHEA}.
+  \item Project evidence: final release/model reports and \path{reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv}.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 2 or Table 1: Dataset architecture and task-role design.
+  \item Purpose: 展示数据层、任务层和 claim-boundary 层如何对应。
+  \item Main text or Supplementary: 主文建议用紧凑表；完整释放和 QA 细节放 Supplementary。
+  \item Required input artifacts/data: release summaries, task labels, task role policy, claim-boundary table.
+  \item Risk if shown in main text: 过多 QA 细节会削弱主线，应避免 all-zero/pass-fail 图。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不把任务角色写成真实涂层性能已经确认。
+  \item Allowed wording: task-role design, bulk-literature-informed signals, phase-compatibility support.
+\end{itemize}
+
+\subsection*{Section 3.2: Feature-optimized multi-task ML implementation}
+\paragraph{Section function}
+本小节说明 feature-optimized mainline 的实现逻辑：物理描述符层级提供候选特征，特征优化和任务模型选择提供最终筛选信号。写作重心是可复现实现，不是夸大算法新颖性。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：多任务筛选需要兼具物理含义和预测稳定性的描述符集合。
+  \item 现有不足：仅报告模型池或调参细节不能解释为什么模型信号可用于候选优先级。
+  \item 本文处理方式：描述 FS1/FS4/FS5 等分支选择结果如何形成最终任务模型组合，同时保留 leakage-safe 和 claim-boundary 约束。
+  \item 需要的证据：\path{02_final_model_composition.csv}, \path{03_performance_synthesis.csv}, feature engineering audit, FeatureOpt/v2/final seal reports。
+  \item 不能过度 claim 的边界：不把特征优化写成证明机理，不把任一模型写成绝对可靠预测器。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item 材料描述符和特征构造背景：use \cite{Ward2016_GeneralPurposeDescriptors,Ward2018_Matminer}.
+  \item 机器学习解释可作为 interpretation，不作为机理证明：use \cite{Lundberg2017_SHAP}.
+  \item % TODO: verify/add BibTeX before citing: Rudin-style interpretable ML caution reference if needed.
+  \item Project evidence: feature optimized final innovation seal reports and feature-engineering implementation audit.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 3: Feature engineering hierarchy and feature optimization workflow.
+  \item Purpose: 展示从 composition/physical/thermo/mechanism/context descriptors 到任务模型的路径。
+  \item Main text or Supplementary: Main text 放简化流程；全特征列表、搜索空间、超参数放 Supplementary。
+  \item Required input artifacts/data: selected feature subsets, model composition, feature subset cards.
+  \item Risk if shown in main text: 不应把 routine tuning 写成主要科学贡献。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不写成解释方法已经证明强化机理。
+  \item 不写成候选排序反向决定了特征选择。
+  \item Allowed wording: feature-optimized implementation, descriptor interpretation, leakage-safe feature-subset evaluation.
+\end{itemize}
+
+\subsection*{Section 3.3: Candidate-space construction and prioritization protocol}
+\paragraph{Section function}
+本小节说明 FeCoNiCrAlTi / Al--Ti 约束成分空间、CAND 评分原则和候选输出格式，明确候选是面向实验验证的优先级成分。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：虚拟成分空间很大，需要在成分约束、性能信号、相兼容性和适用域信息之间建立排序规则。
+  \item 现有不足：只展示最高预测性能会忽略塑性安全、phase-support 和实际制粉/熔覆可行性。
+  \item 本文处理方式：使用最终 innovation seal 的独立 candidate scores/ranking/shortlist 作为候选输出依据。
+  \item 需要的证据：\path{05_candidate_scores.csv}, \path{05_candidate_ranking.csv}, \path{05_candidate_shortlist.csv}, candidate novelty report。
+  \item 不能过度 claim 的边界：候选不是最终最佳合金，也不是实际涂层成分。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item 多目标/主动材料设计背景：use \cite{Lookman2019_ActiveLearning,Ling2017_MLMaterialsDesign}.
+  \item HEA ML candidate discovery background: use \cite{Wen2019_HEAML,Giles2022_RHEA}.
+  \item Project evidence: final CAND list and independent candidate scoring/ranking files.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Table 2: CAND nominal at.\% compositions and manuscript roles.
+  \item Purpose: 列出 CAND\_00006, CAND\_06220, CAND\_00595, CAND\_12941, CAND\_00002 和 CAND-center 的名义成分与验证角色。
+  \item Main text or Supplementary: Main text.
+  \item Fig. 7: Virtual composition space with CAND markers.
+  \item Purpose: 将候选放在 data-informed candidate space 中，体现探索性和优先级。
+  \item Required input artifacts/data: final candidate shortlist, candidate scores/ranking, virtual composition grid if available.
+  \item Risk if shown in main text: 不能暗示名义粉末成分等于最终涂层实际成分。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不写成 CAND 已完成实验验证。
+  \item Allowed wording: validation-priority CAND compositions, nominal powder composition, actual composition validation by EDS/EPMA.
+\end{itemize}
+
+\subsection*{Section 3.4: Laser cladding and characterization}
+\paragraph{Section function}
+本小节记录 316L 不锈钢基板上的激光熔覆与表征路线，作为未来实验验证结果进入主文的实验方法承载区。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：ML 输出需要通过实际熔覆、成分、相结构和力学响应验证才能进入材料结论。
+  \item 现有不足：名义粉末成分不能直接代表涂层实际成分，phase-support 也不能替代 XRD/TEM。
+  \item 本文处理方式：采用 316L 基板激光熔覆，随后进行 EDS/EPMA、XRD、HV/强塑性测试和 TEM-based L1$_2$ verification。
+  \item 需要的证据：实验计划、粉末配方、激光参数、SEM/EDS/EPMA/XRD/TEM/HV 数据；未完成项保持占位。
+  \item 不能过度 claim 的边界：实验未完成前只能写 route 和 planned/when available，不写结果。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item 激光熔覆 HEA 涂层方法背景：use \cite{Gong2023_LaserCladdingOverview,Liu2025_MLCladdingStrengthDuctility,Feng2025_CoatingML}.
+  \item L1$_2$ 验证动机：use \cite{He2016_PrecipitationHEA}.
+  \item % TODO: verify/add BibTeX before citing: 316L substrate laser-cladding HEA coating validation references.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Supplementary tables: powder recipes and laser cladding parameters.
+  \item Purpose: 主文保留关键参数范围，完整工艺表放补充材料。
+  \item Fig. 8--10: 实验结果图位于 Results，不在 Methods 中提前展示结论。
+  \item Required input artifacts/data: laser power, scanning speed, powder feed rate, shielding gas, overlap, aging treatment and characterization files.
+  \item Risk if shown in main text: 参数表过长会分散主线；应以复现实验为目标而非成为设计贡献。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不把 316L 写成本文主要创新点。
+  \item 不把计划 TEM 检查写成析出已经确认。
+  \item Allowed wording: laser-cladding validation on 316L, EDS/EPMA actual composition validation, TEM-based L1$_2$ verification.
+\end{itemize}
+
+\subsection*{Section 4.1: Data adequacy and task-role support}
+\paragraph{Section function}
+本结果小节展示数据量、标签覆盖、任务角色和适用性基础是否足以支撑后续多任务筛选。重点是“为什么这些任务可以作为协同证据”，不是展示所有审计表。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：读者需要知道模型信号来自什么样的数据基础，以及各任务是否有足够标签支持。
+  \item 现有不足：如果只展示模型指标，无法说明任务设计与数据充分性的关系。
+  \item 本文处理方式：用紧凑图/表汇总数据架构、标签分布和任务角色。
+  \item 需要的证据：final releases, label distribution figures, task-role policy, source-value tables。
+  \item 不能过度 claim 的边界：数据充分性是对筛选任务的支持，不是对涂层实验结果的证明。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item 材料数据集和基准化评估背景：use \cite{Dunn2020_Matbench,Ward2018_Matminer,ZhangLing2018_SmallData}.
+  \item Project evidence: final label distributions, task role policy, data-quality audit reports.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 4: Data adequacy and task-role support.
+  \item Purpose: 展示任务标签、数据规模、任务角色和 claim-boundary 的对应关系。
+  \item Main text or Supplementary: Main text 用少量关键图；完整 QA 表放 Supplementary。
+  \item Required input artifacts/data: performance label distributions, task-role table, release-quality audit.
+  \item Risk if shown in main text: 不创建 all-zero/pass-fail 审计图，避免过度视觉化常规 QA。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不把数据充分性写成实验验证充分性。
+  \item Allowed wording: data adequacy for screening tasks, task-role support, release-quality evidence.
+\end{itemize}
+
+\subsection*{Section 4.2: Feature-optimized model performance}
+\paragraph{Section function}
+本小节展示 feature-optimized mainline 的任务级性能、与基线/封存主线的关系，以及为什么该分支可作为 manuscript mainline 的模型证据。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：读者需要看到优化特征分支在任务性能和模型可解释性之间的平衡。
+  \item 现有不足：单独展示最高分不足以说明多任务筛选可靠性。
+  \item 本文处理方式：用 performance synthesis 和 benchmark comparison 展示各任务的收益、保留项和适用边界。
+  \item 需要的证据：\path{03_performance_synthesis.csv}, selected models/features, benchmark/OOD/calibration summaries。
+  \item 不能过度 claim 的边界：性能指标服务于 bulk-literature-informed prioritization，不代表涂层最终性能。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item 基准评估和材料 ML 小数据背景：use \cite{Dunn2020_Matbench,ZhangLing2018_SmallData}.
+  \item HEA ML 设计背景：use \cite{Wen2019_HEAML,Giles2022_RHEA}.
+  \item Project evidence: final innovation seal performance synthesis and model composition files.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 5: Feature-optimized model performance and benchmark comparison.
+  \item Purpose: 展示 HV regression、HV-high、YS-high、UTS-high、EL-good 和 phase-support 的任务级指标。
+  \item Main text or Supplementary: 主文放 compact panel；完整模型池、超参数、全指标放 Supplementary。
+  \item Required input artifacts/data: selected models, performance synthesis, benchmark summary, Track B/held-out applicability as supplementary.
+  \item Risk if shown in main text: 不要把适用域或 Track B 讨论写成模型失败叙事，应作为边界证据。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不写成模型可以保证实验性能。
+  \item Allowed wording: feature-optimized model performance, held-out applicability assessment, claim-boundary evidence.
+\end{itemize}
+
+\subsection*{Section 4.3: Descriptor interpretation and applicability evidence}
+\paragraph{Section function}
+本小节解释描述符贡献、特征组重要性和适用域证据如何帮助理解模型信号，强调解释是辅助判断，不是直接机理证明。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：候选筛选需要知道模型主要依赖哪些描述符族，以及候选是否处于合理适用域。
+  \item 现有不足：单纯给出性能指标无法说明模型决策是否与材料物理直觉相协调。
+  \item 本文处理方式：展示 descriptor interpretation、feature group contribution 和 applicability-domain indicators。
+  \item 需要的证据：SHAP/permutation/group contribution reports, OOD/applicability summaries, claim-boundary table。
+  \item 不能过度 claim 的边界：解释结果只提供模型解释和一致性线索，不直接证明强化机理。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item 解释方法背景：use \cite{Lundberg2017_SHAP}.
+  \item 描述符工程背景：use \cite{Ward2016_GeneralPurposeDescriptors,Ward2018_Matminer}.
+  \item Project evidence: descriptor group contribution, applicability/OOD summaries, final claim-boundary evidence.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 6: Descriptor interpretation and applicability-domain evidence.
+  \item Purpose: 展示描述符族贡献、候选适用域和 claim-boundary inset。
+  \item Main text or Supplementary: Main text 放高度压缩图；完整 SHAP/permutation 排名放 Supplementary。
+  \item Required input artifacts/data: group importance, OOD indicators, calibration/applicability summaries.
+  \item Risk if shown in main text: 避免把条形图解释为因果机理证据。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不写成解释方法已经证明材料机制。
+  \item Allowed wording: descriptor interpretation, consistency evidence, applicability-domain indicators.
+\end{itemize}
+
+\subsection*{Section 4.4: Applicability-aware CAND discovery}
+\paragraph{Section function}
+本小节展示最终 CAND 候选如何从虚拟空间中被优先化，突出新候选的 predicted benefit、phase-compatibility support、适用域标签和实验角色。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：候选发现需要同时展示搜索空间、候选位置和选择理由。
+  \item 现有不足：只列候选表会削弱数据驱动发现的可视化说服力。
+  \item 本文处理方式：用虚拟成分空间图标记 CAND\_00006、CAND\_06220、CAND\_00595、CAND\_12941、CAND\_00002，并附 CAND-center 作为中心参考。
+  \item 需要的证据：final candidate scores/ranking/shortlist, novelty impact report, benefit-risk landscape。
+  \item 不能过度 claim 的边界：CAND 是优先验证候选，不是已经被确认的最终材料。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item HEA ML candidate discovery context: use \cite{Wen2019_HEAML,Giles2022_RHEA}.
+  \item Multi-objective prioritization context: use \cite{Lookman2019_ActiveLearning,Ling2017_MLMaterialsDesign}.
+  \item Project evidence: final candidate scores, ranking, shortlist and novelty impact reports.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 7: Virtual composition space with CAND markers.
+  \item Purpose: 展示候选在 FeCoNiCrAlTi data-informed candidate space 中的位置和相对优先级。
+  \item Main text or Supplementary: Main text.
+  \item Required input artifacts/data: candidate scores/ranking, virtual candidate pool, nominal compositions.
+  \item Risk if shown in main text: 不要把低维投影写成真实相图或完整物理空间。
+  \item Table 2: CAND nominal at.\% compositions and manuscript roles.
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不把 novelty 写成实验成功。
+  \item Allowed wording: applicability-aware CAND discovery, validation-priority compositions, experimental roles.
+\end{itemize}
+
+\subsection*{Section 4.5: Actual composition and phase constitution validation}
+\paragraph{Section function}
+本小节预留给 316L 激光熔覆后的实际成分、稀释和相组成验证。只有在 EDS/EPMA 与 XRD 数据可用后才写结果性结论。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：ML 候选是名义成分，激光熔覆会引入稀释、偏析和实际成分偏移。
+  \item 现有不足：若缺少实际成分和相结构验证，无法判断 CAND 是否按设计进入涂层。
+  \item 本文处理方式：用 SEM/EDS/EPMA 验证实际成分与稀释，用 XRD 验证主要相组成。
+  \item 需要的证据：SEM, EDS, EPMA, XRD, dilution estimates, substrate/interface observations。
+  \item 不能过度 claim 的边界：数据未到位前只能保留占位和分析计划。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item Laser-cladding validation context: use \cite{Gong2023_LaserCladdingOverview,Liu2025_MLCladdingStrengthDuctility}.
+  \item Phase support background: use \cite{Zhou2019_PhaseML,Huang2019_PhasePredictionHEA,Troparevsky2015_SinglePhaseCriteria}.
+  \item Project evidence: future SEM/EDS/EPMA/XRD result files when available.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 8: SEM/EDS/EPMA actual composition and dilution validation.
+  \item Fig. 9: XRD group, possibly combined with mechanical response if visually compact.
+  \item Purpose: 将名义成分、实际涂层成分和相结构验证分开呈现。
+  \item Main text or Supplementary: Main text for representative CAND; full maps and spectra in Supplementary。
+  \item Required input artifacts/data: SEM images, EDS/EPMA maps/table, XRD patterns.
+  \item Risk if shown in main text: 不要把 XRD 峰归属写得超过数据分辨率。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不写成名义粉末成分就是实际涂层成分。
+  \item Allowed wording: actual composition validation by EDS/EPMA, phase constitution validation by XRD.
+\end{itemize}
+
+\subsection*{Section 4.6: Mechanical response and strength--toughness validation}
+\paragraph{Section function}
+本小节展示 CAND 涂层的硬度、强度/塑性或可用力学响应，说明 ML 优先级是否转化为实验可观察趋势。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：最终 manuscript impact 需要把候选筛选连接到真实力学响应。
+  \item 现有不足：仅有模型预测不能证明涂层实际力学表现。
+  \item 本文处理方式：用 HV mapping、强度/塑性测试或可用替代力学数据比较 CAND 和中心/参考候选。
+  \item 需要的证据：HV maps, tensile/compression/bending or other validated mechanical tests, uncertainty/repeatability data。
+  \item 不能过度 claim 的边界：只报告实际测得指标，不延伸到未测服役性能。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item Strength--ductility motivation: use \cite{Gludovatz2014_CantorToughness,Li2016_TRIPHEA}.
+  \item Laser-cladding HEA mechanical validation context: use \cite{Liu2025_MLCladdingStrengthDuctility,Feng2025_CoatingML}.
+  \item Project evidence: future HV/strength/toughness validation data when available.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 9: XRD + mechanical response validation group.
+  \item Purpose: 将相结构证据和力学响应并列，体现从 CAND 到实验验证的闭环。
+  \item Main text or Supplementary: Main text for key candidates; full replicate data in Supplementary。
+  \item Required input artifacts/data: HV mapping, strength/ductility test outputs, replicate statistics.
+  \item Risk if shown in main text: 不把硬度单项写成综合韧性已经确认。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不把未测腐蚀/磨损作为当前主线。
+  \item Allowed wording: measured mechanical response, strength--toughness-oriented validation, hardness mapping.
+\end{itemize}
+
+\subsection*{Section 4.7: Mechanism-informed design rule}
+\paragraph{Section function}
+本小节在实验和解释证据齐备后，总结从描述符、相结构、实际成分和力学响应中得到的机制启发式设计规则。若 TEM 或关键实验缺失，则应写成 hypothesis-guided discussion。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：顶刊式讨论需要从单个候选结果上升到可迁移的设计规则。
+  \item 现有不足：没有 TEM/SAED/HRTEM/STEM-EDS 时，不能把 L1$_2$ 作为已确认强化来源。
+  \item 本文处理方式：结合 descriptor interpretation、EDS/EPMA、XRD、HV/强塑性和可用 TEM 证据，形成保守机制图景。
+  \item 需要的证据：TEM-based L1$_2$ verification, phase/chemistry maps, mechanical trend, descriptor interpretation。
+  \item 不能过度 claim 的边界：机制规则必须以已测证据为限，未验证部分写成后续验证方向。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item Precipitation-strengthened HEA motivation: use \cite{He2016_PrecipitationHEA}.
+  \item Descriptor interpretation caution: use \cite{Lundberg2017_SHAP}.
+  \item % TODO: verify/add BibTeX before citing: direct FeCoNiCrAlTi / Al-Ti L1$_2$ and gamma-prime strengthened HEA references.
+  \item Project evidence: future TEM/SAED/HRTEM/STEM-EDS and mechanical validation data when available.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item Fig. 10 optional: TEM-based L1$_2$ verification and mechanism schematic.
+  \item Purpose: 仅在 TEM 数据充分时进入主文；否则机制示意图应降级为 discussion schematic 或 Supplementary。
+  \item Main text or Supplementary: Main text only if direct evidence exists.
+  \item Required input artifacts/data: TEM/SAED/HRTEM/STEM-EDS and composition/phase evidence.
+  \item Risk if shown in main text: 若无直接证据，机制图会形成过度推断。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不写成 L1$_2$ 已确认，除非 TEM 证据实际存在。
+  \item 不写成解释图等同于因果证明。
+  \item Allowed wording: mechanism-informed design rule, TEM-based L1$_2$ verification, descriptor-supported interpretation.
+\end{itemize}
+
+\subsection*{Section 5: Conclusions}
+\paragraph{Section function}
+结论需要压缩全文贡献：协同筛选框架、feature-optimized 多任务实现、CAND 优先验证输出、316L 激光熔覆验证路线和可由实验支持的设计启示。
+
+\paragraph{Logic chain}
+\begin{itemize}
+  \item 背景问题：结论必须回答本文解决了什么设计问题，而不是重复方法细节。
+  \item 现有不足：若结论只罗列模型和实验，会削弱 collaborative screening 的主线。
+  \item 本文处理方式：按框架贡献、模型证据、候选发现、实验验证和边界控制组织 4--5 条结论。
+  \item 需要的证据：最终模型性能、CAND 输出、实验结果和 claim-boundary table。
+  \item 不能过度 claim 的边界：实验未完成的部分不能写入确定结论。
+\end{itemize}
+
+\paragraph{Evidence and citation plan}
+\begin{itemize}
+  \item 结论通常不新增引用；必要时只回扣引言和 Methods 已引用的核心文献。
+  \item Project evidence: final figure/table set, CAND validation results, claim-boundary notes.
+\end{itemize}
+
+\paragraph{Figure/table plan}
+\begin{itemize}
+  \item No new main figure required.
+  \item Purpose: 结论回扣 Fig. 1 的框架闭环和最终实验验证证据。
+  \item Main text or Supplementary: Main text only.
+  \item Required input artifacts/data: all final main figures/tables.
+  \item Risk if shown in main text: 不要在结论中加入此前未展示的新数据或新声明。
+\end{itemize}
+
+\paragraph{Claim boundary}
+\begin{itemize}
+  \item 不写成本文完成了所有后续服役性能验证。
+  \item Allowed wording: provides a validation-priority design route, supports experimental prioritization, establishes claim-bounded screening evidence.
+\end{itemize}
+
+\section*{Planned main figures and tables}
+\begin{itemize}
+  \item Fig. 1: Collaborative screening framework; panels (a) data foundation, (b) multi-task screening engine, (c) validation-priority CAND route, bottom quality-assurance layer.
+  \item Fig. 2 or Table 1: Dataset architecture and task-role design.
+  \item Fig. 3: Feature engineering hierarchy and feature optimization workflow.
+  \item Fig. 4: Data adequacy and task-role support.
+  \item Fig. 5: Feature-optimized model performance and benchmark comparison.
+  \item Fig. 6: Descriptor interpretation and applicability-domain evidence.
+  \item Fig. 7: Virtual composition space with CAND markers.
+  \item Fig. 8: SEM/EDS/EPMA actual composition and dilution validation.
+  \item Fig. 9: XRD + mechanical response validation group.
+  \item Fig. 10 optional: TEM-based L1$_2$ verification and mechanism schematic.
+  \item Table 1: Signal--role--model/evidence mapping.
+  \item Table 2: CAND nominal at.\% compositions and manuscript roles.
+  \item Supplementary tables: full model metrics, feature lists, benchmark details, hyperparameters, full candidate pool, powder recipes, and laser cladding parameters.
+\end{itemize}
+
+\section*{Current CAND list for planning}
+\begin{itemize}
+  \item CAND\_00006: Fe18Co15Ni30Cr23Al6Ti8.
+  \item CAND\_06220: Fe19Co15Ni30Cr22Al6Ti8.
+  \item CAND\_00595: Fe18Co17Ni29Cr22Al6Ti8.
+  \item CAND\_12941: Fe20Co16Ni28Cr22Al6Ti8.
+  \item CAND\_00002: Fe18Co15Ni29Cr24Al7Ti7.
+  \item CAND-center: Fe19Co16Ni29Cr23Al6Ti8.
+\end{itemize}
+
+\end{document}

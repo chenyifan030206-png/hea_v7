@@ -1,0 +1,28 @@
+default_formal_model_input: X_all_active.parquet
+non_feature_id_columns:
+  - release_row_id
+inactive_feature_policy:
+  inactive_thermo_descriptors_excluded: true
+  high_correlation_features_removed: false
+  panels_from_active_feature_manifests_only: true
+
+panels:
+  A0_X_comp:
+    include_feature_sets: [X_comp]
+    exclude_feature_sets: []
+  A1_X_comp_plus_phys:
+    include_feature_sets: [X_comp, X_phys_basic]
+    exclude_feature_sets: []
+  A2_X_comp_plus_phys_plus_thermo_active:
+    include_feature_sets: [X_comp, X_phys_basic, X_thermo_heuristic]
+    exclude_feature_sets: []
+    note: Uses active thermo features only; inactive delta_h_mix and omega remain excluded.
+  A3_X_comp_plus_phys_plus_feconicralti:
+    include_feature_sets: [X_comp, X_phys_basic, X_feconicralti_mechanism]
+    exclude_feature_sets: []
+  A4_X_all_active:
+    include_feature_sets: [X_comp, X_phys_basic, X_thermo_heuristic, X_feconicralti_mechanism, X_processing_context]
+    exclude_feature_sets: []
+  A5_X_all_active_without_processing_context:
+    include_feature_sets: [X_comp, X_phys_basic, X_thermo_heuristic, X_feconicralti_mechanism]
+    exclude_feature_sets: [X_processing_context]

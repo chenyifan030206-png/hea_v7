@@ -1,0 +1,9 @@
+figure_or_table,section_dependency,current_status,needed_files,main_text_or_SI,blocks_writing,claim_boundary,notes
+Fig. 1,"CH01;CH02",concept_ready_artwork_missing,"final artwork; final caption; framework labels; 316L validation-route wording",main_text,yes,"Must not imply completed coating validation or optimum alloy","Top blocker for full draft"
+Table 1,"CH02;CH03.1",draft_ready_not_approved,"signal-role mapping; final labels; user decision main/SI",main_text_or_SI,partial,"Signals are evidence roles, not experimental truth","Use safe wording: 适用域感知的协同优先级判断"
+Fig. 2 or task-role table,CH03.1,not_decided,"task label summary; release inventory; QA summary",main_text_or_SI,partial,"Release stats are data context, not validation","May reuse Table 1 to avoid duplication"
+Fig. 3,CH03.2,concept_ready_not_approved,"feature manifest; selected subset summary; model composition; workflow layout",main_text_or_SI,partial,"Feature optimization does not prove mechanism","Decision needed before full draft"
+Fig. 5,Results 4.2 later,not_for_current_sections,"OOF predictions; performance synthesis; final styling",main_text_later,no,"Detailed metrics not in Methods 3.2","Current audit only points to artifact"
+Fig. 6,Results 4.3 later,artifact_partial,"SHAP summary; SHAP values; feature values; PHYSICS_SANITY_AUDIT.md",main_text_or_SI_later,no,"SHAP is model-behavior explanation only","No fake beeswarm/dependence if artifact absent"
+Fig. 7,Results 4.4 later,not_for_current_sections,"candidate shortlist; candidate ranking; candidate-space background; final labels",main_text_later,no,"CAND are validation-priority compositions, not optimum alloys","Do not use in CH01/CH02"
+Table 2,Methods 3.3_or_Results_4.4_later,not_for_current_sections,"CAND nominal compositions; role labels; final table design",main_text_later,no,"Nominal powder composition is not actual coating composition","Should be LaTeX booktabs, not PNG"

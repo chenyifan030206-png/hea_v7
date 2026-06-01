@@ -1,0 +1,13 @@
+task,source_type,source_path,value_used,notes
+citation_fix,claude_rules,CLAUDE.md,protected_boundaries,Do-not-modify list
+citation_fix,handoff_log,manuscript/PROJECT_HANDOFF_LOG.md,reference_status,references.bib status
+citation_fix,patch_readme,manuscript/workflow_audits/_deepseek_residue_cleanup_patch_v1/00_PATCH_README.md,cleanup_state,Known cleanup state
+citation_fix,patch_build_qa,manuscript/workflow_audits/_deepseek_residue_cleanup_patch_v1/04_BUILD_QA.md,prior_build,Prior successful build reference
+citation_fix,main_tex,manuscript/latex/main_elsevier.tex,input_structure,Table input verification
+citation_fix,intro_tex,manuscript/latex/sections/01_introduction.tex,citation_keys,18 keys extracted
+citation_fix,references_bib,manuscript/latex/bib/references.bib,key_existence,All 18 keys verified present
+citation_fix,aux,manuscript/latex/main_elsevier.aux,pre_and_post,Pre-existing aux had \bibcite; new aux after rebuild confirmed
+citation_fix,bbl,manuscript/latex/main_elsevier.bbl,pre_existing,Pre-existing bbl had all 18 entries
+citation_fix,log,manuscript/latex/main_elsevier.log,build_warnings,Font warnings only
+citation_fix,vscode_settings,.vscode/settings.json,MODIFIED,xelatex+bibtex recipe replaces latexmk
+citation_fix,section_04,manuscript/latex/sections/04_results_discussion.tex,title_check,Selection of validation compositions confirmed

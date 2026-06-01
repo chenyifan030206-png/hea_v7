@@ -1,0 +1,46 @@
+name: hea_v7
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+
+  # Core scientific stack
+  - numpy=1.26.*
+  - pandas>=2.2
+  - scipy>=1.11
+  - scikit-learn>=1.4
+  - statsmodels
+  - pyarrow
+  - openpyxl
+  - xlsxwriter
+  - pyyaml
+  - joblib
+  - tqdm
+
+  # ML models for later use, but do not train anything now
+  - lightgbm
+  - xgboost
+  - catboost
+  - optuna
+  - imbalanced-learn
+
+  # Visualization
+  - matplotlib
+  - plotly
+
+  # Explainability
+  - shap
+
+  # Dev / quality
+  - pytest
+  - pytest-cov
+  - ruff
+  - black
+  - mypy
+  - pre-commit
+  - ipykernel
+  - jupyterlab
+
+  - pip:
+      - rich

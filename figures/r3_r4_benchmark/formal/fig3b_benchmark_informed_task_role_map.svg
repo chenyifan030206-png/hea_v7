@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="526.79952pt" height="238.79952pt" viewBox="0 0 526.79952 238.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-08T11:44:28.295580</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 238.79952 
+L 526.79952 238.79952 
+L 526.79952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 7.2 73.944844 
+L 135.29988 73.944844 
+L 135.29988 53.195159 
+L 7.2 53.195159 
+z
+" style="fill: #f7f9fb; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e3440" x="20.009988" y="65.556752" transform="rotate(-0 20.009988 65.556752)">Task</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 135.29988 73.944844 
+L 263.39976 73.944844 
+L 263.39976 53.195159 
+L 135.29988 53.195159 
+z
+" style="fill: #f7f9fb; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e3440" x="148.109868" y="65.528627" transform="rotate(-0 148.109868 65.528627)">Track A primary metric</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 263.39976 73.944844 
+L 391.49964 73.944844 
+L 391.49964 53.195159 
+L 263.39976 53.195159 
+z
+" style="fill: #f7f9fb; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e3440" x="276.209748" y="65.556752" transform="rotate(-0 276.209748 65.556752)">Track B robustness</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 391.49964 73.944844 
+L 519.59952 73.944844 
+L 519.59952 53.195159 
+L 391.49964 53.195159 
+z
+" style="fill: #f7f9fb; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 700; font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e3440" x="404.309628" y="65.528627" transform="rotate(-0 404.309628 65.528627)">Final deployment role</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 7.2 94.694529 
+L 135.29988 94.694529 
+L 135.29988 73.944844 
+L 7.2 73.944844 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="20.009988" y="86.306437" transform="rotate(-0 20.009988 86.306437)">HV regression</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 135.29988 94.694529 
+L 263.39976 94.694529 
+L 263.39976 73.944844 
+L 135.29988 73.944844 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="148.109868" y="86.306437" transform="rotate(-0 148.109868 86.306437)">R2 = 0.818</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 263.39976 94.694529 
+L 391.49964 94.694529 
+L 391.49964 73.944844 
+L 263.39976 73.944844 
+z
+" style="fill: #f9e4e1; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="276.209748" y="86.306437" transform="rotate(-0 276.209748 86.306437)">severe drop</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 391.49964 94.694529 
+L 519.59952 94.694529 
+L 519.59952 73.944844 
+L 391.49964 73.944844 
+z
+" style="fill: #eef3fa; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="404.309628" y="86.306437" transform="rotate(-0 404.309628 86.306437)">primary performance signal</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 7.2 115.444214 
+L 135.29988 115.444214 
+L 135.29988 94.694529 
+L 7.2 94.694529 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="20.009988" y="107.056122" transform="rotate(-0 20.009988 107.056122)">HV-high</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 135.29988 115.444214 
+L 263.39976 115.444214 
+L 263.39976 94.694529 
+L 135.29988 94.694529 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="148.109868" y="106.892434" transform="rotate(-0 148.109868 106.892434)">PR_AUC = 0.949</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 263.39976 115.444214 
+L 391.49964 115.444214 
+L 391.49964 94.694529 
+L 263.39976 94.694529 
+z
+" style="fill: #f9e4e1; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="276.209748" y="107.056122" transform="rotate(-0 276.209748 107.056122)">severe drop</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 391.49964 115.444214 
+L 519.59952 115.444214 
+L 519.59952 94.694529 
+L 391.49964 94.694529 
+z
+" style="fill: #eef3fa; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="404.309628" y="107.056122" transform="rotate(-0 404.309628 107.056122)">primary high-hardness gate</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 7.2 136.193899 
+L 135.29988 136.193899 
+L 135.29988 115.444214 
+L 7.2 115.444214 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="20.009988" y="127.805807" transform="rotate(-0 20.009988 127.805807)">YS-high</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 135.29988 136.193899 
+L 263.39976 136.193899 
+L 263.39976 115.444214 
+L 135.29988 115.444214 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="148.109868" y="127.642119" transform="rotate(-0 148.109868 127.642119)">PR_AUC = 0.895</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 263.39976 136.193899 
+L 391.49964 136.193899 
+L 391.49964 115.444214 
+L 263.39976 115.444214 
+z
+" style="fill: #fff3d6; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="276.209748" y="127.805807" transform="rotate(-0 276.209748 127.805807)">moderate drop</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 391.49964 136.193899 
+L 519.59952 136.193899 
+L 519.59952 115.444214 
+L 391.49964 115.444214 
+z
+" style="fill: #eef3fa; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="404.309628" y="127.805807" transform="rotate(-0 404.309628 127.805807)">secondary strength gate</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 7.2 156.943584 
+L 135.29988 156.943584 
+L 135.29988 136.193899 
+L 7.2 136.193899 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="20.009988" y="148.555492" transform="rotate(-0 20.009988 148.555492)">UTS-high</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 135.29988 156.943584 
+L 263.39976 156.943584 
+L 263.39976 136.193899 
+L 135.29988 136.193899 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="148.109868" y="148.391804" transform="rotate(-0 148.109868 148.391804)">PR_AUC = 0.870</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 263.39976 156.943584 
+L 391.49964 156.943584 
+L 391.49964 136.193899 
+L 263.39976 136.193899 
+z
+" style="fill: #f9e4e1; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="276.209748" y="148.555492" transform="rotate(-0 276.209748 148.555492)">severe drop</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 391.49964 156.943584 
+L 519.59952 156.943584 
+L 519.59952 136.193899 
+L 391.49964 136.193899 
+z
+" style="fill: #eef3fa; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="404.309628" y="148.555492" transform="rotate(-0 404.309628 148.555492)">auxiliary strength signal</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 7.2 177.693269 
+L 135.29988 177.693269 
+L 135.29988 156.943584 
+L 7.2 156.943584 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="20.009988" y="169.305177" transform="rotate(-0 20.009988 169.305177)">EL-good</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 135.29988 177.693269 
+L 263.39976 177.693269 
+L 263.39976 156.943584 
+L 135.29988 156.943584 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="148.109868" y="169.141489" transform="rotate(-0 148.109868 169.141489)">PR_AUC = 0.871</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 263.39976 177.693269 
+L 391.49964 177.693269 
+L 391.49964 156.943584 
+L 263.39976 156.943584 
+z
+" style="fill: #fff3d6; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="276.209748" y="169.305177" transform="rotate(-0 276.209748 169.305177)">moderate drop</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 391.49964 177.693269 
+L 519.59952 177.693269 
+L 519.59952 156.943584 
+L 391.49964 156.943584 
+z
+" style="fill: #eef3fa; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="404.309628" y="169.305177" transform="rotate(-0 404.309628 169.305177)">ductility-safety gate only</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 7.2 198.442954 
+L 135.29988 198.442954 
+L 135.29988 177.693269 
+L 7.2 177.693269 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="20.009988" y="190.054862" transform="rotate(-0 20.009988 190.054862)">phase-risk</text>
+    </g>
+    <g id="patch_27">
+     <path d="M 135.29988 198.442954 
+L 263.39976 198.442954 
+L 263.39976 177.693269 
+L 135.29988 177.693269 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="148.109868" y="189.891174" transform="rotate(-0 148.109868 189.891174)">macro_PR_AUC = 0.858</text>
+    </g>
+    <g id="patch_28">
+     <path d="M 263.39976 198.442954 
+L 391.49964 198.442954 
+L 391.49964 177.693269 
+L 263.39976 177.693269 
+z
+" style="fill: #fff3d6; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="276.209748" y="190.054862" transform="rotate(-0 276.209748 190.054862)">moderate drop</text>
+    </g>
+    <g id="patch_29">
+     <path d="M 391.49964 198.442954 
+L 519.59952 198.442954 
+L 519.59952 177.693269 
+L 391.49964 177.693269 
+z
+" style="fill: #eef3fa; stroke: #d9dee7; stroke-width: 0.45; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: start" x="404.309628" y="190.054862" transform="rotate(-0 404.309628 190.054862)">phase-risk penalty</text>
+    </g>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="7.2" y="14.038594" transform="rotate(-0 7.2 14.038594)">Benchmark-informed task role map</text>
+   </g>
+  </g>
+ </g>
+</svg>

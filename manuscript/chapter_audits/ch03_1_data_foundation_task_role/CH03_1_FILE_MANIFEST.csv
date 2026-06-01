@@ -1,0 +1,20 @@
+file_or_folder,current_path,chapter_usage,keep_in_mainline,move_to_archive,reason,archive_category,protected,notes
+planning file,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,Methods 3.1 planned logic,yes,no,Defines section function and boundaries,,no,Read only
+CH02 seal audit,manuscript/chapter_audits/ch02_framework/CH02_SEAL_AUDIT.md,Section 2 to 3.1 continuity,yes,no,Defines conceptual-to-method boundary,,no,Read only
+CH02 logic chain,manuscript/chapter_audits/ch02_framework/CH02_LOGIC_CHAIN.md,Framework handoff,yes,no,Clarifies data/task role need,,no,Read only
+CH02 paragraph structure,manuscript/chapter_audits/ch02_framework/CH02_PARAGRAPH_STRUCTURE.md,Overlap control,yes,no,Prevents duplicate framework prose,,no,Read only
+CH02 Table1 draft,manuscript/chapter_audits/ch02_framework/CH02_TABLE1_SIGNAL_ROLE_DRAFT.md,Task-role basis,yes,no,Used to draft 3.1 task-role table,,no,Read only
+CH02 claim boundary,manuscript/chapter_audits/ch02_framework/CH02_CLAIM_BOUNDARY.md,Claim boundary fallback,yes,no,Formal boundary file missing,,no,Read only
+performance release summary,reports/performance_release_summary.md,Performance task release summary,yes,no,Supports release/task availability,,no,Read only
+phase release summary,reports/phase_release_summary.md,Phase task release summary,yes,no,Supports phase-compatibility task,,no,Read only
+release quality audit,reports/release_quality_audit.md,QA and forbidden-branch check,yes,no,Confirms no bridge/NanoIndent/DFT/DISMA/prior labels,,no,Read only
+final seal report,reports/feature_optimized_mainline_final_innovation_seal/99_final_innovation_seal_report.md,Current branch and boundary,yes,no,Confirms warning labels are claim boundaries,,yes,Read only
+model composition,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,Task availability pointer,yes,no,Use without detailed metrics,,yes,Read only
+performance synthesis,reports/feature_optimized_mainline_final_innovation_seal/03_performance_synthesis.csv,Later Results pointer,yes,no,Do not report in 3.1,,yes,Read only
+candidate shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,Not needed for 3.1 except boundary awareness,yes,no,Do not use for Methods 3.1 prose,,yes,Read only
+performance releases,data/releases/performance_*.csv,Task release files,yes,no,Protected released data,,yes,Read only only
+phase release,data/releases/phase_risk_internal.csv,Phase support release,yes,no,Protected released data,,yes,Read only only
+feature manifests,data/features/*/feature_activation_manifest.csv,Pointer to later 3.2,yes,no,Protected released feature metadata,,yes,Read only only
+references bib,manuscript/latex/bib/references.bib,Verified citation keys,yes,no,Only verified bib available,,no,Read only
+source snapshot bib,source_snapshots/references.bib,Alternative citation source,yes,no,Missing,,no,Needed if source governance required
+formal claim-boundary file,08_CLAIM_BOUNDARY_AND_FORBIDDEN_WORDING.md,Formal forbidden wording,yes,no,Missing,,no,Fallback used

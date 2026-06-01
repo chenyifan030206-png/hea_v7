@@ -1,0 +1,82 @@
+project:
+  name: hea_v7
+  conda_env: hea_v7
+  python_required: ">=3.11,<3.12"
+
+scientific_scope:
+  title: "Dilution-aware FeCoNiCrAlTi HEA candidate screening with phase-risk gating"
+  claim_level:
+    allowed:
+      - "composition-property interpolation benchmark"
+      - "bulk literature-informed candidate ranking"
+      - "phase-risk gating"
+      - "dilution-aware candidate perturbation"
+      - "mechanism-readiness prioritization"
+    forbidden_before_experiment:
+      - "validated coating strength-ductility synergy"
+      - "validated L12 nanoprecipitation strengthening"
+      - "direct laser-cladded coating tensile prediction"
+      - "DFT/DISMA as experimental proof"
+
+data_roles:
+  performance_training:
+    allowed_files:
+      - "MPEA_dataset.csv"
+    allowed_targets:
+      - "HV"
+      - "YS"
+      - "UTS"
+      - "Elongation"
+
+  phase_training_experimental:
+    allowed_files:
+      - "2021-08-03-HEA_dataset (1).xlsx"
+      - "HEA Phase DataSet v1d.csv"
+      - "Training Data.csv"
+      - "MPEA_dataset.csv"
+    allowed_usage:
+      - "phase-risk classification"
+      - "FCC/BCC/IM/B2/L12/Laves risk labels"
+
+  prior_only:
+    usage:
+      - "prior features"
+      - "OOD reference"
+      - "candidate filtering"
+      - "sanity check"
+    never_usage:
+      - "experimental label"
+      - "final validation label"
+
+  excluded_from_training:
+    files:
+      - "bridge_primary_records_final.csv"
+      - "bridge_support_records_final.csv"
+      - "bridge_support_trace_final.jsonl"
+      - "bridge_primary_records_final_summary.json"
+      - "NanoIndent Results.csv"
+
+validation:
+  main_protocol: "RCV-LB-2026"
+  interpretation: "interpolation benchmark"
+  forbidden_interpretation:
+    - "alloy-family extrapolation proof"
+    - "coating validation proof"
+  leakage_controls:
+    - "all preprocessing inside CV"
+    - "all imputation inside CV"
+    - "all scaling inside CV"
+    - "all feature selection inside CV"
+    - "all calibration inside CV"
+    - "all threshold tuning inside CV"
+    - "no residual-based outlier deletion"
+    - "no cherry-picked split as main result"
+
+candidate_screening:
+  system: ["Fe", "Co", "Ni", "Cr", "Al", "Ti"]
+  substrate: "AlSi10Mg"
+  dilution_levels: [0.0, 0.03, 0.05, 0.08, 0.10, 0.15, 0.20]
+  dilution_usage: "deployment-time perturbation only"
+  forbidden_usage:
+    - "training feature"
+    - "bulk label correction"

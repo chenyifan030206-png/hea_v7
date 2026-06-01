@@ -1,0 +1,21 @@
+module,function,purpose,input_files,output_files,mainline_safety_note
+config,load_config,Load YAML/JSON config with defaults,hea_v7_hv_high_config.yaml,None,No model modification
+config,resolve_paths,Resolve relative paths to absolute,config dict,config dict with absolute paths,No model modification
+io_utils,save_figure_all_formats,Save figure in svg/pdf/png,matplotlib Figure,svg/pdf/png files,No model modification
+model_utils,load_frozen_pipeline,Load frozen Pipeline READ-ONLY,.joblib file,(pipeline bundle),NO FIT — read-only load only
+model_utils,get_estimator_from_pipeline,Extract final estimator from Pipeline,Pipeline object,estimator,NO FIT
+shap_compute,compute_tree_shap,Compute exact Tree SHAP on frozen model,(model X),SHAP values array,NO FIT — TreeExplainer only
+shap_compute,get_positive_class_shap,Extract positive-class SHAP,raw SHAP values,2D SHAP array,No model modification
+feature_labels,apply_feature_labels,Apply manuscript-facing labels,list of raw names,list of display labels,No data change
+feature_labels,build_default_label,Generate readable abbreviation,raw feature name string,abbreviated string,No data change
+feature_filtering,feature_group,Classify feature into descriptor group,feature name string,group name,Display-only filter
+feature_filtering,filter_intrinsic,Filter SHAP/X to intrinsic features,(shap X names),filtered arrays + names,Display-only — features NOT deleted from model
+feature_filtering,audit_feature_filtering,Print per-group feature counts,feature name list,count dict,Display-only
+plotting_style,apply_matplotlib_style,Set global rcParams for SCI journal style,None,None,No data change
+plot_beeswarm_importance,plot_importance_beeswarm_panel,Draw dual-axis beeswarm+bar fusion,(ax shap X names labels cmap),matplotlib axes,No data change
+plot_dependence,plot_dependence_panel,Draw one dependence mini-panel,(ax x shap_y color_values label cmap),matplotlib axes,No threshold fabricated
+plot_composite,plot_advanced_shap_composite,Assemble full composite figure,(data dep_indices labels output_stem cfg),svg/pdf/png files,No model modification
+reports,write_source_trace,Write SOURCE_TRACE_MAP.csv,list of dicts,CSV file,No model modification
+reports,write_visual_qc_report,Write visual QC checklist,list of dicts,Markdown file,No model modification
+reports,write_environment_log,Write environment package versions,None,txt file,Records environment only
+examples.run_hv_high_example,main,Reproduce HV-high advanced SHAP panel,config.yaml,3 figure files,NO RETRAIN — frozen model read-only

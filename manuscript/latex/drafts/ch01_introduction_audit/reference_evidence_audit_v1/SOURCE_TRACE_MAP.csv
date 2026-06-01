@@ -1,0 +1,8 @@
+task,source_type,source_path,value_used,notes
+ref_evidence_audit,introduction_tex,manuscript/latex/sections/01_introduction.tex,full_text,All 14 citation clusters extracted
+ref_evidence_audit,references_bib,manuscript/latex/bib/references.bib,all_18_keys,Citation key existence and metadata verified
+ref_evidence_audit,prior_audit_paragraph_map,manuscript/latex/drafts/ch01_introduction_audit/INTRODUCTION_PARAGRAPH_CITATION_MAP.csv,older_citation_map,Compared with current citation layout
+ref_evidence_audit,prior_audit_direct_ref,manuscript/latex/drafts/ch01_introduction_audit/INTRODUCTION_DIRECT_SYSTEM_REFERENCE_AUDIT.md,gap_analysis,Historical gap analysis for Al/Ti references
+ref_evidence_audit,prior_audit_ref_order,manuscript/latex/drafts/ch01_introduction_audit/reference_order_final/REFERENCE_ORDER_FINAL_README.md,build_status,Prior build/citation QA status
+ref_evidence_audit,handoff_log,manuscript/PROJECT_HANDOFF_LOG.md,intro_status,Introduction citation-clean status confirmed
+ref_evidence_audit,claude_rules,CLAUDE.md,protected_boundaries,Do-not-modify list

@@ -1,0 +1,17 @@
+section,item_type,item_name,needed_for,required_file_or_artifact,current_path,status,main_text_or_SI,can_use_now,missing_or_issue,claim_supported,claim_not_supported
+Methods 3.4,experiment_plan,current experiment plan,overall 3.4 method writing,05_EXPERIMENT_PLAN_CURRENT.md,experiment/05_EXPERIMENT_PLAN_CURRENT.md,missing,main_text,no,file not found,planned validation route,completed validation
+Methods 3.4,data,CAND nominal compositions,powder route and specimen mapping,05_candidate_shortlist.csv,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,available,main_text_pointer,yes,nominal only,validation-priority nominal compositions,actual coating composition
+Methods 3.4,data,316L substrate information,substrate and validation scene,experiment plan,not found,missing,main_text,no,substrate specification missing,316L validation route,316L as main innovation
+Methods 3.4,data,powder particle size,powder route,experiment plan,not found,missing,main_text_or_SI,no,particle size not confirmed,powder processing description,actual coating composition
+Methods 3.4,data,Al/Ti powder inventory,powder feasibility,experiment plan,not found,missing,SI,no,inventory not confirmed,powder route feasibility,completed experiment
+Methods 3.4,data,FeCoNi / FeCoNiCr / Ni / Cr / Fe powder plan,powder route,experiment plan,not found,missing,SI,no,procurement route not confirmed,powder route planning,actual composition
+Methods 3.4,data,CAND_00006 100 g powder recipe,main candidate powder implementation,experiment plan,not found,missing,SI_or_main_text,no,recipe missing,nominal powder mixture,validated coating
+Methods 3.4,experiment,single-track matrix,process feasibility,experiment plan,not found,missing,main_text_or_SI,no,matrix missing,process route,optimized process
+Methods 3.4,experiment,multi-track / double-layer samples,coating specimen route,experiment plan,not found,missing,main_text_or_SI,no,sample matrix missing,specimen preparation route,validation result
+Methods 3.4,experiment,aging treatment plan,L1_2 verification preparation,experiment plan,not found,missing,main_text_or_SI,no,aging schedule missing,L1_2 verification route,L1_2 proof
+Methods 3.4,characterization,EDS/EPMA plan,actual composition verification,experiment plan,not found,missing,main_text,no,protocol missing,actual composition to be verified,actual composition already known
+Methods 3.4,characterization,XRD plan,phase constitution examination,experiment plan,not found,missing,main_text,no,protocol missing,phase constitution to be examined,phase fraction prediction
+Methods 3.4,characterization,HV / strength-ductility plan,mechanical response evaluation,experiment plan,not found,missing,main_text,no,test type missing,mechanical response route,mechanism proof
+Methods 3.4,characterization,TEM/SAED/HRTEM/STEM-EDS plan,L1_2 verification target,experiment plan,not found,missing,main_text_or_SI,no,TEM protocol missing,TEM-based L1_2 verification target,L1_2 proof before evidence
+Methods 3.4,boundary,dilution-rate boundary,coating assessment,experiment plan,not found,missing,main_text,no,boundary not confirmed,dilution-aware assessment,nominal equals actual
+Methods 3.4,boundary,actual coating composition requirement,claim boundary,global claim boundary register,manuscript/chapter_audits/_audit_completion_pass_v1/05_GLOBAL_CLAIM_BOUNDARY_REGISTER.md,available,main_text,yes,formal 08 file missing,EDS/EPMA required,nominal equals actual composition

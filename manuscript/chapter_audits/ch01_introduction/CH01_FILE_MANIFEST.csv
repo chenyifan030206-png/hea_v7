@@ -1,0 +1,16 @@
+file_path,exists,role_for_chapter1,keep_in_mainline,move_to_archive,protected,reason
+manuscript/latex/planning/00_full_manuscript_logic_plan.tex,yes,primary logic source,yes,no,no,Defines Framework_v2_final and Chapter 1 logic
+manuscript/skills/top_journal_plotting_protocol.md,yes,figure and claim-boundary source,yes,no,no,Defines Fig.1 role and forbidden visual claims
+manuscript/skills/top_journal_plotting_lessons_for_hea_v7.md,yes,plotting lessons and boundary source,yes,no,no,Reinforces planned/completed and CAND wording boundaries
+manuscript/latex/bib/references.bib,yes,verified citation key source,yes,no,no,Only verified citation keys used
+literature/06_LITERATURE_AND_CITATION_STATUS.md,no,citation governance needed,yes,no,no,Missing file needed to verify unresolved/pending status
+source_snapshots/paragraph_level_citation_map_intro_section2.md,no,paragraph citation map needed,yes,no,no,Missing file needed for prose seal
+source_snapshots/reference_map_v2.md,no,reference status map needed,yes,no,no,Missing file needed for citation governance
+source_snapshots/references.bib,no,alternate source snapshot bibliography,no,no,no,Missing; not required if manuscript bib is current
+08_CLAIM_BOUNDARY_AND_FORBIDDEN_WORDING.md,no,formal claim-boundary source,yes,no,no,Missing; fallback used from planning and plotting protocol
+01_MASTER_HANDOFF_DOCUMENT.md,no,project handoff source,yes,no,no,Missing in specified location
+03_DATA_AND_ML_PIPELINE_STATUS.md,no,ML status source,yes,no,no,Missing in specified location
+reports/feature_optimized_mainline_final_innovation_seal/,yes,ML artifact folder,no,no,yes,Read-only later-section evidence; do not modify or use for Chapter 1 results prose
+data/releases/,yes,released data source,no,no,yes,Protected; not needed for Chapter 1 audit
+data/features/,yes,released feature source,no,no,yes,Protected; not needed for Chapter 1 audit
+models/,yes,model artifact source,no,no,yes,Protected; not needed for Chapter 1 audit

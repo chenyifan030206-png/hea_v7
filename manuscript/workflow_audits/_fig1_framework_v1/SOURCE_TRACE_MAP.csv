@@ -1,0 +1,9 @@
+task,source_type,source_path,value_used,notes
+fig1,claude_rules,CLAUDE.md,mainline_protected,Policy compliance
+fig1,handoff_log,manuscript/PROJECT_HANDOFF_LOG.md,VC_compositions,VC-1 through VC-S1 at.%
+fig1,section2,manuscript/latex/sections/02_collaborative_screening_framework.tex,framework_text,Terminology check
+fig1,pareto_csv,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/08_PARETO_FRONT_ASSIGNMENT.csv,75885_rows,O1-O5 objectives + Pareto ranks
+fig1,hp_provenance,reports/derived_ml_hyperparameter_provenance_recovery_v1/final_hyperparameter_provenance_table.csv,6_models,Task/estimator/params
+fig1,methods_pack,manuscript/latex/drafts/ch03_methods_source_pack/02_MODEL_FAMILIES_AND_HYPERPARAMETERS.csv,feature_counts,50/120/135/137/62/148
+fig1,manuscript_boundary,manuscript/workflow_audits/_ml_hyperparameter_provenance_recovery_v1/11_MANUSCRIPT_USE_BOUNDARY.md,allowed_forbidden,Boundary compliance
+fig1,generation_script,manuscript/workflow_audits/_fig1_framework_v1/generate_fig1.py,full_script,Figure generation code

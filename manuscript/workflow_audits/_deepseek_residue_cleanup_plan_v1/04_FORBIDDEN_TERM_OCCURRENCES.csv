@@ -1,0 +1,11 @@
+forbidden_term,file,line,context,active_or_archived,severity,action
+CAND,manuscript/latex/sections/04_results_discussion.tex,16,"\subsection{Applicability-aware CAND discovery}",ACTIVE,CRITICAL,Rename to Selection of validation compositions
+CAND,manuscript/latex/tables/table2_cand_shortlist.tex,3,"CAND validation-priority shortlist",ACTIVE,HIGH,Replace with VC terminology
+CAND,manuscript/latex/tables/table2_cand_shortlist.tex,7,"Candidate & Nominal composition",ACTIVE,MEDIUM,Replace Candidate with VC ID
+CAND,manuscript/latex/styles/journal_macros.tex,3,"\newcommand{\cand}{CAND}",ACTIVE,HIGH,Replace macro with \vc or remove
+CAND,manuscript/latex/sections/02_collaborative_screening_framework.before_draft.tex,multiple,"validation-priority CAND route""CAND shortlist""CAND_00006...",ARCHIVED,LOW,Not active — flag if draft reactivated
+CAND,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,multiple,"CAND_00006, CAND_06220, etc.",PLANNING,LOW,Planning file — not manuscript prose
+applicability-aware CAND discovery,manuscript/latex/sections/04_results_discussion.tex,16,"\subsection{Applicability-aware CAND discovery}",ACTIVE,CRITICAL,Full rename to Selection of validation compositions
+applicability-aware CAND discovery,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,342,"Section 4.4: Applicability-aware CAND discovery",PLANNING,LOW,Planning file — not manuscript prose
+candidate-space,manuscript/latex/sections/03_materials_methods.tex,12,"Candidate-space construction and prioritization protocol",ACTIVE,HIGH,Replace with Validation-composition prioritization
+final innovation seal,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,multiple,Sections 3.2/4.2 planning text,PLANNING,LOW,Planning file — not manuscript prose

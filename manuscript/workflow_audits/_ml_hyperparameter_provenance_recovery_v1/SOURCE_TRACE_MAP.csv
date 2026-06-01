@@ -1,0 +1,10 @@
+task,source_type,source_path,value_used,notes
+hp_recovery,training_script,scripts/feature_optimized_mainline_v2/run_fullsearch.py,model_space() defaults,Phase 1: script-level params at MEDIUM confidence
+hp_recovery,final_model_csv,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,task_model_feature_mapping,Final model composition with sealed_metric values
+hp_recovery,selected_models_csv,reports/feature_optimized_mainline_v2/05_selected_models.csv,benchmark_metrics,Phase 1: benchmark data
+hp_recovery,tuning_csv,reports/feature_optimized_mainline_v2/04_tuning_results.csv,12_tuning_rows,Phase 1: minimal tuning sweep
+hp_recovery,gap_audit_csv,manuscript/workflow_audits/_ml_gap_closure_execution_v1/05_FINAL_MODEL_HYPERPARAMETER_AUDIT.csv,all_missing,Prior gap: hyperparameters=[missing]
+hp_recovery,data_pkg_csv,manuscript/workflow_audits/_ml_manuscript_data_package_v1/08_FINAL_MODEL_HYPERPARAMETER_AND_PERFORMANCE.csv,all_missing,Prior gap: hyperparameters=[missing]
+hp_recovery,tuning_trace_csv,manuscript/workflow_audits/_ml_tuning_provenance_reconciliation_v1/03_FINAL_MODEL_FEATURE_TUNING_TRACE.csv,all_false,Prior gap: final_params_found=False
+hp_recovery,model_joblib,models/feature_optimized_mainline_v2_refreeze_completion/*.joblib,get_params(deep=True),Phase 2: HIGH-confidence extraction from 6 Pipeline objects
+hp_recovery,phase2_script,manuscript/workflow_audits/_ml_hyperparameter_provenance_recovery_v1/phase2_extract_params.py,extraction_code,Audit artifact

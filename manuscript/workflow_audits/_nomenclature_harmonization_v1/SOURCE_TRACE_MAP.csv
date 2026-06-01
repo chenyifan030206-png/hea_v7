@@ -1,0 +1,11 @@
+fact_id,fact_statement,source_path,confidence,notes
+NOM-001,Final manuscript-facing method name is applicability-aware Pareto-guided multi-objective screening framework,user request,high,Required naming decision A
+NOM-002,Chinese manuscript-facing method name is 适用域约束的 Pareto 引导多目标筛选框架,user request,high,Required naming decision A
+NOM-003,VC-1 maps to REP_01 / CAND_46825 / Fe25Co19Ni23Cr23Al4Ti6,user request and manuscript/workflow_audits/_rep_cand_v1_1_mainline_readiness/03_FINAL_MANUSCRIPT_CANDIDATE_TABLE.csv,high,Required naming decision B
+NOM-004,VC-2 maps to CAND_00002 / Fe18Co15Ni29Cr24Al7Ti7,user request and manuscript/workflow_audits/_rep_cand_v1_2_l12_strike_generalization_fallback/02_REVISED_CANDIDATE_ROLE_TABLE.csv,high,Required naming decision B
+NOM-005,VC-3 maps to REP_05 / CAND_25895 / Fe22Co15Ni35Cr18Al5Ti5,user request and manuscript/workflow_audits/_rep_cand_v1_1_mainline_readiness/03_FINAL_MANUSCRIPT_CANDIDATE_TABLE.csv,high,Required naming decision B
+NOM-006,VC-4 maps to REP_04 / CAND_28842 / Fe22Co21Ni32Cr16Al4Ti5,user request and manuscript/workflow_audits/_rep_cand_v1_1_mainline_readiness/03_FINAL_MANUSCRIPT_CANDIDATE_TABLE.csv,high,Required naming decision B
+NOM-007,VC-5 maps to REP_02 / CAND_41073 / Fe24Co20Ni23Cr23Al4Ti6,user request and manuscript/workflow_audits/_rep_cand_v1_1_mainline_readiness/03_FINAL_MANUSCRIPT_CANDIDATE_TABLE.csv,high,Required naming decision B
+NOM-008,VC-6 maps to REP_03 / CAND_13154 / Fe20Co16Ni34Cr24Al4Ti2,user request and manuscript/workflow_audits/_rep_cand_v1_1_mainline_readiness/03_FINAL_MANUSCRIPT_CANDIDATE_TABLE.csv,high,Required naming decision B
+NOM-009,VC-S1 maps to REP_06 / CAND_06516 / Fe19Co16Ni28Cr23Al6Ti8,user request and manuscript/workflow_audits/_rep_cand_v1_1_mainline_readiness/03_FINAL_MANUSCRIPT_CANDIDATE_TABLE.csv,high,Required naming decision B
+NOM-010,Old final innovation seal should be positioned as benefit-forward comparator,manuscript/workflow_audits/_rep_cand_v1_1_mainline_readiness/01_MAINLINE_REPLACEMENT_DECISION.md,high,Manuscript positioning boundary

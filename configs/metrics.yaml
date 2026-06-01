@@ -1,0 +1,33 @@
+regression:
+  primary:
+    - R2
+    - RMSE
+    - MAE
+    - Spearman
+  secondary:
+    - train_valid_gap
+    - repeat_std
+
+binary_classification:
+  primary:
+    - PR_AUC
+    - ROC_AUC
+    - F1
+  secondary:
+    - balanced_accuracy
+    - Brier_score
+    - calibration_error
+
+multilabel_classification:
+  primary:
+    - per_label_PR_AUC
+    - per_label_ROC_AUC
+    - macro_PR_AUC
+  secondary:
+    - per_label_F1
+    - Brier_score
+
+metric_policy:
+  smoke_test_metrics_are_not_formal_performance: true
+  final_metrics_only_from_locked_s4_2: true
+  track_b_metrics_are_robustness_only: true

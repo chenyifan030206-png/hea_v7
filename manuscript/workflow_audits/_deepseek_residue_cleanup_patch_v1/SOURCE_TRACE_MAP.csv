@@ -1,0 +1,15 @@
+task,source_type,source_path,value_used,notes
+cleanup_patch,claude_rules,CLAUDE.md,forbidden_term_list,Verification target
+cleanup_patch,handoff_log,manuscript/PROJECT_HANDOFF_LOG.md,section_10_residues,Known residues
+cleanup_patch,title_map,manuscript/latex/planning/final_section_title_map_vc_mainline.md,target_titles,Target for all 12 title edits
+cleanup_patch,figure_plan,manuscript/latex/planning/final_figure_table_plan_vc_mainline.md,table2_spec,Target Table 2 structure
+cleanup_patch,section_03,manuscript/latex/sections/03_materials_methods.tex,MODIFIED,4 subsection titles
+cleanup_patch,section_04,manuscript/latex/sections/04_results_discussion.tex,MODIFIED,7 subsection titles
+cleanup_patch,table2,manuscript/latex/tables/table2_vc_shortlist.tex,CREATED,New VC-shortlist table
+cleanup_patch,table2_old,manuscript/latex/tables/table2_cand_shortlist.tex,DELETED,Removed old file
+cleanup_patch,macros,manuscript/latex/styles/journal_macros.tex,MODIFIED,\cand→\vc and \phasecompat
+cleanup_patch,main,manuscript/latex/main_elsevier.tex,MODIFIED,Updated table2 input
+cleanup_patch,archived_draft,manuscript/latex/sections/02_collaborative_screening_framework.before_draft.tex,MODIFIED,Warning header
+cleanup_patch,grep_pre,manuscript/latex/**/*.tex,\cand usage,ZERO active usage confirmed
+cleanup_patch,grep_post,manuscript/latex/**/*.tex,forbidden_terms,ZERO in active files
+cleanup_patch,build,main_elsevier_cleanup_patch_v1.pdf,BUILD_PASS,5 pages no fatal errors

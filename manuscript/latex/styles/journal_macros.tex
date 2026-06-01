@@ -1,0 +1,15 @@
+% Shared manuscript macros for hea_v7.
+\newcommand{\projectname}{hea\_v7}
+\newcommand{\vc}{VC}
+\newcommand{\frameworkname}{multi-objective collaborative screening}
+\newcommand{\validationpriority}{validation-priority compositions}
+\newcommand{\appdomain}{applicability-domain indicators}
+\newcommand{\phasecompat}{phase compatibility}
+\newcommand{\predconf}{prediction-confidence evidence}
+\DeclareRobustCommand{\placeholder}[1]{\textbf{[Placeholder: #1]}}
+
+% Cross-reference macros with hyperlink support
+\newcommand{\Eqref}[1]{\hyperref[#1]{Eq.~(\ref*{#1})}}
+\newcommand{\Eqrefs}[2]{\hyperref[#1]{Eqs.~(\ref*{#1})} and \hyperref[#2]{(\ref*{#2})}}
+\newcommand{\Figref}[1]{\hyperref[#1]{Fig.~\ref*{#1}}}
+\newcommand{\Tabref}[1]{\hyperref[#1]{Table~\ref*{#1}}}

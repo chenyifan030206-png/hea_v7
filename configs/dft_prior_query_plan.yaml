@@ -1,0 +1,56 @@
+elements_of_interest:
+  - Fe
+  - Co
+  - Ni
+  - Cr
+  - Al
+  - Ti
+  - Si
+  - Mg
+substrate_dilution_elements:
+  - Al
+  - Si
+  - Mg
+candidates:
+  C0:
+    candidate_id: C0_FeCoNiCrAlTi_balanced
+    composition_at_percent: {Fe: 23, Co: 22, Ni: 27, Cr: 18, Al: 6, Ti: 4}
+  C1:
+    candidate_id: VA_00004
+    composition_at_percent: {Fe: 20, Co: 17, Ni: 30, Cr: 21, Al: 6, Ti: 6}
+  C3:
+    candidate_id: VA_00797
+    composition_at_percent: {Fe: 21, Co: 17, Ni: 30, Cr: 20, Al: 6, Ti: 6}
+  C2:
+    candidate_id: VB_07999
+    composition_at_percent: {Fe: 19, Co: 15, Ni: 28, Cr: 24, Al: 6, Ti: 8}
+  R1:
+    candidate_id: VA_00062
+    composition_at_percent: {Fe: 20, Co: 18, Ni: 30, Cr: 20, Al: 6, Ti: 6}
+query_categories:
+  L12_readiness_analogs:
+    role: readiness_prior_only
+    warning: not_L12_proof
+    formulas: [Ni3Al, Ni3Ti, Co3Ti, Co3Al, Fe3Al, Fe3Ti, AlNi3, TiNi3]
+  B2_intermetallic_risk_analogs:
+    role: B2_or_ordered_intermetallic_risk_prior
+    formulas: [NiAl, CoAl, FeAl, TiAl, TiNi, TiCo, TiFe]
+  Laves_AB2_risk_analogs:
+    role: Laves_or_AB2_intermetallic_risk_prior
+    formulas: [TiCr2, TiFe2, TiCo2, TiNi2, Cr2Ti, Fe2Ti, Co2Ti, Ni2Ti]
+  Sigma_Cr_rich_competing_phase_analogs:
+    role: Cr_rich_competing_phase_prior
+    note: database prototype/spacegroup must be inspected before calling any entry sigma-like
+    formulas: [FeCr, CoCr, NiCr, TiCr, CrTi]
+  ordered_intermetallic_risks:
+    role: ordered_intermetallic_prior
+    formulas: [Al3Ti, AlTi, AlTi3, Al3Ni, AlNi, AlNi3, Al3Fe, AlFe, Al3Co, AlCo]
+  substrate_dilution_competing_phase_risks:
+    role: substrate_dilution_competing_phase_prior
+    formulas: [Mg2Si, TiSi2, CrSi2, FeSi, CoSi, NiSi, AlSi, Al3Ti, Ti5Si3]
+  binary_competing_phase_sweeps:
+    role: binary_competing_phase_prior
+    systems: [Al-Ni, Al-Ti, Al-Co, Al-Fe, Ti-Ni, Ti-Co, Ti-Fe, Ti-Cr, Cr-Fe, Cr-Co, Cr-Ni, Si-Ti, Si-Cr, Si-Fe, Si-Co, Si-Ni, Mg-Si]
+  ternary_focused_subsystem_sweeps:
+    role: ternary_competing_phase_prior
+    systems: [Ni-Al-Ti, Co-Al-Ti, Fe-Al-Ti, Cr-Ti-Si, Ni-Ti-Si, Fe-Cr-Ti, Co-Cr-Ti]

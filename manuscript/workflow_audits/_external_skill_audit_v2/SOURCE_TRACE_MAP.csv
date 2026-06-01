@@ -1,0 +1,10 @@
+fact_id,fact_statement,source_path,confidence,notes
+EXT-001,PaperCitationFormat repository URL is https://github.com/amine123max/PaperCitationFormat,user request,high,Exact URL specified by user
+EXT-002,JournalManuscript repository URL is https://github.com/amine123max/JournalManuscript,user request,high,Exact URL specified by user
+EXT-003,git command unavailable,current shell output,high,git --version failed
+EXT-004,PaperCitationFormat archive downloaded to staging,manuscript/workflow_audits/_external_skill_audit_v2/staging/PaperCitationFormat.zip,high,GitHub main archive
+EXT-005,JournalManuscript archive downloaded to staging,manuscript/workflow_audits/_external_skill_audit_v2/staging/JournalManuscript.zip,high,GitHub main archive
+EXT-006,PaperCitationFormat license is MIT,manuscript/workflow_audits/_external_skill_audit_v2/staging/PaperCitationFormat_archive/PaperCitationFormat-main/LICENSE,high,License file read
+EXT-007,JournalManuscript license is MIT,manuscript/workflow_audits/_external_skill_audit_v2/staging/JournalManuscript_selective/JournalManuscript-main/LICENSE,high,License file read
+EXT-008,PaperCitationFormat full skill includes active source discovery and citation rewriting,manuscript/workflow_audits/_external_skill_audit_v2/staging/PaperCitationFormat_archive/PaperCitationFormat-main/SKILL.md,high,Reason for partial install
+EXT-009,JournalManuscript full skill includes drafting/revising/reformatting/scaffolding,manuscript/workflow_audits/_external_skill_audit_v2/staging/JournalManuscript_selective/JournalManuscript-main/journal-manuscript/SKILL.md,high,Reason for partial install

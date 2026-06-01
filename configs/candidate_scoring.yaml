@@ -1,0 +1,56 @@
+property_score_components:
+  hv_regression_score:
+    weight: 0.30
+    role: primary
+  hv_high_probability:
+    weight: 0.20
+    role: primary
+  ys_high_probability:
+    weight: 0.12
+    role: secondary_strength_gate
+    caveat: processing_context_dependence_warning
+  uts_high_probability:
+    weight: 0.08
+    role: weak_auxiliary_strength_gate
+  elong_good_probability:
+    weight: 0.10
+    role: ductility_safety_gate
+    caveat: mixed_interpretability
+
+risk_penalty_components:
+  phase_risk_penalty:
+    weight: 0.15
+    role: conservative_phase_risk_gate
+  ood_penalty:
+    weight: 0.20
+    role: strong_penalty
+  uncertainty_penalty:
+    weight: 0.15
+    role: strong_penalty
+  dilution_instability_penalty:
+    weight: 0.20
+    role: strong_penalty
+
+ood_penalty_levels:
+  in_domain: 0.0
+  near_domain: 0.25
+  out_of_domain: 0.65
+  extreme_ood: 1.0
+
+phase_risk_components:
+  B2_present: 0.35
+  Laves_or_sigma_present: 0.35
+  Sigma_present: 0.20
+  IM_present: 0.10
+
+required_gates:
+  extreme_ood: fail
+  extreme_uncertainty: fail
+  extreme_B2_Laves_Sigma_risk: fail
+  dilution_instability_extreme: fail
+
+notes:
+  - Normalize positive property components over candidate-grid predictions, not training labels.
+  - L12_present probability is not automatically a penalty.
+  - L12 readiness may be recorded as tie-breaker only.
+  - Sensitivity checks do not alter the frozen risk policy automatically.

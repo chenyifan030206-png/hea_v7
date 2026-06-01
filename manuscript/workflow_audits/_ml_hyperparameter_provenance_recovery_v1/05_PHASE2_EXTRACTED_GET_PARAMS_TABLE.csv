@@ -1,0 +1,7 @@
+task,kind,subset_id,model_name,feature_count,pipeline_class,estimator_class,n_estimators,class_weight,min_samples_leaf,criterion,max_features,bootstrap,n_jobs,imputer_strategy,scaler
+performance_hv_regression,regression,FS5_shap_permutation_consensus_top50,extra_trees,50,Pipeline,ExtraTreesRegressor,140,N/A,1,squared_error,1.0,False,1,median,none
+performance_hv_high_cls,binary,FS5_shap_permutation_consensus_top120,random_forest,120,Pipeline,RandomForestClassifier,120,balanced,1,gini,sqrt,True,1,median,none
+performance_ys_high_cls,binary,FS1_correlation_pruned_t0p95,random_forest,135,Pipeline,RandomForestClassifier,120,balanced,1,gini,sqrt,True,1,median,none
+performance_uts_high_cls,binary,FS1_correlation_pruned_t0p95,random_forest,137,Pipeline,RandomForestClassifier,120,balanced,1,gini,sqrt,True,1,median,none
+performance_elong_good_cls,binary,FS4_ga_multiobjective_pilot,random_forest,62,Pipeline,RandomForestClassifier,120,balanced,1,gini,sqrt,True,1,median,none
+phase_risk_internal,multilabel,FS1_correlation_pruned_t0p975,ovr_random_forest,148,Pipeline,MultiOutputClassifier(RandomForestClassifier),100,balanced,1,gini,sqrt,True,1,median,none

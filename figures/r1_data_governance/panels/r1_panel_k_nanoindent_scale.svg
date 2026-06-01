@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="310.79952pt" height="195.59952pt" viewBox="0 0 310.79952 195.59952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-06T20:21:15.853906</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 195.59952 
+L 310.79952 195.59952 
+L 310.79952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.055981 117.687931 
+L 131.687798 117.687931 
+Q 137.615789 117.687931 137.615789 114.320712 
+L 137.615789 84.015746 
+Q 137.615789 80.648527 131.687798 80.648527 
+L 19.055981 80.648527 
+Q 13.12799 80.648527 13.12799 84.015746 
+L 13.12799 114.320712 
+Q 13.12799 117.687931 19.055981 117.687931 
+z
+" clip-path="url(#pa3f2a6f767)" style="fill: #fff6d7; stroke: #e5c768; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 179.111722 117.687931 
+L 285.815549 117.687931 
+Q 291.743539 117.687931 291.743539 114.320712 
+L 291.743539 84.015746 
+Q 291.743539 80.648527 285.815549 80.648527 
+L 179.111722 80.648527 
+Q 173.183731 80.648527 173.183731 84.015746 
+L 173.183731 114.320712 
+Q 173.183731 117.687931 179.111722 117.687931 
+z
+" clip-path="url(#pa3f2a6f767)" style="fill: #e8f3ec; stroke: #9bc9a8; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2e3440" x="13.12799" y="57.077998" transform="rotate(-0 13.12799 57.077998)">NanoIndent rows: 7386</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 133.687916 99.168229 
+Q 155.400351 99.168229 176.106555 99.168229 
+" style="fill: none; stroke: #2e3440; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 173.306555 97.768229 
+L 176.106555 99.168229 
+L 173.306555 100.568229 
+" style="fill: none; stroke: #2e3440; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #2e3440" transform="translate(41.91689 96.896604)">local indentation</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #2e3440" transform="translate(57.20564 105.854854)">response</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #2e3440" transform="translate(215.31301 96.896604)">auxiliary</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #2e3440" transform="translate(214.327385 105.854854)">evidence</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c53a32" x="19.055981" y="151.360116" transform="rotate(-0 19.055981 151.360116)">NanoIndent not bulk HV</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c53a32" x="19.055981" y="171.563427" transform="rotate(-0 19.055981 171.563427)">not tensile YS/UTS/EL labels</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; fill: #2e3440" transform="translate(179.111722 142.961757)">bulk Vickers/tensile labels</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; fill: #2e3440" transform="translate(179.111722 151.360116)">→ formal performance release</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="7.2" y="14.038594" transform="rotate(-0 7.2 14.038594)">NanoIndent scale separation</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa3f2a6f767">
+   <rect x="7.2" y="20.038594" width="296.39952" height="168.360926"/>
+  </clipPath>
+ </defs>
+</svg>

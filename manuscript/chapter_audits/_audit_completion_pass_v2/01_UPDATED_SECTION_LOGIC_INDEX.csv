@@ -1,0 +1,7 @@
+section,optimized_file,status,ready_for_chinese_skeleton,ready_for_full_chinese_draft,key_blocker
+CH01,manuscript/chapter_audits/ch01_introduction/CH01_LOGIC_CHAIN_OPTIMIZED.md,YELLOW,yes,no,"Fig.1; paragraph citation map; direct FeCoNiCrAlTi/L1_2 references"
+CH02,manuscript/chapter_audits/ch02_framework/CH02_LOGIC_CHAIN_OPTIMIZED.md,YELLOW,yes,no,"Fig.1; Table1 main/SI decision; no metrics/CAND ranking"
+CH03.1,manuscript/chapter_audits/ch03_1_data_foundation_task_role/CH03_1_LOGIC_CHAIN_OPTIMIZED.md,YELLOW,yes,no,"SI release statistics and QA plan; task-role table decision"
+CH03.2,manuscript/chapter_audits/ch03_2_feature_optimized_ml/CH03_2_LOGIC_CHAIN_OPTIMIZED.md,YELLOW,yes,no,"Fig.3 decision; SI selected features/hyperparameters/OOF/SHAP provenance"
+CH03.3,manuscript/chapter_audits/ch03_3_candidate_space_prioritization/CH03_3_LOGIC_CHAIN_OPTIMIZED.md,YELLOW,yes,no,"candidate-space constraints; SI full ranking; Fig7/Table2 placement"
+CH03.4,manuscript/chapter_audits/ch03_4_laser_cladding_characterization/CH03_4_LOGIC_CHAIN.md,ORANGE,yes,no,"current experiment plan missing"

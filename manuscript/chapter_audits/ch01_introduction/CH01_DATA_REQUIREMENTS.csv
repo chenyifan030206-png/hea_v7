@@ -1,0 +1,12 @@
+item,required_for,available_now,source_or_needed_path,status,notes
+verified references.bib,citation-safe Introduction claims,yes,manuscript/latex/bib/references.bib,ready,Use only existing verified keys
+paragraph-level citation map,paragraph-by-paragraph citation placement,no,source_snapshots/paragraph_level_citation_map_intro_section2.md,missing,Needed before prose seal
+reference map v2,citation governance and unresolved-reference filtering,no,source_snapshots/reference_map_v2.md,missing,Needed to confirm no pending citations are used
+literature status file,global citation readiness,no,literature/06_LITERATURE_AND_CITATION_STATUS.md,missing,Needed to confirm unresolved/pending references
+Figure 1 final framework text,Introduction closing and Section 2 bridge,no,manuscript/latex/figures/fig1_framework/ or final figure caption,missing,Needed before final prose
+CAND list as motivation,define framework output without Results detail,yes,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,limited,Use only as validation-priority route not result claim
+claim-boundary file,forbidden wording enforcement,no,08_CLAIM_BOUNDARY_AND_FORBIDDEN_WORDING.md,missing,Use planning and plotting protocol as fallback
+laser cladding reference support,P1/P6 validation route,yes,manuscript/latex/bib/references.bib,ready,Keys: Gong2023_LaserCladdingOverview; Liu2025_MLCladdingStrengthDuctility; Feng2025_CoatingML
+L1_2 motivation references if verified,P6 verification-target motivation,partial,manuscript/latex/bib/references.bib,limited,He2016_PrecipitationHEA available; direct FeCoNiCrAlTi/L1_2 reference is TODO
+Framework_v2_final lock,framework identity,yes,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,ready,Do not replace framework
+316L validation route wording,prevent novelty drift,partial,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,limited,Needs final Fig. 1 and method wording

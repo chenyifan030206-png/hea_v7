@@ -1,0 +1,33 @@
+protocol:
+  id: RCV-LB-2026
+  name: Repeated Cross-Validated Literature Benchmark 2026
+  interpretation: interpolation benchmark
+  forbidden_interpretation:
+    - alloy-family extrapolation proof
+    - coating validation proof
+
+performance_regression:
+  splitter: repeated_stratified_kfold_by_target_quantile_bins
+  n_splits: 10
+  n_repeats: 50
+  seed_start: 2000
+  seed_stop_inclusive: 2049
+
+performance_classification:
+  splitter: repeated_stratified_kfold
+  n_splits: 10
+  n_repeats: 50
+  seed_start: 2000
+  seed_stop_inclusive: 2049
+
+phase_multilabel:
+  splitter: deterministic_greedy_multilabel_stratification
+  n_splits: 5
+  n_repeats: 20
+  seed_start: 2000
+  seed_stop_inclusive: 2019
+
+stress_tests:
+  - doi_groupkfold
+  - alloy_family_groupkfold
+  - source_held_out_phase

@@ -1,0 +1,9 @@
+﻿task,target_type,label_definition,threshold_if_available,total_n,positive_n,negative_n,positive_ratio,target_range_or_distribution_if_available,source_path,status,notes
+performance_hv_regression,regression,,,,,,,,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,task present in final model composition,feature_subset=FS5_shap_permutation_consensus_top50; model=extra_trees
+performance_hv_high_cls,classification,,,,,,,,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,task present in final model composition,feature_subset=FS5_shap_permutation_consensus_top120; model=random_forest
+performance_ys_high_cls,classification,,,,,,,,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,task present in final model composition,feature_subset=FS1_correlation_pruned_t0p95; model=random_forest
+performance_uts_high_cls,classification,,,,,,,,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,task present in final model composition,feature_subset=FS1_correlation_pruned_t0p95; model=random_forest
+performance_elong_good_cls,classification,,,,,,,,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,task present in final model composition,feature_subset=FS4_ga_multiobjective_pilot; model=random_forest
+phase_risk_internal,classification,,,,,,,,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,task present in final model composition,feature_subset=FS1_correlation_pruned_t0p975; model=ovr_random_forest
+phase-support / phase-compatibility support,,,,,,,,,,not directly quantified in final_model_composition,需要从 candidate scoring/OOD/calibration artifact 解释为支持信号
+applicability-domain indicators,,,,,,,,,,not directly quantified in final_model_composition,需要从 candidate scoring/OOD/calibration artifact 解释为支持信号

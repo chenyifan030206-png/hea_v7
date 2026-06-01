@@ -1,0 +1,9 @@
+task,source_type,source_path,value_used,notes
+onboarding_setup,handoff_log,manuscript/PROJECT_HANDOFF_LOG.md,full text,Mainline/protection/terminology/status source
+onboarding_setup,latex_section,manuscript/latex/sections/01_introduction.tex,full text,Introduction 5-paragraph structure verification
+onboarding_setup,framework_plan,manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,full text,Complete manuscript framework
+onboarding_setup,title_map,manuscript/latex/planning/final_section_title_map_vc_mainline.md,full text,Section title verification
+onboarding_setup,figure_plan,manuscript/latex/planning/final_figure_table_plan_vc_mainline.md,full text,Figure/table plan verification
+onboarding_setup,writing_rulebook,manuscript/latex/drafts/_writing_training/HEA_V7_TOP_JOURNAL_WRITING_RULEBOOK.md,full text,Writing style rules
+onboarding_setup,citation_rules,manuscript/latex/drafts/_writing_training/CITATION_DISCIPLINE_RULES.md,full text,Citation discipline rules
+onboarding_setup,claim_language,manuscript/latex/drafts/_writing_training/HEA_V7_FORBIDDEN_AND_ALLOWED_CLAIM_LANGUAGE.md,full text,Forbidden/allowed claim language

@@ -1,0 +1,94 @@
+﻿task,evidence_type,method_or_artifact,metric_or_flag,value_or_count,total_count,ratio_if_available,source_path,status,notes
+performance_hv_regression,calibration,subset_id,subset_id,FS5_shap_permutation_consensus_top50,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_hv_regression,calibration,calibration_proxy,calibration_proxy,RMSE,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_hv_regression,calibration,status,status,branch_proxy_available,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_hv_high_cls,calibration,subset_id,subset_id,FS5_shap_permutation_consensus_top120,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_hv_high_cls,calibration,calibration_proxy,calibration_proxy,Brier,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_hv_high_cls,calibration,value,value,0.06271971067884427,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_hv_high_cls,calibration,status,status,branch_proxy_available,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_ys_high_cls,calibration,subset_id,subset_id,FS1_correlation_pruned_t0p95,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_ys_high_cls,calibration,calibration_proxy,calibration_proxy,Brier,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_ys_high_cls,calibration,value,value,0.09228177691139529,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_ys_high_cls,calibration,status,status,branch_proxy_available,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_uts_high_cls,calibration,subset_id,subset_id,FS1_correlation_pruned_t0p95,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_uts_high_cls,calibration,calibration_proxy,calibration_proxy,Brier,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_uts_high_cls,calibration,value,value,0.10185716887902557,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_uts_high_cls,calibration,status,status,branch_proxy_available,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_elong_good_cls,calibration,subset_id,subset_id,FS4_ga_multiobjective_pilot,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_elong_good_cls,calibration,calibration_proxy,calibration_proxy,Brier,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_elong_good_cls,calibration,value,value,0.15613264622617468,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_elong_good_cls,calibration,status,status,branch_proxy_available,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+phase_risk_internal,calibration,subset_id,subset_id,FS1_correlation_pruned_t0p975,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+phase_risk_internal,calibration,calibration_proxy,calibration_proxy,macro_ROC_AUC,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+phase_risk_internal,calibration,status,status,branch_proxy_available,,,reports/feature_optimized_mainline_v2/06_calibration_metrics.csv,found,
+performance_hv_regression,OOD,ood_method,ood_method,composition_and_feature_space_proxy,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_hv_regression,OOD,status,status,proxy_only,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_hv_regression,OOD,replacement_blocker,replacement_blocker,full deployment OOD parity with sealed mainline still requires formal refreeze package,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_hv_high_cls,OOD,ood_method,ood_method,composition_and_feature_space_proxy,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_hv_high_cls,OOD,status,status,proxy_only,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_hv_high_cls,OOD,replacement_blocker,replacement_blocker,full deployment OOD parity with sealed mainline still requires formal refreeze package,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_ys_high_cls,OOD,ood_method,ood_method,composition_and_feature_space_proxy,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_ys_high_cls,OOD,status,status,proxy_only,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_ys_high_cls,OOD,replacement_blocker,replacement_blocker,full deployment OOD parity with sealed mainline still requires formal refreeze package,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_uts_high_cls,OOD,ood_method,ood_method,composition_and_feature_space_proxy,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_uts_high_cls,OOD,status,status,proxy_only,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_uts_high_cls,OOD,replacement_blocker,replacement_blocker,full deployment OOD parity with sealed mainline still requires formal refreeze package,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_elong_good_cls,OOD,ood_method,ood_method,composition_and_feature_space_proxy,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_elong_good_cls,OOD,status,status,proxy_only,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_elong_good_cls,OOD,replacement_blocker,replacement_blocker,full deployment OOD parity with sealed mainline still requires formal refreeze package,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+phase_risk_internal,OOD,ood_method,ood_method,composition_and_feature_space_proxy,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+phase_risk_internal,OOD,status,status,proxy_only,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+phase_risk_internal,OOD,replacement_blocker,replacement_blocker,full deployment OOD parity with sealed mainline still requires formal refreeze package,,,reports/feature_optimized_mainline_v2/06_ood_summary.csv,found,
+performance_hv_high_cls,threshold,threshold,threshold,0.3,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_hv_high_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_hv_high_cls,threshold,threshold,threshold,0.5,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_hv_high_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_hv_high_cls,threshold,threshold,threshold,0.7,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_hv_high_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_ys_high_cls,threshold,threshold,threshold,0.3,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_ys_high_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_ys_high_cls,threshold,threshold,threshold,0.5,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_ys_high_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_ys_high_cls,threshold,threshold,threshold,0.7,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_ys_high_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_uts_high_cls,threshold,threshold,threshold,0.3,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_uts_high_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_uts_high_cls,threshold,threshold,threshold,0.5,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_uts_high_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_uts_high_cls,threshold,threshold,threshold,0.7,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_uts_high_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_elong_good_cls,threshold,threshold,threshold,0.3,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_elong_good_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_elong_good_cls,threshold,threshold,threshold,0.5,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_elong_good_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_elong_good_cls,threshold,threshold,threshold,0.7,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+performance_elong_good_cls,threshold,status,status,reported_as_sensitivity_design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+phase_risk_internal,threshold,threshold,threshold,0.5,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+phase_risk_internal,threshold,status,status,phase-risk penalty sensitivity design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+phase_risk_internal,threshold,label,label,B2_present,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+phase_risk_internal,threshold,threshold,threshold,0.5,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+phase_risk_internal,threshold,status,status,phase-risk penalty sensitivity design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+phase_risk_internal,threshold,label,label,Laves_present,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+phase_risk_internal,threshold,threshold,threshold,0.5,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+phase_risk_internal,threshold,status,status,phase-risk penalty sensitivity design,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+phase_risk_internal,threshold,label,label,Sigma_present,,,reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv,found,
+,file_available,reports/audit/r3_track_b_stress_test_audit.csv,,,,,reports/audit/r3_track_b_stress_test_audit.csv,file found,需要按文件进一步细化指标
+,file_available,reports/audit/r4_track_b_robustness_interpretation.csv,,,,,reports/audit/r4_track_b_robustness_interpretation.csv,file found,需要按文件进一步细化指标
+,file_available,reports/audit/r5_uncertainty_audit.csv,,,,,reports/audit/r5_uncertainty_audit.csv,file found,需要按文件进一步细化指标
+,file_available,reports/deployment_ood_reference_summary.csv,,,,,reports/deployment_ood_reference_summary.csv,file found,需要按文件进一步细化指标
+,file_available,reports/deployment_ood_thresholds.csv,,,,,reports/deployment_ood_thresholds.csv,file found,需要按文件进一步细化指标
+,file_available,reports/deployment_probability_calibration.csv,,,,,reports/deployment_probability_calibration.csv,file found,需要按文件进一步细化指标
+,file_available,reports/deployment_uncertainty_calibration.csv,,,,,reports/deployment_uncertainty_calibration.csv,file found,需要按文件进一步细化指标
+,file_available,reports/tables/benchmark_track_a_vs_track_b_full.csv,,,,,reports/tables/benchmark_track_a_vs_track_b_full.csv,file found,需要按文件进一步细化指标
+,file_available,reports/tables/bulk_supp_track_b_robustness_full.csv,,,,,reports/tables/bulk_supp_track_b_robustness_full.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_a_track_b_integrated_table.csv,,,,,reports/track_a_track_b_integrated_table.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_b_doi_groupkfold_metrics.csv,,,,,reports/track_b_doi_groupkfold_metrics.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_b_failures.csv,,,,,reports/track_b_failures.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_b_family_groupkfold_metrics.csv,,,,,reports/track_b_family_groupkfold_metrics.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_b_paper_table.csv,,,,,reports/track_b_paper_table.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_b_phase_source_heldout_metrics.csv,,,,,reports/track_b_phase_source_heldout_metrics.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_b_pipeline_audit.csv,,,,,reports/track_b_pipeline_audit.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_b_split_summary.csv,,,,,reports/track_b_split_summary.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_b_task_summary.csv,,,,,reports/track_b_task_summary.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_b_vs_track_a_comparison.csv,,,,,reports/track_b_vs_track_a_comparison.csv,file found,需要按文件进一步细化指标
+,file_available,reports/track_b_warning_audit.csv,,,,,reports/track_b_warning_audit.csv,file found,需要按文件进一步细化指标

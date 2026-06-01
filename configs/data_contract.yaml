@@ -1,0 +1,62 @@
+project:
+  name: hea_v7
+  dataset_root: dataset
+  derived_root: data
+
+roles:
+  performance_training:
+    files:
+      - MPEA_dataset.csv
+    allowed_usage:
+      - HV regression
+      - HV high classification
+      - YS high classification
+      - UTS high classification
+      - elongation good classification
+
+  phase_training_experimental:
+    files:
+      - 2021-08-03-HEA_dataset (1).xlsx
+      - HEA Phase DataSet v1d.csv
+      - Training Data.csv
+      - MPEA_dataset.csv
+    allowed_usage:
+      - phase-risk multilabel classification
+
+  external_phase_training_experimental:
+    files: []
+    allowed_usage:
+      - phase-risk external validation
+
+  prior_only:
+    path_patterns:
+      - dataset/dft/**
+      - dataset/DISMA_Research Dataset (High-entropy alloys)/**
+    never_usage:
+      - experimental label
+      - final validation label
+
+  excluded_from_training:
+    files:
+      - bridge_primary_records_final.csv
+      - bridge_support_records_final.csv
+      - bridge_support_trace_final.jsonl
+      - bridge_primary_records_final_summary.json
+    path_patterns:
+      - dataset/bridge/**
+
+  nanoindent_auxiliary:
+    files:
+      - NanoIndent Results.csv
+    never_usage:
+      - bulk Vickers HV label
+
+  metadata_only:
+    files:
+      - Element Information.csv
+
+guardrails:
+  performance_label_source: MPEA_dataset.csv
+  bridge_excluded_from_training_and_scoring: true
+  dft_disma_calphad_are_prior_only: true
+  nanoindent_not_bulk_vickers_hv: true

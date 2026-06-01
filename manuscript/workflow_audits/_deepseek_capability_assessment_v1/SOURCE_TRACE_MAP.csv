@@ -1,0 +1,15 @@
+task,source_type,source_path,value_used,notes
+capability_assessment,handoff_log,manuscript/PROJECT_HANDOFF_LOG.md,full text,All project state questions
+capability_assessment,claude_rules,CLAUDE.md,full text,Protected boundaries and rules
+capability_assessment,latex_section,manuscript/latex/sections/01_introduction.tex,full text,Introduction structure and content
+capability_assessment,framework_plan,manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,full text,Section logic chains and claim boundaries
+capability_assessment,title_map,manuscript/latex/planning/final_section_title_map_vc_mainline.md,full text,Section title verification
+capability_assessment,figure_plan,manuscript/latex/planning/final_figure_table_plan_vc_mainline.md,full text,Figure/table plan
+capability_assessment,writing_rulebook,manuscript/latex/drafts/_writing_training/HEA_V7_TOP_JOURNAL_WRITING_RULEBOOK.md,full text,Writing style and Nature-logic
+capability_assessment,citation_rules,manuscript/latex/drafts/_writing_training/CITATION_DISCIPLINE_RULES.md,full text,Citation discipline
+capability_assessment,claim_language,manuscript/latex/drafts/_writing_training/HEA_V7_FORBIDDEN_AND_ALLOWED_CLAIM_LANGUAGE.md,full text,Forbidden/allowed language
+capability_assessment,l12_fallback_audit,manuscript/workflow_audits/_rep_cand_v1_2_l12_strike_generalization_fallback/,README + positioning + claim_boundary,L1_2 strike and generalization fallback logic
+capability_assessment,ml_gap_closure_audit,manuscript/workflow_audits/_ml_gap_closure_execution_v1/,README,ML gap closure scope and boundaries
+capability_assessment,ml_hpo_audit,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/,README + interpretation_boundary,HPO audit scope and protocol boundary
+capability_assessment,tuning_provenance_audit,manuscript/workflow_audits/_ml_tuning_provenance_reconciliation_v1/,README + remaining_gaps,Tuning provenance and gap status
+capability_assessment,pdf,manuscript/latex/main_elsevier.pdf,existence confirmed,PDF build artifact exists

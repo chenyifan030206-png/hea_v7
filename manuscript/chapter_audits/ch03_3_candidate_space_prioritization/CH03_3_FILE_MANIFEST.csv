@@ -1,0 +1,22 @@
+file_or_folder,current_path,chapter_usage,keep_in_mainline,move_to_archive,reason,archive_category,protected,notes
+Full manuscript logic plan,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,section logic source,yes,no,Framework_v2_final planning,none,no,read only
+Audit completion overview,manuscript/chapter_audits/_audit_completion_pass_v1/00_AUDIT_COMPLETION_OVERVIEW.md,global status context,yes,no,writing gate context,none,no,read only
+Global status matrix,manuscript/chapter_audits/_audit_completion_pass_v1/01_CROSS_CHAPTER_STATUS_MATRIX.csv,cross-section readiness,yes,no,status context,none,no,read only
+Data-to-section map,manuscript/chapter_audits/_audit_completion_pass_v1/02_CROSS_CHAPTER_DATA_TO_SECTION_MAP.csv,data dependency context,yes,no,artifact boundary context,none,no,read only
+Figure/table dependency map,manuscript/chapter_audits/_audit_completion_pass_v1/03_CROSS_CHAPTER_FIGURE_TABLE_DEPENDENCY_MAP.csv,Fig7/Table2 placement context,yes,no,prevents Results leakage,none,no,read only
+Citation gap register,manuscript/chapter_audits/_audit_completion_pass_v1/04_CITATION_GAP_REGISTER.md,citation policy,yes,no,verified-only rule,none,no,read only
+Global claim boundary register,manuscript/chapter_audits/_audit_completion_pass_v1/05_GLOBAL_CLAIM_BOUNDARY_REGISTER.md,claim boundaries,yes,no,no-optimum/no-validation wording,none,no,read only
+CH02 seal audit,manuscript/chapter_audits/ch02_framework/CH02_SEAL_AUDIT.md,framework boundary,yes,no,Section 2 to Methods 3.3 continuity,none,no,read only
+CH03.2 seal audit,manuscript/chapter_audits/ch03_2_feature_optimized_ml/CH03_2_SEAL_AUDIT.md,3.2 boundary,yes,no,avoid overlap with model implementation,none,no,read only
+CH03.2 claim boundary,manuscript/chapter_audits/ch03_2_feature_optimized_ml/CH03_2_CLAIM_BOUNDARY.md,model-output boundary,yes,no,avoid model/SHAP overclaim,none,no,read only
+Final seal report,reports/feature_optimized_mainline_final_innovation_seal/99_final_innovation_seal_report.md,mainline artifact context,yes,no,final innovation seal authority,none,yes,protected read only
+Final model composition,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,source task models,yes,no,model output source,none,yes,protected read only
+Performance synthesis,reports/feature_optimized_mainline_final_innovation_seal/03_performance_synthesis.csv,model assessment pointer,yes,no,do not report metrics in 3.3,none,yes,protected read only
+Candidate shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,shortlist traceability,yes,no,CAND roles and boundary,none,yes,protected read only
+Candidate scores,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_scores.csv,score component traceability,yes,no,SI full scoring,none,yes,protected read only
+Candidate ranking,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_ranking.csv,full ranking traceability,yes,no,SI full ranking,none,yes,protected read only
+Fig7 design note,manuscript/figures/_prototype_redesign_v4/FIG7_V4_DESIGN_NOTE.md,Fig7 placement context,yes,no,Results 4.4 figure context,none,no,read only
+Fig7 v4 assets,manuscript/figures/_prototype_redesign_v4/fig7_cand_discovery_v4.svg;pdf;png,Results 4.4 figure assets,yes,no,not Methods result figure,none,no,read only
+Verified bibliography,manuscript/latex/bib/references.bib,citation source,yes,no,verified keys only,none,no,read only
+Source snapshots references,source_snapshots/references.bib,optional bibliography source,no,no,missing,none,no,missing
+Formal claim boundary file,08_CLAIM_BOUNDARY_AND_FORBIDDEN_WORDING.md,optional claim source,no,no,missing,none,no,missing

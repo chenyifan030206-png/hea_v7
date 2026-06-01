@@ -1,0 +1,7 @@
+﻿candidate,Fe,Co,Ni,Cr,Al,Ti,nominal_at_percent_string,role,status,source_path,notes
+CAND_00006,18.0,15.0,30.0,23.0,6.0,8.0,Fe18Co15Ni30Cr23Al6Ti8,主候选,shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,nominal composition only
+CAND_06220,19.0,15.0,30.0,22.0,6.0,8.0,Fe19Co15Ni30Cr22Al6Ti8,近邻稳健候选,shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,nominal composition only
+CAND_00595,18.0,17.0,29.0,22.0,6.0,8.0,Fe18Co17Ni29Cr22Al6Ti8,扰动候选,shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,nominal composition only
+CAND_12941,20.0,16.0,28.000000000000004,22.0,6.0,8.0,Fe20Co16Ni28Cr22Al6Ti8,扰动/边界候选,shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,nominal composition only
+CAND_00002,18.0,15.0,29.0,24.0,7.000000000000001,7.000000000000001,Fe18Co15Ni29Cr24Al7Ti7,边界候选,shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,nominal composition only
+CAND-center,19,16,29,23,6,8,Fe19Co16Ni29Cr23Al6Ti8,中心参考成分,center_reference_not_confirmed_in_shortlist,CH03_3_CAND_ROLE_TABLE_DRAFT.md,nominal composition only

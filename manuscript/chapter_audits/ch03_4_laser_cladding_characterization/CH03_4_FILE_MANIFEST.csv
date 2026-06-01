@@ -1,0 +1,11 @@
+file_or_folder,current_path,chapter_usage,keep_in_mainline,move_to_archive,reason,archive_category,protected,notes
+Full manuscript logic plan,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,3.4 section context,yes,no,Framework_v2_final planning,none,no,read only
+Global claim boundary,manuscript/chapter_audits/_audit_completion_pass_v1/05_GLOBAL_CLAIM_BOUNDARY_REGISTER.md,claim boundary,yes,no,global safe wording,none,no,read only
+CH03.3 audit folder,manuscript/chapter_audits/ch03_3_candidate_space_prioritization,prior section handoff,yes,no,CAND nominal output boundary,none,no,read only
+Candidate shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,CAND nominal compositions,yes,no,validation-priority CAND source,none,yes,protected read only
+Verified bibliography,manuscript/latex/bib/references.bib,citation source,yes,no,verified references only,none,no,read only
+Experiment plan current,experiment/05_EXPERIMENT_PLAN_CURRENT.md,primary experiment source,yes,no,missing source,none,no,missing
+Root experiment plan,05_EXPERIMENT_PLAN_CURRENT.md,backup experiment source,yes,no,missing source,none,no,missing
+Snapshot experiment plan,source_snapshots/experiment/05_EXPERIMENT_PLAN_CURRENT.md,backup experiment source,yes,no,missing source,none,no,missing
+Formal claim boundary file,08_CLAIM_BOUNDARY_AND_FORBIDDEN_WORDING.md,optional claim source,yes,no,missing source,none,no,missing
+Source snapshot bibliography,source_snapshots/references.bib,optional citation source,yes,no,missing source,none,no,missing

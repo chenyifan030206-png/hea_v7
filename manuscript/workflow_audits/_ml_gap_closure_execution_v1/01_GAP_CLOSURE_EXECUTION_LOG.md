@@ -1,0 +1,67 @@
+# Gap closure execution log
+
+- timestamp: 2026-05-13T16:15:08
+- execution mode: Conda environment `hea_v7`
+- derived recomputation performed: yes, descriptive statistics and OOF metrics/error quantiles computed from existing frozen CSV artifacts only.
+- model retraining performed: no
+- candidate screening rerun: no
+- figures generated: no
+
+## files read
+- `data/releases/performance_elong_good_cls.csv`
+- `data/releases/performance_hv_high_cls.csv`
+- `data/releases/performance_hv_regression.csv`
+- `data/releases/performance_uts_high_cls.csv`
+- `data/releases/performance_ys_high_cls.csv`
+- `data/releases/phase_risk_internal.csv`
+- `outputs/final_benchmark/oof_predictions/performance_elong_good_cls__A4_X_all_active__xgboost_classifier.csv`
+- `outputs/final_benchmark/oof_predictions/performance_hv_high_cls__A4_X_all_active__random_forest_classifier.csv`
+- `outputs/final_benchmark/oof_predictions/performance_hv_regression__A4_X_all_active__extra_trees_regressor.csv`
+- `outputs/final_benchmark/oof_predictions/performance_uts_high_cls__A4_X_all_active__xgboost_classifier.csv`
+- `outputs/final_benchmark/oof_predictions/performance_ys_high_cls__A4_X_all_active__xgboost_classifier.csv`
+- `outputs/final_benchmark/oof_predictions/phase_risk_internal__A1_X_comp_plus_phys__one_vs_rest_extra_trees.csv`
+- `reports/classification_threshold_qa.csv`
+- `reports/derived_shap_for_manuscript_v1/PHYSICS_SANITY_AUDIT.md`
+- `reports/derived_shap_for_manuscript_v1/hv_regression_feature_values.csv`
+- `reports/derived_shap_for_manuscript_v1/hv_regression_shap_metadata.json`
+- `reports/derived_shap_for_manuscript_v1/hv_regression_shap_summary.csv`
+- `reports/derived_shap_for_manuscript_v1/hv_regression_shap_values.csv`
+- `reports/feature_activation_summary.md`
+- `reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv`
+- `reports/feature_optimized_mainline_final_innovation_seal/03_performance_synthesis.csv`
+- `reports/feature_optimized_mainline_final_innovation_seal/05_candidate_ranking.csv`
+- `reports/feature_optimized_mainline_final_innovation_seal/05_candidate_scores.csv`
+- `reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv`
+- `reports/feature_optimized_mainline_v2/02_leakage_safe_protocol.md`
+- `reports/feature_optimized_mainline_v2/03_full_benchmark_results.csv`
+- `reports/feature_optimized_mainline_v2/05_selected_feature_subsets.csv`
+- `reports/feature_optimized_mainline_v2/06_calibration_metrics.csv`
+- `reports/feature_optimized_mainline_v2/06_ood_summary.csv`
+- `reports/feature_optimized_mainline_v2/06_threshold_sensitivity.csv`
+- `reports/performance_release_qa.csv`
+- `reports/release_quality_audit.md`
+- `reports/split_balance_qa.csv`
+- `reports/split_overlap_qa.csv`
+- `reports/track_b_split_summary.csv`
+
+## files written
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/ENVIRONMENT_USED.md`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/00_GAP_CLOSURE_README.md`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/02_TASK_STATISTICS_FINAL_TABLE.csv`
+- `reports/derived_ml_gap_closure_v1/02_TASK_STATISTICS_FINAL_TABLE.csv`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/03_FEATURE_OPTIMIZATION_BEFORE_AFTER_TABLE.csv`
+- `reports/derived_ml_gap_closure_v1/03_FEATURE_OPTIMIZATION_BEFORE_AFTER_TABLE.csv`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/04_BENCHMARK_FINAL_MODEL_COMPARISON_TABLE.csv`
+- `reports/derived_ml_gap_closure_v1/04_BENCHMARK_FINAL_MODEL_COMPARISON_TABLE.csv`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/05_FINAL_MODEL_HYPERPARAMETER_AUDIT.csv`
+- `reports/derived_ml_gap_closure_v1/05_FINAL_MODEL_HYPERPARAMETER_AUDIT.csv`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/06_OOF_ERROR_QUANTILE_AND_HIGH_ERROR_TABLE.csv`
+- `reports/derived_ml_gap_closure_v1/06_OOF_ERROR_QUANTILE_AND_HIGH_ERROR_TABLE.csv`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/07_OOD_CALIBRATION_UNCERTAINTY_TRACKB_VALUES.csv`
+- `reports/derived_ml_gap_closure_v1/07_OOD_CALIBRATION_UNCERTAINTY_TRACKB_VALUES.csv`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/08_SHAP_ALIGNMENT_AND_FIG6_READINESS_QA.md`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/09_CANDIDATE_SPACE_CONSTRAINT_SCORE_FORMULA_AUDIT.md`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/10_CANDIDATE_SHORTLIST_SCORE_ROLE_FINAL_TABLE.csv`
+- `reports/derived_ml_gap_closure_v1/10_CANDIDATE_SHORTLIST_SCORE_ROLE_FINAL_TABLE.csv`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/11_FIG5_FIG6_FIG7_FINAL_DATA_READINESS.md`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/12_ML_WORKFLOW_REMAINING_GAPS.md`

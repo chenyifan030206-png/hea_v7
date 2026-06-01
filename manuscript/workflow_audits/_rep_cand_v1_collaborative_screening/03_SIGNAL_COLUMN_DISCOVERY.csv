@@ -1,0 +1,17 @@
+﻿signal_group,preferred_column,alternative_columns_found,selected_column,selection_reason,missing_flag,notes
+composition,Fe,Fe;Co;Ni;Cr;Al;Ti,Fe,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+benefit score,benefit_score_v2,benefit_score_v2,benefit_score_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+HV regression prediction or score,HV_pred_v2,HV_pred_v2;v2_score_d0,HV_pred_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+HV-high probability/score,hv_high_probability_v2,hv_high_probability_v2,hv_high_probability_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+YS-high probability/score,ys_high_probability_v2,ys_high_probability_v2,ys_high_probability_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+UTS-high probability/score,uts_high_probability_v2,uts_high_probability_v2,uts_high_probability_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+EL-good probability/score,elong_good_probability_v2,elong_good_probability_v2;ductility_safety_score_v2,elong_good_probability_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+ductility safety score,ductility_safety_score_v2,ductility_safety_score_v2;elong_good_probability_v2,ductility_safety_score_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+phase-risk penalty,phase_risk_penalty_v2,phase_risk_penalty_v2,phase_risk_penalty_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+B2/Laves/Sigma gate,B2_Laves_Sigma_gate_status_v2,B2_Laves_Sigma_gate_status_v2,B2_Laves_Sigma_gate_status_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+OOD warning,OOD_warning_v2,OOD_warning_v2;aggregate_v2_OOD_level,OOD_warning_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+uncertainty warning,uncertainty_warning_v2,uncertainty_warning_v2,uncertainty_warning_v2,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+novelty,novelty_vs_sealed,novelty_vs_sealed,novelty_vs_sealed,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+final innovation score,final_innovation_score,final_innovation_score,final_innovation_score,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+final rank,final_rank,final_rank,final_rank,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.
+experimental role,experimental_role,experimental_role,experimental_role,preferred or first available frozen column,no,Uses d0 v2 probability columns where available; no hidden model outputs inferred.

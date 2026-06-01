@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="497.99952pt" height="145.19952pt" viewBox="0 0 497.99952 145.19952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-05-12T16:14:36.611271</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 145.19952 
+L 497.99952 145.19952 
+L 497.99952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="table_1">
+    <g id="patch_2">
+     <path d="M 7.2 35.347675 
+L 128.09988 35.347675 
+L 128.09988 16.721633 
+L 7.2 16.721633 
+z
+" style="fill: #eef2f7; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_1">
+     <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2e3440" x="67.64994" y="27.849185" transform="rotate(-0 67.64994 27.849185)">Candidate</text>
+    </g>
+    <g id="patch_3">
+     <path d="M 128.09988 35.347675 
+L 248.99976 35.347675 
+L 248.99976 16.721633 
+L 128.09988 16.721633 
+z
+" style="fill: #eef2f7; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_2">
+     <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2e3440" x="188.54982" y="27.849185" transform="rotate(-0 188.54982 27.849185)">Nominal at.%</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 248.99976 35.347675 
+L 369.89964 35.347675 
+L 369.89964 16.721633 
+L 248.99976 16.721633 
+z
+" style="fill: #eef2f7; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_3">
+     <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2e3440" x="309.4497" y="27.849185" transform="rotate(-0 309.4497 27.849185)">Manuscript role</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 369.89964 35.347675 
+L 490.79952 35.347675 
+L 490.79952 16.721633 
+L 369.89964 16.721633 
+z
+" style="fill: #eef2f7; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_4">
+     <text style="font-weight: 700; font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #2e3440" x="430.34958" y="27.849185" transform="rotate(-0 430.34958 27.849185)">Validation status</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 7.2 53.973718 
+L 128.09988 53.973718 
+L 128.09988 35.347675 
+L 7.2 35.347675 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="19.289988" y="46.512962" transform="rotate(-0 19.289988 46.512962)">CAND_00006</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 128.09988 53.973718 
+L 248.99976 53.973718 
+L 248.99976 35.347675 
+L 128.09988 35.347675 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="140.189868" y="46.470306" transform="rotate(-0 140.189868 46.470306)">Fe18 Co15 Ni30 Cr23 Al6 Ti8</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 248.99976 53.973718 
+L 369.89964 53.973718 
+L 369.89964 35.347675 
+L 248.99976 35.347675 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="261.089748" y="46.42929" transform="rotate(-0 261.089748 46.42929)">primary</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 369.89964 53.973718 
+L 490.79952 53.973718 
+L 490.79952 35.347675 
+L 369.89964 35.347675 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="381.989628" y="46.42929" transform="rotate(-0 381.989628 46.42929)">planned validation-priority</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 7.2 72.59976 
+L 128.09988 72.59976 
+L 128.09988 53.973718 
+L 7.2 53.973718 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="19.289988" y="65.139004" transform="rotate(-0 19.289988 65.139004)">CAND_06220</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 128.09988 72.59976 
+L 248.99976 72.59976 
+L 248.99976 53.973718 
+L 128.09988 53.973718 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="140.189868" y="65.096348" transform="rotate(-0 140.189868 65.096348)">Fe19 Co15 Ni30 Cr22 Al6 Ti8</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 248.99976 72.59976 
+L 369.89964 72.59976 
+L 369.89964 53.973718 
+L 248.99976 53.973718 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="261.089748" y="65.055333" transform="rotate(-0 261.089748 65.055333)">near-neighbor</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 369.89964 72.59976 
+L 490.79952 72.59976 
+L 490.79952 53.973718 
+L 369.89964 53.973718 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="381.989628" y="65.055333" transform="rotate(-0 381.989628 65.055333)">planned validation-priority</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 7.2 91.225802 
+L 128.09988 91.225802 
+L 128.09988 72.59976 
+L 7.2 72.59976 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="19.289988" y="83.765047" transform="rotate(-0 19.289988 83.765047)">CAND_00595</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 128.09988 91.225802 
+L 248.99976 91.225802 
+L 248.99976 72.59976 
+L 128.09988 72.59976 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="140.189868" y="83.722391" transform="rotate(-0 140.189868 83.722391)">Fe18 Co17 Ni29 Cr22 Al6 Ti8</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 248.99976 91.225802 
+L 369.89964 91.225802 
+L 369.89964 72.59976 
+L 248.99976 72.59976 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="261.089748" y="83.722391" transform="rotate(-0 261.089748 83.722391)">perturbation</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 369.89964 91.225802 
+L 490.79952 91.225802 
+L 490.79952 72.59976 
+L 369.89964 72.59976 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="381.989628" y="83.681375" transform="rotate(-0 381.989628 83.681375)">planned validation-priority</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 7.2 109.851845 
+L 128.09988 109.851845 
+L 128.09988 91.225802 
+L 7.2 91.225802 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="19.289988" y="102.391089" transform="rotate(-0 19.289988 102.391089)">CAND_12941</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 128.09988 109.851845 
+L 248.99976 109.851845 
+L 248.99976 91.225802 
+L 128.09988 91.225802 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="140.189868" y="102.348433" transform="rotate(-0 140.189868 102.348433)">Fe20 Co16 Ni28 Cr22 Al6 Ti8</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 248.99976 109.851845 
+L 369.89964 109.851845 
+L 369.89964 91.225802 
+L 248.99976 91.225802 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="261.089748" y="102.348433" transform="rotate(-0 261.089748 102.348433)">perturbation</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 369.89964 109.851845 
+L 490.79952 109.851845 
+L 490.79952 91.225802 
+L 369.89964 91.225802 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="381.989628" y="102.307417" transform="rotate(-0 381.989628 102.307417)">planned validation-priority</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 7.2 128.477887 
+L 128.09988 128.477887 
+L 128.09988 109.851845 
+L 7.2 109.851845 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="19.289988" y="121.017132" transform="rotate(-0 19.289988 121.017132)">CAND_00002</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 128.09988 128.477887 
+L 248.99976 128.477887 
+L 248.99976 109.851845 
+L 128.09988 109.851845 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="140.189868" y="120.974475" transform="rotate(-0 140.189868 120.974475)">Fe18 Co15 Ni29 Cr24 Al7 Ti7</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 248.99976 128.477887 
+L 369.89964 128.477887 
+L 369.89964 109.851845 
+L 248.99976 109.851845 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="261.089748" y="120.93346" transform="rotate(-0 261.089748 120.93346)">boundary</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 369.89964 128.477887 
+L 490.79952 128.477887 
+L 490.79952 109.851845 
+L 369.89964 109.851845 
+z
+" style="fill: #ffffff; stroke: #d9dee7; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #2e3440" x="381.989628" y="120.93346" transform="rotate(-0 381.989628 120.93346)">planned validation-priority</text>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

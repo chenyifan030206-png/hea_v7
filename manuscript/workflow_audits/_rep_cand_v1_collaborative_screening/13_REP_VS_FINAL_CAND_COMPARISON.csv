@@ -1,0 +1,7 @@
+﻿current_CAND,Fe,Co,Ni,Cr,Al,Ti,current_final_rank,current_final_score,REP_rank_if_present,nearest_REP_id,composition_L1_distance,REP_role_if_matched,interpretation,notes
+CAND_00006,18,15,30,23,6,8,1,0.4419429507517039,2068,REP_06,3.9999999999999964,,matched in REP pool,CAND-center is center reference unless artifact confirms shortlist status
+CAND_06220,19,15,30,22,6,8,2,0.436056283460773,4218,REP_06,3.9999999999999964,,matched in REP pool,CAND-center is center reference unless artifact confirms shortlist status
+CAND_00595,18,17,29,22,6,8,3,0.4355856768061142,4467,REP_06,3.9999999999999964,,matched in REP pool,CAND-center is center reference unless artifact confirms shortlist status
+CAND_12941,20,16,28,22,6,8,4,0.4348998240149554,7433,REP_06,2.0000000000000036,,matched in REP pool,CAND-center is center reference unless artifact confirms shortlist status
+CAND_00002,18,15,29,24,7,7,5,0.434795411352964,1077,REP_07,1.7763568394002505e-15,REP-current-confirmation,matched in REP pool,CAND-center is center reference unless artifact confirms shortlist status
+CAND-center,19,16,29,23,6,8,,,,REP_06,0.9999999999999964,,not directly selected; nearest REP composition listed,CAND-center is center reference unless artifact confirms shortlist status

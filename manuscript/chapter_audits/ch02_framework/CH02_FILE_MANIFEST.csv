@@ -1,0 +1,17 @@
+file_or_folder,current_path,chapter_usage,keep_in_mainline,move_to_archive,reason,archive_category,protected,notes
+planning file,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,primary Section 2 logic,yes,no,Defines Framework_v2_final and planned Fig.1/Table1 roles,,no,Read only
+CH01 seal audit,manuscript/chapter_audits/ch01_introduction/CH01_SEAL_AUDIT.md,continuity from Introduction,yes,no,Shows Chapter 1 ends by motivating framework,,no,Read only
+CH01 paragraph logic,manuscript/chapter_audits/ch01_introduction/CH01_PARAGRAPH_LOGIC.md,continuity and boundary,yes,no,Prevents duplicated Introduction logic,,no,Read only
+CH01 claim boundary,manuscript/chapter_audits/ch01_introduction/CH01_CLAIM_BOUNDARY.md,claim boundary fallback,yes,no,Formal project boundary file missing,,no,Read only
+final seal report,reports/feature_optimized_mainline_final_innovation_seal/99_final_innovation_seal_report.md,current branch and boundary,yes,no,Identifies feature_optimized_mainline_final_innovation_seal as current mainline,,yes,Read only
+model composition,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,task/evidence availability,yes,no,Supports Table1 signal-role mapping,,yes,Read only
+performance synthesis,reports/feature_optimized_mainline_final_innovation_seal/03_performance_synthesis.csv,evidence availability only,yes,no,Do not report detailed metrics in Section 2,,yes,Read only
+candidate shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,CAND route availability,yes,no,Use only to confirm validation-priority output exists,,yes,Read only
+candidate scores,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_scores.csv,later Results artifact,yes,no,Not for Section 2 detailed reporting,,yes,Read only
+candidate ranking,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_ranking.csv,later Results artifact,yes,no,Not for Section 2 detailed reporting,,yes,Read only
+plotting protocol,manuscript/skills/top_journal_plotting_protocol.md,Fig.1/Table1 and boundaries,yes,no,Defines figure roles and forbidden claims,,no,Read only
+plotting lessons,manuscript/skills/top_journal_plotting_lessons_for_hea_v7.md,figure-boundary lessons,yes,no,Confirms CAND/SHAP/phase-support wording,,no,Read only
+references bib,manuscript/latex/bib/references.bib,verified citation keys,yes,no,Only available verified bibliography,,no,Read only
+source snapshot bib,source_snapshots/references.bib,citation source snapshot,yes,no,Missing,,no,Needed if source snapshot governance required
+paragraph citation map,source_snapshots/paragraph_level_citation_map_intro_section2.md,paragraph citation placement,yes,no,Missing,,no,Needed before prose seal
+formal claim-boundary file,08_CLAIM_BOUNDARY_AND_FORBIDDEN_WORDING.md,formal forbidden wording,yes,no,Missing,,no,Fallback from CH01/protocol used

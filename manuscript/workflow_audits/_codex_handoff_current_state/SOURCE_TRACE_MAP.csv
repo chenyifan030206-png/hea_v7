@@ -1,0 +1,19 @@
+artifact,source_path,evidence_used,status
+00_ONBOARDING_README.md,manuscript/latex/main_elsevier.tex,Main LaTeX structure and build target,checked
+00_ONBOARDING_README.md,manuscript/latex/sections/01_introduction.tex,Current Introduction source,checked
+00_ONBOARDING_README.md,manuscript/latex/bib/references.bib,Bibliography key existence,checked
+01_CURRENT_MAINLINE_SUMMARY.md,manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,VC mainline and section logic,checked
+01_CURRENT_MAINLINE_SUMMARY.md,manuscript/latex/planning/final_figure_table_plan_vc_mainline.md,Figure/table roles and Table 2 plan,checked
+02_ALLOWED_AND_FORBIDDEN_TERMS.md,manuscript/latex/drafts/_writing_training/HEA_V7_FORBIDDEN_AND_ALLOWED_CLAIM_LANGUAGE.md,Forbidden and replacement terms,checked
+02_ALLOWED_AND_FORBIDDEN_TERMS.md,manuscript/latex/drafts/_writing_training/HEA_V7_TOP_JOURNAL_WRITING_RULEBOOK.md,Writing and claim-boundary rules,checked
+03_CURRENT_LATEX_STRUCTURE_SCAN.md,manuscript/latex/planning/final_section_title_map_vc_mainline.md,Expected final section titles,checked
+03_CURRENT_LATEX_STRUCTURE_SCAN.md,manuscript/latex/sections/,Current section placeholders and title mismatches,checked
+04_CURRENT_INTRO_STATUS.md,manuscript/latex/sections/01_introduction.tex,Five-paragraph Introduction structure and citation keys,checked
+04_CURRENT_INTRO_STATUS.md,manuscript/latex/bib/references.bib,Citation key existence,checked
+04_CURRENT_INTRO_STATUS.md,manuscript/latex/drafts/ch01_introduction_audit/reference_verification_v1/,Prior verified reference audit check,checked
+04_CURRENT_INTRO_STATUS.md,manuscript/latex/main_elsevier_intro_final.log,Build warnings and undefined citations,generated
+04_CURRENT_INTRO_STATUS.md,manuscript/latex/main_elsevier_intro_final.blg,BibTeX missing-entry warnings,generated
+05_NEXT_WORK_RECOMMENDATION.md,manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,Next-stage sequencing,checked
+06_FULL_MANUSCRIPT_RESIDUE_SCAN.md,manuscript/latex/sections/,Residue scan for old route and placeholders,checked
+06_FULL_MANUSCRIPT_RESIDUE_SCAN.md,manuscript/latex/tables/table2_cand_shortlist.tex,Old CAND table residue,checked
+06_FULL_MANUSCRIPT_RESIDUE_SCAN.md,manuscript/latex/main_elsevier_intro_final.pdf,Compiled PDF text spot-check via pdftotext,generated

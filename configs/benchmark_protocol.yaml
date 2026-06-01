@@ -1,0 +1,79 @@
+protocol:
+  name: benchmark_protocol_v7_rcv_lb_2026
+  data_release: release_v7_data_2026_pre_model
+  feature_release: feature_release_v7_active_2026_pre_model
+  default_feature_input: X_all_active.parquet
+  no_training_in_s4_0: true
+
+tasks:
+  performance_hv_regression:
+    role: main regression task
+    task_type: regression
+    primary_metrics: [R2, RMSE, MAE, Spearman]
+    secondary_metrics: [train_valid_gap, repeat_std]
+  performance_hv_high_cls:
+    role: main screening classifier
+    task_type: binary_classification
+    primary_metrics: [PR_AUC, ROC_AUC, F1]
+    secondary_metrics: [balanced_accuracy, Brier_score, calibration_error]
+  performance_ys_high_cls:
+    role: strength gate
+    task_type: binary_classification
+    primary_metrics: [PR_AUC, ROC_AUC]
+    secondary_metrics: [balanced_accuracy, Brier_score, calibration_error]
+  performance_uts_high_cls:
+    role: auxiliary strength gate
+    task_type: binary_classification
+    primary_metrics: [PR_AUC, ROC_AUC]
+    secondary_metrics: [balanced_accuracy, Brier_score, calibration_error]
+  performance_elong_good_cls:
+    role: ductility safety gate
+    task_type: binary_classification
+    primary_metrics: [PR_AUC, F1, balanced_accuracy]
+    secondary_metrics: [ROC_AUC, Brier_score, calibration_error]
+  phase_risk_internal:
+    role: multilabel phase-risk gate
+    task_type: multilabel_classification
+    primary_metrics: [per_label_PR_AUC, per_label_ROC_AUC, macro_PR_AUC]
+    secondary_metrics: [per_label_F1, Brier_score]
+
+validation_design:
+  track_a_main:
+    name: RCV-LB-2026 repeated random CV
+    performance:
+      n_folds: 10
+      n_repeats: 50
+    phase:
+      n_folds: 5
+      n_repeats: 20
+    interpretation: interpolation benchmark
+  track_b_robustness:
+    stress_tests:
+      - DOI GroupKFold stress test
+      - alloy-family GroupKFold stress test
+      - phase source-held-out stress test
+    interpretation: robustness only, not main performance
+  track_c_deployment:
+    description: train on all trusted data after model selection for later candidate screening
+    benchmark_metrics_allowed: false
+
+tuning_evaluation_separation:
+  s4_1_development_tuning:
+    use_development_folds_only: true
+    report_as_final_performance: false
+    development_folds_status: register_need_to_create_later
+  s4_2_locked_final_benchmark:
+    use_locked_rcv_lb_2026_folds: true
+    hyperparameter_changes_allowed: false
+
+preprocessing_rules:
+  all_preprocessing_inside_pipeline: true
+  numeric_imputation: SimpleImputer(strategy="median")
+  scaling: StandardScaler only for linear and SVM models
+  tree_models_require_scaling: false
+  feature_selection_allowed_in_s4_0: false
+  global_imputation_allowed: false
+  global_scaling_allowed: false
+  resampling_outside_cv_allowed: false
+  smote_main_protocol: false
+  smote_if_tested_later: imblearn Pipeline and development-only

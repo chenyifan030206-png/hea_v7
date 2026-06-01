@@ -1,0 +1,22 @@
+handoff_section,source_path,status,note
+0 Purpose,manuscript/PROJECT_HANDOFF_LOG.md,created,Target handoff did not exist before this task
+1 Current manuscript mainline,manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,found,VC mainline and validation-composition plan
+2 Protected boundaries,manuscript/latex/drafts/_writing_training/HEA_V7_FORBIDDEN_AND_ALLOWED_CLAIM_LANGUAGE.md,found,Claim and artifact boundary rules
+3 Forbidden manuscript-facing terms,manuscript/latex/drafts/_writing_training/HEA_V7_FORBIDDEN_AND_ALLOWED_CLAIM_LANGUAGE.md,found,Forbidden term list
+4 Preferred manuscript-facing terms,manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,found,Preferred VC terminology and evidence-line wording
+5 Machine-learning workflow status,manuscript/workflow_audits/_ml_workflow_fact_extraction_v1/,found,ML fact extraction package
+5 Machine-learning workflow status,manuscript/workflow_audits/_ml_manuscript_data_package_v1/,found,ML manuscript data package
+5 Machine-learning workflow status,manuscript/workflow_audits/_ml_gap_closure_execution_v1/,found,Derived gap-closure package
+5 Machine-learning workflow status,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/,found,Derived HPO audit package
+5 Machine-learning workflow status,manuscript/workflow_audits/_ml_tuning_provenance_reconciliation_v1/,found,Tuning provenance reconciliation package
+6 Candidate route status,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/,found,REP-derived collaborative screening route
+6 Candidate route status,manuscript/workflow_audits/_rep_cand_v1_1_mainline_readiness/,found,Mainline-readiness decision
+6 Candidate route status,manuscript/workflow_audits/_rep_cand_v1_2_l12_strike_generalization_fallback/,found,L1_2-strike and fallback positioning
+7 Experiment narrative status,manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,found,Laser-cladding validation and mechanism/fallback boundaries
+8 Introduction status,manuscript/latex/sections/01_introduction.tex,found,Current five-paragraph Chinese Introduction
+8 Introduction status,manuscript/latex/drafts/ch01_introduction_audit/missing_ref_repair/,found,Missing-reference repair and rebuild QA
+9 references.bib status,manuscript/latex/bib/references.bib,found,Introduction-required keys present
+10 LaTeX structure status,manuscript/workflow_audits/_codex_handoff_current_state/,found,Onboarding and residue scan
+11 Writing training status,manuscript/latex/drafts/_writing_training/,found,Writing rules and citation discipline
+12 Next tasks,manuscript/latex/planning/final_section_title_map_vc_mainline.md,found,Section-title cleanup and rewrite targets
+12 Next tasks,manuscript/latex/planning/final_figure_table_plan_vc_mainline.md,found,Figure/table plan and Table 2 target

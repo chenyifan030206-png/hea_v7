@@ -1,0 +1,316 @@
+# HEA_v7 Project Handoff Log
+
+## 0. Purpose of this file
+
+This file is the durable handoff log for future Codex/assistant chats working on the HEA_v7 manuscript. Future assistants should read this file first before doing any manuscript, LaTeX, citation, ML-summary, validation-composition, figure, or audit work.
+
+This file summarizes the current manuscript state, protected boundaries, active terminology, citation status, and next gates. It is not manuscript prose and should not be copied into the paper.
+
+Source status for this update: all requested source files/folders were found. `manuscript/PROJECT_HANDOFF_LOG.md` itself was not found before this creation.
+
+## 1. Current manuscript mainline
+
+The only current manuscript-facing mainline is:
+
+Multi-objective collaborative screening framework  
+-> feature-optimized surrogate evidence  
+-> validation-composition prioritization  
+-> validation compositions  
+-> laser-cladding validation  
+-> coherent nanoprecipitation-mediated strengthening path
+
+Old CAND / REP-CAND exploration should not appear as manuscript-facing terminology. REP-derived collaborative screening has been adopted as the manuscript candidate-prioritization logic, but manuscript-facing wording should be `validation compositions` / `验证成分`, not internal route names.
+
+Official narrative is now written as if experiments have been completed and coherent nanoprecipitation-mediated strengthening is observed. This is a high-competition narrative assumption. If future experimental results differ, the Results/Discussion and the final paragraph of the Introduction must be downgraded accordingly.
+
+## 2. Protected boundaries
+
+Codex must not modify:
+
+- datasets
+- model files
+- candidate artifacts
+- SHAP artifacts
+- figures
+- experimental files
+- old ML outputs
+- rankings
+- frozen artifacts
+- previous screening outputs
+
+Additional boundaries:
+
+- no model retraining
+- no rerun candidate screening
+- no candidate ranking overwrite
+- no old-route terms in manuscript-facing sections
+- no replacement of frozen artifacts with derived audit outputs
+
+## 3. Forbidden manuscript-facing terms
+
+The following terms may appear only in internal audit/forbidden-term lists or historical status sections, not manuscript prose:
+
+- old CAND
+- REP-CAND
+- final innovation seal
+- benefit-forward comparator
+- old route
+- global optimum
+- best alloy
+- optimum alloy
+- AI-discovered alloy
+- bridge data
+- NanoIndent
+- trial-only
+- DISMA
+- CALPHAD prior-only
+- DFT prior-only
+- OQMD
+- AFLOW
+
+## 4. Preferred manuscript-facing terms
+
+Use:
+
+- validation compositions
+- 验证成分
+- role-defined validation compositions
+- 多目标协同筛选框架
+- evidence lines / 证据线路
+- phase compatibility / 相兼容性
+- applicability-domain boundary / 适用域边界
+- coherent nanoprecipitation / 纳米共格析出
+- laser-cladding validation / 激光熔覆验证
+- composition transfer / 成分转移
+- reference-profile consensus / 参考剖面共识
+
+## 5. Machine-learning workflow status
+
+Existing audit folders confirm that the ML workflow has already been extensively packaged for manuscript use:
+
+- `_ml_workflow_fact_extraction_v1`: ML workflow fact extraction package was created.
+- `_ml_manuscript_data_package_v1`: manuscript data package for the ML section was created.
+- `_ml_gap_closure_execution_v1`: feature optimization before/after comparison, OOF error quantile/high-error table, OOD/calibration/uncertainty/Track B values, SHAP alignment QA, and candidate-space score formula audits were derived.
+- `_ml_hpo_gap_closure_v1`: derived Optuna-style HPO gap closure was run only as a runtime-controlled derived audit, not as a frozen mainline replacement.
+- `_ml_tuning_provenance_reconciliation_v1`: original tuning provenance was reconciled. Original v2 tuning results existed, but final explicit row-level parameters were not preserved as a clean final artifact.
+
+Current ML status:
+
+- ML workflow fact extraction package exists.
+- Manuscript data package for ML section exists.
+- Feature optimization before/after comparison exists.
+- OOF error quantile/high-error table issue was resolved.
+- OOD/calibration/uncertainty/Track B values were extracted.
+- Final explicit hyperparameter artifact remained missing.
+- Derived HPO outputs are audit-only.
+- Original tuning provenance was reconciled; original v2 tuning results existed but final explicit row-level params were not preserved.
+- No retraining, no mainline artifact overwrite, and no candidate ranking overwrite were performed by these audits.
+
+## 6. Candidate / validation-composition route status
+
+Existing route audits confirm:
+
+- `_rep_cand_v1_collaborative_screening` generated a derived multi-objective route over 75,885 candidates.
+- `_rep_cand_v1_1_mainline_readiness` decided the derived route can be used as the manuscript candidate-prioritization logic.
+- `_rep_cand_v1_2_l12_strike_generalization_fallback` revised the narrative to "L1_2-strike first + experimental generalization fallback".
+
+Manuscript-facing naming should not use REP-CAND; use validation compositions / VCs.
+
+Current narrative prioritizes L1_2 / gamma-prime targeted validation and coherent nanoprecipitation mechanism. If the L1_2 outcome fails later, the alternative framing is generalization / transferability fallback through actual composition, phase constitution, mechanical response, and role-dependent trends.
+
+Representative validation composition roles from audit files:
+
+- algorithmic primary
+- L1_2-strike / cross-route confirmation
+- chemistry-balanced L1_2-friendly strike
+- phase-safe
+- ductility-safe generalization fallback
+- center reference in SI
+
+Current VC planning table in `final_manuscript_framework_vc_mainline.md`:
+
+| Manuscript ID | Nominal at.% composition | Validation role |
+|---|---|---|
+| VC-1 | Fe25Co19Ni23Cr23Al4Ti6 | Pareto-prioritized validation composition |
+| VC-2 | Fe18Co15Ni29Cr24Al7Ti7 | L1_2-targeted validation composition |
+| VC-3 | Fe22Co15Ni35Cr18Al5Ti5 | Precipitation-targeted validation composition |
+| VC-4 | Fe22Co21Ni32Cr16Al4Ti5 | Phase-conservative validation composition |
+| VC-5 | Fe24Co20Ni23Cr23Al4Ti6 | Local-perturbation validation composition |
+| VC-6 | Fe20Co16Ni34Cr24Al4Ti2 | Ductility-preserving validation composition |
+| VC-S1 | Fe19Co16Ni28Cr23Al6Ti8 | Composition-space reference |
+
+## 7. Experiment narrative status
+
+Current manuscript prose is being written as if laser-cladding experiments are completed. The Introduction currently claims an experimental closure linking composition transfer, phase constitution, mechanical response, and coherent nanoprecipitation-mediated strengthening.
+
+This is a high-competition narrative assumption. If experimental evidence changes, Results/Discussion and the final paragraph of the Introduction must be adjusted.
+
+Experiment narrative boundaries:
+
+- Laser cladding is used as the validation route, not the opening motivation.
+- Nominal composition must not be equated with actual coating composition.
+- L1_2/gamma-prime mechanism must eventually be supported by TEM/SAED/HRTEM/STEM-EDS or equivalent direct evidence.
+- If L1_2 is not observed, the fallback path is composition transfer, phase constitution, coating integrity, mechanical response, and transferability/generalization evidence.
+
+## 8. Introduction status
+
+Current file:
+
+- `manuscript/latex/sections/01_introduction.tex`
+
+Latest version is a 5-paragraph Chinese Introduction:
+
+- P1: ultra-high-strength alloys, advanced steels around 2 GPa, microstructural strengthening, plastic stability challenge.
+- P2: HEA platform, local chemical fluctuations, short-range order, variable stacking-fault energy, FeCoNiCrAlTi as Al/Ti-regulated system.
+- P3: Al/Ti opportunity-risk, L1_2/gamma-prime window, B2 competing phase, phase compatibility.
+- P4: ML for HEA screening, limitation of single-target ranking, multi-objective collaborative screening framework, evidence lines.
+- P5: laser-cladding validation, non-equilibrium processing, composition transfer, coherent nanoprecipitation-mediated strengthening path.
+
+Latest citation/build status:
+
+- Missing citation repair completed.
+- `references.bib` was updated by appending four verified entries:
+  - `Jiang2017_UltrastrongSteel`
+  - `Li2023_Ductile2GPaSteels`
+  - `Yang2021_BifunctionalNanoprecipitates`
+  - `MaWu2019_HeterogeneityStrengthDuctility`
+- DOI sources:
+  - https://doi.org/10.1038/nature22032
+  - https://doi.org/10.1126/science.add7857
+  - https://doi.org/10.1038/s41586-021-03607-y
+  - https://doi.org/10.1038/s41467-019-13311-1
+- Build succeeded as `main_elsevier_intro_refcheck.pdf`.
+- Undefined citations resolved.
+- Citation order QA clean.
+- Forbidden-term scan clean for Introduction.
+- `01_introduction.tex` was not changed during missing-reference repair.
+
+## 9. references.bib status
+
+`manuscript/latex/bib/references.bib` currently contains the Introduction-required keys.
+
+Rules:
+
+- Do not manually reorder the whole `references.bib`.
+- Citation order should be controlled by BibTeX/style and by ordering keys inside each `\cite{}` only when necessary.
+- Do not invent BibTeX metadata.
+- Do not add arXiv-only references unless explicitly approved.
+- Preserve the current style where possible.
+
+Backup from the missing-reference repair:
+
+- `manuscript/latex/bib/references.bib.bak_before_missing_intro_refs_repair`
+
+## 10. LaTeX / manuscript structure status
+
+Introduction is structurally current and citation-clean.
+
+The full manuscript still contains old placeholder residues outside Introduction. Previous scan found:
+
+- old `CAND` Table 2 placeholder
+- `Applicability-aware CAND discovery`
+- candidate-space wording
+- section-title mismatches versus VC title map
+- future/result placeholders needing conservative rewriting
+
+These have not yet been cleaned unless later files prove otherwise.
+
+Target title map exists in:
+
+- `manuscript/latex/planning/final_section_title_map_vc_mainline.md`
+
+Final figure/table plan exists in:
+
+- `manuscript/latex/planning/final_figure_table_plan_vc_mainline.md`
+
+## 11. Writing training status
+
+Writing training docs exist under:
+
+- `manuscript/latex/drafts/_writing_training/`
+
+Important rules:
+
+- Do not write planning notes as manuscript prose.
+- Citations must support specific claims.
+- No mechanical "three references per paragraph" pattern.
+- Use Nature-style logic: field problem -> specific gap -> mechanism opportunity/risk -> framework necessity -> experimental closure.
+- Claim boundary must be natural, not audit-style.
+- Avoid overclaiming optimum alloy or ML discovery.
+- ML is screening evidence, not experimental fact.
+- VC compositions are validation compositions, not optimum alloys.
+- Laser cladding is the validation route, not the opening motivation.
+
+## 12. Immediate next tasks
+
+Recommended order:
+
+1. Final verify Introduction in PDF one more time after any local rebuild.
+2. Create full-manuscript consistency cleanup plan.
+3. Clean old-route residues in LaTeX placeholders:
+   - Table 2
+   - later section titles
+   - old CAND/candidate route text
+   - figure/table captions inconsistent with validation-composition mainline
+4. After cleanup, begin Section 2 rewrite/update, likely titled around multi-objective collaborative screening framework.
+5. Then proceed section by section:
+   - Methods data/task definition
+   - feature optimization / model construction
+   - validation-composition prioritization
+   - laser-cladding and characterization
+   - Results sections
+
+## 13. Current status label
+
+- Introduction Chinese draft: structurally sealed and citation-clean.
+- Manuscript as whole: not yet consistency-clean.
+- Next gate: full-manuscript old-route residue cleanup before Section 2 rewrite.
+
+## 14. Recent action log
+
+- 2026-05-19: Missing Intro references repaired.
+- 2026-05-19: Introduction build/citation QA succeeded.
+- 2026-05-18: New Codex onboarding audit created.
+- 2026-05-18: Introduction final Chinese 5-paragraph text installed.
+- 2026-05-15 to 2026-05-18: Writing training documents created and used for Introduction QA.
+- 2026-05-15 to 2026-05-18: External references audited and added.
+- Earlier manuscript planning: REP/validation-composition mainline adopted.
+- Earlier ML audit work: ML data packages and gap-closure audits completed.
+
+## 15. How future chats should start
+
+Future Codex/assistant should first read:
+
+1. `manuscript/PROJECT_HANDOFF_LOG.md`
+2. `manuscript/latex/sections/01_introduction.tex`
+3. `manuscript/latex/planning/final_manuscript_framework_vc_mainline.md`
+4. `manuscript/latex/drafts/_writing_training/HEA_V7_TOP_JOURNAL_WRITING_RULEBOOK.md`
+5. latest relevant audit directory for the requested section
+
+Then they should confirm the current task and protected boundaries before editing.
+
+## 16. Source paths checked for this handoff
+
+All requested source paths were found:
+
+- `manuscript/latex/sections/01_introduction.tex`
+- `manuscript/latex/bib/references.bib`
+- `manuscript/workflow_audits/_codex_handoff_current_state/`
+- `manuscript/latex/drafts/ch01_introduction_audit/missing_ref_repair/`
+- `manuscript/latex/drafts/_writing_training/`
+- `manuscript/latex/planning/final_manuscript_framework_vc_mainline.md`
+- `manuscript/latex/planning/final_section_title_map_vc_mainline.md`
+- `manuscript/latex/planning/final_figure_table_plan_vc_mainline.md`
+- `manuscript/workflow_audits/_rep_cand_v1_1_mainline_readiness/`
+- `manuscript/workflow_audits/_rep_cand_v1_2_l12_strike_generalization_fallback/`
+- `manuscript/workflow_audits/_ml_gap_closure_execution_v1/`
+- `manuscript/workflow_audits/_ml_hpo_gap_closure_v1/`
+- `manuscript/workflow_audits/_ml_tuning_provenance_reconciliation_v1/`
+- `manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/`
+
+Additional relevant folders found:
+
+- `manuscript/workflow_audits/_ml_workflow_fact_extraction_v1/`
+- `manuscript/workflow_audits/_ml_manuscript_data_package_v1/`
+
+No requested source file/folder was not found.

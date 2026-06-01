@@ -1,0 +1,4 @@
+﻿fact_id,fact_statement,source_path,row_or_section_if_available,current_or_legacy,confidence,used_for,notes
+REP11_001,REP-CAND v1 shortlist used as source for v1.1 display table.,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/12_REP_CAND_SHORTLIST.csv,all rows,derived_current,high,candidate display order and chemistry tags,
+REP11_002,CAND_00002 retained as cross-route confirmation from old final innovation seal shortlist.,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,candidate_id=CAND_00002,old_route_comparator,high,cross-route confirmation role,
+REP11_003,"L1_2 readiness tags are chemistry readiness labels only, not proof.",configs/candidate_space.yaml,mechanism_process_constraints/rationale,supporting_config,medium,claim boundary,

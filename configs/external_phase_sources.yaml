@@ -1,0 +1,10 @@
+external_phase_sources:
+  mendeley_data_in_brief:
+    enabled: false
+    official_url: ""
+    local_file: ""
+    license_or_usage_note: "Not included because no official URL or local file is configured."
+  codhem:
+    enabled: false
+    official_export_file: ""
+    license_or_usage_note: "Not included because no official CSV/JSON export is configured."

@@ -1,0 +1,55 @@
+shortlist_name: experimental_shortlist_v3_s8_fixed
+source_stage: S7.3_literature_constrained_virtual_screen
+forbidden_claims:
+  - coating validation
+  - alloy-family extrapolation proof
+  - L12 precipitation proof
+  - L12 strengthening proof
+  - phase fraction prediction
+candidates:
+  - role: C0_baseline
+    candidate_id: C0_FeCoNiCrAlTi_balanced
+    composition_at_percent: {Fe: 23, Co: 22, Ni: 27, Cr: 18, Al: 6, Ti: 4}
+    experimental_priority: 1
+    must_do_flag: yes
+    optional_flag: no
+    reserve_flag: no
+    warning_labels: [baseline_not_model_optimum]
+    rationale: experimental baseline
+  - role: C1_mechanism_centered_balanced
+    candidate_id: VA_00004
+    composition_at_percent: {Fe: 20, Co: 17, Ni: 30, Cr: 21, Al: 6, Ti: 6}
+    experimental_priority: 2
+    must_do_flag: yes
+    optional_flag: no
+    reserve_flag: no
+    warning_labels: [warning_labeled_triage_candidate]
+    rationale: primary balanced candidate
+  - role: C3_dilution_robust_fallback
+    candidate_id: VA_00797
+    composition_at_percent: {Fe: 21, Co: 17, Ni: 30, Cr: 20, Al: 6, Ti: 6}
+    experimental_priority: 3
+    must_do_flag: yes
+    optional_flag: no
+    reserve_flag: no
+    warning_labels: [warning_labeled_triage_candidate]
+    rationale: dilution-robust fallback candidate
+  - role: C2_high_hardness_boundary
+    candidate_id: VB_07999
+    composition_at_percent: {Fe: 19, Co: 15, Ni: 28, Cr: 24, Al: 6, Ti: 8}
+    experimental_priority: 4
+    must_do_flag: no
+    optional_flag: yes
+    reserve_flag: no
+    warning_labels: [high_risk_boundary_candidate, high_Ti_Cr_boundary]
+    rationale: high-hardness boundary exploration
+  - role: R1_optional_reserve
+    candidate_id: VA_00062
+    composition_at_percent: {Fe: 20, Co: 18, Ni: 30, Cr: 20, Al: 6, Ti: 6}
+    experimental_priority: 5
+    must_do_flag: no
+    optional_flag: yes
+    reserve_flag: yes
+    warning_labels: [reserve_candidate]
+    rationale: optional mechanism-centered reserve
+

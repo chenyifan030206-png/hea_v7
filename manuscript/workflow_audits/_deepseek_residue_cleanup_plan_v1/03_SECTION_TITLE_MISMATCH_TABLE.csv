@@ -1,0 +1,16 @@
+section_level,file,line,current_title,target_title_vc_map,severity,mismatch_type
+Section 2,manuscript/latex/sections/02_collaborative_screening_framework.tex,1,多目标协同筛选框架,Multi-objective collaborative screening framework,MEDIUM,chinese_vs_english
+Section 3,manuscript/latex/sections/03_materials_methods.tex,1,Materials and Methods,MATCH,OK,—
+Subsection 3.1,manuscript/latex/sections/03_materials_methods.tex,4,Data foundation and task-role design,Data foundation and task-role definition,MEDIUM,design_to_definition
+Subsection 3.2,manuscript/latex/sections/03_materials_methods.tex,8,Feature-optimized multi-task ML implementation,Feature-optimized surrogate modelling,HIGH,major_rename
+Subsection 3.3,manuscript/latex/sections/03_materials_methods.tex,12,Candidate-space construction and prioritization protocol,Validation-composition prioritization,HIGH,major_rename_removes_candidate_space
+Subsection 3.4,manuscript/latex/sections/03_materials_methods.tex,16,Laser cladding and characterization,Laser-cladding validation and characterization,MEDIUM,adds_validation
+Section 4,manuscript/latex/sections/04_results_discussion.tex,1,Results and Discussion,MATCH,OK,—
+Subsection 4.1,manuscript/latex/sections/04_results_discussion.tex,4,Data adequacy and task-role support,Data readiness for task-role screening,MEDIUM,adequacy_to_readiness
+Subsection 4.2,manuscript/latex/sections/04_results_discussion.tex,8,Feature-optimized model performance,Screening performance of feature-optimized models,MEDIUM,adds_screening
+Subsection 4.3,manuscript/latex/sections/04_results_discussion.tex,12,Descriptor interpretation and applicability evidence,Descriptor interpretation and applicability domain,LOW,evidence_to_domain
+Subsection 4.4,manuscript/latex/sections/04_results_discussion.tex,16,Applicability-aware CAND discovery,Selection of validation compositions,CRITICAL,full_rename_forbidden_term
+Subsection 4.5,manuscript/latex/sections/04_results_discussion.tex,20,Actual composition and phase constitution validation,Composition transfer and phase constitution,HIGH,adds_transfer
+Subsection 4.6,manuscript/latex/sections/04_results_discussion.tex,24,Mechanical response and strength--toughness validation,Mechanical response and crack resistance,HIGH,removes_strength_toughness_overclaim
+Subsection 4.7,manuscript/latex/sections/04_results_discussion.tex,28,Mechanism-informed design rule,Mechanistic interpretation and transferability criteria,HIGH,major_rename
+Section 5,manuscript/latex/sections/05_conclusions.tex,1,Conclusions,MATCH,OK,—

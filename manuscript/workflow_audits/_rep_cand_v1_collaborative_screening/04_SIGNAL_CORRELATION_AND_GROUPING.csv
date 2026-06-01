@@ -1,0 +1,46 @@
+﻿signal_a,signal_b,spearman_rho,grouping_decision,reason
+benefit_score_v2,HV_pred_v2,0.9633795134451364,group_if_same_role,abs(rho)>0.85
+benefit_score_v2,hv_high_probability_v2,0.6708460835098209,keep_separate,correlation below grouping threshold or cross-role signal
+benefit_score_v2,ys_high_probability_v2,0.7296942206386243,keep_separate,correlation below grouping threshold or cross-role signal
+benefit_score_v2,uts_high_probability_v2,0.7016274618777707,keep_separate,correlation below grouping threshold or cross-role signal
+benefit_score_v2,elong_good_probability_v2,-0.7642697720363579,keep_separate,correlation below grouping threshold or cross-role signal
+benefit_score_v2,ductility_safety_score_v2,-0.7642697720363579,keep_separate,correlation below grouping threshold or cross-role signal
+benefit_score_v2,phase_risk_penalty_v2,0.20395816405702086,keep_separate,correlation below grouping threshold or cross-role signal
+benefit_score_v2,total_risk_gated_score_v2,0.8542848337383341,group_if_same_role,abs(rho)>0.85
+benefit_score_v2,final_innovation_score,0.8542853020509904,group_if_same_role,abs(rho)>0.85
+HV_pred_v2,hv_high_probability_v2,0.6692299317836361,keep_separate,correlation below grouping threshold or cross-role signal
+HV_pred_v2,ys_high_probability_v2,0.6101301381554852,keep_separate,correlation below grouping threshold or cross-role signal
+HV_pred_v2,uts_high_probability_v2,0.5816574212686135,keep_separate,correlation below grouping threshold or cross-role signal
+HV_pred_v2,elong_good_probability_v2,-0.8638737993160285,group_if_same_role,abs(rho)>0.85
+HV_pred_v2,ductility_safety_score_v2,-0.8638737993160285,group_if_same_role,abs(rho)>0.85
+HV_pred_v2,phase_risk_penalty_v2,0.23923000640034475,keep_separate,correlation below grouping threshold or cross-role signal
+HV_pred_v2,total_risk_gated_score_v2,0.8147821771554783,keep_separate,correlation below grouping threshold or cross-role signal
+HV_pred_v2,final_innovation_score,0.81478311073827,keep_separate,correlation below grouping threshold or cross-role signal
+hv_high_probability_v2,ys_high_probability_v2,0.3668704102102719,keep_separate,correlation below grouping threshold or cross-role signal
+hv_high_probability_v2,uts_high_probability_v2,0.35115626491770524,keep_separate,correlation below grouping threshold or cross-role signal
+hv_high_probability_v2,elong_good_probability_v2,-0.5242814786888873,keep_separate,correlation below grouping threshold or cross-role signal
+hv_high_probability_v2,ductility_safety_score_v2,-0.5242814786888873,keep_separate,correlation below grouping threshold or cross-role signal
+hv_high_probability_v2,phase_risk_penalty_v2,0.14454110384297017,keep_separate,correlation below grouping threshold or cross-role signal
+hv_high_probability_v2,total_risk_gated_score_v2,0.48401437387979557,keep_separate,correlation below grouping threshold or cross-role signal
+hv_high_probability_v2,final_innovation_score,0.4840187053439252,keep_separate,correlation below grouping threshold or cross-role signal
+ys_high_probability_v2,uts_high_probability_v2,0.7670991491119438,keep_separate,correlation below grouping threshold or cross-role signal
+ys_high_probability_v2,elong_good_probability_v2,-0.5132553340093067,keep_separate,correlation below grouping threshold or cross-role signal
+ys_high_probability_v2,ductility_safety_score_v2,-0.5132553340093067,keep_separate,correlation below grouping threshold or cross-role signal
+ys_high_probability_v2,phase_risk_penalty_v2,0.21187044122304127,keep_separate,correlation below grouping threshold or cross-role signal
+ys_high_probability_v2,total_risk_gated_score_v2,0.7742407818317847,keep_separate,correlation below grouping threshold or cross-role signal
+ys_high_probability_v2,final_innovation_score,0.7742412958264547,keep_separate,correlation below grouping threshold or cross-role signal
+uts_high_probability_v2,elong_good_probability_v2,-0.42919308249051835,keep_separate,correlation below grouping threshold or cross-role signal
+uts_high_probability_v2,ductility_safety_score_v2,-0.42919308249051835,keep_separate,correlation below grouping threshold or cross-role signal
+uts_high_probability_v2,phase_risk_penalty_v2,0.11749710261571515,keep_separate,correlation below grouping threshold or cross-role signal
+uts_high_probability_v2,total_risk_gated_score_v2,0.7643211985982663,keep_separate,correlation below grouping threshold or cross-role signal
+uts_high_probability_v2,final_innovation_score,0.7643174491631192,keep_separate,correlation below grouping threshold or cross-role signal
+elong_good_probability_v2,ductility_safety_score_v2,1.0,group_if_same_role,abs(rho)>0.85
+elong_good_probability_v2,phase_risk_penalty_v2,-0.33568773690003617,keep_separate,correlation below grouping threshold or cross-role signal
+elong_good_probability_v2,total_risk_gated_score_v2,-0.6752604077903804,keep_separate,correlation below grouping threshold or cross-role signal
+elong_good_probability_v2,final_innovation_score,-0.6752625065233334,keep_separate,correlation below grouping threshold or cross-role signal
+ductility_safety_score_v2,phase_risk_penalty_v2,-0.33568773690003617,keep_separate,correlation below grouping threshold or cross-role signal
+ductility_safety_score_v2,total_risk_gated_score_v2,-0.6752604077903804,keep_separate,correlation below grouping threshold or cross-role signal
+ductility_safety_score_v2,final_innovation_score,-0.6752625065233334,keep_separate,correlation below grouping threshold or cross-role signal
+phase_risk_penalty_v2,total_risk_gated_score_v2,0.08393940401032202,keep_separate,correlation below grouping threshold or cross-role signal
+phase_risk_penalty_v2,final_innovation_score,0.0839384707134981,keep_separate,correlation below grouping threshold or cross-role signal
+total_risk_gated_score_v2,final_innovation_score,0.9999993176612074,group_if_same_role,abs(rho)>0.85

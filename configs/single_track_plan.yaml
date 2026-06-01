@@ -1,0 +1,26 @@
+plan_name: s8_single_track_laser_cladding_plan
+substrate:
+  material: AlSi10Mg
+  composition_at_percent: {Al: 89.5, Si: 10.0, Mg: 0.5}
+  note: actual substrate composition should be checked by certificate or EDS/EPMA
+stage_1_process_window_on_C0:
+  laser_power_W: [1400, 1600, 1800]
+  scan_speed_mm_min: [400, 600, 800]
+  powder_feed_rate_g_min: 8
+  shielding_gas: argon
+  spot_size_mm: lab_default_required
+  preheat: none
+  repeats: 1
+stage_2_candidate_confirmation:
+  source_settings: best_2_process_settings_from_C0_stage_1
+  candidate_roles: [C1_mechanism_centered_balanced, C3_dilution_robust_fallback, C2_high_hardness_boundary]
+  repeats: 2
+  powder_feed_rate_g_min: 8
+  shielding_gas: argon
+  spot_size_mm: lab_default_required
+  preheat: none
+reserve_candidate:
+  role: R1_optional_reserve
+  use_condition: only if replacing C1/C3 or if resources allow
+dilution_levels_for_measurement_plan: [0.00, 0.03, 0.05, 0.10, 0.20]
+

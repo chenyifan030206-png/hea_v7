@@ -1,0 +1,45 @@
+% Based on the locally downloaded Elsevier elsarticle template:
+% manuscript/latex/elsarticle/elsarticle-template-num.tex
+% The 5p option follows the downloaded documentation's two-column journal layout.
+\documentclass[final,5p,times]{elsarticle}
+
+\usepackage{amssymb}
+\usepackage{amsmath}
+
+\input{styles/journal_macros}
+\input{styles/notation}
+
+\journal{Target journal placeholder}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{Title placeholder}
+
+\author[inst1]{Author placeholder}
+\affiliation[inst1]{organization={Institution placeholder}, city={City placeholder}, country={Country placeholder}}
+
+\begin{abstract}
+\placeholder{Abstract will be drafted after all core sections are complete.}
+\end{abstract}
+
+\begin{keyword}
+high-entropy alloy \sep machine learning \sep laser cladding \sep multi-objective screening \sep 316L stainless steel
+\end{keyword}
+
+\end{frontmatter}
+
+\input{sections/01_introduction}
+\input{sections/02_collaborative_screening_framework}
+\input{sections/03_materials_methods}
+\input{sections/04_results_discussion}
+\input{sections/05_conclusions}
+
+\input{tables/table1_task_role_claim_boundary}
+\input{tables/table2_cand_shortlist}
+
+\bibliographystyle{elsarticle-num}
+\bibliography{bib/references}
+
+\end{document}

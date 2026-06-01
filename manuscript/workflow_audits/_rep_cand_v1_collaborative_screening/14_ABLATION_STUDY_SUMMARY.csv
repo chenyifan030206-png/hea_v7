@@ -1,0 +1,8 @@
+﻿ablation_name,top10_candidates,overlap_with_REP_shortlist,overlap_with_current_CAND,main_shift,interpretation
+weighted_only_no_pareto,CAND_09171;CAND_08212;CAND_08684;CAND_46825;CAND_45850;CAND_19478;CAND_08652;CAND_10214;CAND_19495;CAND_09177,2,0,see top10 candidate changes relative to REP shortlist,diagnostic-only ablation; not mainline ranking
+pareto_only_no_profile,CAND_06209;CAND_06205;CAND_06204;CAND_06892;CAND_38548;CAND_06207;CAND_08153;CAND_06519;CAND_25614;CAND_19466,0,0,see top10 candidate changes relative to REP shortlist,diagnostic-only ablation; not mainline ranking
+no_chemistry_penalty,CAND_09171;CAND_08212;CAND_08684;CAND_46825;CAND_45850;CAND_19478;CAND_10214;CAND_08652;CAND_19495;CAND_09177,2,0,see top10 candidate changes relative to REP shortlist,diagnostic-only ablation; not mainline ranking
+no_phase_penalty,CAND_25618;CAND_19084;CAND_19106;CAND_25657;CAND_19470;CAND_25635;CAND_19487;CAND_32152;CAND_26070;CAND_13325,0,0,see top10 candidate changes relative to REP shortlist,diagnostic-only ablation; not mainline ranking
+no_OOD_penalty,CAND_19478;CAND_08652;CAND_19495;CAND_08180;CAND_40547;CAND_07735;CAND_20381;CAND_20858;CAND_21350;CAND_09171,0,0,see top10 candidate changes relative to REP shortlist,diagnostic-only ablation; not mainline ranking
+no_ductility_weight,CAND_09171;CAND_08212;CAND_08684;CAND_08218;CAND_06636;CAND_02286;CAND_01047;CAND_02752;CAND_06297;CAND_03239,1,0,see top10 candidate changes relative to REP shortlist,diagnostic-only ablation; not mainline ranking
+benefit_only,CAND_06204;CAND_00001;CAND_00272;CAND_12587;CAND_06209;CAND_06516;CAND_00006;CAND_00277;CAND_00584;CAND_25614,1,1,see top10 candidate changes relative to REP shortlist,diagnostic-only ablation; not mainline ranking

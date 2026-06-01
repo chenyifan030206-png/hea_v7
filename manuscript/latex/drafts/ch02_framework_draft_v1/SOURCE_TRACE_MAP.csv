@@ -1,0 +1,14 @@
+task,source_type,source_path,value_used,notes
+section2_draft,claude_rules,CLAUDE.md,mainline_protected_boundaries,Policy compliance
+section2_draft,handoff_log,manuscript/PROJECT_HANDOFF_LOG.md,current_state,Manuscript status
+section2_draft,introduction,manuscript/latex/sections/01_introduction.tex,read_only,Logical continuity check
+section2_draft,section2_before,manuscript/latex/sections/02_collaborative_screening_framework.tex,MODIFIED,Section 2 text inserted
+section2_draft,references_bib,manuscript/latex/bib/references.bib,MODIFIED,2 verified entries appended
+section2_draft,alvi_verification,https://doi.org/10.1038/s41524-025-01811-2,verified_DOI,Peer-reviewed npj Computational Materials 2025
+section2_draft,solomou_verification,https://doi.org/10.1016/j.matdes.2018.10.014,verified_DOI,Peer-reviewed Materials & Design 2018
+section2_draft,unique_mainline_policy,manuscript/workflow_audits/_mainline_policy_update_v1/04_UNIQUE_MAINLINE_POLICY.md,single_mainline,Section 2 mainline compliance
+section2_draft,hpo_exclusion,manuscript/workflow_audits/_mainline_policy_update_v1/02_HPO_EXCLUSION_POLICY.md,HPO_excluded,No HPO in Section 2
+section2_draft,old_route_exclusion,manuscript/workflow_audits/_mainline_policy_update_v1/03_OLD_ROUTE_EXCLUSION_POLICY.md,no_old_route,No old-route in Section 2
+section2_draft,citation_gate,.claude/skills/hea_citation_evidence_gate/SKILL.md,evidence_gate,Citation evidence discipline
+section2_draft,metadata_reconciler,.claude/skills/hea_reference_metadata_reconciler/SKILL.md,metadata_reconciliation,BibTeX metadata verification
+section2_draft,build,manuscript/latex/main_elsevier.pdf,BUILD_PASS,5 pages 0 undefined citations

@@ -1,0 +1,7 @@
+﻿task,final_model_family,final_model_name,selected_feature_set,n_selected_features,will_run_hpo,reason_if_skip,notes
+performance_hv_regression,extra_trees,extra_trees,FS5_shap_permutation_consensus_top50,50,yes,,manifest_status=found_manifest; manifest_count=180
+performance_hv_high_cls,random_forest,random_forest,FS5_shap_permutation_consensus_top120,120,yes,,manifest_status=found_manifest; manifest_count=180
+performance_ys_high_cls,random_forest,random_forest,FS1_correlation_pruned_t0p95,135,yes,,manifest_status=found_manifest; manifest_count=147
+performance_uts_high_cls,random_forest,random_forest,FS1_correlation_pruned_t0p95,137,yes,,manifest_status=found_manifest; manifest_count=145
+performance_elong_good_cls,random_forest,random_forest,FS4_ga_multiobjective_pilot,62,yes,,manifest_status=found_manifest; manifest_count=180
+phase_risk_internal,ovr_random_forest,ovr_random_forest,FS1_correlation_pruned_t0p975,148,no,skip: multilabel/phase internal target not handled in this controlled HPO script; ,manifest_status=found_manifest; manifest_count=149

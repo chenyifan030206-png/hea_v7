@@ -1,0 +1,42 @@
+sources:
+  OQMD:
+    role: primary_public_dft_prior_source
+    access: public REST API
+    credentials_required: false
+    allowed_use:
+      - competing_phase_prior
+      - formation_energy_prior
+      - energy_above_hull_prior
+    forbidden_use:
+      - training_label
+      - experimental_phase_label
+      - coating_validation
+    blocking_if_unavailable: false
+    query_timeout_seconds: 30
+    max_records_per_query: 50
+    cache_raw_json: true
+  Materials Project:
+    role: optional_cross_check_source
+    access: mp-api if MP_API_KEY is available
+    credentials_required: true
+    allowed_use:
+      - cross_check_energy_above_hull
+      - formation_energy_prior
+    forbidden_use:
+      - training_label
+      - experimental_phase_label
+      - coating_validation
+    blocking_if_unavailable: false
+    if_no_api_key: emit_manual_query_manifest
+  AFLOW:
+    role: optional_cross_check_source
+    access: AFLUX/API if reachable
+    credentials_required: false
+    allowed_use:
+      - cross_check_structure_and_thermodynamic_prior
+    forbidden_use:
+      - training_label
+      - experimental_phase_label
+      - coating_validation
+    blocking_if_unavailable: false
+    if_unreachable: record_unavailable

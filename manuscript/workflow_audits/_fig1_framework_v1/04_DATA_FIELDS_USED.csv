@@ -1,0 +1,11 @@
+source_file,column,usage,figure_panel
+08_PARETO_FRONT_ASSIGNMENT.csv,Fe/Co/Ni/Cr/Al/Ti,VC composition matching,R3A
+08_PARETO_FRONT_ASSIGNMENT.csv,O1 (strengthening benefit),X-axis scatter,R3A
+08_PARETO_FRONT_ASSIGNMENT.csv,O4 (phase compatibility),Y-axis scatter,R3A
+08_PARETO_FRONT_ASSIGNMENT.csv,pareto_front_rank,Front vs dominated classification,R3A
+final_hyperparameter_provenance_table.csv,task,Task identification,R2C
+final_hyperparameter_provenance_table.csv,estimator_class,Model family labels,R2C
+final_hyperparameter_provenance_table.csv,recovered_params,Hyperparameter display,R2C
+02_MODEL_FAMILIES_AND_HYPERPARAMETERS.csv,n_features,Bar chart heights,R2B
+02_MODEL_FAMILIES_AND_HYPERPARAMETERS.csv,task,Bar chart labels,R2B
+PROJECT_HANDOFF_LOG.md (Section 6),VC compositions,Nominal at.% matrix,R3C

@@ -1,0 +1,39 @@
+classification_thresholds:
+  hv_high_cls:
+    source_target: HV
+    rule: top_30_percent
+    quantile: 0.70
+  ys_high_cls:
+    source_target: YS
+    rule: top_30_percent
+    quantile: 0.70
+  uts_high_cls:
+    source_target: UTS
+    rule: top_30_percent
+    quantile: 0.70
+  elong_good_cls:
+    source_target: Elongation
+    rule: median_main
+    quantile: 0.50
+    sensitivity_rule: at_least_20_percent
+    sensitivity_threshold: 20.0
+
+physical_filters:
+  HV: [20, 1500]
+  YS: [20, 4000]
+  UTS: [50, 4000]
+  Elongation: [0, 100]
+
+phase_labels:
+  - FCC_present
+  - BCC_present
+  - SS_present
+  - SS_only
+  - IM_present
+  - AM_present
+  - B2_present
+  - L12_present
+  - Laves_present
+  - Sigma_present
+  - Laves_or_sigma_present
+  - unknown_phase

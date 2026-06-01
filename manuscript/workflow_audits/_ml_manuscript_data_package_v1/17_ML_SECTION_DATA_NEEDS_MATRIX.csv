@@ -1,0 +1,12 @@
+﻿manuscript_section,data_needed,source_path,status,used_for,claim_supported,claim_not_supported,missing_detail,notes
+Section 2 Framework,ML mainline boundary,reports/feature_optimized_mainline_final_innovation_seal/99_final_innovation_seal_report.md,found,Section 2 Framework,current branch facts,old branch claims,,
+Methods 3.1,ML mainline boundary,reports/feature_optimized_mainline_final_innovation_seal/99_final_innovation_seal_report.md,found,Methods 3.1,current branch facts,old branch claims,,
+Methods 3.2,final model composition,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,found,Methods 3.2,feature-optimized task models,coating validation,,
+Methods 3.2,performance synthesis,reports/feature_optimized_mainline_final_innovation_seal/03_performance_synthesis.csv,found,Methods 3.2,screening-level model assessment,experimental proof,,
+Methods 3.3,candidate scores/ranking/shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,found,Methods 3.3,validation-priority CAND facts,optimum alloy,,
+Results 4.1,ML mainline boundary,reports/feature_optimized_mainline_final_innovation_seal/99_final_innovation_seal_report.md,found,Results 4.1,current branch facts,old branch claims,,
+Results 4.2,final model composition,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,found,Results 4.2,feature-optimized task models,coating validation,,
+Results 4.2,performance synthesis,reports/feature_optimized_mainline_final_innovation_seal/03_performance_synthesis.csv,found,Results 4.2,screening-level model assessment,experimental proof,,
+Results 4.3,SHAP summary/metadata,reports/derived_shap_for_manuscript_v1/hv_regression_shap_summary.csv,found,Results 4.3,descriptor/model-behavior interpretation,mechanism proof,,
+Results 4.4,candidate scores/ranking/shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,found,Results 4.4,validation-priority CAND facts,optimum alloy,,
+Conclusions,ML mainline boundary,reports/feature_optimized_mainline_final_innovation_seal/99_final_innovation_seal_report.md,found,Conclusions,current branch facts,old branch claims,,

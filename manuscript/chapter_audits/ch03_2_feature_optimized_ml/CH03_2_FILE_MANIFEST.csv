@@ -1,0 +1,25 @@
+file_or_folder,current_path,chapter_usage,keep_in_mainline,move_to_archive,reason,archive_category,protected,notes
+planning file,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,Methods 3.2 planned logic,yes,no,Defines section function and boundaries,,no,Read only
+CH02 seal audit,manuscript/chapter_audits/ch02_framework/CH02_SEAL_AUDIT.md,framework boundary,yes,no,Controls Section 2 to Methods boundary,,no,Read only
+CH02 Table1 draft,manuscript/chapter_audits/ch02_framework/CH02_TABLE1_SIGNAL_ROLE_DRAFT.md,signal-role context,yes,no,Helps align task-model roles,,no,Read only
+CH03.1 seal audit,manuscript/chapter_audits/ch03_1_data_foundation_task_role/CH03_1_SEAL_AUDIT.md,3.1 to 3.2 handoff,yes,no,Defines data/task boundary,,no,Read only
+CH03.1 task-role table,manuscript/chapter_audits/ch03_1_data_foundation_task_role/CH03_1_TASK_ROLE_TABLE_DRAFT.md,task list context,yes,no,Maps tasks into 3.2 implementation table,,no,Read only
+final seal report,reports/feature_optimized_mainline_final_innovation_seal/99_final_innovation_seal_report.md,current ML branch and boundaries,yes,no,Confirms feature_optimized_mainline_final_innovation_seal,,yes,Read only
+final model composition,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,task model and feature subset mapping,yes,no,Core 3.2 artifact,,yes,Read only
+performance synthesis,reports/feature_optimized_mainline_final_innovation_seal/03_performance_synthesis.csv,assessment artifact pointer,yes,no,Do not report metrics in Methods,,yes,Read only
+safe wording,reports/feature_optimized_mainline_final_innovation_seal/09_manuscript_safe_wording.md,claim boundary source,yes,no,Confirms feature selection/candidate boundary,,yes,Read only
+claim boundary table,reports/feature_optimized_mainline_final_innovation_seal/04_claim_boundary_table.csv,warning-label boundaries,yes,no,Use as method claim boundary,,yes,Read only
+feature manifest summary,reports/feature_manifest_summary.csv,descriptor group structure,yes,no,Supports Fig.3 planning,,no,Read only
+feature activation summary,reports/feature_activation_summary.md,feature matrix availability,yes,no,Supports active matrix traceability,,no,Read only
+feature activation manifests,data/features/*/feature_activation_manifest.csv,feature metadata,yes,no,Protected released features,,yes,Read only only
+selected feature subsets,reports/feature_optimized_mainline_v2/05_selected_feature_subsets.csv,selected subset traceability,yes,no,Supports model implementation table,,yes,Read only
+v2 feature subset manifest,reports/feature_optimized_mainline_v2/01_feature_subset_manifest.csv,SI feature subset documentation,yes,no,Full details for SI,,yes,Read only
+OOF predictions,outputs/final_benchmark/oof_predictions/*.csv,later Fig.5 input,yes,no,Do not use for Methods results,,yes,Read only
+SHAP group importance,reports/shap_group_importance.csv,later Fig.6 input,yes,no,Do not interpret in Methods,,no,Read only
+SHAP global importance,reports/shap_global_importance.csv,later Fig.6 input,yes,no,Do not interpret in Methods,,no,Read only
+derived HV SHAP metadata,reports/derived_shap_for_manuscript_v1/hv_regression_shap_metadata.json,SHAP provenance,yes,no,No-retraining metadata,,yes,Read only
+derived HV SHAP summary,reports/derived_shap_for_manuscript_v1/hv_regression_shap_summary.csv,later Fig.6 input,yes,no,Do not interpret as physics proof,,yes,Read only
+physics sanity audit,reports/derived_shap_for_manuscript_v1/PHYSICS_SANITY_AUDIT.md,requested sanity evidence,yes,no,Missing,,no,Needed if main planner requires
+references bib,manuscript/latex/bib/references.bib,verified citation keys,yes,no,Only available verified bib,,no,Read only
+source snapshot bib,source_snapshots/references.bib,alternate citation source,yes,no,Missing,,no,Needed if citation governance requires
+formal claim-boundary file,08_CLAIM_BOUNDARY_AND_FORBIDDEN_WORDING.md,formal forbidden wording,yes,no,Missing,,no,Fallback from final seal wording

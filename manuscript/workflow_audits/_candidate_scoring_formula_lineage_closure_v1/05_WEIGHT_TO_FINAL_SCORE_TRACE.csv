@@ -1,0 +1,33 @@
+﻿config_section,component,weight_or_value,source_path,used_directly_by_final_script,used_directly_by_v2_refreeze_script,notes,mapped_final_column
+property_score_components,hv_regression_score,0.30,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；final/v2 refreeze build scripts 未直接读取该 YAML。,no_direct_mapping_to_final_seal_script
+property_score_components,hv_high_probability,0.20,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；final/v2 refreeze build scripts 未直接读取该 YAML。,no_direct_mapping_to_final_seal_script
+property_score_components,ys_high_probability,0.12,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；final/v2 refreeze build scripts 未直接读取该 YAML。,no_direct_mapping_to_final_seal_script
+property_score_components,uts_high_probability,0.08,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；final/v2 refreeze build scripts 未直接读取该 YAML。,no_direct_mapping_to_final_seal_script
+property_score_components,elong_good_probability,0.10,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；final/v2 refreeze build scripts 未直接读取该 YAML。,no_direct_mapping_to_final_seal_script
+risk_penalty_components,phase_risk_penalty,0.15,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；final/v2 refreeze build scripts 未直接读取该 YAML。,no_direct_mapping_to_final_seal_script
+risk_penalty_components,ood_penalty,0.20,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；final/v2 refreeze build scripts 未直接读取该 YAML。,no_direct_mapping_to_final_seal_script
+risk_penalty_components,uncertainty_penalty,0.15,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；final/v2 refreeze build scripts 未直接读取该 YAML。,no_direct_mapping_to_final_seal_script
+risk_penalty_components,dilution_instability_penalty,0.20,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；final/v2 refreeze build scripts 未直接读取该 YAML。,no_direct_mapping_to_final_seal_script
+ood_penalty_levels,in_domain,0.0,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+ood_penalty_levels,near_domain,0.25,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+ood_penalty_levels,out_of_domain,0.65,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+ood_penalty_levels,extreme_ood,1.0,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+phase_risk_components,B2_present,0.35,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+phase_risk_components,Laves_or_sigma_present,0.35,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+phase_risk_components,Sigma_present,0.20,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+phase_risk_components,IM_present,0.10,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+required_gates,extreme_ood,fail,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+required_gates,extreme_uncertainty,fail,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+required_gates,extreme_B2_Laves_Sigma_risk,fail,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+required_gates,dilution_instability_extreme,fail,configs/candidate_scoring.yaml,no,no,YAML 中显式存在；脚本 lineage 需按硬编码公式另行判断。,no_direct_mapping_to_final_seal_script
+v2_refreeze_hardcoded,HV_pred_v2 normalized,0.35,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,via v2 ranking,yes,Used in benefit_score_v2.,benefit_score_v2
+v2_refreeze_hardcoded,hv_high_probability_v2,0.20,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,via v2 ranking,yes,Used in benefit_score_v2.,benefit_score_v2
+v2_refreeze_hardcoded,ys_high_probability_v2,0.15,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,via v2 ranking,yes,Used in benefit_score_v2.,benefit_score_v2
+v2_refreeze_hardcoded,uts_high_probability_v2,0.15,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,via v2 ranking,yes,Used in benefit_score_v2.,benefit_score_v2
+v2_refreeze_hardcoded,elong_good_probability_v2,0.15,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,via v2 ranking,yes,Used in benefit_score_v2 and recorded as ductility_safety_score_v2.,benefit_score_v2;ductility_safety_score_v2
+v2_refreeze_hardcoded,B2_present_probability_v2,0.45,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,via v2 ranking,yes,Used in phase_risk_penalty_v2.,phase_risk_penalty_v2
+v2_refreeze_hardcoded,Laves_present_probability_v2,0.35,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,via v2 ranking,yes,Used in phase_risk_penalty_v2.,phase_risk_penalty_v2
+v2_refreeze_hardcoded,Sigma_present_probability_v2,0.20,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,via v2 ranking,yes,Used in phase_risk_penalty_v2.,phase_risk_penalty_v2
+v2_refreeze_hardcoded,phase_risk_penalty_v2 total penalty multiplier,0.35,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,via v2 ranking,yes,Used in total_risk_gated_score_v2.,total_risk_gated_score_v2
+v2_refreeze_hardcoded,ood_penalty_v2 total penalty multiplier,0.20,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,via v2 ranking,yes,Used in total_risk_gated_score_v2.,total_risk_gated_score_v2
+final_seal_hardcoded,new_CAND_candidate novelty bonus,0.02,outputs/feature_optimized_mainline_final_innovation_seal/build_final_innovation_seal.py,yes,no,Added to total_risk_gated_score_v2 for final_innovation_score.,final_innovation_score

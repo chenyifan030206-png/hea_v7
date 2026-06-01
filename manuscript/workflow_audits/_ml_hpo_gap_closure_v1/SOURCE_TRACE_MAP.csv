@@ -1,0 +1,6 @@
+﻿fact_id,fact_statement,source_path,row_or_section_if_available,current_or_derived,confidence,used_for,notes
+HPO0001,performance_hv_regression HPO best R2=0.7751457413792285,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/09_HPO_CV_PERFORMANCE_BY_TASK.csv,performance_hv_regression,source_artifact,medium,HPO best metric,
+HPO0002,performance_hv_high_cls HPO best ROC_AUC=0.9652262968613774,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/09_HPO_CV_PERFORMANCE_BY_TASK.csv,performance_hv_high_cls,source_artifact,medium,HPO best metric,
+HPO0003,performance_ys_high_cls HPO best ROC_AUC=0.8245489158492514,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/09_HPO_CV_PERFORMANCE_BY_TASK.csv,performance_ys_high_cls,source_artifact,medium,HPO best metric,
+HPO0004,performance_uts_high_cls HPO best ROC_AUC=0.8623617922647527,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/09_HPO_CV_PERFORMANCE_BY_TASK.csv,performance_uts_high_cls,source_artifact,medium,HPO best metric,
+HPO0005,performance_elong_good_cls HPO best ROC_AUC=0.7915542211835349,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/09_HPO_CV_PERFORMANCE_BY_TASK.csv,performance_elong_good_cls,source_artifact,medium,HPO best metric,

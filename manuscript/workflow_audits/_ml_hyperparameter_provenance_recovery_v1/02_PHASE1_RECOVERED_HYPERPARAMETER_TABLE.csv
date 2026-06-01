@@ -1,0 +1,7 @@
+task,script_model_family,script_params,source,confidence,mainline_status
+performance_hv_regression,ExtraTreesRegressor,"n_estimators=140, min_samples_leaf=1, bootstrap=False, n_jobs=1",scripts/feature_optimized_mainline_v2/run_fullsearch.py line 271,MEDIUM,FROZEN_MAINLINE
+performance_hv_high_cls,RandomForestClassifier,"n_estimators=120, class_weight=balanced, n_jobs=1",scripts/feature_optimized_mainline_v2/run_fullsearch.py line 277,MEDIUM,FROZEN_MAINLINE
+performance_ys_high_cls,RandomForestClassifier,"n_estimators=120, class_weight=balanced, n_jobs=1",scripts/feature_optimized_mainline_v2/run_fullsearch.py line 277,MEDIUM,FROZEN_MAINLINE
+performance_uts_high_cls,RandomForestClassifier,"n_estimators=120, class_weight=balanced, n_jobs=1",scripts/feature_optimized_mainline_v2/run_fullsearch.py line 277,MEDIUM,FROZEN_MAINLINE
+performance_elong_good_cls,RandomForestClassifier,"n_estimators=120, class_weight=balanced, n_jobs=1",scripts/feature_optimized_mainline_v2/run_fullsearch.py line 277,MEDIUM,FROZEN_MAINLINE
+phase_risk_internal,MultiOutputClassifier(ExtraTreesClassifier/RandomForestClassifier),"n_estimators=100, class_weight=balanced, n_jobs=1",scripts/feature_optimized_mainline_v2/run_fullsearch.py lines 281-287,MEDIUM,FROZEN_MAINLINE

@@ -1,0 +1,45 @@
+feature_sets:
+  - X_comp
+  - X_phys_basic
+  - X_thermo_heuristic
+  - X_feconicralti_mechanism
+  - X_processing_context
+
+processing_context:
+  categories:
+    CAST:
+      - CAST
+      - AS-CAST
+      - AC
+      - ARC
+      - ARC MELT
+    WROUGHT:
+      - WROUGHT
+      - ROLLED
+      - FORGED
+      - COLD
+      - HOT
+    ANNEAL:
+      - ANNEAL
+      - ANNEALED
+      - HOMOGEN
+      - HEAT TREAT
+    POWDER:
+      - POWDER
+      - SPS
+      - SINTER
+      - MECHANICAL ALLOY
+    AM_OR_LASER:
+      - AM
+      - ADDITIVE
+      - LASER
+      - DED
+      - SLM
+      - L-PBF
+
+temperature:
+  room_temperature_min_C: 15
+  room_temperature_max_C: 35
+  high_temperature_min_C: 200
+
+source_release_freeze_name: release_v7_data_2026_pre_model

@@ -1,0 +1,5 @@
+task,avg_context_top10,avg_context_top20,avg_context_ratio_top20,context_dominates_top3,top_context_features,full_feature_SHAP_main_text,full_feature_SHAP_SI,diagnostic_only
+HV-high,0.0,0.0,0.0,False,,intrinsic-only SHAP may be considered for main text,SI,no
+YS-high,3.0,4.0,0.468,True,test_temperature_C(10x); is_high_temperature_test(10x); is_room_temperature_test(10x); proc_CAST(10x),do not use full-feature SHAP in main text,SI only with explicit context separation,yes
+UTS-high,3.0,3.0,0.259,True,is_room_temperature_test(10x); is_high_temperature_test(10x); test_temperature_C(10x),do not use full-feature SHAP in main text,SI only with explicit context separation,yes
+EL-good,2.0,3.0,0.189,False,test_temperature_C(10x); is_high_temperature_test(10x); is_room_temperature_test(10x),do not use full-feature SHAP in main text,SI only with explicit context separation,no

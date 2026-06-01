@@ -1,0 +1,84 @@
+constraint_set: virtual_alloy_constraints_v7_s7_3
+powder_elements: [Fe, Co, Ni, Cr, Al, Ti]
+step_at_percent: 1
+
+pools:
+  A_mechanism_centered_low_risk:
+    purpose: Candidate source for C1 and C3; avoids abnormal high-Ti/high-Cr/low-Al-over-Ti ratios.
+    composition:
+      Fe: [20, 28]
+      Co: [17, 25]
+      Ni: [24, 34]
+      Cr: [14, 22]
+      Al: [4, 8]
+      Ti: [2, 6]
+    hard_ratios:
+      Al_plus_Ti: [6, 12]
+      Al_over_Ti: [0.8, 2.5]
+      Ni_over_AlTi: [2.5, 4.8]
+      FeCoNiCr_sum: [86, 94]
+      Ti_max: 6
+      Cr_max: 22
+    preferred:
+      Al_plus_Ti: [8, 11]
+      Al_over_Ti: [1.0, 2.0]
+      Ni_over_AlTi: [2.8, 4.0]
+      Ti: [3, 6]
+      Cr: [16, 21]
+      FeCoNiCr_sum: [89, 92]
+    descriptors:
+      VEC_preferred: [7.2, 8.2]
+      atomic_size_mismatch_delta_hard_max: 6.6
+      atomic_size_mismatch_delta_preferred_max: 5.5
+      ideal_configurational_entropy_R_units_preferred_min: 1.45
+
+  B_high_hardness_boundary:
+    purpose: Candidate source for C2 only; explicit high-risk boundary exploration.
+    composition:
+      Fe: [18, 28]
+      Co: [15, 25]
+      Ni: [24, 36]
+      Cr: [18, 24]
+      Al: [4, 10]
+      Ti: [4, 8]
+    boundary:
+      Al_plus_Ti: [8, 14]
+      Al_over_Ti: [0.5, 4.0]
+      Ni_over_AlTi: [2.0, 5.0]
+      Ti_max: 8
+      Cr_max: 24
+    boundary_warning_flags:
+      high_Ti_boundary: "Ti >= 7"
+      high_Cr_boundary: "Cr >= 23"
+      low_Al_over_Ti_boundary: "Al/Ti <= 0.8"
+      high_AlTi_boundary: "Al + Ti >= 12"
+
+  C_baselines:
+    baselines:
+      - virtual_candidate_id: C0_FeCoNiCr_equiatomic
+        role_hint: C0_baseline
+        composition: {Fe: 25, Co: 25, Ni: 25, Cr: 25, Al: 0, Ti: 0}
+      - virtual_candidate_id: C0_FeCoNiCrAlTi_low_AlTi
+        role_hint: C0_baseline
+        composition: {Fe: 24, Co: 22, Ni: 28, Cr: 18, Al: 5, Ti: 3}
+      - virtual_candidate_id: C0_FeCoNiCrAlTi_balanced
+        role_hint: C0_baseline
+        composition: {Fe: 23, Co: 22, Ni: 27, Cr: 18, Al: 6, Ti: 4}
+
+general_abnormal_ratio_rules:
+  C1_Ti_max: 6
+  C1_Cr_max: 22
+  C1_Al_over_Ti_min: 0.8
+  C1_pool_B_only_allowed: false
+  C3_pool_B_only_allowed: false
+  C2_pool_B_allowed: true
+  high_risk_boundary_if_Ti_ge_and_Cr_ge: [7, 23]
+  low_risk_forbidden_if_Al_over_Ti_le: 0.6
+
+dilution:
+  substrate_atomic_percent:
+    Al: 89.5
+    Si: 10.0
+    Mg: 0.5
+  levels: [0.00, 0.03, 0.05, 0.08, 0.10, 0.15, 0.20]
+

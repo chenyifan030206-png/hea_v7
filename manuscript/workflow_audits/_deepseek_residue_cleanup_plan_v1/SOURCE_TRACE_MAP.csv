@@ -1,0 +1,18 @@
+task,source_type,source_path,value_used,notes
+residue_scan,claude_rules,CLAUDE.md,forbidden_term_list,Forbidden term reference
+residue_scan,handoff_log,manuscript/PROJECT_HANDOFF_LOG.md,known_residues_section_10,Known residue summary
+residue_scan,title_map,manuscript/latex/planning/final_section_title_map_vc_mainline.md,target_titles,Target section/subsection titles
+residue_scan,figure_plan,manuscript/latex/planning/final_figure_table_plan_vc_mainline.md,table2_spec,Target Table 2 columns
+residue_scan,framework_plan,manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,vc_table,VC compositions and roles
+residue_scan,claim_language,manuscript/latex/drafts/_writing_training/HEA_V7_FORBIDDEN_AND_ALLOWED_CLAIM_LANGUAGE.md,forbidden_list,Forbidden claim language
+residue_scan,active_section,introduction,manuscript/latex/sections/01_introduction.tex,CLEAN,No residues
+residue_scan,active_section,section2,manuscript/latex/sections/02_collaborative_screening_framework.tex,title_mismatch,Chinese title
+residue_scan,active_section,materials_methods,manuscript/latex/sections/03_materials_methods.tex,5_title_mismatches,Subsection titles
+residue_scan,active_section,results_discussion,manuscript/latex/sections/04_results_discussion.tex,8_issues,1_CRITICAL_forbidden_term
+residue_scan,active_section,conclusions,manuscript/latex/sections/05_conclusions.tex,CLEAN,Placeholder only
+residue_scan,active_table,table1,manuscript/latex/tables/table1_task_role_claim_boundary.tex,CLEAN,All-placeholder
+residue_scan,active_table,table2,manuscript/latex/tables/table2_cand_shortlist.tex,4_residues,CAND terminology
+residue_scan,style_file,journal_macros,manuscript/latex/styles/journal_macros.tex,2_macro_residues,\cand and \phasecompat
+residue_scan,archived_draft,before_draft,manuscript/latex/sections/02_collaborative_screening_framework.before_draft.tex,extensive_CAND,Not active
+residue_scan,planning_file,logic_plan,manuscript/latex/planning/00_full_manuscript_logic_plan.tex,old_planning_terms,Not manuscript-facing
+residue_scan,main_file,main_elsevier,manuscript/latex/main_elsevier.tex,input_structure,Clean

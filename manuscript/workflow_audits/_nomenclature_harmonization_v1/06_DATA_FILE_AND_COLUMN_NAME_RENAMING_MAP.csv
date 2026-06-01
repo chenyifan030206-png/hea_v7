@@ -1,0 +1,19 @@
+internal_name,manuscript_facing_name,category,usage_note
+REP_id,validation_composition_id,column,Use VC IDs in manuscript tables; keep REP_id only in provenance/SI if needed
+REP_role,validation_role,column,Use role-defined validation role wording
+source_candidate_id_or_row,internal_artifact_id,column,Use only for provenance; not primary manuscript ID
+O1_hardness_benefit,strengthening_benefit_score,column,Manuscript-facing score name
+O2_strength_threshold,strength_threshold_score,column,Manuscript-facing score name
+O3_ductility_safety,ductility_safety_score,column,Manuscript-facing score name
+O4_phase_safety,phase_compatibility_score,column,Use phase-compatibility not phase fraction
+O5_applicability_boundary,applicability_domain_score,column,Use applicability-domain evidence wording
+chemistry_soft_penalty,chemistry_plausibility_penalty,column,Penalty is soft plausibility evidence only
+L12_readiness_tag,precipitation_readiness_tag,column,Avoid implying L1_2 proof
+chemistry_caution_tag,chemistry_plausibility_note,column,Use as boundary note
+OOD_warning,applicability_domain_flag,column,Flag is boundary evidence not failure label
+uncertainty_warning,uncertainty_flag,column,Use as evidence limitation
+phase_gate_status,phase_compatibility_flag,column,Use phase compatibility not phase fraction
+existing_final_rank_if_any,benefit_forward_rank_if_available,column,Position old route as comparator
+REP-CAND,applicability-aware Pareto-guided multi-objective screening framework,method,REP-CAND only as internal provenance note
+CAND,validation composition,term,Use VC-1 etc. for manuscript IDs
+final innovation seal,benefit-forward comparator,term,Do not present as current prioritization mainline

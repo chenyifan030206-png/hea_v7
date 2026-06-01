@@ -1,0 +1,7 @@
+paragraph number,paragraph function,main claim,citation keys used,citation purpose,claim boundary note
+1,引出一般合金设计问题,合金设计需要在强化收益、延性保持和相稳定之间建立可验证平衡,"Gludovatz2014_CantorToughness; Li2016_TRIPHEA; George2019_NatRev",支撑强韧性折中和 HEA 设计背景,不宣称任何候选成分已实现该平衡
+2,说明 HEA/MPEA 的机会与复杂性,高维成分自由度扩展成分--相--性能组合但也放大相选择复杂性,"Yeh2004_HEA; Cantor2004_Equiatomic; George2019_NatRev",支撑 HEA/MPEA 概念和复杂成分空间背景,不写自由度必然带来性能优势
+3,定位 FeCoNiCrAlTi 目标设计空间,Fe/Co/Ni/Cr 支撑多主元基体而 Al/Ti 带来析出强化机会和相风险,"He2016_PrecipitationHEA; Guo2011_VEC; Troparevsky2015_SinglePhaseCriteria",支撑析出强化和相选择风险背景,不声称 L1₂ 或具体相已被实验证明
+4,引入 ML-assisted design 并限定其作用,ML 可压缩高维合金空间但模型输出应作为筛选证据而非实验事实,"Ward2016_GeneralPurposeDescriptors; Wen2019_HEAML; Zhou2019_PhaseML; Giles2022_RHEA",支撑描述符、ML 预测与 HEA 筛选背景,不写模型证明实验性能
+5,提出本文框架,多目标协同筛选将五条 evidence lines 组织为验证成分优先级,"Ling2017_MLMaterialsDesign; Lookman2019_ActiveLearning",支撑材料设计中数据驱动筛选和主动学习思想,不称 VC 为最优合金
+6,引出 VC 与实验验证路线,VC 系列用于 L1₂-targeted validation 和 transferability validation 并进入 laser-cladding validation,"Gong2023_LaserCladdingOverview; Liu2025_MLCladdingStrengthDuctility",支撑 laser cladding 和 ML-to-coating validation 背景,不声称验证已完成或 nominal 等于 actual

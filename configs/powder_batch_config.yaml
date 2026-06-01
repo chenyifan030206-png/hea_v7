@@ -1,0 +1,12 @@
+batch_sizes_g: [50, 100]
+rounding_digits: 3
+rounding_warning_threshold_g: 0.01
+assumption: nominal pure elemental powders
+atomic_weights:
+  Fe: 55.845
+  Co: 58.933194
+  Ni: 58.6934
+  Cr: 51.9961
+  Al: 26.9815385
+  Ti: 47.867
+

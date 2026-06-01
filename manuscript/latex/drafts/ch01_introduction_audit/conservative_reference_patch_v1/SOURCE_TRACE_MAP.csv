@@ -1,0 +1,9 @@
+task,source_type,source_path,value_used,notes
+ref_patch,introduction_tex,manuscript/latex/sections/01_introduction.tex,MODIFIED,4 citation-safety edits applied
+ref_patch,backup,manuscript/latex/sections/01_introduction.tex.bak_before_conservative_reference_patch_v1,CREATED,Pre-patch backup
+ref_patch,audit_flags,manuscript/latex/drafts/ch01_introduction_audit/reference_evidence_audit_v1/04_WEAK_OR_OVERBROAD_CITATIONS.md,5_flags,Evidence for patches
+ref_patch,audit_revisions,manuscript/latex/drafts/ch01_introduction_audit/reference_evidence_audit_v1/05_RECOMMENDED_CITATION_REVISIONS.md,5_revisions,Revision specifications
+ref_patch,fulltext_gaps,manuscript/latex/drafts/ch01_introduction_audit/reference_evidence_audit_v1/06_FULLTEXT_ACCESS_GAPS.md,3_high_priority,Full-text gaps documented
+ref_patch,references_bib,manuscript/latex/bib/references.bib,NOT_MODIFIED,All keys pre-existing
+ref_patch,build_log,manuscript/latex/main_elsevier.log,build_pass,5 pages 0 citation warnings
+ref_patch,aux,manuscript/latex/main_elsevier.aux,citations_resolved,All 18 bibcite entries present

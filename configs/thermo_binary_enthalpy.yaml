@@ -1,0 +1,30 @@
+source_note: >
+  Schema for binary equiatomic mixing enthalpy descriptors. No pair values are
+  populated in this file because this run did not find locally verified
+  project notes or tables for binary mixing enthalpy values, and external
+  lookup/download is intentionally disabled for S2.1.
+unit: kJ/mol
+convention: binary equiatomic mixing enthalpy
+elements:
+  tier_1_target_dilution:
+    - Fe
+    - Co
+    - Ni
+    - Cr
+    - Al
+    - Ti
+    - Si
+    - Mg
+  tier_2_common_hea_mpea:
+    - Mn
+    - Cu
+    - V
+    - Nb
+    - Mo
+    - Ta
+    - W
+    - Zr
+    - Hf
+    - B
+    - C
+values: {}

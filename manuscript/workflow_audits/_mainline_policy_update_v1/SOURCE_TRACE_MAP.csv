@@ -1,0 +1,10 @@
+task,source_type,source_path,value_used,notes
+policy_update,claude_rules,CLAUDE.md,MODIFIED,Unique mainline + HPO + old-route + hyperparameter policies
+policy_update,handoff_log,manuscript/PROJECT_HANDOFF_LOG.md,MODIFIED,Sections 1A-1E added; recent action log
+policy_update,claim_boundary_skill,.claude/skills/hea_claim_boundary_reviewer/SKILL.md,MODIFIED,6 new checks added
+policy_update,data_lookup_skill,.claude/skills/hea_data_lookup/SKILL.md,MODIFIED,HPO access + hyperparameter recovery policies
+policy_update,hpo_readme,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/00_HPO_README.md,audit_only_status,Confirmed HPO is derived audit
+policy_update,tuning_readme,manuscript/workflow_audits/_ml_tuning_provenance_reconciliation_v1/00_TUNING_RECONCILIATION_README.md,tuning_gaps,Hyperparameter gap confirmed
+policy_update,rep_cand_readme,manuscript/workflow_audits/_rep_cand_v1_1_mainline_readiness/00_REP_CAND_V1_1_README.md,benefit_forward_comparator,Old-route term documented
+policy_update,rep_cand_l12,manuscript/workflow_audits/_rep_cand_v1_2_l12_strike_generalization_fallback/00_REP_CAND_V1_2_README.md,L1_2_strike,Current VC narrative
+policy_update,rep_cand_collab,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/,75k_candidates,VC derivation source

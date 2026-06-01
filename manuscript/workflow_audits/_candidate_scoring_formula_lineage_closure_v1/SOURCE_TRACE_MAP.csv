@@ -1,0 +1,9 @@
+﻿fact_id,fact_statement,source_path,row_or_section_if_available,confidence,notes
+F001,final seal build script does not directly read candidate_scoring.yaml,outputs/feature_optimized_mainline_final_innovation_seal/build_final_innovation_seal.py,contains check,high,
+F002,final seal build script does not directly read candidate_space.yaml,outputs/feature_optimized_mainline_final_innovation_seal/build_final_innovation_seal.py,contains check,high,
+F003,final_innovation_score equals total_risk_gated_score_v2 plus 0.02 novelty bonus for new_CAND_candidate,outputs/feature_optimized_mainline_final_innovation_seal/build_final_innovation_seal.py,lines 179-183,high,
+F004,v2 refreeze build script uses hard-coded v2 scoring formula,outputs/feature_optimized_mainline_v2_refreeze_completion/build_refreeze_completion.py,lines 160-175,high,
+F005,"candidate_scoring.yaml is read by src/hea_v7/candidate_scoring.py, not by final seal script",src/hea_v7/candidate_scoring.py,build_score_components,high,
+F006,candidate_space.yaml is read by candidate_space.py and indirectly by dilution.py,src/hea_v7/candidate_space.py,load_candidate_space,high,
+F007,AlSi10Mg substrate appears in candidate_space.yaml dilution config,configs/candidate_space.yaml,dilution section,high,
+F008,final_innovation_score formula reproduced with max_abs_diff below 1e-12,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_ranking.csv,repro check,high,

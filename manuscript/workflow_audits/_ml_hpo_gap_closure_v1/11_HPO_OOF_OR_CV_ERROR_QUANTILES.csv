@@ -1,0 +1,13 @@
+﻿task,metric_or_threshold,value,source,notes
+performance_hv_regression,abs_error_q50,48.11122464787633,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_hv_regression,abs_error_q75,94.2080478131902,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_hv_regression,abs_error_q90,153.7550109332189,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_hv_regression,abs_error_q95,202.9697269396328,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_hv_high_cls,wrong_prediction_count,41.0,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_hv_high_cls,low_confidence_q10_margin,0.17742857142857132,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_ys_high_cls,wrong_prediction_count,238.0,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_ys_high_cls,low_confidence_q10_margin,0.04816078972662019,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_uts_high_cls,wrong_prediction_count,98.0,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_uts_high_cls,low_confidence_q10_margin,0.06764932752294998,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_elong_good_cls,wrong_prediction_count,177.0,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params
+performance_elong_good_cls,low_confidence_q10_margin,0.047571713865697696,manuscript/workflow_audits/_ml_hpo_gap_closure_v1/07_HPO_TRIAL_LOG.csv,derived CV OOF from best HPO params

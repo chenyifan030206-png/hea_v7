@@ -1,0 +1,47 @@
+powder_candidate_system:
+  allowed_elements: [Fe, Co, Ni, Cr, Al, Ti]
+  composition_unit: atomic_percent
+
+main_constraints:
+  Fe: [18, 30]
+  Co: [15, 28]
+  Ni: [20, 38]
+  Cr: [10, 24]
+  Al: [3, 10]
+  Ti: [1, 8]
+  sum_at_percent: 100
+
+mechanism_process_constraints:
+  Al_plus_Ti: [4, 14]
+  Al_over_Ti: [0.5, 4.0]
+  Ni_over_AlTi: [2.0, 7.0]
+  Cr_min: 10
+  FeCoNiCr_min: 82
+
+rationale:
+  - Fe-Co-Ni-Cr is the ductile/corrosion-resistant base.
+  - Al/Ti introduces L12/B2 readiness but excessive Al/Ti raises brittle intermetallic risk.
+  - Ni/(Al+Ti) controls Ni-Al/Ti ordering readiness but is not proof of L12 precipitation.
+  - Cr is retained for corrosion/solid-solution context.
+  - Candidate system must remain FeCoNiCrAlTi and not drift into Nb/Mo/V/Zr-containing systems.
+
+grid:
+  default_step_at_percent: 1
+
+required_baselines:
+  - candidate_id: C0_FeCoNiCr_equiatomic
+    role_hint: baseline
+    composition: {Fe: 25, Co: 25, Ni: 25, Cr: 25, Al: 0, Ti: 0}
+  - candidate_id: C0_FeCoNiCrAlTi_low_AlTi
+    role_hint: baseline
+    composition: {Fe: 24, Co: 22, Ni: 28, Cr: 18, Al: 5, Ti: 3}
+  - candidate_id: C0_FeCoNiCrAlTi_balanced
+    role_hint: baseline
+    composition: {Fe: 23, Co: 22, Ni: 27, Cr: 18, Al: 6, Ti: 4}
+
+dilution:
+  substrate: AlSi10Mg
+  substrate_atomic_percent: {Al: 89.5, Si: 10.0, Mg: 0.5}
+  levels: [0.00, 0.03, 0.05, 0.08, 0.10, 0.15, 0.20]
+  formula: c_eff(d) = normalize((1-d) * c_powder + d * c_substrate)
+  note: Dilution is deployment-time perturbation only, not training data.

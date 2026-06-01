@@ -1,0 +1,180 @@
+raw_feature_name,feature_group,manuscript_label,short_label,definition,safe_interpretation,unsafe_interpretation
+Al,physical_descriptor,Al,Al,Al,Model sensitivity to Al,Al directly proves a strengthening mechanism
+Al_over_Ti_safe,mechanism_proxy,Al_over_Ti_safe,Al_over_Ti_safe,Al_over_Ti_safe,Model sensitivity to Al_over_Ti_safe,Al_over_Ti_safe directly proves a strengthening mechanism
+Al_plus_Ti,physical_descriptor,Al+Ti content (at.%),Al+Ti,Al+Ti content (at.%),Model sensitivity to Al+Ti content (at.%),Al+Ti directly controls L1_2 precipitation
+Al_times_Ti,physical_descriptor,Al_times_Ti,Al_times_Ti,Al_times_Ti,Model sensitivity to Al_times_Ti,Al_times_Ti directly proves a strengthening mechanism
+B2_risk_heuristic,mechanism_proxy,B2_risk_heuristic,B2_risk_heuristic,B2_risk_heuristic,Model sensitivity to B2_risk_heuristic,B2_risk_heuristic directly proves a strengthening mechanism
+BCC_B2_stabilizer_sum,mechanism_proxy,BCC/B2-stabilizer proxy sum,BCC/B2_stab,BCC/B2-stabilizer proxy sum,Model sensitivity to BCC/B2-stabilizer proxy sum,BCC/B2_stab directly controls B2 formation
+Co,physical_descriptor,Co,Co,Co,Model sensitivity to Co,Co directly proves a strengthening mechanism
+Cr,physical_descriptor,Cr,Cr,Cr,Model sensitivity to Cr,Cr directly proves a strengthening mechanism
+Cr_over_AlTi_safe,physical_descriptor,Cr_over_AlTi_safe,Cr_over_AlTi_safe,Cr_over_AlTi_safe,Model sensitivity to Cr_over_AlTi_safe,Cr_over_AlTi_safe directly proves a strengthening mechanism
+Cr_times_Al,physical_descriptor,Cr_times_Al,Cr_times_Al,Cr_times_Al,Model sensitivity to Cr_times_Al,Cr_times_Al directly proves a strengthening mechanism
+Cr_times_Ti,physical_descriptor,Cr_times_Ti,Cr_times_Ti,Cr_times_Ti,Model sensitivity to Cr_times_Ti,Cr_times_Ti directly proves a strengthening mechanism
+FCC_stabilizer_sum,physical_descriptor,FCC-stabilizer proxy sum,FCC_stab,FCC-stabilizer proxy sum,Model sensitivity to FCC-stabilizer proxy sum,FCC_stab predicts FCC phase fraction
+Fe,physical_descriptor,Fe,Fe,Fe,Model sensitivity to Fe,Fe directly proves a strengthening mechanism
+FeCoNiCr_sum,physical_descriptor,Fe+Co+Ni+Cr sum,FeCoNiCr_sum,Fe+Co+Ni+Cr sum,Model sensitivity to Fe+Co+Ni+Cr sum,Base element sum controls phase stability
+FeCoNi_sum,physical_descriptor,Fe+Co+Ni+Cr sum,FeCoNiCr_sum,Fe+Co+Ni+Cr sum,Model sensitivity to Fe+Co+Ni+Cr sum,Base element sum controls phase stability
+L12_readiness_heuristic,mechanism_proxy,L12_readiness_heuristic,L12_readiness_heuristic,L12_readiness_heuristic,Model sensitivity to L12_readiness_heuristic,L12_readiness_heuristic directly proves a strengthening mechanism
+Laves_risk_heuristic,mechanism_proxy,Laves_risk_heuristic,Laves_risk_heuristic,Laves_risk_heuristic,Model sensitivity to Laves_risk_heuristic,Laves_risk_heuristic directly proves a strengthening mechanism
+Ni,physical_descriptor,Ni,Ni,Ni,Model sensitivity to Ni,Ni directly proves a strengthening mechanism
+Ni_over_AlTi_safe,mechanism_proxy,Ni_over_AlTi_safe,Ni_over_AlTi_safe,Ni_over_AlTi_safe,Model sensitivity to Ni_over_AlTi_safe,Ni_over_AlTi_safe directly proves a strengthening mechanism
+Ni_times_Al,physical_descriptor,Ni_times_Al,Ni_times_Al,Ni_times_Al,Model sensitivity to Ni_times_Al,Ni_times_Al directly proves a strengthening mechanism
+Ni_times_Ti,physical_descriptor,Ni_times_Ti,Ni_times_Ti,Ni_times_Ti,Model sensitivity to Ni_times_Ti,Ni_times_Ti directly proves a strengthening mechanism
+Ti,physical_descriptor,Ti,Ti,Ti,Model sensitivity to Ti,Ti directly proves a strengthening mechanism
+VEC,physical_descriptor,Valence electron concentration,VEC,Valence electron concentration,Model sensitivity to Valence electron concentration,VEC determines phase stability
+at_Ag,composition,Ag content (at.%),Ag,Ag content (at.%),Model sensitivity to Ag content (at.%),Ag directly controls phase formation
+at_Al,composition,Al content (at.%),Al,Al content (at.%),Model sensitivity to Al content (at.%),Al directly controls phase formation
+at_Au,composition,Au content (at.%),Au,Au content (at.%),Model sensitivity to Au content (at.%),Au directly controls phase formation
+at_B,composition,B content (at.%),B,B content (at.%),Model sensitivity to B content (at.%),B directly controls phase formation
+at_Be,composition,Be content (at.%),Be,Be content (at.%),Model sensitivity to Be content (at.%),Be directly controls phase formation
+at_C,composition,C content (at.%),C,C content (at.%),Model sensitivity to C content (at.%),C directly controls phase formation
+at_Ca,composition,Ca content (at.%),Ca,Ca content (at.%),Model sensitivity to Ca content (at.%),Ca directly controls phase formation
+at_Cd,composition,Cd content (at.%),Cd,Cd content (at.%),Model sensitivity to Cd content (at.%),Cd directly controls phase formation
+at_Ce,composition,Ce content (at.%),Ce,Ce content (at.%),Model sensitivity to Ce content (at.%),Ce directly controls phase formation
+at_Co,composition,Co content (at.%),Co,Co content (at.%),Model sensitivity to Co content (at.%),Co directly controls phase formation
+at_Cr,composition,Cr content (at.%),Cr,Cr content (at.%),Model sensitivity to Cr content (at.%),Cr directly controls phase formation
+at_Cu,composition,Cu content (at.%),Cu,Cu content (at.%),Model sensitivity to Cu content (at.%),Cu directly controls phase formation
+at_Dy,composition,Dy content (at.%),Dy,Dy content (at.%),Model sensitivity to Dy content (at.%),Dy directly controls phase formation
+at_Er,composition,Er content (at.%),Er,Er content (at.%),Model sensitivity to Er content (at.%),Er directly controls phase formation
+at_Fe,composition,Fe content (at.%),Fe,Fe content (at.%),Model sensitivity to Fe content (at.%),Fe directly controls phase formation
+at_Ga,composition,Ga content (at.%),Ga,Ga content (at.%),Model sensitivity to Ga content (at.%),Ga directly controls phase formation
+at_Gd,composition,Gd content (at.%),Gd,Gd content (at.%),Model sensitivity to Gd content (at.%),Gd directly controls phase formation
+at_Ge,composition,Ge content (at.%),Ge,Ge content (at.%),Model sensitivity to Ge content (at.%),Ge directly controls phase formation
+at_Hf,composition,Hf content (at.%),Hf,Hf content (at.%),Model sensitivity to Hf content (at.%),Hf directly controls phase formation
+at_Ho,composition,Ho content (at.%),Ho,Ho content (at.%),Model sensitivity to Ho content (at.%),Ho directly controls phase formation
+at_In,composition,In content (at.%),In,In content (at.%),Model sensitivity to In content (at.%),In directly controls phase formation
+at_La,composition,La content (at.%),La,La content (at.%),Model sensitivity to La content (at.%),La directly controls phase formation
+at_Li,composition,Li content (at.%),Li,Li content (at.%),Model sensitivity to Li content (at.%),Li directly controls phase formation
+at_Lu,composition,Lu content (at.%),Lu,Lu content (at.%),Model sensitivity to Lu content (at.%),Lu directly controls phase formation
+at_Mg,composition,Mg content (at.%),Mg,Mg content (at.%),Model sensitivity to Mg content (at.%),Mg directly controls phase formation
+at_Mn,composition,Mn content (at.%),Mn,Mn content (at.%),Model sensitivity to Mn content (at.%),Mn directly controls phase formation
+at_Mo,composition,Mo content (at.%),Mo,Mo content (at.%),Model sensitivity to Mo content (at.%),Mo directly controls phase formation
+at_N,composition,N content (at.%),N,N content (at.%),Model sensitivity to N content (at.%),N directly controls phase formation
+at_Na,composition,Na content (at.%),Na,Na content (at.%),Model sensitivity to Na content (at.%),Na directly controls phase formation
+at_Nb,composition,Nb content (at.%),Nb,Nb content (at.%),Model sensitivity to Nb content (at.%),Nb directly controls phase formation
+at_Nd,composition,Nd content (at.%),Nd,Nd content (at.%),Model sensitivity to Nd content (at.%),Nd directly controls phase formation
+at_Ni,composition,Ni content (at.%),Ni,Ni content (at.%),Model sensitivity to Ni content (at.%),Ni directly controls phase formation
+at_Pb,composition,Pb content (at.%),Pb,Pb content (at.%),Model sensitivity to Pb content (at.%),Pb directly controls phase formation
+at_Pd,composition,Pd content (at.%),Pd,Pd content (at.%),Model sensitivity to Pd content (at.%),Pd directly controls phase formation
+at_Pt,composition,Pt content (at.%),Pt,Pt content (at.%),Model sensitivity to Pt content (at.%),Pt directly controls phase formation
+at_Re,composition,Re content (at.%),Re,Re content (at.%),Model sensitivity to Re content (at.%),Re directly controls phase formation
+at_Rh,composition,Rh content (at.%),Rh,Rh content (at.%),Model sensitivity to Rh content (at.%),Rh directly controls phase formation
+at_Ru,composition,Ru content (at.%),Ru,Ru content (at.%),Model sensitivity to Ru content (at.%),Ru directly controls phase formation
+at_Sc,composition,Sc content (at.%),Sc,Sc content (at.%),Model sensitivity to Sc content (at.%),Sc directly controls phase formation
+at_Si,composition,Si content (at.%),Si,Si content (at.%),Model sensitivity to Si content (at.%),Si directly controls phase formation
+at_Sn,composition,Sn content (at.%),Sn,Sn content (at.%),Model sensitivity to Sn content (at.%),Sn directly controls phase formation
+at_Ta,composition,Ta content (at.%),Ta,Ta content (at.%),Model sensitivity to Ta content (at.%),Ta directly controls phase formation
+at_Tb,composition,Tb content (at.%),Tb,Tb content (at.%),Model sensitivity to Tb content (at.%),Tb directly controls phase formation
+at_Ti,composition,Ti content (at.%),Ti,Ti content (at.%),Model sensitivity to Ti content (at.%),Ti directly controls phase formation
+at_V,composition,V content (at.%),V,V content (at.%),Model sensitivity to V content (at.%),V directly controls phase formation
+at_W,composition,W content (at.%),W,W content (at.%),Model sensitivity to W content (at.%),W directly controls phase formation
+at_Y,composition,Y content (at.%),Y,Y content (at.%),Model sensitivity to Y content (at.%),Y directly controls phase formation
+at_Yb,composition,Yb content (at.%),Yb,Yb content (at.%),Model sensitivity to Yb content (at.%),Yb directly controls phase formation
+at_Zn,composition,Zn content (at.%),Zn,Zn content (at.%),Model sensitivity to Zn content (at.%),Zn directly controls phase formation
+at_Zr,composition,Zr content (at.%),Zr,Zr content (at.%),Model sensitivity to Zr content (at.%),Zr directly controls phase formation
+atomic_number_max,physical_descriptor,atomic_number_max,atomic_number_max,atomic_number_max,Model sensitivity to atomic_number_max,atomic_number_max directly proves a strengthening mechanism
+atomic_number_min,physical_descriptor,atomic_number_min,atomic_number_min,atomic_number_min,Model sensitivity to atomic_number_min,atomic_number_min directly proves a strengthening mechanism
+atomic_number_missing_flag,context,Context: atomic_number_missing_flag,atomic_number_missing_fla,Context: atomic_number_missing_flag,Model sensitivity to Context: atomic_number_missing_flag,atomic_number_missing_flag is a physical mechanism variable
+atomic_number_range,physical_descriptor,atomic_number_range,atomic_number_range,atomic_number_range,Model sensitivity to atomic_number_range,atomic_number_range directly proves a strengthening mechanism
+atomic_number_weighted_mean,physical_descriptor,atomic_number_weighted_mean,atomic_number_weighted_me,atomic_number_weighted_mean,Model sensitivity to atomic_number_weighted_mean,atomic_number_weighted_mean directly proves a strengthening mechanism
+atomic_number_weighted_std,physical_descriptor,atomic_number_weighted_std,atomic_number_weighted_st,atomic_number_weighted_std,Model sensitivity to atomic_number_weighted_std,atomic_number_weighted_std directly proves a strengthening mechanism
+atomic_radius_max,physical_descriptor,Atomic radius descriptor,r_at,Atomic radius descriptor,Model sensitivity to Atomic radius descriptor,r_at mismatch alone controls strengthening
+atomic_radius_min,physical_descriptor,Atomic radius descriptor,r_at,Atomic radius descriptor,Model sensitivity to Atomic radius descriptor,r_at mismatch alone controls strengthening
+atomic_radius_missing_flag,context,Atomic radius descriptor,r_at,Atomic radius descriptor,Model sensitivity to Atomic radius descriptor,r_at mismatch alone controls strengthening
+atomic_radius_range,physical_descriptor,Atomic radius descriptor,r_at,Atomic radius descriptor,Model sensitivity to Atomic radius descriptor,r_at mismatch alone controls strengthening
+atomic_radius_weighted_mean,physical_descriptor,Atomic radius descriptor,r_at,Atomic radius descriptor,Model sensitivity to Atomic radius descriptor,r_at mismatch alone controls strengthening
+atomic_radius_weighted_std,physical_descriptor,Atomic radius descriptor,r_at,Atomic radius descriptor,Model sensitivity to Atomic radius descriptor,r_at mismatch alone controls strengthening
+atomic_size_mismatch_delta,physical_descriptor,Atomic-size mismatch delta,delta,Atomic-size mismatch delta,Model sensitivity to Atomic-size mismatch delta,delta directly controls solid-solution strengthening
+atomic_weight_max,physical_descriptor,atomic_weight_max,atomic_weight_max,atomic_weight_max,Model sensitivity to atomic_weight_max,atomic_weight_max directly proves a strengthening mechanism
+atomic_weight_min,physical_descriptor,atomic_weight_min,atomic_weight_min,atomic_weight_min,Model sensitivity to atomic_weight_min,atomic_weight_min directly proves a strengthening mechanism
+atomic_weight_missing_flag,context,Context: atomic_weight_missing_flag,atomic_weight_missing_fla,Context: atomic_weight_missing_flag,Model sensitivity to Context: atomic_weight_missing_flag,atomic_weight_missing_flag is a physical mechanism variable
+atomic_weight_range,physical_descriptor,atomic_weight_range,atomic_weight_range,atomic_weight_range,Model sensitivity to atomic_weight_range,atomic_weight_range directly proves a strengthening mechanism
+atomic_weight_weighted_mean,physical_descriptor,atomic_weight_weighted_mean,atomic_weight_weighted_me,atomic_weight_weighted_mean,Model sensitivity to atomic_weight_weighted_mean,atomic_weight_weighted_mean directly proves a strengthening mechanism
+atomic_weight_weighted_std,physical_descriptor,atomic_weight_weighted_std,atomic_weight_weighted_st,atomic_weight_weighted_std,Model sensitivity to atomic_weight_weighted_std,atomic_weight_weighted_std directly proves a strengthening mechanism
+boiling_point_K_max,physical_descriptor,boiling_point_K_max,boiling_point_K_max,boiling_point_K_max,Model sensitivity to boiling_point_K_max,boiling_point_K_max directly proves a strengthening mechanism
+boiling_point_K_min,physical_descriptor,boiling_point_K_min,boiling_point_K_min,boiling_point_K_min,Model sensitivity to boiling_point_K_min,boiling_point_K_min directly proves a strengthening mechanism
+boiling_point_K_missing_flag,context,Context: boiling_point_K_missing_flag,boiling_point_K_missing_f,Context: boiling_point_K_missing_flag,Model sensitivity to Context: boiling_point_K_missing_flag,boiling_point_K_missing_flag is a physical mechanism variable
+boiling_point_K_range,physical_descriptor,boiling_point_K_range,boiling_point_K_range,boiling_point_K_range,Model sensitivity to boiling_point_K_range,boiling_point_K_range directly proves a strengthening mechanism
+boiling_point_K_weighted_mean,physical_descriptor,boiling_point_K_weighted_mean,boiling_point_K_weighted_,boiling_point_K_weighted_mean,Model sensitivity to boiling_point_K_weighted_mean,boiling_point_K_weighted_mean directly proves a strengthening mechanism
+boiling_point_K_weighted_std,physical_descriptor,boiling_point_K_weighted_std,boiling_point_K_weighted_,boiling_point_K_weighted_std,Model sensitivity to boiling_point_K_weighted_std,boiling_point_K_weighted_std directly proves a strengthening mechanism
+bulk_modulus_GPa_max,physical_descriptor,Bulk modulus descriptor,K,Bulk modulus descriptor,Model sensitivity to Bulk modulus descriptor,K predicts phase stability
+bulk_modulus_GPa_min,physical_descriptor,Bulk modulus descriptor,K,Bulk modulus descriptor,Model sensitivity to Bulk modulus descriptor,K predicts phase stability
+bulk_modulus_GPa_missing_flag,context,Bulk modulus descriptor,K,Bulk modulus descriptor,Model sensitivity to Bulk modulus descriptor,K predicts phase stability
+bulk_modulus_GPa_range,physical_descriptor,Bulk modulus descriptor,K,Bulk modulus descriptor,Model sensitivity to Bulk modulus descriptor,K predicts phase stability
+bulk_modulus_GPa_weighted_mean,physical_descriptor,Bulk modulus descriptor,K,Bulk modulus descriptor,Model sensitivity to Bulk modulus descriptor,K predicts phase stability
+bulk_modulus_GPa_weighted_std,physical_descriptor,Bulk modulus descriptor,K,Bulk modulus descriptor,Model sensitivity to Bulk modulus descriptor,K predicts phase stability
+cohesive_energy_kj_mol_max,physical_descriptor,cohesive_energy_kj_mol_max,cohesive_energy_kj_mol_ma,cohesive_energy_kj_mol_max,Model sensitivity to cohesive_energy_kj_mol_max,cohesive_energy_kj_mol_max directly proves a strengthening mechanism
+cohesive_energy_kj_mol_min,physical_descriptor,cohesive_energy_kj_mol_min,cohesive_energy_kj_mol_mi,cohesive_energy_kj_mol_min,Model sensitivity to cohesive_energy_kj_mol_min,cohesive_energy_kj_mol_min directly proves a strengthening mechanism
+cohesive_energy_kj_mol_missing_flag,context,Context: cohesive_energy_kj_mol_missing_flag,cohesive_energy_kj_mol_mi,Context: cohesive_energy_kj_mol_missing_flag,Model sensitivity to Context: cohesive_energy_kj_mol_missing_flag,cohesive_energy_kj_mol_missing_flag is a physical mechanism variable
+cohesive_energy_kj_mol_range,physical_descriptor,cohesive_energy_kj_mol_range,cohesive_energy_kj_mol_ra,cohesive_energy_kj_mol_range,Model sensitivity to cohesive_energy_kj_mol_range,cohesive_energy_kj_mol_range directly proves a strengthening mechanism
+cohesive_energy_kj_mol_weighted_mean,physical_descriptor,cohesive_energy_kj_mol_weighted_mean,cohesive_energy_kj_mol_we,cohesive_energy_kj_mol_weighted_mean,Model sensitivity to cohesive_energy_kj_mol_weighted_mean,cohesive_energy_kj_mol_weighted_mean directly proves a strengthening mechanism
+cohesive_energy_kj_mol_weighted_std,physical_descriptor,cohesive_energy_kj_mol_weighted_std,cohesive_energy_kj_mol_we,cohesive_energy_kj_mol_weighted_std,Model sensitivity to cohesive_energy_kj_mol_weighted_std,cohesive_energy_kj_mol_weighted_std directly proves a strengthening mechanism
+composition_entropy_J_molK,active_thermo,composition_entropy_J_molK,composition_entropy_J_mol,composition_entropy_J_molK,Model sensitivity to composition_entropy_J_molK,composition_entropy_J_molK directly proves a strengthening mechanism
+composition_entropy_R_units,active_thermo,composition_entropy_R_units,composition_entropy_R_uni,composition_entropy_R_units,Model sensitivity to composition_entropy_R_units,composition_entropy_R_units directly proves a strengthening mechanism
+delta_h_mix_available_pair_count,physical_descriptor,delta_h_mix_available_pair_count,delta_h_mix_available_pai,delta_h_mix_available_pair_count,Model sensitivity to delta_h_mix_available_pair_count,delta_h_mix_available_pair_count directly proves a strengthening mechanism
+delta_h_mix_missing_flag,context,Context: delta_h_mix_missing_flag,delta_h_mix_missing_flag,Context: delta_h_mix_missing_flag,Model sensitivity to Context: delta_h_mix_missing_flag,delta_h_mix_missing_flag is a physical mechanism variable
+delta_h_mix_missing_pair_count,physical_descriptor,delta_h_mix_missing_pair_count,delta_h_mix_missing_pair_,delta_h_mix_missing_pair_count,Model sensitivity to delta_h_mix_missing_pair_count,delta_h_mix_missing_pair_count directly proves a strengthening mechanism
+delta_h_mix_pair_coverage,physical_descriptor,delta_h_mix_pair_coverage,delta_h_mix_pair_coverage,delta_h_mix_pair_coverage,Model sensitivity to delta_h_mix_pair_coverage,delta_h_mix_pair_coverage directly proves a strengthening mechanism
+delta_h_mix_total_pair_count,physical_descriptor,delta_h_mix_total_pair_count,delta_h_mix_total_pair_co,delta_h_mix_total_pair_count,Model sensitivity to delta_h_mix_total_pair_count,delta_h_mix_total_pair_count directly proves a strengthening mechanism
+density_g_cm3_max,physical_descriptor,Density descriptor,rho,Density descriptor,Model sensitivity to Density descriptor,Density directly controls specific strength
+density_g_cm3_min,physical_descriptor,Density descriptor,rho,Density descriptor,Model sensitivity to Density descriptor,Density directly controls specific strength
+density_g_cm3_missing_flag,context,Density descriptor,rho,Density descriptor,Model sensitivity to Density descriptor,Density directly controls specific strength
+density_g_cm3_range,physical_descriptor,Density descriptor,rho,Density descriptor,Model sensitivity to Density descriptor,Density directly controls specific strength
+density_g_cm3_weighted_mean,physical_descriptor,Density descriptor,rho,Density descriptor,Model sensitivity to Density descriptor,Density directly controls specific strength
+density_g_cm3_weighted_std,physical_descriptor,Density descriptor,rho,Density descriptor,Model sensitivity to Density descriptor,Density directly controls specific strength
+density_weighted_mean,physical_descriptor,Density descriptor,rho,Density descriptor,Model sensitivity to Density descriptor,Density directly controls specific strength
+electronegativity_mismatch,physical_descriptor,Electronegativity descriptor,chi,Electronegativity descriptor,Model sensitivity to Electronegativity descriptor,Electronegativity difference controls ordering
+electronegativity_pauling_max,physical_descriptor,Electronegativity descriptor,chi,Electronegativity descriptor,Model sensitivity to Electronegativity descriptor,Electronegativity difference controls ordering
+electronegativity_pauling_min,physical_descriptor,Electronegativity descriptor,chi,Electronegativity descriptor,Model sensitivity to Electronegativity descriptor,Electronegativity difference controls ordering
+electronegativity_pauling_missing_flag,context,Electronegativity descriptor,chi,Electronegativity descriptor,Model sensitivity to Electronegativity descriptor,Electronegativity difference controls ordering
+electronegativity_pauling_range,physical_descriptor,Electronegativity descriptor,chi,Electronegativity descriptor,Model sensitivity to Electronegativity descriptor,Electronegativity difference controls ordering
+electronegativity_pauling_weighted_mean,physical_descriptor,Electronegativity descriptor,chi,Electronegativity descriptor,Model sensitivity to Electronegativity descriptor,Electronegativity difference controls ordering
+electronegativity_pauling_weighted_std,physical_descriptor,Electronegativity descriptor,chi,Electronegativity descriptor,Model sensitivity to Electronegativity descriptor,Electronegativity difference controls ordering
+equiatomicity_score,physical_descriptor,equiatomicity_score,equiatomicity_score,equiatomicity_score,Model sensitivity to equiatomicity_score,equiatomicity_score directly proves a strengthening mechanism
+herfindahl_index,physical_descriptor,herfindahl_index,herfindahl_index,herfindahl_index,Model sensitivity to herfindahl_index,herfindahl_index directly proves a strengthening mechanism
+ideal_configurational_entropy_J_molK,active_thermo,ideal_configurational_entropy_J_molK,ideal_configurational_ent,ideal_configurational_entropy_J_molK,Model sensitivity to ideal_configurational_entropy_J_molK,ideal_configurational_entropy_J_molK directly proves a strengthening mechanism
+ideal_configurational_entropy_R_units,active_thermo,Configurational entropy,S_conf,Configurational entropy,Model sensitivity to Configurational entropy,S_conf stabilizes single-phase solid solution
+is_high_temperature_test,context,High-temperature test indicator,High-T flag,High-temperature test indicator,Model sensitivity to High-temperature test indicator,High-T flag is an intrinsic alloy property
+is_room_temperature_test,context,Room-temperature test indicator,RT flag,Room-temperature test indicator,Model sensitivity to Room-temperature test indicator,RT flag determines strengthening mechanism
+light_element_fraction,physical_descriptor,Light element fraction,Light_el,Light element fraction,Model sensitivity to Light element fraction,Light element content controls density
+max_fraction,physical_descriptor,max_fraction,max_fraction,max_fraction,Model sensitivity to max_fraction,max_fraction directly proves a strengthening mechanism
+melting_point_K_max,physical_descriptor,Melting point descriptor,T_melt,Melting point descriptor,Model sensitivity to Melting point descriptor,T_melt directly controls solidification behavior
+melting_point_K_min,physical_descriptor,Melting point descriptor,T_melt,Melting point descriptor,Model sensitivity to Melting point descriptor,T_melt directly controls solidification behavior
+melting_point_K_missing_flag,context,Melting point descriptor,T_melt,Melting point descriptor,Model sensitivity to Melting point descriptor,T_melt directly controls solidification behavior
+melting_point_K_range,physical_descriptor,Melting point descriptor,T_melt,Melting point descriptor,Model sensitivity to Melting point descriptor,T_melt directly controls solidification behavior
+melting_point_K_weighted_mean,physical_descriptor,Melting point descriptor,T_melt,Melting point descriptor,Model sensitivity to Melting point descriptor,T_melt directly controls solidification behavior
+melting_point_K_weighted_std,physical_descriptor,Melting point descriptor,T_melt,Melting point descriptor,Model sensitivity to Melting point descriptor,T_melt directly controls solidification behavior
+melting_point_weighted_mean,physical_descriptor,Melting point descriptor,T_melt,Melting point descriptor,Model sensitivity to Melting point descriptor,T_melt directly controls solidification behavior
+metallic_radius_max,physical_descriptor,Metallic radius descriptor,r_met,Metallic radius descriptor,Model sensitivity to Metallic radius descriptor,r_met controls lattice parameter
+metallic_radius_min,physical_descriptor,Metallic radius descriptor,r_met,Metallic radius descriptor,Model sensitivity to Metallic radius descriptor,r_met controls lattice parameter
+metallic_radius_range,physical_descriptor,Metallic radius descriptor,r_met,Metallic radius descriptor,Model sensitivity to Metallic radius descriptor,r_met controls lattice parameter
+metallic_radius_weighted_mean,physical_descriptor,Metallic radius descriptor,r_met,Metallic radius descriptor,Model sensitivity to Metallic radius descriptor,r_met controls lattice parameter
+metallic_radius_weighted_std,physical_descriptor,Metallic radius descriptor,r_met,Metallic radius descriptor,Model sensitivity to Metallic radius descriptor,r_met controls lattice parameter
+min_nonzero_fraction,physical_descriptor,min_nonzero_fraction,min_nonzero_fraction,min_nonzero_fraction,Model sensitivity to min_nonzero_fraction,min_nonzero_fraction directly proves a strengthening mechanism
+n_elements,physical_descriptor,n_elements,n_elements,n_elements,Model sensitivity to n_elements,n_elements directly proves a strengthening mechanism
+omega_missing_flag,active_thermo,Omega parameter,Omega,Omega parameter,Model sensitivity to Omega parameter,Omega predicts single-phase stability
+proc_AM_OR_LASER,physical_descriptor,proc_AM_OR_LASER,proc_AM_OR_LASER,proc_AM_OR_LASER,Model sensitivity to proc_AM_OR_LASER,proc_AM_OR_LASER directly proves a strengthening mechanism
+proc_ANNEAL,context,Processing route: proc_ANNEAL,ANNEAL,Processing route: proc_ANNEAL,Model sensitivity to Processing route: proc_ANNEAL,proc_ANNEAL is an alloy composition variable
+proc_CAST,context,Processing route: proc_CAST,CAST,Processing route: proc_CAST,Model sensitivity to Processing route: proc_CAST,proc_CAST is an alloy composition variable
+proc_OTHER,physical_descriptor,proc_OTHER,proc_OTHER,proc_OTHER,Model sensitivity to proc_OTHER,proc_OTHER directly proves a strengthening mechanism
+proc_POWDER,physical_descriptor,proc_POWDER,proc_POWDER,proc_POWDER,Model sensitivity to proc_POWDER,proc_POWDER directly proves a strengthening mechanism
+proc_UNKNOWN,physical_descriptor,proc_UNKNOWN,proc_UNKNOWN,proc_UNKNOWN,Model sensitivity to proc_UNKNOWN,proc_UNKNOWN directly proves a strengthening mechanism
+proc_WROUGHT,physical_descriptor,proc_WROUGHT,proc_WROUGHT,proc_WROUGHT,Model sensitivity to proc_WROUGHT,proc_WROUGHT directly proves a strengthening mechanism
+refractory_fraction,physical_descriptor,Refractory element fraction,Refractory,Refractory element fraction,Model sensitivity to Refractory element fraction,Refractory content directly controls high-T strength
+shear_modulus_GPa_max,physical_descriptor,Shear modulus descriptor,G,Shear modulus descriptor,Model sensitivity to Shear modulus descriptor,G directly controls dislocation behavior
+shear_modulus_GPa_min,physical_descriptor,Shear modulus descriptor,G,Shear modulus descriptor,Model sensitivity to Shear modulus descriptor,G directly controls dislocation behavior
+shear_modulus_GPa_missing_flag,context,Shear modulus descriptor,G,Shear modulus descriptor,Model sensitivity to Shear modulus descriptor,G directly controls dislocation behavior
+shear_modulus_GPa_range,physical_descriptor,Shear modulus descriptor,G,Shear modulus descriptor,Model sensitivity to Shear modulus descriptor,G directly controls dislocation behavior
+shear_modulus_GPa_weighted_mean,physical_descriptor,Shear modulus descriptor,G,Shear modulus descriptor,Model sensitivity to Shear modulus descriptor,G directly controls dislocation behavior
+shear_modulus_GPa_weighted_std,physical_descriptor,Shear modulus descriptor,G,Shear modulus descriptor,Model sensitivity to Shear modulus descriptor,G directly controls dislocation behavior
+test_temperature_C,context,Test temperature (C),T_test,Test temperature (C),Model sensitivity to Test temperature (C),T_test is an alloy design variable
+test_temperature_missing_flag,context,Temperature data missing flag,T_missing,Temperature data missing flag,Model sensitivity to Temperature data missing flag,Missing T data indicates alloy behavior
+top1_fraction,physical_descriptor,top1_fraction,top1_fraction,top1_fraction,Model sensitivity to top1_fraction,top1_fraction directly proves a strengthening mechanism
+top2_fraction_sum,physical_descriptor,top2_fraction_sum,top2_fraction_sum,top2_fraction_sum,Model sensitivity to top2_fraction_sum,top2_fraction_sum directly proves a strengthening mechanism
+top3_fraction_sum,physical_descriptor,top3_fraction_sum,top3_fraction_sum,top3_fraction_sum,Model sensitivity to top3_fraction_sum,top3_fraction_sum directly proves a strengthening mechanism
+valence_electrons_max,physical_descriptor,Valence electron weighted stat,VEC_weighted,Valence electron weighted stat,Model sensitivity to Valence electron weighted stat,VEC statistics directly predict phase boundaries
+valence_electrons_min,physical_descriptor,Valence electron weighted stat,VEC_weighted,Valence electron weighted stat,Model sensitivity to Valence electron weighted stat,VEC statistics directly predict phase boundaries
+valence_electrons_missing_flag,context,Valence electron weighted stat,VEC_weighted,Valence electron weighted stat,Model sensitivity to Valence electron weighted stat,VEC statistics directly predict phase boundaries
+valence_electrons_range,physical_descriptor,Valence electron weighted stat,VEC_weighted,Valence electron weighted stat,Model sensitivity to Valence electron weighted stat,VEC statistics directly predict phase boundaries
+valence_electrons_weighted_mean,physical_descriptor,Valence electron weighted stat,VEC_weighted,Valence electron weighted stat,Model sensitivity to Valence electron weighted stat,VEC statistics directly predict phase boundaries
+valence_electrons_weighted_std,physical_descriptor,Valence electron weighted stat,VEC_weighted,Valence electron weighted stat,Model sensitivity to Valence electron weighted stat,VEC statistics directly predict phase boundaries

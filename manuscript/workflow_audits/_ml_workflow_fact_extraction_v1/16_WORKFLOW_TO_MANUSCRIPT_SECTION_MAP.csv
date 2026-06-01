@@ -1,0 +1,10 @@
+﻿workflow_stage,raw_fact_or_artifact,source_path,likely_manuscript_section,main_text_or_SI,claim_supported,claim_not_supported,notes
+data_source,release paths and data QA,data/releases; audit folders,Methods 3.1; Results 4.1,main_text/SI,data foundation,coating validation,
+task_label_design,task roles and model composition,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,Methods 3.1; Methods 3.2,main_text,task-role design,experimental proof,
+feature_optimization,FS1/FS4/FS5 feature subsets,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,Methods 3.2,main_text/SI,feature-optimized implementation,mechanism proof,
+performance_OOF_benchmark,metrics,reports/feature_optimized_mainline_final_innovation_seal/03_performance_synthesis.csv,Results 4.2,main_text/SI,model assessment,coating validation,
+SHAP_descriptor_interpretation,HV SHAP summary and audit,reports/derived_shap_for_manuscript_v1/hv_regression_shap_summary.csv,Results 4.3,main_text/SI,model-behavior interpretation,mechanism proof,
+candidate_space_construction,candidate scores/ranking,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_scores.csv,Methods 3.3; Results 4.4,SI/main_text_later,prioritization traceability,optimum alloy,
+CAND_shortlist_role_assignment,shortlist,reports/feature_optimized_mainline_final_innovation_seal/05_candidate_shortlist.csv,Results 4.4,main_text,validation-priority CAND,validated candidate,
+experimental_validation_route,single-track and powder route,reports/single_track_experiment_plan.md,Methods 3.4,main_text/SI,planned validation route,completed validation,legacy IDs
+characterization_route,EDS/XRD/HV/TEM matrix,reports/characterization_test_matrix.md,Methods 3.4; Results 4.5-4.7,main_text/SI,characterization route,completed results,

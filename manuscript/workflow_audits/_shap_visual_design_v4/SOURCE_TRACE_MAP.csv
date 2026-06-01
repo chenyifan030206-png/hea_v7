@@ -1,0 +1,3 @@
+figure_id,task,evidence_line,dual_axis,colormap,colorbar,in_figure_caption,label_map,output,retrain
+shap_HV_high_advanced_intrinsic_panel_v4,HV-high,Strengthening benefit,twiny() — ax_bee (SHAP) + ax_bar (mean|SHAP|),hea_blue_ivory_gold v4,vertical between left panel and dependence grid,removed,v4 manuscript-facing,svg/pdf/900dpi png,NO
+shap_HV_high_intrinsic_dependence_grid_v4,HV-high,Strengthening benefit,N/A,N/A,N/A,N/A,v4 manuscript-facing,svg/pdf/900dpi png,NO

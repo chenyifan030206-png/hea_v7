@@ -1,0 +1,180 @@
+raw_feature_name,feature_group,manuscript_label_v3,short_label_v3,is_intrinsic
+herfindahl_index,physical_descriptor,herfindahl_index,herfindahl_index,True
+at_Ge,composition,Ge (at.%),Ge,True
+metallic_radius_min,physical_descriptor,"Metallic radius, min","r_met, min",True
+VEC,physical_descriptor,Valence electron conc.,VEC,True
+bulk_modulus_GPa_weighted_std,physical_descriptor,Bulk-modulus mismatch,K mismatch,True
+electronegativity_pauling_weighted_std,physical_descriptor,"Electronegativity, std","chi, std",True
+shear_modulus_GPa_weighted_std,physical_descriptor,Shear-modulus mismatch,G mismatch,True
+Al,physical_descriptor,Al,Al,True
+melting_point_K_weighted_std,physical_descriptor,"Melting point, std","T_melt, std",True
+shear_modulus_GPa_max,physical_descriptor,"Shear modulus, max",G,True
+delta_h_mix_available_pair_count,physical_descriptor,delta_h_mix_available_pair_count,delta_h_mix_available_,True
+bulk_modulus_GPa_weighted_mean,physical_descriptor,"Bulk modulus, mean",K,True
+at_Fe,composition,Fe (at.%),Fe,True
+shear_modulus_GPa_missing_flag,context,Shear modulus,G,False
+at_Cu,composition,Cu (at.%),Cu,True
+at_Na,composition,Na (at.%),Na,True
+density_weighted_mean,physical_descriptor,"Density, mean","rho, mean",True
+at_Pd,composition,Pd (at.%),Pd,True
+boiling_point_K_weighted_std,physical_descriptor,"boiling_point_K_weighted_std, std",boiling_point_K_weight,True
+cohesive_energy_kj_mol_missing_flag,context,cohesive_energy_kj_mol_missing_flag,cohesive_energy_kj_m,False
+at_Ta,composition,Ta (at.%),Ta,True
+at_Nb,composition,Nb (at.%),Nb,True
+valence_electrons_min,physical_descriptor,"Valence electrons, min","VEC, min",True
+atomic_radius_missing_flag,context,Atomic radius,r_at,False
+Fe,physical_descriptor,Fe,Fe,True
+at_La,composition,La (at.%),La,True
+density_g_cm3_max,physical_descriptor,"Density, max","rho, max",True
+proc_WROUGHT,physical_descriptor,proc_WROUGHT,proc_WROUGHT,True
+at_Cd,composition,Cd (at.%),Cd,True
+at_Mo,composition,Mo (at.%),Mo,True
+Al_over_Ti_safe,mechanism_proxy,Al/Ti ratio,Al/Ti,True
+at_B,composition,B (at.%),B,True
+at_Re,composition,Re (at.%),Re,True
+Cr,physical_descriptor,Cr,Cr,True
+density_g_cm3_missing_flag,context,Density,rho,False
+is_room_temperature_test,context,is_room_temperature_test,is_room_temperature_,False
+density_g_cm3_min,physical_descriptor,"Density, min","rho, min",True
+atomic_weight_weighted_mean,physical_descriptor,"atomic_weight_weighted_mean, mean",atomic_weight_weighted,True
+metallic_radius_weighted_std,physical_descriptor,"Metallic radius, std","r_met, std",True
+Cr_times_Ti,physical_descriptor,Cr_times_Ti,Cr_times_Ti,True
+at_N,composition,N (at.%),N,True
+at_Zn,composition,Zn (at.%),Zn,True
+is_high_temperature_test,context,is_high_temperature_test,is_high_temperature_,False
+shear_modulus_GPa_range,physical_descriptor,"Shear modulus, range",G,True
+at_Sn,composition,Sn (at.%),Sn,True
+L12_readiness_heuristic,mechanism_proxy,L12_readiness_heuristic,L12_readiness_heuristi,True
+bulk_modulus_GPa_min,physical_descriptor,"Bulk modulus, min",K,True
+cohesive_energy_kj_mol_weighted_mean,physical_descriptor,"cohesive_energy_kj_mol_weighted_mean, mean",cohesive_energy_kj_mol,True
+at_Ga,composition,Ga (at.%),Ga,True
+bulk_modulus_GPa_range,physical_descriptor,"Bulk modulus, range",K,True
+top1_fraction,physical_descriptor,top1_fraction,top1_fraction,True
+at_Pb,composition,Pb (at.%),Pb,True
+electronegativity_pauling_min,physical_descriptor,"Electronegativity, min","chi, min",True
+at_Lu,composition,Lu (at.%),Lu,True
+equiatomicity_score,physical_descriptor,equiatomicity_score,equiatomicity_score,True
+boiling_point_K_max,physical_descriptor,"boiling_point_K_max, max",boiling_point_K_max,True
+proc_UNKNOWN,physical_descriptor,proc_UNKNOWN,proc_UNKNOWN,True
+Laves_risk_heuristic,mechanism_proxy,Laves_risk_heuristic,Laves_risk_heuristic,True
+n_elements,physical_descriptor,n_elements,n_elements,True
+FCC_stabilizer_sum,physical_descriptor,FCC-stabilizer proxy,FCC proxy,True
+electronegativity_pauling_max,physical_descriptor,"Electronegativity, max","chi, max",True
+atomic_weight_range,physical_descriptor,"atomic_weight_range, range",atomic_weight_range,True
+at_Mg,composition,Mg (at.%),Mg,True
+light_element_fraction,physical_descriptor,Light element fract.,Light el.,True
+atomic_radius_min,physical_descriptor,"Atomic radius, min","r_at, min",True
+shear_modulus_GPa_min,physical_descriptor,"Shear modulus, min",G,True
+BCC_B2_stabilizer_sum,mechanism_proxy,BCC/B2-stabilizer proxy,BCC/B2 proxy,True
+at_Au,composition,Au (at.%),Au,True
+Al_plus_Ti,physical_descriptor,Al+Ti content,Al+Ti,True
+valence_electrons_weighted_std,physical_descriptor,"Valence electrons, std","VEC, std",True
+composition_entropy_R_units,active_thermo,composition_entropy_R_units,composition_entropy_,True
+atomic_weight_max,physical_descriptor,"atomic_weight_max, max",atomic_weight_max,True
+bulk_modulus_GPa_max,physical_descriptor,"Bulk modulus, max",K,True
+bulk_modulus_GPa_missing_flag,context,Bulk modulus,K,False
+at_Ti,composition,Ti (at.%),Ti,True
+at_C,composition,C (at.%),C,True
+atomic_weight_min,physical_descriptor,"atomic_weight_min, min",atomic_weight_min,True
+test_temperature_C,context,test_temperature_C,test_temperature_C,False
+metallic_radius_range,physical_descriptor,"Metallic radius, range","r_met, range",True
+Al_times_Ti,physical_descriptor,Al_times_Ti,Al_times_Ti,True
+at_Sc,composition,Sc (at.%),Sc,True
+valence_electrons_range,physical_descriptor,"Valence electrons, range","VEC, range",True
+melting_point_weighted_mean,physical_descriptor,"Melting point, mean","T_melt, mean",True
+Cr_over_AlTi_safe,physical_descriptor,Cr_over_AlTi_safe,Cr_over_AlTi_safe,True
+Ni_times_Al,physical_descriptor,Ni_times_Al,Ni_times_Al,True
+at_Li,composition,Li (at.%),Li,True
+boiling_point_K_weighted_mean,physical_descriptor,"boiling_point_K_weighted_mean, mean",boiling_point_K_weight,True
+Co,physical_descriptor,Co,Co,True
+atomic_number_missing_flag,context,atomic_number_missing_flag,atomic_number_missin,False
+delta_h_mix_total_pair_count,physical_descriptor,delta_h_mix_total_pair_count,delta_h_mix_total_pair,True
+at_Rh,composition,Rh (at.%),Rh,True
+min_nonzero_fraction,physical_descriptor,min_nonzero_fraction,min_nonzero_fraction,True
+melting_point_K_range,physical_descriptor,"Melting point, range","T_melt, range",True
+composition_entropy_J_molK,active_thermo,composition_entropy_J_molK,composition_entropy_,True
+atomic_radius_range,physical_descriptor,"Atomic radius, range","r_at, range",True
+cohesive_energy_kj_mol_range,physical_descriptor,"cohesive_energy_kj_mol_range, range",cohesive_energy_kj_mol,True
+at_Cr,composition,Cr (at.%),Cr,True
+top2_fraction_sum,physical_descriptor,top2_fraction_sum,top2_fraction_sum,True
+boiling_point_K_range,physical_descriptor,"boiling_point_K_range, range",boiling_point_K_range,True
+proc_POWDER,physical_descriptor,proc_POWDER,proc_POWDER,True
+at_Ni,composition,Ni (at.%),Ni,True
+test_temperature_missing_flag,context,test_temperature_missing_flag,test_temperature_mis,False
+proc_AM_OR_LASER,physical_descriptor,proc_AM_OR_LASER,proc_AM_OR_LASER,True
+proc_OTHER,physical_descriptor,proc_OTHER,proc_OTHER,True
+atomic_number_min,physical_descriptor,"atomic_number_min, min",atomic_number_min,True
+cohesive_energy_kj_mol_max,physical_descriptor,"cohesive_energy_kj_mol_max, max",cohesive_energy_kj_mol,True
+valence_electrons_max,physical_descriptor,"Valence electrons, max","VEC, max",True
+Ni_times_Ti,physical_descriptor,Ni_times_Ti,Ni_times_Ti,True
+atomic_radius_max,physical_descriptor,"Atomic radius, max","r_at, max",True
+at_Er,composition,Er (at.%),Er,True
+at_Tb,composition,Tb (at.%),Tb,True
+electronegativity_pauling_missing_flag,context,Electronegativity,chi,False
+at_Be,composition,Be (at.%),Be,True
+Cr_times_Al,physical_descriptor,Cr_times_Al,Cr_times_Al,True
+at_Mn,composition,Mn (at.%),Mn,True
+FeCoNi_sum,physical_descriptor,Fe+Co+Ni+Cr content,Base sum,True
+at_Nd,composition,Nd (at.%),Nd,True
+cohesive_energy_kj_mol_weighted_std,physical_descriptor,"cohesive_energy_kj_mol_weighted_std, std",cohesive_energy_kj_mol,True
+melting_point_K_weighted_mean,physical_descriptor,"Melting point, mean","T_melt, mean",True
+cohesive_energy_kj_mol_min,physical_descriptor,"cohesive_energy_kj_mol_min, min",cohesive_energy_kj_mol,True
+Ni_over_AlTi_safe,mechanism_proxy,Ni/(Al+Ti) ratio,Ni/(Al+Ti),True
+boiling_point_K_missing_flag,context,boiling_point_K_missing_flag,boiling_point_K_miss,False
+Ti,physical_descriptor,Ti,Ti,True
+electronegativity_pauling_range,physical_descriptor,"Electronegativity, range","chi, range",True
+at_Gd,composition,Gd (at.%),Gd,True
+delta_h_mix_missing_flag,context,delta_h_mix_missing_flag,delta_h_mix_missing_,False
+at_Ce,composition,Ce (at.%),Ce,True
+electronegativity_pauling_weighted_mean,physical_descriptor,"Electronegativity, mean","chi, mean",True
+at_Ho,composition,Ho (at.%),Ho,True
+boiling_point_K_min,physical_descriptor,"boiling_point_K_min, min",boiling_point_K_min,True
+at_Y,composition,Y (at.%),Y,True
+density_g_cm3_range,physical_descriptor,"Density, range","rho, range",True
+atomic_size_mismatch_delta,physical_descriptor,Atomic-size mismatch,delta,True
+valence_electrons_weighted_mean,physical_descriptor,"Valence electrons, mean","VEC, mean",True
+atomic_number_weighted_mean,physical_descriptor,"atomic_number_weighted_mean, mean",atomic_number_weighted,True
+valence_electrons_missing_flag,context,Valence electrons,VEC,False
+melting_point_K_missing_flag,context,Melting point,T_melt,False
+atomic_weight_missing_flag,context,atomic_weight_missing_flag,atomic_weight_missin,False
+melting_point_K_max,physical_descriptor,"Melting point, max","T_melt, max",True
+B2_risk_heuristic,mechanism_proxy,B2_risk_heuristic,B2_risk_heuristic,True
+refractory_fraction,physical_descriptor,Refractory fraction,Refractory,True
+melting_point_K_min,physical_descriptor,"Melting point, min","T_melt, min",True
+at_Ca,composition,Ca (at.%),Ca,True
+delta_h_mix_pair_coverage,physical_descriptor,delta_h_mix_pair_coverage,delta_h_mix_pair_cover,True
+at_Co,composition,Co (at.%),Co,True
+top3_fraction_sum,physical_descriptor,top3_fraction_sum,top3_fraction_sum,True
+metallic_radius_max,physical_descriptor,"Metallic radius, max","r_met, max",True
+atomic_weight_weighted_std,physical_descriptor,"atomic_weight_weighted_std, std",atomic_weight_weighted,True
+proc_ANNEAL,context,proc_ANNEAL,proc_ANNEAL,False
+max_fraction,physical_descriptor,max_fraction,max_fraction,True
+at_Zr,composition,Zr (at.%),Zr,True
+ideal_configurational_entropy_J_molK,active_thermo,ideal_configurational_entropy_J_molK,ideal_configurationa,True
+metallic_radius_weighted_mean,physical_descriptor,"Metallic radius, mean","r_met, mean",True
+proc_CAST,context,proc_CAST,proc_CAST,False
+omega_missing_flag,active_thermo,Omega param.,Omega,True
+atomic_number_range,physical_descriptor,"atomic_number_range, range",atomic_number_range,True
+at_V,composition,V (at.%),V,True
+density_g_cm3_weighted_std,physical_descriptor,"Density, std","rho, std",True
+at_Ag,composition,Ag (at.%),Ag,True
+at_Dy,composition,Dy (at.%),Dy,True
+density_g_cm3_weighted_mean,physical_descriptor,"Density, mean","rho, mean",True
+shear_modulus_GPa_weighted_mean,physical_descriptor,"Shear modulus, mean",G,True
+at_In,composition,In (at.%),In,True
+Ni,physical_descriptor,Ni,Ni,True
+atomic_radius_weighted_mean,physical_descriptor,"Atomic radius, mean","r_at, mean",True
+ideal_configurational_entropy_R_units,active_thermo,Config. entropy,S_conf,True
+electronegativity_mismatch,physical_descriptor,Electronegativity,chi,True
+at_Si,composition,Si (at.%),Si,True
+at_W,composition,W (at.%),W,True
+delta_h_mix_missing_pair_count,physical_descriptor,delta_h_mix_missing_pair_count,delta_h_mix_missing_pa,True
+at_Yb,composition,Yb (at.%),Yb,True
+atomic_radius_weighted_std,physical_descriptor,"Atomic radius, std","r_at, std",True
+at_Al,composition,Al (at.%),Al,True
+atomic_number_weighted_std,physical_descriptor,"atomic_number_weighted_std, std",atomic_number_weighted,True
+at_Hf,composition,Hf (at.%),Hf,True
+at_Pt,composition,Pt (at.%),Pt,True
+FeCoNiCr_sum,physical_descriptor,Fe+Co+Ni+Cr content,Base sum,True
+atomic_number_max,physical_descriptor,"atomic_number_max, max",atomic_number_max,True
+at_Ru,composition,Ru (at.%),Ru,True

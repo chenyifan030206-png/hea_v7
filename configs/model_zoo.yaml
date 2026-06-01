@@ -1,0 +1,43 @@
+regression:
+  tier_0:
+    - dummy_regressor_mean
+    - ridge
+    - elasticnet_predictor
+  tier_1:
+    - random_forest_regressor
+    - extra_trees_regressor
+    - hist_gradient_boosting_regressor
+    - gradient_boosting_regressor
+  tier_2:
+    - lightgbm_regressor
+    - xgboost_regressor
+    - catboost_regressor
+    - svr_rbf
+
+binary_classification:
+  tier_0:
+    - dummy_classifier_prior
+    - logistic_regression
+    - elasticnet_logistic
+  tier_1:
+    - random_forest_classifier
+    - extra_trees_classifier
+    - hist_gradient_boosting_classifier
+    - gradient_boosting_classifier
+  tier_2:
+    - lightgbm_classifier
+    - xgboost_classifier
+    - catboost_classifier
+    - svc_rbf
+
+phase_multilabel:
+  - one_vs_rest_logistic_regression
+  - one_vs_rest_random_forest
+  - one_vs_rest_extra_trees
+  - one_vs_rest_lightgbm
+  - one_vs_rest_xgboost
+
+registry_policy:
+  no_model_training_in_s4_0: true
+  no_hyperparameter_tuning_in_s4_0: true
+  all_future_preprocessing_inside_pipeline: true

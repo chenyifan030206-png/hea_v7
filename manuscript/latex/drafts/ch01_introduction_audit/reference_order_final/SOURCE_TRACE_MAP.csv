@@ -1,0 +1,15 @@
+artifact,source_path,status,note
+REFERENCE_ORDER_FINAL_README.md,manuscript/latex/sections/01_introduction.tex,read,Source of truth for citation keys
+REFERENCE_ORDER_FINAL_README.md,manuscript/latex/bib/references.bib,read_modified,BibTeX key and formatting source
+INTRODUCTION_CITATION_KEY_FIRST_USE_ORDER.csv,manuscript/latex/sections/01_introduction.tex,read,Extracted citation keys in first-use order
+BIBTEX_KEY_EXISTENCE_AND_DUPLICATE_CHECK.md,manuscript/latex/bib/references.bib,read_modified,Checked key existence duplicates and brace balance
+BIBTEX_METADATA_REPAIR_LOG.md,https://doi.org/10.1038/nature22032,external_verified,Jiang2017 metadata source
+BIBTEX_METADATA_REPAIR_LOG.md,https://doi.org/10.1126/science.add7857,external_verified,Li2023 metadata source
+BIBTEX_METADATA_REPAIR_LOG.md,https://doi.org/10.1038/s41586-021-03607-y,external_verified,Yang2021 metadata source
+BIBTEX_METADATA_REPAIR_LOG.md,https://doi.org/10.1038/s41467-019-13311-1,external_verified,MaWu2019 metadata source
+CITATION_ORDER_RENDERED_QA.md,manuscript/latex/main_elsevier_reference_order_final.pdf,generated,Rendered PDF text inspection
+LATEX_BUILD_QA.md,manuscript/latex/main_elsevier_reference_order_final.log,generated,Final LaTeX log inspection
+LATEX_BUILD_QA.md,manuscript/latex/main_elsevier_reference_order_final.blg,generated,BibTeX log inspection
+FORBIDDEN_TERM_SCAN.md,manuscript/latex/sections/01_introduction.tex,read,Forbidden-term scan
+PROTECTION_CHECK.md,manuscript/latex/bib/references.bib.bak_before_final_reference_order_check,created,BibTeX backup
+PROTECTION_CHECK.md,manuscript/latex/sections/01_introduction.tex.bak_before_final_reference_order_check,created,Introduction backup

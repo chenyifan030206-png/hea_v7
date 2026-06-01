@@ -1,0 +1,5 @@
+inset,version,source,values_changed,norm,palette,overlap_risk,caveat
+feature_subset,embed/standalone,Methods 3.2 pack,NO,none,multi-evidence (blue/teal/purple/amber),medium,Baseline 180; compact S2 thumbnail
+pareto_projection,embed/standalone,08_PARETO_FRONT_ASSIGNMENT.csv,NO,none,grey + teal + gold,high,O4 vs O1 axes; 3 VC labels only in embed
+profile_consensus,embed/standalone,09_REFERENCE_PROFILE_SCALARIZATION.csv,NO,none,ivory-lavender-purple (#F7F1E6 to #5B2D8E),medium,Distinct from blue composition matrix; standalone shows cell values
+vc_composition_matrix,embed/standalone,Handoff log VC table,NO,none,restrained blue (#EEF2F5 to #1F4E79),medium,Compact color matrix; distinct from lavender consensus
