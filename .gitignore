@@ -36,3 +36,5 @@ Thumbs.db
 *.log
 logs/
 .conda/
+*.zip
+manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/09_REFERENCE_PROFILE_SCALARIZATION.csv
