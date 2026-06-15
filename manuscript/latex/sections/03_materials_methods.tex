@@ -112,41 +112,52 @@ M_{\mathrm{primary}}^{(k)}
 \end{equation}
 其中 \(L\) 为相风险标签数量，\(\mathrm{PR\text{-}AUC}_{\ell}^{(k)}\) 表示第 \(k\) 个随机种子下第 \(\ell\) 个相标签的 PR-AUC。
 
-候选模型池按照任务类型设置。对于 HV regression，有效 benchmark 模型包括 Ridge、ElasticNet、RandomForestRegressor 和 ExtraTreesRegressor；对于 HV-high、YS-high、UTS-high 和 EL-good 四个二分类任务，有效 benchmark 模型包括 L2-regularized logistic regression、RandomForestClassifier 和 ExtraTreesClassifier；对于 phase-risk 多标签任务，则比较 one-vs-rest ExtraTrees 和 one-vs-rest random forest。
+候选模型池按照任务类型设置。HV regression 比较 Ridge、ElasticNet、random-forest regressor 和 ExtraTrees regressor；HV-high、YS-high、UTS-high 和 EL-good 比较 L2-regularized logistic regression、random-forest classifier 和 ExtraTrees classifier；phase-risk 则比较 one-vs-rest ExtraTrees 与 one-vs-rest random forest 多标签方案。
 
 \input{figures/fig3/fig3_model_benchmark}
 
-图~\ref{fig:model_benchmark} 展示了六个任务的 benchmark selection scores。不同任务的候选模型池并不完全相同，但图中可以看到一个一致趋势：线性模型在提供基线参照的同时，整体低于树集成模型。对于 HV regression，ExtraTreesRegressor 相比 random forest 和线性回归模型取得更高的综合选择分数；在 HV-high、YS-high、UTS-high 和 EL-good 四个阈值型任务中，RandomForestClassifier 均成为最终入选模型，其中 HV-high 和 UTS-high 中 ExtraTreesClassifier 的分数接近但未超过 random forest；对于 phase-risk，多标签 random forest 也高于 one-vs-rest ExtraTrees。由此，最终冻结的 surrogate models 均落在树集成模型族内，说明在当前异源 HEA/MPEA 数据和任务特异特征子集条件下，能够处理非线性描述符响应和特征交互的模型更适合作为任务级响应生成器~\cite{Breiman2001_RandomForests,Geurts2006_ExtraTrees}。
+图~\ref{fig:model_benchmark} 展示了六个任务的 benchmark selection scores。不同任务的候选模型池并不完全相同，但图中可以看到一个一致趋势：线性模型在提供基线参照的同时，整体低于树集成模型。对于 HV regression，ExtraTrees regressor 相比 random forest 和线性回归模型取得更高的综合选择分数；在四个阈值型任务中，random-forest classifier 均成为最终入选模型，其中 HV-high 和 UTS-high 中 ExtraTrees classifier 的分数接近但未超过 random forest；对于 phase-risk，多标签 random forest 也高于 one-vs-rest ExtraTrees。由此，最终冻结的 surrogate models 均落在树集成模型族内，说明在当前异源 HEA/MPEA 数据和任务特异特征子集条件下，能够处理非线性描述符响应和特征交互的模型更适合作为任务级响应生成器~\cite{Breiman2001_RandomForests,Geurts2006_ExtraTrees}。
 
-Benchmark selection 之后，本文进一步进行了受控模型族敏感性检查。该步骤以已选模型为基准，并引入更高 estimator 数量的 ExtraTrees 变体作为对照，用于观察模型选择对有限模型族扰动的响应。最终用于后续预测和候选筛选的 frozen surrogate models 与 benchmark selection 的入选结果保持一致。表~\ref{tab:frozen_surrogate_models} 总结了六个任务的有效模型池、最终模型和关键参数。
+Benchmark selection 之后，本文进一步进行了受控模型族敏感性检查。该步骤以已选模型为基准，并引入更高 estimator 数量的 ExtraTrees 变体作为对照，用于观察模型选择对有限模型族扰动的响应。最终用于后续预测和候选筛选的 frozen surrogate models 与 benchmark selection 的入选结果保持一致。
 
-\begin{table*}[!htbp]
+所有 frozen models 均先采用中位数填补缺失值，再进入对应的估计器。对于最终入选的树集成模型，由于其对特征尺度不敏感，建模流程中不引入额外标准化步骤。HV regression 使用三折 K-fold cross-validation 生成 out-of-fold 预测，用于评价连续硬度响应的拟合能力。四个分类任务使用三折 stratified cross-validation，以保持类别比例在不同划分中的相对稳定。phase-risk 采用 multi-output random-forest classifier，从而对多个非互斥相标签分别输出风险概率。对于阈值型分类任务，模型输出被保留为阈值满足概率，而不是直接转化为最终二元判定。表~\ref{tab:frozen_surrogate_models} 总结了六个任务的有效模型池、最终模型和关键参数。
+
+\begin{table*}[!t]
 \centering
 \caption{Task-wise benchmark model space and selected surrogate models.}
 \label{tab:frozen_surrogate_models}
-\begin{tabular}{llrlp{0.20\textwidth}p{0.24\textwidth}}
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrlp{0.18\textwidth}p{0.29\textwidth}@{}}
 \toprule
 Task & Output & Records & Features & Models & Selected \& parameters \\
 \midrule
-HV regression & Reg. & 530 & 50 & Ridge; ElasticNet; RF; ET & ET regressor, \(n=140\); leaf\(=1\); bootstrap=false \\
-HV-high & Binary & 530 & 120 & LogReg-L2; RF; ET & RF classifier, \(n=120\); balanced \\
-YS-high & Binary & 1,067 & 135 & LogReg-L2; RF; ET & RF classifier, \(n=120\); balanced \\
-UTS-high & Binary & 538 & 137 & LogReg-L2; RF; ET & RF classifier, \(n=120\); balanced \\
-EL-good & Binary & 617 & 62 & LogReg-L2; RF; ET & RF classifier, \(n=120\); balanced \\
-phase-risk & Multilabel & 4,957 & 148 & ovr-ET; ovr-RF & ovr-RF classifier, \(n=100\); balanced \\
+HV regression & Reg. & 530 & 50 & Ridge; ElasticNet; RF; ET & ET regressor, \(n=140\), min leaf 1, no bootstrap \\
+HV-high & Binary & 530 & 120 & LogReg-L2; RF; ET & RF classifier, \(n=120\), balanced \\
+YS-high & Binary & 1,067 & 135 & LogReg-L2; RF; ET & RF classifier, \(n=120\), balanced \\
+UTS-high & Binary & 538 & 137 & LogReg-L2; RF; ET & RF classifier, \(n=120\), balanced \\
+EL-good & Binary & 617 & 62 & LogReg-L2; RF; ET & RF classifier, \(n=120\), balanced \\
+phase-risk & Multilabel & 4,957 & 148 & ovr-ET; ovr-RF & ovr-RF classifier, \(n=100\), balanced \\
 \bottomrule
-\end{tabular}
-
+\end{tabular*}
 \begin{flushleft}
 \footnotesize RF, random forest; ET, ExtraTrees; LogReg-L2, L2-regularized logistic regression; ovr, one-vs-rest.
 \end{flushleft}
 \end{table*}
 
-所有 frozen models 均先采用中位数填补缺失值，再进入对应的估计器。对于最终入选的树集成模型，由于其对特征尺度不敏感，建模流程中不引入额外标准化步骤。HV regression 使用三折 K-fold cross-validation 生成 out-of-fold 预测，用于评价连续硬度响应的拟合能力。HV-high、YS-high、UTS-high 和 EL-good 使用三折 stratified cross-validation，以保持类别比例在不同划分中的相对稳定。phase-risk 采用以 RandomForestClassifier 为基学习器的 multi-output classification scheme，从而对多个非互斥相标签分别输出风险概率。对于阈值型分类任务，模型输出被保留为阈值满足概率，而不是直接转化为最终二元判定。
+\subsection{Candidate prioritization and validation-composition selection}
+\label{subsec:vc_prioritization}
 
-\subsection{Validation-composition prioritization}
-\label{subsec:validation-composition-prioritization}
-\placeholder{Concise main-text methods placeholder.}
+Surrogate models 给出的任务级响应需要进一步转化为可执行的验证优先级。对于 Fe--Co--Ni--Cr--Al--Ti 体系，候选成分的价值并不只取决于某一个模型输出。高硬度收益可能伴随相风险，高强度阈值信号也可能与延性安全或适用域边界发生冲突。近年来的大规模机器学习材料筛选研究表明，模型预测可以在庞大的候选集合中承担生成、过滤和优先级收缩的作用，从而为后续验证提供可追踪的候选队列~\cite{Merchant2023_ScalingDeepLearningMaterialsDiscovery}。基于这一思路，本文将候选筛选组织为多证据优先级判断，使最终验证成分能够覆盖不同的设计角色和验证需求。
+
+候选空间由 Fe--Co--Ni--Cr--Al--Ti 六元名义成分构成。Al 和 Ti 是本体系中调控有序析出和竞争相风险的关键变量，Ni--Al--Ti 配比与 L1\(_2\)/\(\gamma'\) 析出倾向密切相关，而过高的 Al/Ti 偏置也可能增强 B2 等竞争相形成倾向~\cite{Joseph2021_ComputationalAlCoCrFeNiTi,Joseph2022_AlTiWindow,Xu2022_CoCrFeNiAlTiPrecipitation}。因此，虚拟探索空间在保留 Fe、Co、Ni、Cr 基体元素平衡的同时，围绕 Al/Ti 调控窗口设置元素范围和化学比例约束。本文首先在 1 at.\% 步长下枚举满足原子分数总和为 100 at.\% 的虚拟成分网格；元素搜索区间设置为 Fe 18--28 at.\%、Co 15--25 at.\%、Ni 24--36 at.\%、Cr 14--24 at.\%、Al 4--10 at.\% 和 Ti 2--8 at.\%。组合约束进一步限定 Al+Ti 为 6--14 at.\%、Al/Ti 为 0.5--4.0、Ni/(Al+Ti) 为 2.0--5.0，并保持 Fe+Co+Ni+Cr 总量为 86--94 at.\%。经过上述枚举与约束过滤后，共有 75,885 个 nominal candidates 进入冻结模型预测和后续优先级分析。
+
+冻结模型输出被整理为五条 task\brhy derived evidence lines，记为 \(T_1\)--\(T_5\)。\(T_1\) 为 hardness\brhy benefit evidence，由 HV regression 的连续硬度响应和 HV\brhy high 的高硬度阈值信号共同构成，用于描述候选成分的强化收益。\(T_2\) 为 strength\brhy threshold evidence，由 YS\brhy high 和 UTS\brhy high 共同提供，用于表征候选满足高屈服强度和高抗拉强度标签的倾向。\(T_3\) 为 ductility\brhy safety evidence，来源于 EL\brhy good，用于保留延性安全相关的计算信号。\(T_4\) 为 phase\brhy safety evidence，由 phase\brhy risk 输出转化得到，用于降低候选落入不利相风险区域的可能性。\(T_5\) 为 boundary evidence，用于记录候选相对于训练数据覆盖范围的边界状态。由于不同任务输出在数值尺度和分布形态上存在差异，所有 task\brhy derived scores 均在冻结目标表中经过 robust percentile normalization 后进入优先级分析。该归一化以稳健分位数分布对极端响应进行缩放，使回归响应、二分类概率和多标签相风险转换信号能够在同一筛选框架中比较。
+
+对于候选成分 \(c_i\)，Pareto prioritization 使用 \(T_1(c_i)\)、\(T_2(c_i)\)、\(T_3(c_i)\) 和 \(T_4(c_i)\) 四个目标响应；\(T_5(c_i)\) 作为 boundary evidence 保留在后续候选审查中，不进入 Pareto objectives。四个 Pareto objectives 均以数值增大表示优先级提高。设 \(m=1,\dots,4\) 表示进入 Pareto sorting 的目标维度。对于任意两个候选成分，若一个在所有目标上不低于另一个，并且至少在一个目标上更高，则前者 Pareto 支配后者。基于非支配排序，75,885 个候选成分被赋予 Pareto front rank。rank 0 对应第一层非支配前沿，后续 rank 表示在移除更高优先级前沿后得到的下一层候选集合；当前候选空间中的 Pareto ranks 覆盖 0--3。该步骤保留了硬度收益、强度阈值、延性安全和相安全之间的多目标折中关系，使候选优先级能够在多条物理含义不同的证据之间展开比较~\cite{Emmerich2018_MultiobjectiveOptimizationTutorial}。
+
+Pareto rank 给出了候选空间中的多目标优先级结构，reference\brhy profile scalarization 则进一步用于识别候选更适合承担的验证角色。五个 reference profiles 分别对应 balanced、high\brhy strength、ductility\brhy safe、phase\brhy safe 和 boundary\brhy exploration 五种验证偏好。每个 profile 对候选成分给出 profile score，并同时记录来自 OOD/uncertainty、chemistry 和 boundary 项的 penalty 与 warning。对于 75,885 个候选成分和 5 个 reference profiles，最终形成 379,425 条 candidate\brhy profile records。不同 profiles 对 \(T_1\)--\(T_5\) 的侧重不同：balanced profile 倾向于保留多条证据较均衡的候选，high\brhy strength profile 强调 strength threshold，ductility\brhy safe 和 phase\brhy safe profiles 分别强调 ductility safety 和 phase safety，boundary\brhy exploration profile 则保留对 applicability\brhy domain boundary 具有验证价值的候选。对于候选成分 \(c_i\)，五个 reference profiles 分别给出 profile\brhy specific response \(g_q(c_i)\)，其中 \(q=1,\dots,5\)，并与对应的 profile score、penalty 和 warning 一起用于 profile\brhy wise review，使候选选择同时兼顾模型响应、适用域边界和化学比例约束。
+
+最终验证集由 Pareto rank、profile\brhy wise response 和 applicability\brhy boundary evidence 共同确定，包括 VC-1 至 VC-6 以及 VC-S1。七个 validation compositions 覆盖不同验证角色：VC-1 对应 Pareto\brhy prioritized validation composition；VC-2 和 VC-3 分别面向 L1\(_2\)\brhy targeted 与 precipitation\brhy targeted validation；VC-4 提供 phase\brhy conservative validation；VC-5 用于 local\brhy perturbation validation；VC-6 用于 ductility\brhy preserving validation；VC-S1 作为 composition\brhy space reference。通过这种 role\brhy defined selection，验证成分集覆盖了强化收益、强度阈值、延性安全、相兼容性和适用域边界的主要组合关系，并为不同 Al/Ti 调控路径提供可对照的实验入口。
 
 \subsection{Laser-cladding validation and characterization}
 \label{subsec:laser-cladding-validation-characterization}

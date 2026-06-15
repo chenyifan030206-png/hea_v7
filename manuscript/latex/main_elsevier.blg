@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: main_elsevier.aux
 The style file: elsarticle-num.bst
 Database file #1: bib/references.bib
-You've used 25 entries,
+You've used 27 entries,
             2952 wiz_defined-function locations,
-            858 strings with 12892 characters,
-and the built_in function-call counts, 8914 in all, are:
-= -- 770
-> -- 562
+            873 strings with 13465 characters,
+and the built_in function-call counts, 9588 in all, are:
+= -- 840
+> -- 588
 < -- 0
-+ -- 204
-- -- 179
-* -- 806
-:= -- 1388
-add.period$ -- 50
-call.type$ -- 25
-change.case$ -- 25
++ -- 214
+- -- 187
+* -- 864
+:= -- 1482
+add.period$ -- 54
+call.type$ -- 27
+change.case$ -- 27
 chr.to.int$ -- 0
-cite$ -- 25
-duplicate$ -- 199
-empty$ -- 795
-format.name$ -- 203
-if$ -- 2128
+cite$ -- 27
+duplicate$ -- 215
+empty$ -- 861
+format.name$ -- 213
+if$ -- 2294
 int.to.chr$ -- 0
-int.to.str$ -- 25
-missing$ -- 25
-newline$ -- 108
-num.names$ -- 25
-pop$ -- 112
+int.to.str$ -- 27
+missing$ -- 27
+newline$ -- 116
+num.names$ -- 27
+pop$ -- 120
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 501
+skip$ -- 541
 stack$ -- 0
-substring$ -- 346
-swap$ -- 75
+substring$ -- 390
+swap$ -- 81
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 0
-while$ -- 52
-width$ -- 27
-write$ -- 258
+while$ -- 58
+width$ -- 29
+write$ -- 278
