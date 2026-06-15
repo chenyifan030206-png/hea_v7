@@ -1,0 +1,17 @@
+rank,feature,display_label,mean_abs_shap,feature_group
+1,atomic_radius_weighted_std,r_at std,0.029429570846615665,physical_descriptor
+2,atomic_radius_weighted_mean,r_at mean,0.019417617601904826,physical_descriptor
+3,melting_point_K_weighted_std,T melt std,0.0185535463357515,physical_descriptor
+4,shear_modulus_GPa_weighted_std,G std,0.01800205547692477,physical_descriptor
+5,FCC_stabilizer_sum,FCC prox.,0.01527880645217847,mechanism_proxy
+6,BCC_B2_stabilizer_sum,BCC/B2 prox.,0.01357821703731544,mechanism_proxy
+7,bulk_modulus_GPa_weighted_std,K std,0.012404854906696272,physical_descriptor
+8,valence_electrons_weighted_mean,VEC mean,0.011194335582715743,physical_descriptor
+9,atomic_radius_range,r_at mean,0.010606253404149885,physical_descriptor
+10,max_fraction,max_fraction,0.009560693706790588,physical_descriptor
+11,shear_modulus_GPa_range,G mean,0.008966996777215396,physical_descriptor
+12,electronegativity_pauling_weighted_mean,chi mean,0.008279724445858946,physical_descriptor
+13,refractory_fraction,Refractory,0.007917284291026698,physical_descriptor
+14,electronegativity_pauling_weighted_std,chi std,0.007706806082757281,physical_descriptor
+15,melting_point_K_weighted_mean,T melt mean,0.007265957575796563,physical_descriptor
+16,proc_WROUGHT,proc_WROUGHT,0.007254210503465834,physical_descriptor

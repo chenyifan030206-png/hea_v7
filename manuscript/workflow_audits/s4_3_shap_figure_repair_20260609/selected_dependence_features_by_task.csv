@@ -1,0 +1,6 @@
+task,selected
+HV-high,r_at mean;r_met mean;FCC prox.;VEC
+YS-high,r_at mean;r_at std;VEC mean;G std
+UTS-high,r_at mean;r_at std;FCC prox.;BCC/B2 prox.
+EL-good,r_at std;Al at.%;FCC prox.;T melt std
+phase-risk,VEC mean;r_at mean;Ni/(Al+Ti);L12_readiness_he

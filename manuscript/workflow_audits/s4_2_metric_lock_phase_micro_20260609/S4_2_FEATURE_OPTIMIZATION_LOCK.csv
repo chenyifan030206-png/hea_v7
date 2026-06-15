@@ -1,0 +1,7 @@
+task,primary_metric,fs0_value,optimized_value,delta,fs0_features,optimized_features,feature_reduction,source_file,source_row_filter,aggregation,status,notes
+HV regression,R²,0.7872,0.7955,+0.0083,180,50,180→50,05_selected_models.csv + 03_full_benchmark_results.csv,model=extra_trees subset=FS0 vs FS5 seed=20260509,per-seed mean,LOCKED,FS0 single-seed=0.7872; optimized per-seed-mean=0.7955
+HV-high,PR-AUC,0.9311,0.9381,+0.0070,180,120,180→120,05_selected_models.csv + 03_full_benchmark_results.csv,model=random_forest subset=FS0 vs FS5 seed=20260509,per-seed mean,LOCKED,
+YS-high,PR-AUC,0.8327,0.8589,+0.0262,180,135,180→135,05_selected_models.csv + 03_full_benchmark_results.csv,model=random_forest subset=FS0 vs FS1 seed=20260509,per-seed mean,LOCKED,
+UTS-high,PR-AUC,0.8267,0.8427,+0.0160,180,137,180→137,05_selected_models.csv + 03_full_benchmark_results.csv,model=random_forest subset=FS0 vs FS1 seed=20260509,per-seed mean,LOCKED,
+EL-good,PR-AUC,0.8342,0.8447,+0.0105,180,62,180→62,05_selected_models.csv + 03_full_benchmark_results.csv,model=random_forest subset=FS0 vs FS4 seed=20260509,per-seed mean,LOCKED,
+phase-risk,macro PR-AUC,0.7044,0.7074,+0.0030,179,148,179→148,05_selected_models.csv + 03_full_benchmark_results.csv,model=ovr_random_forest subset=FS0 vs FS1 seed=20260509,per-seed mean,LOCKED,Micro PR-AUC not available for FS0; macro used (benchmark primary metric)

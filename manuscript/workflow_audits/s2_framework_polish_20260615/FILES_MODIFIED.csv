@@ -1,0 +1,6 @@
+file_path,file_type,modified,reason,notes
+manuscript/latex/sections/02_collaborative_screening_framework.tex,active_latex,yes,Backfilled user-approved sealed Section 2 text,"No free polishing; section title and label preserved."
+manuscript/latex/main_elsevier.pdf,build_output,yes,Default manuscript PDF rebuilt,"Updated in place; no new final PDF name retained."
+manuscript/latex/main_elsevier.bbl,build_output,yes,BibTeX refreshed by latexmk after auxiliary cleanup,"Generated bibliography output only; references.bib unchanged."
+manuscript/PROJECT_HANDOFF_LOG.md,project_control,yes,Required recent action log entry,"Handoff entry added for this task."
+manuscript/workflow_audits/s2_framework_polish_20260615/,audit_output,yes,Required task audit package,"Contains replacement report build summary PDF QA and protected-artifact confirmation."

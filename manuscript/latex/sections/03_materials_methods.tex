@@ -48,6 +48,8 @@ phase-risk & 4,957 & Nine phase labels & Multilabel phase evidence & Phase-compa
 
 最终冻结的特征子集体现了不同任务对描述符空间的差异化需求。HV regression 和 HV-high 采用 ExtraTrees importance-ranked feature subsets，分别保留 50 和 120 个特征，用于捕捉硬度连续响应和高硬度阈值信号。YS-high 和 UTS-high 采用 \(\tau=0.95\) 的 Spearman 相关性剪枝，分别保留 135 和 137 个特征，以减少强度标签建模中的冗余输入。EL-good 采用 GA-style multi-objective pilot search，最终保留 62 个特征，使延性安全任务在有限样本下保持较紧凑的描述符组合。phase-risk 面向多标签相兼容性风险，采用 \(\tau=0.975\) 的 Spearman 相关性剪枝，最终保留 148 个特征，以保留更宽的相形成和上下文线索。由此得到的任务特异特征子集既降低了描述符共线性，也保留了硬度、强度、延性和相风险任务之间的结构差异，为后续 surrogate modelling 和多证据筛选提供了可追踪的输入基础。
 
+为进一步检查任务特异特征子集内部的描述符耦合关系，Supplementary Fig.~S1 汇总了六条 task line 的 Spearman 秩相关结构。各任务均保留 Fe--Co--Ni--Cr--Al--Ti 成分坐标以及 Al+Ti、Al/Ti 和 Ni/(Al+Ti) 等析出相关比值描述符，同时根据硬度、强度、延性和相兼容性任务引入不同的物理、热力学和相风险相关特征。相关图显示，这些特征子集在成分闭合约束、Al/Ti 派生比值和加权物理描述符之间形成具有材料意义的单调耦合结构，为理解 Spearman 相关性剪枝后的 feature-space structure 提供了补充诊断。由此得到的任务特异特征子集既降低了描述符共线性，也保留了硬度、强度、延性和相风险任务之间的结构差异，为后续 surrogate modelling 和多证据筛选提供了可追踪的输入基础。
+
 \subsection{Surrogate-model development and evaluation}
 \label{subsec:surrogate_model}
 

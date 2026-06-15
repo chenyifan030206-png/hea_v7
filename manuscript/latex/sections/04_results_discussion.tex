@@ -1,21 +1,120 @@
 \section{Results and Discussion}
 \label{sec:results-discussion}
 
-\subsection{Data readiness for task-role screening}
-\label{subsec:data-readiness-task-role-screening}
-\placeholder{Results placeholder.}
+\subsection{Data adequacy and task-role support}
+\label{subsec:data_task_role}
 
-\subsection{Screening performance of feature-optimized models}
-\label{subsec:screening-performance-feature-optimized}
-\placeholder{Results placeholder.}
+Fe--Co--Ni--Cr--Al--Ti 合金设计需要同时处理力学性能、相兼容性和 Al/Ti 调控路径之间的耦合关系。本文首先将 literature-derived records 组织为面向筛选任务的 task-wise evidence lines，使不同数据来源中的硬度、强度、延性和相标签信息能够进入同一多目标设计框架。已有 HEA/ML 研究表明，高维合金设计通常受限于样本规模、数据异质性和性能尾部分布，数据集结构会直接影响 surrogate models 的响应边界和后续候选筛选的可信度~\cite{SmallDataMaterialsML2023,SmallSampleMaterialsML2024,HighThroughputHEAML2024,HEAMLDesignReview2024,LLMHEALiteratureMining2026}。基于这一背景，Fig.~\ref{fig:data_task_role} 从成分描述符、性能分布和相标签三个层面展示了本研究的数据覆盖特征。
 
-\subsection{Descriptor interpretation and applicability domain}
-\label{subsec:descriptor-interpretation-applicability-domain}
-\placeholder{Results placeholder.}
+\input{figures/fig4/fig4_data_task_role}
 
-\subsection{Selection of validation compositions}
-\label{subsec:selection-of-validation-compositions}
-\placeholder{Results placeholder.}
+Fig.~\ref{fig:data_task_role}a 将六条 task line 投影到 parallel-coordinate composition descriptors 上，包括 Fe、Co、Ni、Cr、Al、Ti 以及 Al+Ti、Al/Ti 和 Ni/(Al+Ti) 等与析出调控相关的派生坐标。各任务记录在 Fe--Co--Ni--Cr 主元素空间中形成较宽覆盖，同时在 Al、Ti 和 Al+Ti 方向上保留明显变化范围，说明数据集能够支撑从基体成分到 Al/Ti 调控路径的联合分析。不同 task line 的中位轨迹和分位覆盖区间显示，硬度、强度、延性和相风险任务并未占据完全相同的成分截面；这种差异为 task-specific surrogate modelling 提供了必要的数据基础，也使后续 evidence-line construction 能够保留不同性能目标对应的化学信息~\cite{StablePhaseHEASciRep2023,DescriptorPhaseHEAJMCA2024,HEAPhaseRF_DNN2024,ElectronicStructureMEAHEA2025,ThermoElectronicDescriptorHEA2025}。
+
+力学性能数据呈现出典型的宽分布和高值尾部特征。Fig.~\ref{fig:data_task_role}b 显示，HV regression 数据集包含 530 条记录，覆盖从低硬度到高硬度尾部的连续响应区间，586 HV 的工作阈值位于已观测分布内部。YS-high 和 UTS-high 分别包含 1067 和 538 条记录，其响应分布从低强度区延伸至高强度尾部，1170 MPa 和 1344 MPa 阈值附近均有可学习样本支撑。EL-good 数据集包含 617 条记录，延伸率分布覆盖低塑性、中等塑性和高塑性区间，27.5\% 阈值对应的数据区域具有较充分的样本密度。由此，硬度收益、强度阈值和延性安全能够作为相互关联但功能不同的 task roles 进入后续筛选流程。该数据结构也与近年来多性能 HEA 设计中对 strength、ductility 和 hardness 进行分任务建模的趋势一致~\cite{HighHardnessHEASciRep2024,HEAHardnessPrediction2024,CompositionHardnessHEA2023,StrengthDuctilityHEA2024,OptimalStrengthDuctilityHEA2024,TransformerHEAProperty2025}。
+
+相标签数据为候选成分的 phase-compatibility assessment 提供了另一条证据线。Fig.~\ref{fig:data_task_role}c 显示，SS、BCC、FCC 和 IM 是 phase-risk 数据集中最主要的标签，分别出现于 4090、2465、2106 和 1616 条记录中；B2、Laves、L1\(_2\) 和 Sigma 等有序或金属间相标签频次较低，分别对应 448、207、176 和 64 条 positive records。圆环外层反映不同相标签的出现规模，内部 chord links 表示同一文献记录中的 phase-label co-occurrence。该结构说明 phase-risk 数据具有明显的 multilabel character，能够同时记录固溶体标签与析出/金属间相标签的共存关系。对于含 Al/Ti 的 Fe--Co--Ni--Cr 体系，这种标签结构有助于在筛选阶段同时追踪 solid-solution compatibility、ordered-phase opportunity 和 intermetallic risk~\cite{MLDrivenHEAPhase2025,EnhancedHEAPhasePrediction2025,CoFreeHEAPhaseML2025,B2AnalyticalParameterHEA2025}。
+
+综合 Fig.~\ref{fig:data_task_role}，本研究的数据集在三个方面满足后续多目标筛选的输入需求：成分描述符覆盖 Fe--Co--Ni--Cr 基体和 Al/Ti 派生坐标，性能记录覆盖硬度、强度和延性任务的主要响应区间，相标签数据保留固溶体、析出相关相和金属间相的共现信息。这样的 dataset architecture 将异质文献记录转化为可追踪的 task-wise evidence lines，使后续 surrogate modelling 能够围绕 hardness benefit、strength threshold、ductility safety、phase compatibility 和 applicability evidence 展开。
+
+\subsection{Feature-optimized surrogate performance and final out-of-fold diagnostics}
+\label{subsec:surrogate_performance}
+
+从数据覆盖进入候选优先级排序，关键在于把异质文献记录转化为稳定的 task-wise model responses。Fe--Co--Ni--Cr--Al--Ti 候选筛选同时依赖 hardness-benefit、strength-threshold、ductility-safety 和 phase-compatibility 四类响应，单一模型分数难以表达这些筛选角色之间的差异。近期 materials ML 研究强调，literature-derived datasets 中的样本规模、划分方式、响应尾部和特征冗余会共同影响模型在材料筛选中的可迁移性，交叉验证诊断和特征选择因而成为小样本材料建模的重要环节~\cite{MatFold2025,Hu2024FeatureFilter,Zhang2024SmallSampleML}。本文将六条 surrogate task lines 组织为面向 \(T_1\)--\(T_4\) 的 response layer：HV regression 和 HV-high 承担 hardness-benefit response，YS-high 和 UTS-high 承担 strength-threshold response，EL-good 承担 ductility-safety response，phase-risk 承担 phase-compatibility response。
+
+\input{figures/fig5/fig5}
+
+Fig.~\ref{fig:feature_optimization_gain} 显示，feature engineering 在六条 task line 中均提高了 OOF primary metric，并形成了与任务角色相对应的增益结构。HV regression 在保留 50/180 个 descriptors 后，\(R^2\) 由 0.787 提升至 0.811，说明连续硬度响应的主要变化可以由较紧凑的描述符子集表达；HV-high 的 PR-AUC 从 0.931 提升至 0.943，表明高硬度阈值在原始表征中已有较强可分性，特征优化进一步稳定了该阈值响应。YS-high 和 UTS-high 的 PR-AUC 分别由 0.833 和 0.827 提升至 0.866 和 0.860，是最显著的两组增益，说明强度阈值标签对描述符冗余、共线结构和上下文变量更敏感，经过筛选后的 135 和 137 个 descriptors 更集中地保留了高强响应所需的信息。EL-good 以 62/180 个 descriptors 获得 PR-AUC 从 0.834 到 0.852 的提升，显示延性安全信号可以在压缩后的 task-specific representation 中保持可用分类边界。phase-risk 的 micro PR-AUC 从 0.924 提升至 0.932，同时保留 148/179 个 descriptors；较高保留比例与 multilabel phase response 的信息需求一致，因为该任务需要同时追踪 solid-solution labels、ordered-phase opportunity 和 intermetallic-risk signals。类似的 HEA phase prediction 和 descriptor-based phase mapping 研究也显示，面向相结构或相稳定性任务的特征筛选能够降低输入复杂度，并提高模型精度和物理可读性~\cite{Wang2025TwoStepHEAPhase,Zhao2024DescriptorPhaseMap,Guo2025MLPhaseFramework}。
+
+\input{figures/fig6/fig6}
+
+Fig.~\ref{fig:surrogate_oof_diagnostics}(a1) 进一步给出了 HV regression 的最终 OOF 诊断。拟合点在主体区间内沿 \(y=x\) 附近分布，残差主要集中在零附近，说明模型捕捉了硬度响应的主要连续变化。该任务达到 \(R^2=0.811\)、MAE \(=59.5\) HV、RMSE \(=92.4\) HV 和 Spearman \(\rho=0.907\)，其中较高的 rank correlation 对候选排序尤其重要。图中高 HV 区域的样本密度较低，少量高硬度样本出现较大的负 residual，显示硬度尾部仍然是连续回归的敏感区域。Fig.~\ref{fig:surrogate_oof_diagnostics}(a2) 中的 HV-high 对这一尾部区域形成互补。该任务取得 PR-AUC \(=0.943\)、ROC-AUC \(=0.967\) 和 F1-score \(=0.858\)；在 threshold \(=0.5\) 下，precision \(=0.903\)、recall \(=0.818\)，confusion matrix 显示高硬度正类中的 82\% 被识别。连续硬度排序和高硬度阈值判别共同构成 \(T_1\) hardness-benefit evidence，使后续候选筛选能够同时利用硬度趋势和高硬度概率。
+
+Fig.~\ref{fig:surrogate_oof_diagnostics}(b1,b2) 展示了 strength-threshold responses。UTS-high 的 PR-AUC、ROC-AUC 和 F1-score 分别为 0.860、0.923 和 0.805，precision 和 recall 分别为 0.834 和 0.778；YS-high 的对应指标分别为 0.866、0.935 和 0.792，precision 为 0.811，recall 为 0.773。两条 strength-related task lines 在 ROC space 中具有清晰分离度，PR curves 在高 recall 区域逐渐下降，说明扩大高强候选召回时会引入更多低置信 positive predictions。这样的响应结构适合进入候选优先级排序和候选集收敛。UTS-high 与 YS-high 分别从抗拉强度和屈服强度两个方向刻画高强标签，共同形成 \(T_2\) paired strength-threshold evidence。
+
+Fig.~\ref{fig:surrogate_oof_diagnostics}(c) 给出了 EL-good 的 ductility-safety response。该任务达到 PR-AUC \(=0.852\)、ROC-AUC \(=0.865\)、F1-score \(=0.787\) 和 positive-label recall \(=0.816\)，说明模型对潜在 ductility-safe samples 具有较好的识别敏感性。Confusion matrix 中 negative class 有 26\% 被判为 positive，Brier score \(=0.149\)，表明 EL-good 在负类排除和概率校准方面仍存在更宽的过渡区。该结果与 HEA 中 strength--ductility response 的材料本质一致：合金成分调控相稳定性和变形机制，多尺度异质组织进一步改变加工硬化与局部塑性分配，在 literature-derived records 中，processing/testing context 会把这些材料差异投射为更分散的延性标签边界~\cite{Li2016_TRIPHEA,MaWu2019_HeterogeneityStrengthDuctility,George2019_NatRev}。由此，EL-good 在本文中作为 \(T_3\) ductility-safety evidence，用于为高强候选引入安全侧约束。
+
+Fig.~\ref{fig:surrogate_oof_diagnostics}(d) 展示了 phase-risk 的 multilabel OOF 诊断。Micro-average PR-AUC 和 ROC-AUC 分别达到 0.932 和 0.975，说明模型能够在整体层面区分主要 phase-label combinations。Label-wise PR-AUC 呈现出与 label prevalence 和相类型复杂度相关的层级结构：SS、FCC 和 BCC 分别达到 0.977、0.969 和 0.963，IM 达到 0.818，表明 broad phase labels 和主要 intermetallic response 得到稳定捕捉。与 Al/Ti 调控路径相关的 L1\(_2\) 和 B2 分别为 0.720 和 0.666，构成可用于筛选监测的 ordered-phase signal。Laves、unknown phase 和 Sigma 分别为 0.578、0.406 和 0.269，对样本稀疏性和标注复杂度更敏感。近期 HEA phase-fraction 和 phase-structure prediction 研究同样指出，相稳定性预测是高维合金筛选中的关键环节，低频相标签和外推区域需要结合适用域进行审查~\cite{Liu2024HEAPhaseFraction,Umoru2026HEAPhaseML,Wu2025GANPhasePrediction}。因此，phase-risk 在本文中承担 \(T_4\) phase-compatibility response，同时为 rare-label 和 boundary-sensitive regions 提供后续审查线索。
+
+综合 Fig.~\ref{fig:feature_optimization_gain} 和 Fig.~\ref{fig:surrogate_oof_diagnostics}，feature engineering 将高维描述符池压缩为 task-specific representations，并使六条 surrogate responses 达到候选筛选所需的 OOF performance level。\(T_1\) 连接硬度排序与高硬度阈值响应，\(T_2\) 汇集屈服强度和抗拉强度的 paired strength-threshold evidence，\(T_3\) 引入 ductility-safety response，\(T_4\) 组织 phase-compatibility response。高硬度尾部残差、EL-good 的校准过渡区和低频 phase-label response 勾勒出后续候选审查中的敏感区域。这一 response profile 为 candidate-space analysis 提供模型基础，使多目标候选筛选能够围绕强化收益、延性安全、相兼容性和适用域边界展开。
+
+\subsection{SHAP-based descriptor attribution of task-wise surrogate responses}
+\label{subsec:shap_descriptor_attribution}
+
+在完成六条 feature-optimized task lines 的性能诊断之后，进一步的关键问题是这些 surrogate responses 是否能够被追溯到具有材料意义的描述符坐标。Fig.~\ref{fig:feature_optimization_gain} 和 Fig.~\ref{fig:surrogate_oof_diagnostics} 建立了 hardness、strength、ductility-safety 和 phase-compatibility responses 的模型基础；Fig.~\ref{fig:shap_descriptor_attribution} 进一步通过 SHAP attribution 解析这些 frozen surrogate responses 的 descriptor origin。SHAP values 表征各描述符对模型输出的局部贡献方向和贡献强度，用于解释模型响应如何由 composition、physical-property、thermodynamic、mechanism-proxy 和 processing/testing descriptors 共同组织~\cite{Lundberg2017_SHAP,Chen2023_ShapleyAttribution}。
+
+Fig.~\ref{fig:shap_descriptor_attribution}(a) 显示，HV regression 的连续硬度响应主要落在 phase tendency、electronic structure、size mismatch 和 elastic mismatch 共同构成的 descriptor space 中。FCC stabilizer sum 和 BCC B2 stabilizer sum 位于 mean SHAP ranking 前列，说明硬度变化首先与 FCC/BCC/B2 相倾向相关；随后出现的 shear modulus std.、composition-weighted VEC、atomic radius mean/std.、atomic-size mismatch \(\delta\) 和 metallic radius descriptors，则对应固溶强化和局域弹性错配的典型材料坐标。在 compositionally complex alloys 中，不同元素尺寸和模量之间的差异会引入空间起伏的弹性应力场，增加位错滑移过程中的局域阻力，从而提高 lattice friction 和 solid-solution strengthening contribution~\cite{Varvenne2016_StrengtheningFCC,Maresca2020_EdgeStrengtheningRHEA,Lee2021_EdgeDislocationRHEA,George2019_NatRev}。
+
+右侧 dependence plots 给出了这一强化坐标的区间特征。Atomic radius mean 和 metallic radius mean 对 HV 的正 SHAP contribution 主要集中在中等半径区间，进入高半径端后贡献下降，说明模型将最强的连续硬度增益分配给适度尺寸错配区域。\(\delta\) 和 shear modulus std. 也表现出先升高、后趋于饱和或减弱的趋势。材料学上，适度尺寸差异和弹性模量差异能够增强局域晶格阻力；当尺寸错配、混合焓差异或元素相互作用继续增大时，solid-solution stability、ordered-phase formation 和 intermetallic competition 会同步进入响应窗口，硬度响应随之受到强化机制与相兼容性的共同调制~\cite{Zhang2008_SolidSolutionRules,Varvenne2016_StrengtheningFCC,Maresca2020_EdgeStrengtheningRHEA,He2025_BCCFCC_RHEA}。因此，HV regression 在 \(T_1\) 中提供连续 hardness ranking，并保留了硬度随 descriptor window 变化的非线性趋势。
+
+\input{figures/fig7/fig7}
+
+Fig.~\ref{fig:shap_descriptor_attribution}(b) 中，HV-high 进一步刻画 high-hardness threshold response。Atomic radius mean、metallic radius mean/std.、VEC mean、composition-weighted VEC、shear modulus std. 和 \(\delta\) 对该 threshold response 的贡献最突出，表明高硬度正类主要由尺寸错配、电子结构和弹性错配共同识别。与 HV regression 的连续排序相比，HV-high 的 dependence plots 在 intermediate radius、moderate modulus spread 和 moderate size mismatch 区间形成更清晰的正 SHAP window。该趋势说明，高硬度标签倾向于出现在具有足够局域错配、同时仍保持相兼容性的 descriptor state 中。较低错配难以提供强 lattice friction；过高错配通常伴随更强的相分离、ordered/intermetallic competition 或文献数据稀疏性，使高硬度判别同时受到强化潜力和 phase compatibility 的约束~\cite{Zhang2008_SolidSolutionRules,Guo2011_VEC,He2025_BCCFCC_RHEA}。由此，\(T_1\) hardness-benefit evidence 具有两个互补层次：HV regression 保留连续 hardness trend，HV-high 捕捉 high-hardness retrieval boundary，使后续筛选能够同时利用硬度排序和高硬度阈值信息。
+
+Fig.~\ref{fig:shap_descriptor_attribution}(c,d) 给出了 \(T_2\) strength-threshold responses 的 descriptor attribution。UTS-high 和 YS-high 都对 test temperature、high-temperature test 和 room-temperature test 等 processing/testing descriptors 敏感，反映出 literature-derived strength labels 中测试条件对强度响应的显著调制。强度数据跨越不同测试温度和加工状态时，context descriptors 帮助模型区分 room-temperature strengthening 和 high-temperature softening 的基线差异，成分和物性描述符则进一步决定在该测试背景下是否达到高强阈值~\cite{Giles2022_RHEA,Maresca2020_EdgeStrengtheningRHEA,Lee2021_EdgeDislocationRHEA}。除 testing context 外，两条 strength task lines 共同依赖 BCC B2 stabilizer sum、FCC stabilizer sum、VEC mean、atomic/metallic radius variation、\(\delta\) 和 shear modulus std.。这些 descriptors 分别对应相倾向、电子结构、尺寸错配和弹性错配，共同构成高强标签的物理基础~\cite{Varvenne2016_StrengtheningFCC,Maresca2020_EdgeStrengtheningRHEA,Guo2011_VEC}。
+
+UTS-high 的 dependence plots 显示，electronegativity std. 在低到中等区间内提高正 SHAP contribution。Electronegativity spread 增大时，局域化学键合差异和 local chemical order tendency 增强，有助于提高位错滑移过程中的能垒；进一步增大后，强负混合相互作用和局域化学不均匀性可能引入 ordered/intermetallic competition，使强度增益呈现窗口型响应~\cite{Li2019_LCOStrengthening,Zhang2008_SolidSolutionRules,MaWu2019_HeterogeneityStrengthDuctility}。Melting point std. 在中等区间形成正贡献窗口，适度的 refractory/thermal-stability contrast 有利于提高高强记录中的热稳定性和固溶强化贡献；过大的熔点差异往往对应更强的元素分配、凝固偏析或相竞争倾向~\cite{Maresca2020_EdgeStrengtheningRHEA,Lee2021_EdgeDislocationRHEA,He2025_BCCFCC_RHEA}。Shear modulus std. 在达到一定阈值后明显抬升 UTS-high response，随后增益减缓，说明弹性错配对抗拉强度阈值具有强化作用，但其贡献会受到相稳定性和组织兼容性的共同限制~\cite{Varvenne2016_StrengtheningFCC,Maresca2020_EdgeStrengtheningRHEA,George2019_NatRev}。
+
+YS-high 的局部趋势与 UTS-high 相近，但响应形状更偏向屈服起始阶段。Atomic radius std. 和 shear modulus std. 的贡献在中等错配区间升高并逐渐平台化，说明屈服阈值对局域错配强化敏感，同时受到相稳定性和测试条件共同限制~\cite{Varvenne2016_StrengtheningFCC,Maresca2020_EdgeStrengtheningRHEA,Giles2022_RHEA}。屈服过程首先反映位错启动和早期滑移阻力，因此 size--elastic mismatch 对 YS-high 的影响更直接；UTS-high 还受到后续加工硬化能力、相结构稳定性和局部塑性协调的调制~\cite{Li2016_TRIPHEA,MaWu2019_HeterogeneityStrengthDuctility,George2019_NatRev}。YS-high 和 UTS-high 共享 size--elastic--phase descriptor backbone，同时保留 yield onset 和 ultimate strength 的不同力学含义。\(T_2\) 采用 paired strength-threshold evidence，能够同时覆盖两类高强响应。
+
+Fig.~\ref{fig:shap_descriptor_attribution}(e) 表明，EL-good 的 ductility-safety response 具有更分散的 descriptor origin。Test temperature、shear modulus std.、atomic/metallic radius mean、bulk modulus std.、melting point descriptors 和 atomic radius std. 位于 high-ranking descriptors 中。与 hardness 和 strength tasks 中较清晰的强化窗口相比，EL-good 的 dependence plots 呈现更强的区间交替：atomic radius std. 在低错配区间对 EL-good 有正贡献，进入中等错配后贡献下降，高端区域仅在少量 ductility-safe records 中出现局部恢复；melting point std. 和 metallic radius std. 从低到中等区间表现出明显减弱趋势。
+
+这种响应结构与 HEA/MPEA 中 strength--ductility response 的材料本质一致。适度的成分和弹性异质性可以促进位错储存、加工硬化和局部塑性协调；当尺寸/模量差异继续增大时，局部应力集中、脆性相竞争、界面塑性不匹配和应变局域的风险同步升高，延性安全窗口随之收窄~\cite{Li2016_TRIPHEA,MaWu2019_HeterogeneityStrengthDuctility,George2019_NatRev,Li2019_LCOStrengthening}。EL-good 的 SHAP pattern 因而与 Fig.~\ref{fig:surrogate_oof_diagnostics}(c) 中较宽的 calibration transition zone 相呼应，体现出 ductility-safety signal 对 testing context、elastic mismatch、size distribution 和 phase compatibility 的共同敏感性。\(T_3\) 在本文中承担 ductility-safety evidence，为高硬度和高强度候选引入安全侧筛选信号。
+
+Fig.~\ref{fig:shap_descriptor_attribution}(f) 将 phase-risk 的 multilabel response 聚合为 global SHAP attribution。VEC mean、composition-weighted VEC、cohesive energy mean、refractory-element fraction、atomic radius mean、\(\delta\)、boiling point mean 和 metallic radius descriptors 构成 phase-compatibility response 的主要 descriptor backbone。VEC mean 的 dependence plot 在低 VEC 与高 VEC 相区过渡附近出现窄的高贡献窗口，与 HEA phase maps 中 VEC 对 FCC/BCC tendency 的分区作用一致~\cite{Guo2011_VEC,Zhao2024DescriptorPhaseMap,Wang2025TwoStepHEAPhase}。Shear modulus mean 在高刚度区间提高 phase-risk SHAP contribution，说明 refractory-rich 和 BCC/intermetallic-prone chemistry 在模型中与高模量描述符相联系~\cite{Maresca2020_EdgeStrengtheningRHEA,Lee2021_EdgeDislocationRHEA,He2025_BCCFCC_RHEA}。Atomic radius mean 和 electronegativity mean 均呈现峰形响应，表明 phase-compatibility signal 在 solid-solution stability、ordered-phase tendency 和 intermetallic competition 交叠的 descriptor window 中最敏感~\cite{Zhang2008_SolidSolutionRules,Guo2011_VEC,Zhao2024DescriptorPhaseMap}。
+
+Label-wise SHAP 进一步把 phase-risk 分解为更具体的相标签响应。FCC、BCC 和 SS labels 主要受 VEC、valence-electron descriptors、radius statistics 和 composition-balance descriptors 控制，反映 solid-solution phase tendency 的电子结构和尺寸基础~\cite{Guo2011_VEC,Zhao2024DescriptorPhaseMap,Wang2025TwoStepHEAPhase}。B2 label 对 Ni\(\times\)Al、Al 和 Ni/(Al+Ti) 更敏感，\(L1_2\) label 则与 Ni/(Al+Ti)、Ni、electronegativity 和 ordered-phase readiness 共同相关，说明 Al/Ti design axis 通过 Ni--Al--Ti 化学比例进入 ordered-phase monitoring~\cite{Yang2021_BifunctionalNanoprecipitates,Sohail2025_FeNiCoAlTaML,He2025_BCCFCC_RHEA}。Laves-related attribution 更集中于 cohesive-energy contrast、metallic-radius range 和 size mismatch，符合 Laves/intermetallic formation 对原子尺寸差异和强负混合相互作用的敏感性~\cite{Zhang2008_SolidSolutionRules,Gao2024_LW_RHEA,He2025_BCCFCC_RHEA}。\(T_4\) phase-compatibility response 因而同时记录 solid-solution compatibility、B2/\(L1_2\) opportunity 和 Laves/intermetallic risk 的 descriptor-level signal。
+
+综合 Fig.~\ref{fig:shap_descriptor_attribution}，Fe--Co--Ni--Cr--Al--Ti 的 task-wise surrogate responses 可以归纳到几条相互交织的材料坐标上。Size mismatch 和 modulus mismatch 为 HV、YS 和 UTS 提供共同的 solid-solution strengthening axis；VEC、FCC/BCC stabilizer descriptors 和 refractory-element fraction 把 mechanical response 与 phase tendency 联系起来；Ni/(Al+Ti)、Ni\(\times\)Al、ordered-phase readiness 和 cohesive-energy descriptors 则把 Al/Ti 调控路径连接到 \(L1_2\) opportunity、B2 competition 和 Laves risk。近期高强高延性 MPEA 设计也表明，atomic-size misfit、高体积分数 \(L1_2\) nanoprecipitates 以及可变形 B2 precipitates 可以共同提高强度并维持加工硬化能力~\cite{Sohail2025_FeNiCoAlTaML,George2019_NatRev,Yang2021_BifunctionalNanoprecipitates}。在本文的筛选框架中，SHAP attribution 将六条 surrogate outputs 转化为 descriptor-resolved evidence：\(T_1\) 表征 hardness ranking 与 high-hardness retrieval，\(T_2\) 表征 paired strength thresholds，\(T_3\) 引入 ductility-safety filtering，\(T_4\) 追踪 phase-compatibility response。Fig.~\ref{fig:shap_descriptor_attribution} 因而为后续候选空间分析提供了材料坐标层，使多目标筛选能够围绕强化收益、强度阈值、延性安全和相兼容性四类可解释响应展开。
+
+\subsection{Applicability-aware candidate prioritization and validation-composition selection}
+\label{subsec:candidate_prioritization}
+
+机器学习辅助合金设计的核心任务之一，是将高维成分空间中的大量候选压缩为少量具有实验可执行性的验证成分。已有材料发现和 HEA/MPEA 设计研究表明，候选生成之后通常还需要结合 surrogate response、多目标排序、applicability-domain 审查和实验角色分配，才能把计算筛选结果转化为可追踪的 validation queue~\cite{Merchant2023_ScalingDeepLearningMaterialsDiscovery,Rao2022_MLHEADiscovery,Khatamsaz2023_ConstrainedMOBO}。基于这一方法学经验，Fig.~\ref{fig:shap_descriptor_attribution} 已先将六条 feature-optimized surrogate task lines 解析为 descriptor-resolved evidence，本节进一步将这些 evidence lines 投影到受限 Fe--Co--Ni--Cr--Al--Ti nominal candidate space 中。本文将 \(T_1\)--\(T_4\) 分别用于表征 hardness benefit、strength threshold、ductility safety 和 phase compatibility，并将 \(T_5\) 作为 applicability-boundary evidence 参与 candidate review，从而形成面向实验验证的 role-defined validation compositions。
+
+\input{figures/fig8/fig8}
+
+Fig.~\ref{fig:candidate_prioritization} 将 75{,}885 个 nominal candidates 映射到 composition-map coordinates 中。这里的 \(C_1^*\) 和 \(C_2^*\) 由 Fe、Co、Ni、Cr、Al 和 Ti 六元 nominal compositions 经过 clr transformation、standardization 和 robust display scaling 得到，用于展示受限候选空间内部的相对成分邻近关系。采用 clr-transformed coordinates 的依据来自 compositional-data analysis：合金成分属于 fixed-sum data，更适合通过 log-ratio-based representations 进行相对成分比较，而不宜直接视作无约束 Euclidean vectors~\cite{Aitchison1982_CompositionalData,Greenacre2021_CompositionalData}。在本文中，该 composition map 用于组织 candidate-space landscape 和 screening response distribution；实验相组成、actual coating composition 以及 coating-scale microstructure 仍需由后续实验验证提供证据。
+
+Fig.~\ref{fig:candidate_prioritization}(a) 以 \(S_{1-4}=\mathrm{mean}(T_1,T_2,T_3,T_4)\) 标记四个 Pareto objectives 的综合 response strength。较高 \(S_{1-4}\) 的 candidates 在 composition map 中表现出局部富集，并沿多个连续区域展开，说明 hardness benefit、strength threshold、ductility safety 和 phase compatibility 的联合响应集中在若干 nominal-composition neighborhoods 中。七个 validation compositions 分布在这些 response regions 的不同位置，使 validation set 同时覆盖 high-response boundary、near-domain phase-compatible region 和 ductility-preserving alternatives。
+
+Pareto sorting 进一步将这一 response landscape 转化为 front-structured priorities。以 \(T_1\)--\(T_4\) 为 objectives 的 non-dominated sorting 在 75{,}885 个 candidates 中得到 978 个 rank-0 candidates、1{,}217 个 rank-1 candidates 和 1{,}401 个 rank-2 candidates，其余 72{,}289 个 candidates 归入更低优先级区域。Fig.~\ref{fig:candidate_prioritization}(c) 显示，rank-0/1/2 candidates 并未集中在单一局部区域，而是沿 composition map 的多个区域分布，反映出 hardness benefit、strength threshold、ductility safety 和 phase compatibility 之间存在多种 non-dominated trade-off。Pareto front 在这里保留可比较的响应组合，使 candidate selection 能够围绕多类可实验检验的 materials roles 展开，而非提前压缩为单一 scalar optimum~\cite{Emmerich2018_MultiobjectiveOptimizationTutorial,Khatamsaz2023_ConstrainedMOBO}。
+
+Applicability-boundary evidence 为 Pareto-ranked candidates 提供了进一步的 review layer。Fig.~\ref{fig:candidate_prioritization}(b) 显示，\(T_5\) 在同一 composition map 中形成与 \(S_{1-4}\) 不完全重合的 support landscape。全候选空间中 near-domain candidates 为 12{,}927 个，占 17.0\%；out-of-domain 和 extreme-OOD candidates 分别为 50{,}388 个和 12{,}570 个。Rank-0 candidates 中 near-domain entries 为 124 个，占 rank-0 set 的 12.7\%。这一分布表明，高 response priority 与 literature-supported descriptor domain 之间存在分离，因此 \(T_5\) 在本节中提供 applicability-boundary evidence：near-domain entries 具有更强的 literature-derived descriptor support，out-of-domain entries 则作为 boundary validation positions 保留，用于评估高优先级计算信号在外推区域中的实验转移表现。Applicability-domain assessment 和 chemically motivated validation 对材料机器学习尤为关键，因为实验制备、组织表征和力学测试的成本通常显著高于计算筛选本身~\cite{Schultz2025_ApplicabilityDomain,MatFold2025}。
+
+Reference profiles 进一步将 front membership 和 domain support 转化为 validation roles。五类 profiles 在候选空间中的规模依次为：高强 profile 27{,}687、延性安全 profile 25{,}023、相兼容 profile 14{,}462、均衡强韧 profile 1{,}060 和边界探索 profile 7{,}653。不同 profiles 对 response strength、phase compatibility、ductility safety 和 applicability support 的偏重不同，使 candidate prioritization 从 Pareto front ranking 延伸到 role coverage。最终 validation set 采用 VC-1 至 VC-6 以及 VC-S1 七个 nominal compositions，其中五个来自 Pareto rank 0，两个来自 Pareto rank 1，覆盖相兼容、高强和延性安全三类 manuscript-facing roles。Table~\ref{tab:validation_compositions} consolidates the numerical context behind this prioritization step, including the Pareto-front distribution, applicability-domain counts, profile-pool sizes, and the \(T_1\)--\(T_5\) evidence scores of the seven role-defined validation compositions.
+
+\begin{table*}[!t]
+\centering
+\caption{Validation-composition summary and candidate-space context for applicability-aware prioritization.}
+\label{tab:validation_compositions}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{1.10}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{0.19\textwidth} c c c c c c c c >{\raggedright\arraybackslash}X@{}}
+\toprule
+VC & Nominal composition (at.\%) & Rank & Profile & AD & \(T_1\) & \(T_2\) & \(T_3\) & \(T_4\) & \(T_5\) & Validation role and rationale \\
+\midrule
+VC-1  & Fe25Co19Ni23Cr23Al4Ti6  & 0 & PS & ND  & 0.844 & 0.945 & 0.349 & 0.979 & 0.750 & Near-domain phase-safe validation entry with high \(T_4/T_5\) and strong \(T_2\). \\
+VC-2  & Fe18Co15Ni29Cr24Al7Ti7  & 1 & HS & OOD & 1.000 & 0.999 & 0.215 & 0.223 & 0.350 & High-strength boundary entry with maximal \(T_1/T_2\) and low phase/ductility support. \\
+VC-3  & Fe22Co15Ni35Cr18Al5Ti5  & 0 & DS & OOD & 0.748 & 0.539 & 0.646 & 0.619 & 0.350 & Ductility-safe balanced entry with intermediate \(T_2/T_3/T_4\) balance. \\
+VC-4  & Fe22Co21Ni32Cr16Al4Ti5  & 0 & DS & OOD & 0.541 & 0.457 & 0.751 & 0.979 & 0.350 & Ductility-safe and phase-compatible entry with high \(T_3/T_4\). \\
+VC-5  & Fe24Co20Ni23Cr23Al4Ti6  & 0 & PS & ND  & 0.712 & 0.956 & 0.396 & 0.979 & 0.750 & Local perturbation of VC-1 within the near-domain phase-safe route. \\
+VC-6  & Fe20Co16Ni34Cr24Al4Ti2  & 0 & DS & OOD & 0.434 & 0.292 & 0.971 & 0.933 & 0.350 & Ductility-preserving entry with highest \(T_3\) and high \(T_4\). \\
+VC-S1 & Fe19Co16Ni28Cr23Al6Ti8  & 1 & HS & OOD & 1.000 & 0.999 & 0.289 & 0.485 & 0.350 & High-strength composition-space reference and boundary entry. \\
+\bottomrule
+\end{tabularx}
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\footnotesize
+\(T_1\)--\(T_5\) denote hardness-benefit, strength-threshold, ductility-safety, phase-compatibility and applicability-boundary evidence, respectively. AD denotes applicability-domain status; ND, near-domain; OOD, out-of-domain; PS, phase-safe; HS, high-strength; DS, ductility-safe. Candidate-space context: 75{,}885 constrained nominal candidates; Pareto rank 0/1/2/lower-priority counts = 978/1{,}217/1{,}401/72{,}289; near-domain/out-of-domain/extreme-OOD counts = 12{,}927/50{,}388/12{,}570; rank-0 near-domain entries = 124 (12.7\%). Profile pool sizes: high-strength 27{,}687; ductility-safe 25{,}023; phase-safe 14{,}462; balanced strong-tough 1{,}060; boundary-exploration 7{,}653.
+\end{minipage}
+\end{table*}
+
+\input{figures/fig9/fig9}
+
+Fig.~\ref{fig:validation_evidence_heatmap} 以 evidence matrix 的形式展示同一组 validation compositions 的 \(T_1\)--\(T_5\) 组合。VC-1 和 VC-5 构成 near-domain phase-safe pair。二者均具有较高 \(T_4\) 和 \(T_5\)，同时保持较高 \(T_2\)，为 phase-compatible route 提供两个相邻但成分上存在局部扰动的 nominal entries。VC-2 和 VC-S1 定位于 high-strength boundary route。二者的 \(T_1\) 和 \(T_2\) 接近 1.0，而 \(T_3\)、\(T_4\) 和 \(T_5\) 相对较低，反映出高 hardness/strength response 与 phase compatibility、ductility safety 以及 applicability support 之间的边界型组合。VC-3、VC-4 和 VC-6 则覆盖 ductility-safe route 中的不同折中：VC-3 保留中等 strength、ductility-safety 和 phase-compatibility evidence，VC-4 兼具较高 \(T_3\) 与 \(T_4\)，VC-6 提供最高 \(T_3\) response 并保持较高 \(T_4\)。这一 evidence structure 使 validation set 具备明确的实验角色分布，而不只是高分候选的简单集合。
+
+综合 Fig.~\ref{fig:candidate_prioritization}、Fig.~\ref{fig:validation_evidence_heatmap} 和 Table~\ref{tab:validation_compositions}，本节完成了从 descriptor-interpretable surrogate responses 到 role-defined validation compositions 的转换。Fig.~\ref{fig:candidate_prioritization}(a) 建立 candidate-space response landscape，Fig.~\ref{fig:candidate_prioritization}(b) 引入 applicability-boundary support，Fig.~\ref{fig:candidate_prioritization}(c) 展示 Pareto-priority structure，Fig.~\ref{fig:validation_evidence_heatmap} 则并列呈现七个 validation entries 的 \(T_1\)--\(T_5\) evidence balance。由此得到的七个 nominal compositions 为后续实验提供了可追踪的 validation queue，可用于比较 high-strength、phase-safe 和 ductility-preserving routes 在 powder-to-coating composition transfer、phase constitution 和 mechanical response 中的表现。
 
 \subsection{Composition transfer and phase constitution}
 \label{subsec:composition-transfer-phase-constitution}
@@ -28,4 +127,3 @@
 \subsection{Mechanistic interpretation and transferability criteria}
 \label{subsec:mechanistic-interpretation-transferability}
 \placeholder{Discussion placeholder.}
-

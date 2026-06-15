@@ -1,0 +1,16 @@
+- official Fig.5a contains exactly two plotted layers: PASS
+- legend contains exactly two entries: PASS
+- no Controlled tuning sensitivity in figure: PASS
+- no tuning_delta in clean script: PASS
+- no orange segment in figure: PASS
+- no hatch pattern in figure: PASS
+- no 04_tuning_results.csv read by script: PASS
+- phase-risk uses micro PR-AUC 0.924->0.931596: PASS
+- no 0.704/0.707/0.8585 in source/script/figure labels: PASS
+- all endpoint labels readable: PASS
+- legend does not overlap bars or labels: PASS
+- no data changed: PASS
+- protected artifacts unchanged: PASS
+- Number of legend entries = 2
+- Number of barh calls for data layers = 2
+- Number of plotted bar segments = 12

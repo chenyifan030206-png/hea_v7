@@ -1,0 +1,43 @@
+candidate,found,index,score,valid_n,unique_n,x_iqr,shap_std,rank,fit_feasible,notes,task_name,mean_abs_shap_rank,selected_for_plot,reject_reason
+r_at mean,True,8.0,90,530.0,350.0,9.703655690951507,0.027378146791500114,1,True,,HV-high,1,True,
+r_met mean,True,0.0,90,530.0,346.0,9.933918848846275,0.02822576447459452,2,True,,HV-high,2,True,
+FCC prox.,True,4.0,90,530.0,163.0,0.701754385964912,0.027568280616727215,4,True,,HV-high,4,True,
+VEC,True,3.0,90,530.0,303.0,2.307204781352863,0.02289569245085555,5,True,,HV-high,5,True,
+VEC mean,True,16.0,90,530.0,303.0,2.307204781352863,0.020247813414879134,6,True,,HV-high,6,False,Lower score than top 4
+r_met std,True,11.0,90,530.0,366.0,3.121135226325517,0.028987966636033032,3,True,,HV-high,3,False,Lower score than top 4
+delta,True,6.0,90,530.0,369.0,2.218458791752948,0.019460153120786125,8,True,,HV-high,8,False,Lower score than top 4
+G std,True,5.0,90,530.0,348.0,12.298734134822421,0.019116178031172826,7,True,,HV-high,7,False,Lower score than top 4
+r_at mean,True,59.0,90,1067.0,366.0,19.55500196216451,0.023650778944772896,2,True,,YS-high,2,True,
+r_at std,True,60.0,90,1067.0,377.0,3.60807933931338,0.034669171395934804,1,True,,YS-high,1,True,
+VEC mean,True,69.0,90,1067.0,291.0,3.293023255813954,0.014757057357629893,8,True,,YS-high,8,True,
+G std,True,93.0,90,1067.0,353.0,17.06730204003821,0.021391666509490037,4,True,,YS-high,4,True,
+K std,True,88.0,90,1067.0,382.0,18.189923250742858,0.015664985181302427,7,True,,YS-high,7,False,Lower score than top 4
+FCC prox.,True,108.0,90,1067.0,137.0,0.7228915662650601,0.018513441808061564,5,True,,YS-high,5,False,Lower score than top 4
+BCC/B2 prox.,True,109.0,90,1067.0,184.0,0.6590909090909091,0.016826949801154175,6,True,,YS-high,6,False,Lower score than top 4
+T melt std,True,74.0,90,1067.0,395.0,202.00209165954288,0.022317286104622833,3,True,,YS-high,3,False,Lower score than top 4
+r_at mean,True,57.0,90,538.0,221.0,16.611111111111086,0.01290646115319704,7,True,,UTS-high,7,True,
+VEC mean,True,68.0,90,538.0,184.0,3.49101420876885,0.027522682730866364,3,True,,UTS-high,3,True,
+r_at std,True,58.0,90,538.0,228.0,4.097093167465497,0.02889670605062945,2,True,,UTS-high,2,True,
+FCC prox.,True,110.0,90,538.0,102.0,0.75,0.032762298080775555,1,True,,UTS-high,1,True,
+G std,True,93.0,90,538.0,205.0,14.19043049113241,0.02234625336691169,5,True,,UTS-high,5,False,Lower score than top 4
+Base sum,True,108.0,90,538.0,93.0,0.6970260223048326,0.021095867699080284,6,True,,UTS-high,6,False,Lower score than top 4
+BCC/B2 prox.,True,111.0,90,538.0,109.0,0.5696634861711279,0.024787366232524376,4,True,,UTS-high,4,False,Lower score than top 4
+T melt std,True,73.0,83,538.0,238.0,223.34186568276903,0.013866134873657949,9,True,,UTS-high,9,False,Lower score than top 4
+chi std,True,64.0,83,538.0,221.0,0.045368632001192136,0.0143961094529874,10,True,,UTS-high,10,False,Lower score than top 4
+r_at std,True,21.0,90,617.0,241.0,4.097093167465497,0.029783960689339768,1,True,,EL-good,1,True,
+chi mean,True,25.0,90,617.0,240.0,0.21166666666666645,0.022253788973363078,7,True,,EL-good,7,True,
+T melt std,True,27.0,90,617.0,253.0,181.16218947704064,0.028270458754280525,2,True,,EL-good,2,True,
+T melt mean,True,26.0,90,617.0,253.0,538.2112850971926,0.024126942354200584,6,True,,EL-good,6,True,
+Al at.%,True,1.0,83,617.0,74.0,0.0999099909990999,0.02301496916549671,9,True,,EL-good,9,False,Lower score than top 4
+FCC prox.,True,46.0,73,617.0,112.0,0.75,0.009701142167393309,23,True,,EL-good,23,False,Lower score than top 4
+r_met mean,True,23.0,60,617.0,11.0,10.0,0.006166798469928265,31,True,,EL-good,31,False,Lower score than top 4
+atomic_number_std,False,,-1,,,,,-1,,Not found in intrinsic features,EL-good,-1,False,Not found in intrinsic features
+r_at mean,True,62.0,85,1500.0,673.0,17.683866279069747,0.006742913222690039,3,True,,phase-risk,3,True,
+VEC mean,True,75.0,85,1500.0,495.0,3.325349301317365,0.007466027424887621,1,True,,phase-risk,1,True,
+G mean,True,102.0,85,1500.0,685.0,32.586349755317265,0.0055739444518502265,2,True,,phase-risk,2,True,
+chi mean,True,70.0,85,1500.0,657.0,0.21340501698180248,0.0031391071822935955,5,True,,phase-risk,5,True,
+L12_readiness_he,True,124.0,85,1500.0,193.0,0.015093010678305046,0.005333701059098143,4,True,,phase-risk,4,False,Lower score than top 4
+Fe at.%,True,14.0,78,1500.0,164.0,0.2,0.005055423221118305,9,True,,phase-risk,9,False,Lower score than top 4
+boiling_point_K,True,85.0,73,1500.0,785.0,1171.8461847207082,0.002992467626240786,17,True,,phase-risk,17,False,Lower score than top 4
+FCC prox.,True,120.0,70,1500.0,245.0,0.7233338319994016,0.0038986194100910027,28,True,,phase-risk,28,False,Lower score than top 4
+Base sum,True,118.0,70,1500.0,230.0,0.6000000000000001,0.0032365567743126247,25,True,,phase-risk,25,False,Lower score than top 4

@@ -1,0 +1,133 @@
+raw_feature,display_feature,mean_abs_shap,kept_for_display,task
+at_Ag,Ag at.%,1.0350106340696634e-05,True,phase-risk
+at_Al,Al at.%,0.003381875475073561,True,phase-risk
+at_Au,Au at.%,5.048270079391984e-06,True,phase-risk
+at_B,B at.%,0.00010141507658127434,True,phase-risk
+at_Be,Be at.%,3.245473123082243e-06,True,phase-risk
+at_C,C at.%,9.29137840709405e-05,True,phase-risk
+at_Ca,Ca at.%,5.962823714531706e-06,True,phase-risk
+at_Cd,Cd at.%,2.8989337584107925e-06,True,phase-risk
+at_Ce,Ce at.%,1.3986175308045046e-06,True,phase-risk
+at_Co,Co at.%,0.0019337387850304534,True,phase-risk
+at_Cr,Cr at.%,0.004224966265789227,True,phase-risk
+at_Cu,Cu at.%,0.0014722533189427214,True,phase-risk
+at_Dy,Dy at.%,2.708625246464199e-06,True,phase-risk
+at_Er,Er at.%,0.0,True,phase-risk
+at_Fe,Fe at.%,0.0058627577333634434,True,phase-risk
+at_Ga,Ga at.%,1.8809711685786795e-06,True,phase-risk
+at_Gd,Gd at.%,3.890867128084525e-06,True,phase-risk
+at_Ge,Ge at.%,2.211918049989712e-06,True,phase-risk
+at_Hf,Hf at.%,0.00040690491890801324,True,phase-risk
+at_Ho,Ho at.%,8.432986231592185e-07,True,phase-risk
+at_In,In at.%,7.983862752270256e-07,True,phase-risk
+at_La,La at.%,2.0006519675893394e-06,True,phase-risk
+at_Li,Li at.%,6.341017392759606e-05,True,phase-risk
+at_Lu,Lu at.%,1.0832740430712342e-06,True,phase-risk
+at_Mg,Mg at.%,0.00013792955045892498,True,phase-risk
+at_Mn,Mn at.%,0.0011293448768632387,True,phase-risk
+at_Mo,Mo at.%,0.0006486005851432377,True,phase-risk
+at_N,N at.%,4.745083857553793e-06,True,phase-risk
+at_Na,Na at.%,0.0,True,phase-risk
+at_Nb,Nb at.%,0.002457351771152895,True,phase-risk
+at_Nd,Nd at.%,2.5671352015625265e-06,True,phase-risk
+at_Ni,Ni at.%,0.005310847333208882,True,phase-risk
+at_Pb,Pb at.%,1.48807455295245e-07,True,phase-risk
+at_Pd,Pd at.%,1.8000226749878677e-05,True,phase-risk
+at_Pt,Pt at.%,4.721576869341016e-05,True,phase-risk
+at_Re,Re at.%,5.405978984075404e-06,True,phase-risk
+at_Rh,Rh at.%,8.861090816025616e-07,True,phase-risk
+at_Ru,Ru at.%,1.010406296719697e-07,True,phase-risk
+at_Sc,Sc at.%,4.571733877020463e-06,True,phase-risk
+at_Si,Si at.%,0.00025238373018832334,True,phase-risk
+at_Sn,Sn at.%,3.7182015498287445e-05,True,phase-risk
+at_Ta,Ta at.%,0.00042861080609068585,True,phase-risk
+at_Tb,Tb at.%,1.2538545123110054e-06,True,phase-risk
+at_Ti,Ti at.%,0.0022140948732891448,True,phase-risk
+at_V,V at.%,0.0008018788072546881,True,phase-risk
+at_W,W at.%,0.00014722579688650076,True,phase-risk
+at_Y,Y at.%,1.9572780332607316e-05,True,phase-risk
+at_Yb,Yb at.%,1.8051498960137226e-06,True,phase-risk
+at_Zn,Zn at.%,0.00021485919820072308,True,phase-risk
+at_Zr,Zr at.%,0.0005706003731122594,True,phase-risk
+n_elements,n_elements,0.0025934492047084263,True,phase-risk
+max_fraction,max_fraction,0.0033427787266105944,True,phase-risk
+min_nonzero_fraction,min_nonzero_frac,0.0029255531384413257,True,phase-risk
+top2_fraction_sum,top2_fraction_su,0.004165286123616222,True,phase-risk
+top3_fraction_sum,top3_fraction_su,0.003886519280022167,True,phase-risk
+herfindahl_index,herfindahl_index,0.0037409504466271826,True,phase-risk
+equiatomicity_score,equiatomicity_sc,0.0032522832371356196,True,phase-risk
+atomic_number_weighted_mean,atomic_number,0.006011702220882614,True,phase-risk
+atomic_number_weighted_std,atomic_number_st,0.004646030793946134,True,phase-risk
+atomic_number_min,atomic_number_mi,0.0019901959466404585,True,phase-risk
+atomic_number_max,atomic_number_ma,0.001235194332464814,True,phase-risk
+atomic_number_range,atomic_number_ra,0.001966580768235289,True,phase-risk
+atomic_radius_weighted_mean,r_at mean,0.007114011809249862,True,phase-risk
+atomic_radius_weighted_std,r_at std,0.005106197610411955,True,phase-risk
+atomic_radius_min,r_at mean,0.0014270890212858495,False,phase-risk
+atomic_radius_max,r_at mean,0.002514618170893283,False,phase-risk
+atomic_radius_range,r_at mean,0.004309919797295921,False,phase-risk
+metallic_radius_weighted_std,r_met std,0.0039021422337791904,True,phase-risk
+metallic_radius_min,r_met mean,0.0016334085996431006,False,phase-risk
+metallic_radius_range,r_met mean,0.004326789183087034,True,phase-risk
+electronegativity_pauling_weighted_mean,chi mean,0.006695129178688496,True,phase-risk
+electronegativity_pauling_weighted_std,chi std,0.0053216374042071,True,phase-risk
+electronegativity_pauling_min,chi mean,0.0021565305503547095,False,phase-risk
+electronegativity_pauling_max,chi mean,0.001063916141028228,False,phase-risk
+electronegativity_pauling_range,chi mean,0.0012330546169753921,False,phase-risk
+valence_electrons_weighted_mean,VEC mean,0.007764678285394639,True,phase-risk
+valence_electrons_weighted_std,VEC std,0.004608358142526203,True,phase-risk
+valence_electrons_min,VEC mean,0.0007284035203792668,False,phase-risk
+valence_electrons_max,VEC mean,0.0019512588123386033,False,phase-risk
+valence_electrons_range,VEC mean,0.0015994751754559715,False,phase-risk
+melting_point_K_weighted_mean,T melt mean,0.00494162366880313,True,phase-risk
+melting_point_K_weighted_std,T melt std,0.003393169291487894,True,phase-risk
+melting_point_K_min,T melt mean,0.001195811903541086,False,phase-risk
+melting_point_K_max,T melt mean,0.0021876552028400795,False,phase-risk
+melting_point_K_range,T melt mean,0.0019507858390285626,False,phase-risk
+boiling_point_K_weighted_mean,boiling_point_K,0.004836037069437803,True,phase-risk
+boiling_point_K_weighted_std,boiling_point_K_,0.005510367295927144,True,phase-risk
+boiling_point_K_min,boiling_point_K_,0.0019873662583414094,False,phase-risk
+boiling_point_K_max,boiling_point_K_,0.0024257565908936416,False,phase-risk
+boiling_point_K_range,boiling_point_K_,0.0022597645941012127,False,phase-risk
+density_g_cm3_weighted_mean,density_g_cm3,0.004411853132438795,True,phase-risk
+density_g_cm3_weighted_std,density_g_cm3_st,0.0034686909291028367,True,phase-risk
+density_g_cm3_min,density_g_cm3_mi,0.0013412927141669517,True,phase-risk
+density_g_cm3_max,density_g_cm3_ma,0.0013226325632235026,True,phase-risk
+density_g_cm3_range,density_g_cm3_ra,0.002043929284893425,True,phase-risk
+cohesive_energy_kj_mol_max,cohesive_energy_,0.004035830376859602,False,phase-risk
+cohesive_energy_kj_mol_range,cohesive_energy_,0.005179442735040428,True,phase-risk
+bulk_modulus_GPa_weighted_mean,K mean,0.004879812295502346,True,phase-risk
+bulk_modulus_GPa_weighted_std,K std,0.004518123689653291,True,phase-risk
+bulk_modulus_GPa_min,K mean,0.0016428278577674453,False,phase-risk
+bulk_modulus_GPa_max,K mean,0.0006467830126608567,False,phase-risk
+bulk_modulus_GPa_range,K mean,0.0013529431959403884,False,phase-risk
+shear_modulus_GPa_weighted_mean,G mean,0.007348618332550629,True,phase-risk
+shear_modulus_GPa_weighted_std,G std,0.004331851998821091,True,phase-risk
+shear_modulus_GPa_min,G mean,0.002246741489745347,False,phase-risk
+shear_modulus_GPa_max,G mean,0.0015453130146362319,False,phase-risk
+shear_modulus_GPa_range,G mean,0.00266203057894534,False,phase-risk
+delta_h_mix_pair_coverage,delta_h_mix_pair,0.0,True,phase-risk
+delta_h_mix_available_pair_count,delta_h_mix_avai,0.0,True,phase-risk
+omega_missing_flag,omega_missing_fl,0.0,True,phase-risk
+Al_plus_Ti,Al+Ti,0.0025833865142332155,True,phase-risk
+Al_over_Ti_safe,Al/Ti,0.00043804332047500666,True,phase-risk
+Ni_over_AlTi_safe,Ni/(Al+Ti),0.006035546180403851,True,phase-risk
+Cr_over_AlTi_safe,Cr_over_AlTi_saf,0.0030547638149601686,True,phase-risk
+Ni_times_Al,Ni_times_Al,0.0036118792374270244,True,phase-risk
+Ni_times_Ti,Ni_times_Ti,0.0007853025802786968,True,phase-risk
+Cr_times_Al,Cr_times_Al,0.002112836961124818,True,phase-risk
+Cr_times_Ti,Cr_times_Ti,0.001343388955196783,True,phase-risk
+FeCoNi_sum,Base sum,0.004307379716171605,False,phase-risk
+FeCoNiCr_sum,Base sum,0.006506638066235793,True,phase-risk
+FCC_stabilizer_sum,FCC prox.,0.004162341450855698,True,phase-risk
+BCC_B2_stabilizer_sum,BCC/B2 prox.,0.0034842410444693808,True,phase-risk
+refractory_fraction,Refractory,0.003629366764647748,True,phase-risk
+light_element_fraction,Light el.,0.002885244995528815,True,phase-risk
+L12_readiness_heuristic,L12_readiness_he,0.006790606711153681,True,phase-risk
+B2_risk_heuristic,B2_risk_heuristi,0.0028062206743590264,True,phase-risk
+Laves_risk_heuristic,Laves_risk_heuri,0.002813166609762734,True,phase-risk
+proc_WROUGHT,proc_WROUGHT,0.0,True,phase-risk
+proc_POWDER,proc_POWDER,0.0,True,phase-risk
+proc_AM_OR_LASER,proc_AM_OR_LASER,0.0,True,phase-risk
+proc_OTHER,proc_OTHER,0.0,True,phase-risk
+proc_UNKNOWN,proc_UNKNOWN,0.0,True,phase-risk

@@ -1,0 +1,7 @@
+task,threshold,task_type,notes
+HV regression,NA,regression,Confusion matrix not applicable; regression error metrics (RMSE, MAE) used
+HV-high,0.5,binary,Confusion-matrix summary not available; per-sample OOF predictions not saved. F1/balanced_accuracy at 0.5 from benchmark aggregate: F1=0.862, balanced_accuracy=0.895.
+YS-high,0.5,binary,Confusion-matrix summary not available; per-sample OOF predictions not saved. F1/balanced_accuracy at 0.5 from benchmark aggregate: F1=0.798, balanced_accuracy=0.852.
+UTS-high,0.5,binary,Confusion-matrix summary not available; per-sample OOF predictions not saved. F1/balanced_accuracy at 0.5 from benchmark aggregate: F1=0.773, balanced_accuracy=0.836.
+EL-good,0.5,binary,Confusion-matrix summary not available; per-sample OOF predictions not saved. F1/balanced_accuracy at 0.5 from benchmark aggregate: F1=0.777, balanced_accuracy=0.776.
+phase-risk,0.5,multilabel,Confusion-matrix summary not available; per-sample OOF predictions not saved. Label-wise PR-AUC provided in S4_1_PHASE_RISK_LABELWISE_METRICS.csv.

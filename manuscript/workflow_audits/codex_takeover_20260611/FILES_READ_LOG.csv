@@ -1,0 +1,61 @@
+file_path,file_exists,file_type,role,read_status,key_findings,modified
+manuscript/PROJECT_HANDOFF_LOG.md,TRUE,md,primary handoff,read,"Project control log; defines single mainline, protected boundaries, 7 VC policy, recent actions; updated with Codex takeover entry",YES
+manuscript/REPOSITORY_MANAGEMENT.md,TRUE,md,repository control,read,"Defines folder roles, figure-output policy, material-pool linkage to snapshot_20260608, and legacy figure path issue",NO
+manuscript/RESTORE_AND_PROTECTION_NOTES.md,FALSE,md,requested root protection file,missing,"Not present at root; corresponding snapshot file read",NO
+manuscript/material_pool_repository/snapshot_20260608/RESTORE_AND_PROTECTION_NOTES.md,TRUE,md,protection source,read,"Frozen models, feature selections, candidate predictions, T1-T5, Pareto, profiles, VCs protected; experimental raw data not present",NO
+manuscript/MATERIAL_POOL_COMPLETENESS_LEDGER.md,FALSE,md,requested root completeness ledger,missing,"Not present at root; corresponding snapshot file read",NO
+manuscript/material_pool_repository/snapshot_20260608/MATERIAL_POOL_COMPLETENESS_LEDGER.md,TRUE,md,material completeness,read,"S4.1 written; S4.2 ready; S4.3 writing-ready; S4.4 partial in snapshot; S3.5 and S4.5-S4.7 blocked",NO
+manuscript/MISSING_DATA_ACQUISITION_LOG.md,FALSE,md,requested root missing-data log,missing,"Not present at root; corresponding snapshot file read",NO
+manuscript/material_pool_repository/snapshot_20260608/MISSING_DATA_ACQUISITION_LOG.md,TRUE,md,missing-data log,read,"Experimental data not present: EDS, XRD, TEM, hardness, tensile, laser-cladding process details",NO
+manuscript/CONSISTENCY_RECHECK_AFTER_REGISTRY.md,FALSE,md,requested root consistency recheck,missing,"Not present at root; corresponding snapshot file read",NO
+manuscript/material_pool_repository/snapshot_20260608/CONSISTENCY_RECHECK_AFTER_REGISTRY.md,TRUE,md,consistency check,read,"S4.1/S4.2/S3.2/S3.4 mostly pass; robust percentile bounds pending; prior main build reported 15 pages",NO
+manuscript/material_pool_repository/MATERIAL_POOL_REPOSITORY_INDEX.md,TRUE,md,material-pool index,read,"Current snapshot is snapshot_20260608; registry, ledger, active TeX dependencies, pending ledger listed",NO
+manuscript/material_pool_repository/snapshot_20260608/MATERIAL_POOL_REPOSITORY_REGISTRY.csv,TRUE,csv,master registry,read,"Registry includes sample counts, feature counts, locked metrics, candidate and VC records",NO
+manuscript/material_pool_repository/snapshot_20260608/ACTIVE_TEX_DEPENDENCIES.csv,TRUE,csv,active dependency map,read,"Lists sections 01--05, styles, fig1--fig5 and SI Spearman dependencies; old tables commented out",NO
+manuscript/material_pool_repository/snapshot_20260608/PENDING_DATA_AND_DECISION_LEDGER.csv,TRUE,csv,pending ledger,read,"Open: T1-T5 normalization bounds, experimental data, candidate-space script verification; resolved: 7-vs-10 lineage",NO
+manuscript/material_pool_repository/snapshot_20260608/MANUSCRIPT_SECTION_READINESS_MATRIX.csv,TRUE,csv,section readiness,read,"S4.3 writing-ready; S4.4 source-ready in snapshot; experimental sections blocked; conclusions pending",NO
+manuscript/workflow_audits/repository_management_20260609/CURRENT_MANUSCRIPT_STRUCTURE_REPORT.md,TRUE,md,repository audit,read,"80+ audit directories, 202 legacy demo paths in formal figures, figures_demo proposed but not created",NO
+manuscript/workflow_audits/s4_2_metric_lock_phase_micro_20260609/S4_2_METRIC_LOCK_REPORT.md,TRUE,md,S4.2 metric lock,read,"V2 per-seed values locked; sealed metrics do not use; phase-risk macro for feature optimization and micro for OOF diagnostics",NO
+manuscript/workflow_audits/s4_2_fig5_plotting_layer_alignment_20260609/FIG5_STACKED_WITH_TUNING_QA.md,TRUE,md,Fig.5 QA,read,"Later QA says phase-risk uses FS0 micro 0.924 and optimized micro 0.931596; conflicts with metric-lock guidance",NO
+manuscript/workflow_audits/s4_3_fig7_source_package_20260610/S4_3_SHAP_METHOD_AND_BOUNDARY_REPORT.md,TRUE,md,S4.3 SHAP audit,read,"SHAP computed read-only from frozen models; attribution not causal; source package complete",NO
+manuscript/workflow_audits/s4_3_fig7_source_package_20260610/S4_3_APPLICABILITY_EVIDENCE_STATUS.md,TRUE,md,S4.3 applicability status,read,"Fig.7 is SHAP only; OOD/calibration/Track A-B are T5 diagnostics to integrate in prose/SI",NO
+manuscript/workflow_audits/s4_3_t5_applicability_domain_completion_20260610/S4_3_T5_CLAIM_BOUNDARY_REPORT.md,TRUE,md,T5 boundary audit,read,"T5 is applicability-boundary evidence, not Pareto objective; cannot prove phase or experimental performance",NO
+manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/README.md,TRUE,md,S4.4 lineage audit,read,"Decision USE_7_VC_MAINLINE; 10 REP are derived representative set",NO
+manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_VALIDATION_SET_DECISION.md,TRUE,md,S4.4 VC decision,read,"7 VCs are mainline; 10 REP are audit/reserve context; no manuscript replacement",NO
+manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_VERSION_LINEAGE_REPORT.md,TRUE,md,S4.4 lineage report,read,"7-VC to 10-REP mapping and candidate IDs traced; VC naming remains manuscript-facing",NO
+manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_FIGURE_TABLE_SOURCE_PLAN.md,TRUE,md,S4.4 figure/table plan,read,"Fig.8 and Table 3 source plan ready; Fig.8 script generation was pending in audit",NO
+manuscript/latex/main_elsevier.tex,TRUE,tex,main manuscript entry,read,"Inputs styles then sections 01--05; table inputs commented out; bibliography path bib/references",NO
+manuscript/latex/supplementary_information.tex,TRUE,tex,SI entry,read,"Standalone SI entry inputs only figures/si_spearman/figS_taskwise_spearman_maps",NO
+manuscript/latex/sections/01_introduction.tex,TRUE,tex,active section,read,"Chinese Introduction with citations and high-risk experimental closure language",NO
+manuscript/latex/sections/02_collaborative_screening_framework.tex,TRUE,tex,active section,read,"Framework section; inputs Fig.1; emphasizes validation-priority not single optimum",NO
+manuscript/latex/sections/03_materials_methods.tex,TRUE,tex,active section,read,"Methods include data, descriptors, surrogate modeling, candidate prioritization, and laser-cladding validation subsection",NO
+manuscript/latex/sections/04_results_discussion.tex,TRUE,tex,active section,read,"Contains S4.1--S4.4 prose, Fig.7/Fig.8/Fig.9 inputs, Table validation_compositions, and placeholder experimental subsections",NO
+manuscript/latex/sections/05_conclusions.tex,TRUE,tex,active section,read,"Conclusion remains placeholder",NO
+manuscript/latex/bib/references.bib,TRUE,bib,bibliography,read,"96 BibTeX entries detected; no edits performed",NO
+manuscript/latex/styles/journal_macros.tex,TRUE,tex,style,read,"Defines placeholders and cross-reference macros",NO
+manuscript/latex/styles/notation.tex,TRUE,tex,style,read,"Defines HV, YS, UTS, EL, R2, PR-AUC, FeCoNiCrAlTi macros; substrate macro says 316L stainless steel",NO
+manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,TRUE,md,planning,read,"Defines 7 VC table and framework mainline; referenced by lineage audits",NO
+manuscript/latex/planning/final_figure_table_plan_vc_mainline.md,TRUE,md,planning,read,"Figure/table planning source; no edits",NO
+manuscript/latex/planning/final_section_title_map_vc_mainline.md,TRUE,md,planning,read,"Section-title map; no edits",NO
+manuscript/latex/figures/fig1/fig1_framework.tex,TRUE,tex,figure wrapper,read,"Active Fig.1 wrapper label fig:framework",NO
+manuscript/latex/figures/fig2/fig2_descriptor_feature.tex,TRUE,tex,figure wrapper,read,"Active Fig.2 wrapper label fig:descriptor_feature",NO
+manuscript/latex/figures/fig3/fig3_model_benchmark.tex,TRUE,tex,figure wrapper,read,"Active Fig.3 wrapper contains internal terms greenleaf/dummy/deconflicted in caption; no edit made",NO
+manuscript/latex/figures/fig4/fig4_data_task_role.tex,TRUE,tex,figure wrapper,read,"Active Fig.4 wrapper label fig:data_task_role",NO
+manuscript/latex/figures/fig5/fig5.tex,TRUE,tex,figure wrapper,read,"Active Fig.5 wrapper says phase-risk uses micro PR-AUC; conflict with metric-lock audit noted",NO
+manuscript/latex/figures/fig6/fig6.tex,TRUE,tex,figure wrapper,read,"Active Fig.6 OOF diagnostics wrapper label fig:surrogate_oof_diagnostics",NO
+manuscript/latex/figures/fig7/fig7.tex,TRUE,tex,figure wrapper,read,"Active Fig.7 SHAP wrapper label fig:shap_descriptor_attribution",NO
+manuscript/latex/figures/fig8/fig8.tex,TRUE,tex,figure wrapper,read,"Active Fig.8 wrapper exists and is untracked in git status; no edit made",NO
+manuscript/latex/figures/fig9/fig9.tex,TRUE,tex,figure wrapper,read,"Active Fig.9 wrapper exists and is untracked in git status; no edit made",NO
+local_skills/hea-v7-work-logging-gate/SKILL.md,TRUE,md,local skill,read,"Requires audit package and handoff update for substantive tasks",NO
+local_skills/hea-v7-figure-style/SKILL.md,TRUE,md,local skill,read,"Requires figure contract, source provenance, export QA, no unsupported visual claims",NO
+local_skills/hea-v7-literature-writing-audit/SKILL.md,TRUE,md,local skill,read,"Requires material-pool verification before prose; no fabricated citations or overclaims",NO
+docs/latex_governance/PROJECT_LATEX_EXECUTION_RULES.md,TRUE,md,latex governance,read,"XeLaTeX/BibTeX build route, caption/cross-ref/float rules, format preflight required after edits",NO
+manuscript/FORMAT_GOVERNANCE_ELSEVIER.md,TRUE,md,format governance,read,"Elsevier elsarticle source hierarchy, XeLaTeX, numeric BibTeX, figure/table standards",NO
+manuscript/FORMAT_PREFLIGHT_CHECKLIST.md,TRUE,md,preflight checklist,read,"Build, citation/reference, figure/table, layout and content checks",NO
+docs/skill_governance/EXTERNAL_SKILL_AUDIT.md,TRUE,md,skill governance,read,"External skills not copied; HEA_v7 rules override generic/Nature conventions",NO
+docs/skill_governance/LOCAL_SKILL_CUSTOMIZATION_REPORT.md,TRUE,md,skill governance,read,"Local HEA_v7 skills are customized from project rules; no external text copied",NO
+C:/Users/user/Downloads/chatgpt-2026-06-09.json,TRUE,json,historical chat,located,"Located for history/style context only; not used as factual source",NO
+C:/Users/user/Downloads/chatgpt-2026-06-09(1).json,TRUE,json,historical chat,located,"Located for history/style context only; not used as factual source",NO
+C:/Users/user/Downloads/chatgpt-2026-06-10.json,TRUE,json,historical chat,located,"Located for history/style context only; not used as factual source",NO
+C:/Users/user/Downloads/chatgpt-2026-06-11.json,TRUE,json,historical chat,located,"Located for history/style context only; not used as factual source",NO
+C:/Users/user/Downloads/chatgpt-2026-06-11(1).json,TRUE,json,historical chat,located,"Located for history/style context only; not used as factual source",NO

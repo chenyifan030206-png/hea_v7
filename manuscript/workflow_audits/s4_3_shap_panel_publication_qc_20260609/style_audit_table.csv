@@ -1,0 +1,6 @@
+task,bar_color,cmap_low,cmap_high,actual_bar_color,pass
+HV-high,#9C6B30,#4B2E83,#E57200,#9C6B30,PASS
+YS-high,#2F6F8F,#084C61,#F2B134,#2F6F8F,PASS
+UTS-high,#8C2D3E,#2C7BB6,#B2182B,#8C2D3E,PASS
+EL-good,#6E4A8E,#542788,#E08214,#6E4A8E,PASS
+phase-risk,#6B5A7A,#FFF7BC,#2D004B,#6B5A7A,PASS

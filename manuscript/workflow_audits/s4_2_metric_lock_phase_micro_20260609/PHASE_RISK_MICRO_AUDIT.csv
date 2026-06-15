@@ -1,0 +1,6 @@
+comparison_type,variant,y_true_file,y_score_file,label_order_source,n_samples,n_labels,seed_scope,split_scope,micro_pr_auc,micro_roc_auc,computable,status,notes
+feature_optimization,FS0,03_full_benchmark_results.csv,NOT_AVAILABLE,N/A,4957,9,20260509,single-seed,N/A,N/A,no,UNAVAILABLE_SAME_SOURCE,Only seed-level aggregate macro PR-AUC available; per-sample predictions for FS0 were not saved
+feature_optimization,optimized,S4_1_PHASE_RISK_OOF_PREDICTIONS.csv,S4_1_PHASE_RISK_OOF_PREDICTIONS.csv,phase_risk_internal.csv column order,4957,9,"20260509,20260510",3-fold KFold per seed,0.9316,0.9752,yes,COMPUTED,OOF per-sample predictions exist for optimized model only
+tuning_sensitivity,baseline_config,04_tuning_results.csv,NOT_AVAILABLE,N/A,4957,9,20260509,single-seed,N/A,N/A,no,UNAVAILABLE_SAME_SOURCE,Only seed-level macro PR-AUC; per-sample predictions not saved for tuning_candidate=0
+tuning_sensitivity,tuning_candidate,04_tuning_results.csv,NOT_AVAILABLE,N/A,4957,9,20260509,single-seed,N/A,N/A,no,UNAVAILABLE_SAME_SOURCE,Only seed-level macro PR-AUC; per-sample predictions not saved for tuning_candidate=1
+oof_final,final_oof,S4_1_PHASE_RISK_OOF_PREDICTIONS.csv,S4_1_PHASE_RISK_OOF_PREDICTIONS.csv,phase_risk_internal.csv column order,4957,9,"20260509,20260510",3-fold KFold per seed,0.9316,0.9752,yes,COMPUTED,Seed-averaged per-sample predictions

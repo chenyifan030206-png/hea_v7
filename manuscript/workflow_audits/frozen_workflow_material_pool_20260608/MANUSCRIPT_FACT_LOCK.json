@@ -1,0 +1,58 @@
+{
+  "project": "HEA_v7",
+  "date": "2026-06-08",
+  "frozen_facts": {
+    "task_counts": {
+      "HV regression": {"samples": 530, "unique_comps": 362, "features": 50, "type": "regression", "evidence": "T1"},
+      "HV-high": {"samples": 530, "unique_comps": 362, "features": 120, "type": "binary", "threshold": 586, "positive": 159, "negative": 371, "evidence": "T1"},
+      "YS-high": {"samples": 1067, "unique_comps": 780, "features": 135, "type": "binary", "threshold": 1170, "positive": 322, "negative": 745, "evidence": "T2"},
+      "UTS-high": {"samples": 538, "unique_comps": 499, "features": 137, "type": "binary", "threshold": 1344, "positive": 162, "negative": 376, "evidence": "T2"},
+      "EL-good": {"samples": 617, "unique_comps": 549, "features": 62, "type": "binary", "threshold": 27.5, "positive": 309, "negative": 308, "evidence": "T3"},
+      "phase-risk": {"samples": 4957, "unique_comps": 2706, "features": 148, "type": "multilabel", "evidence": "T4"}
+    },
+    "phase_labels": {
+      "SS": {"count": 4090, "prevalence": 0.825},
+      "FCC": {"count": 3680, "prevalence": 0.742},
+      "BCC": {"count": 2373, "prevalence": 0.479},
+      "IM": {"count": 1098, "prevalence": 0.221},
+      "B2": {"count": 1275, "prevalence": 0.257},
+      "L12": {"count": 885, "prevalence": 0.179},
+      "Laves": {"count": 425, "prevalence": 0.086},
+      "Sigma": {"count": 283, "prevalence": 0.057},
+      "Unknown": {"count": 251, "prevalence": 0.051}
+    },
+    "feature_optimization": {
+      "HV regression": {"FS0": 0.7872, "optimized": 0.7955, "delta": 0.0083, "before_feat": 180, "after_feat": 50, "metric": "R2"},
+      "HV-high": {"FS0": 0.9311, "optimized": 0.9381, "delta": 0.0070, "before_feat": 180, "after_feat": 120, "metric": "PR-AUC"},
+      "YS-high": {"FS0": 0.8327, "optimized": 0.8589, "delta": 0.0262, "before_feat": 180, "after_feat": 135, "metric": "PR-AUC"},
+      "UTS-high": {"FS0": 0.8267, "optimized": 0.8427, "delta": 0.0160, "before_feat": 180, "after_feat": 137, "metric": "PR-AUC"},
+      "EL-good": {"FS0": 0.8342, "optimized": 0.8447, "delta": 0.0105, "before_feat": 180, "after_feat": 62, "metric": "PR-AUC"},
+      "phase-risk": {"FS0": 0.7044, "optimized": 0.7074, "delta": 0.0030, "before_feat": 179, "after_feat": 148, "metric": "macro_PR_AUC"}
+    },
+    "tuning_sensitivity": {
+      "HV regression": {"baseline": 0.7951, "tuned": 0.7993, "delta": 0.0042},
+      "HV-high": {"baseline": 0.9358, "tuned": 0.9320, "delta": -0.0038},
+      "YS-high": {"baseline": 0.8457, "tuned": 0.8571, "delta": 0.0114},
+      "UTS-high": {"baseline": 0.8361, "tuned": 0.8287, "delta": -0.0074},
+      "EL-good": {"baseline": 0.8407, "tuned": 0.8395, "delta": -0.0012},
+      "phase-risk": {"baseline": 0.7066, "tuned": 0.7384, "delta": 0.0318}
+    },
+    "oof_diagnostics": {
+      "HV regression": {"R2": 0.811, "MAE": 59.5, "RMSE": 92.4, "rho": 0.907},
+      "HV-high": {"PR_AUC": 0.943, "ROC_AUC": 0.967, "F1": 0.858, "precision": 0.903, "recall": 0.818},
+      "YS-high": {"PR_AUC": 0.866, "ROC_AUC": 0.935, "F1": 0.792, "precision": 0.811, "recall": 0.773},
+      "UTS-high": {"PR_AUC": 0.860, "ROC_AUC": 0.923, "F1": 0.805, "precision": 0.834, "recall": 0.778},
+      "EL-good": {"PR_AUC": 0.852, "ROC_AUC": 0.865, "F1": 0.788, "precision": 0.761, "recall": 0.816, "Brier": 0.149},
+      "phase-risk": {"micro_PR_AUC": 0.932, "micro_ROC_AUC": 0.975, "oof_macro_PR_AUC": 0.714}
+    },
+    "candidate_space": {
+      "total": 75885,
+      "element_ranges": "Fe18-28,Co15-25,Ni24-36,Cr14-24,Al4-10,Ti2-8",
+      "ratio_constraints": "Al+Ti6-14,Al/Ti0.5-4.0,Ni/(Al+Ti)2.0-5.0,FeCoNiCr86-94",
+      "pareto_ranks": "0-3",
+      "profiles": 5,
+      "candidate_profile_records": 379425,
+      "vc_count": 7
+    }
+  }
+}

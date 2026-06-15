@@ -1,0 +1,115 @@
+raw_feature,display_feature,mean_abs_shap,kept_for_display,task
+metallic_radius_weighted_mean,r_met mean,0.028203155170906408,True,HV-high
+BCC_B2_stabilizer_sum,BCC/B2 prox.,0.012572503352559484,True,HV-high
+Al_plus_Ti,Al+Ti,0.0028778722316160164,True,HV-high
+VEC,VEC,0.019010394254712994,True,HV-high
+FCC_stabilizer_sum,FCC prox.,0.023700781198303458,True,HV-high
+shear_modulus_GPa_weighted_std,G std,0.017226086082306594,True,HV-high
+atomic_size_mismatch_delta,delta,0.017164179518403815,True,HV-high
+at_Al,Al at.%,0.0032133517528725062,True,HV-high
+atomic_radius_weighted_mean,r_at mean,0.028548914860762213,True,HV-high
+light_element_fraction,Light el.,0.004211724105637098,True,HV-high
+FeCoNiCr_sum,Base sum,0.005451766812239367,True,HV-high
+metallic_radius_weighted_std,r_met std,0.026943714816516216,True,HV-high
+Al,Al,0.0025662664561945337,True,HV-high
+valence_electrons_weighted_std,VEC std,0.01505371915554525,True,HV-high
+bulk_modulus_GPa_weighted_std,K std,0.008906847682142298,True,HV-high
+B2_risk_heuristic,B2_risk_heuristi,0.005063964010133851,True,HV-high
+valence_electrons_weighted_mean,VEC mean,0.018534877768466088,True,HV-high
+atomic_number_weighted_mean,atomic_number,0.008339277941264465,True,HV-high
+proc_UNKNOWN,proc_UNKNOWN,0.0015684887006539826,True,HV-high
+Ni_times_Ti,Ni_times_Ti,0.0036539541456267807,True,HV-high
+refractory_fraction,Refractory,0.013167021292530312,True,HV-high
+Laves_risk_heuristic,Laves_risk_heuri,0.004873023274990285,True,HV-high
+melting_point_K_weighted_std,T melt std,0.012605871110759816,True,HV-high
+at_Cr,Cr at.%,0.006090264335488237,True,HV-high
+density_weighted_mean,density,0.009798172173494185,True,HV-high
+shear_modulus_GPa_range,G mean,0.003403870493787481,True,HV-high
+boiling_point_K_min,boiling_point_K_,0.0010250774117116326,False,HV-high
+atomic_radius_weighted_std,r_at std,0.01640089129146059,True,HV-high
+boiling_point_K_weighted_std,boiling_point_K_,0.003962153754191082,True,HV-high
+proc_POWDER,proc_POWDER,0.0037065057622195,True,HV-high
+FeCoNi_sum,Base sum,0.004527728536341262,False,HV-high
+electronegativity_pauling_weighted_std,chi std,0.009965548483972159,True,HV-high
+cohesive_energy_kj_mol_range,cohesive_energy_,0.0020733742776329655,False,HV-high
+boiling_point_K_weighted_mean,boiling_point_K,0.009546219940870895,True,HV-high
+Ni,Ni,0.0018635986292172616,True,HV-high
+boiling_point_K_max,boiling_point_K_,0.0025613074324507953,False,HV-high
+composition_entropy_J_molK,composition_entr,0.00306990630102379,False,HV-high
+Cr,Cr,0.0020495260210900436,True,HV-high
+density_g_cm3_weighted_mean,density_g_cm3,0.008226709450700182,True,HV-high
+Ti,Ti,0.0028211407421982774,True,HV-high
+cohesive_energy_kj_mol_weighted_mean,cohesive_energy_,0.004870780851023703,False,HV-high
+max_fraction,max_fraction,0.0020441754346540793,True,HV-high
+Fe,Fe,0.003156817413395929,True,HV-high
+at_Ti,Ti at.%,0.0025141035741106602,True,HV-high
+at_Ni,Ni at.%,0.0034437800877852405,True,HV-high
+Cr_times_Al,Cr_times_Al,0.007303927369019445,True,HV-high
+top1_fraction,top1_fraction,0.0031107426836556283,True,HV-high
+equiatomicity_score,equiatomicity_sc,0.0030584537676894455,True,HV-high
+atomic_number_weighted_std,atomic_number_st,0.0037755251857348104,True,HV-high
+composition_entropy_R_units,composition_entr,0.004402988660843837,True,HV-high
+min_nonzero_fraction,min_nonzero_frac,0.004757546659358394,True,HV-high
+top2_fraction_sum,top2_fraction_su,0.0024656028564730816,True,HV-high
+ideal_configurational_entropy_R_units,S_conf,0.002633158486243699,False,HV-high
+density_g_cm3_weighted_std,density_g_cm3_st,0.0020548188321277638,True,HV-high
+electronegativity_mismatch,chi mean,0.010012145254619652,True,HV-high
+atomic_weight_weighted_std,atomic_weight_st,0.006568988369493055,True,HV-high
+shear_modulus_GPa_weighted_mean,G mean,0.002030931741291064,False,HV-high
+top3_fraction_sum,top3_fraction_su,0.0023081004984506913,True,HV-high
+cohesive_energy_kj_mol_weighted_std,cohesive_energy_,0.005621855823423831,True,HV-high
+bulk_modulus_GPa_weighted_mean,K mean,0.001925509760523453,False,HV-high
+melting_point_K_weighted_mean,T melt mean,0.00501864621743065,True,HV-high
+L12_readiness_heuristic,L12_readiness_he,0.0028626913228040293,True,HV-high
+melting_point_weighted_mean,T melt mean,0.0030397066596668135,False,HV-high
+at_Co,Co at.%,0.0012008000058788795,True,HV-high
+electronegativity_pauling_max,chi mean,0.0023096990128443364,False,HV-high
+boiling_point_K_range,boiling_point_K_,0.0029178901147851963,False,HV-high
+delta_h_mix_missing_pair_count,delta_h_mix_miss,0.003034597883952396,True,HV-high
+atomic_weight_weighted_mean,atomic_weight,0.007088764472961916,True,HV-high
+at_Fe,Fe at.%,0.00174563560004176,True,HV-high
+electronegativity_pauling_weighted_mean,chi mean,0.0044104463825973645,False,HV-high
+delta_h_mix_total_pair_count,delta_h_mix_tota,0.0018498996304193373,True,HV-high
+herfindahl_index,herfindahl_index,0.004725948762800574,True,HV-high
+ideal_configurational_entropy_J_molK,S_conf,0.0049366200937112584,True,HV-high
+atomic_radius_range,r_at mean,0.0013535977993334376,False,HV-high
+metallic_radius_range,r_met mean,0.0016371972785306373,False,HV-high
+metallic_radius_min,r_met mean,0.006145977885020312,False,HV-high
+valence_electrons_range,VEC mean,0.0024446400013394196,False,HV-high
+n_elements,n_elements,0.0017784379261892478,True,HV-high
+at_Mn,Mn at.%,0.002479175333445189,True,HV-high
+Cr_over_AlTi_safe,Cr_over_AlTi_saf,0.0008808725040139632,True,HV-high
+Co,Co,0.0017283359505610785,True,HV-high
+atomic_radius_max,r_at mean,0.0006527501322214674,False,HV-high
+Ni_times_Al,Ni_times_Al,0.0038848524236129683,True,HV-high
+at_Mo,Mo at.%,0.002278411927995067,True,HV-high
+melting_point_K_range,T melt mean,0.0026602664129184704,False,HV-high
+Cr_times_Ti,Cr_times_Ti,0.0017544714157048584,True,HV-high
+at_V,V at.%,0.0022948578536744245,True,HV-high
+atomic_radius_min,r_at mean,0.0030843263843230396,False,HV-high
+atomic_weight_max,atomic_weight_ma,0.0005126134355243231,True,HV-high
+electronegativity_pauling_range,chi mean,0.0034720301332417684,False,HV-high
+valence_electrons_max,VEC mean,0.0018761035331723752,False,HV-high
+cohesive_energy_kj_mol_min,cohesive_energy_,0.0033907101305114817,False,HV-high
+Al_times_Ti,Al_times_Ti,0.00024617469967405436,True,HV-high
+shear_modulus_GPa_max,G mean,0.0007385182266974584,False,HV-high
+cohesive_energy_kj_mol_max,cohesive_energy_,0.0012662899022942875,False,HV-high
+Ni_over_AlTi_safe,Ni/(Al+Ti),0.0012493626683281439,True,HV-high
+at_W,W at.%,0.0004992516970650568,True,HV-high
+bulk_modulus_GPa_max,K mean,0.0024460418750740804,True,HV-high
+density_g_cm3_range,density_g_cm3_ra,0.0008075423394249882,True,HV-high
+melting_point_K_max,T melt mean,0.001205861007096766,False,HV-high
+at_Si,Si at.%,0.0003554184036817779,True,HV-high
+density_g_cm3_max,density_g_cm3_ma,0.0013877876477895869,True,HV-high
+metallic_radius_max,r_met mean,0.0006179975182419113,False,HV-high
+at_Zr,Zr at.%,0.0013036823430727683,True,HV-high
+atomic_weight_min,atomic_weight_mi,0.0005106474408319315,True,HV-high
+atomic_number_range,atomic_number_ra,0.0006264251823494823,True,HV-high
+bulk_modulus_GPa_range,K mean,0.001692066904975013,False,HV-high
+at_Cu,Cu at.%,0.002091333141646683,True,HV-high
+shear_modulus_GPa_min,G mean,0.0006181360228234399,False,HV-high
+atomic_weight_range,atomic_weight_ra,0.0010609101490111667,True,HV-high
+at_Hf,Hf at.%,0.0007790231630194483,True,HV-high
+density_g_cm3_min,density_g_cm3_mi,0.00037345083581448056,True,HV-high
+melting_point_K_min,T melt mean,0.0009202498035844014,False,HV-high
+at_Ta,Ta at.%,0.001418176022554268,True,HV-high

@@ -1,0 +1,21 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+EHMPHK+LMRoman12-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes      4  0
+UORSPG+LMRoman10-Bold-Identity-H     CID Type 0C       Identity-H       yes yes yes      6  0
+PZXIJZ+LMRoman10-Regular-Identity-H  CID Type 0C       Identity-H       yes yes yes      8  0
+PFAPRN+LMRoman7-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     17  0
+CRLJSY+LMRoman7-Italic-Identity-H    CID Type 0C       Identity-H       yes yes yes     19  0
+APJUMD+LMRoman8-Italic-Identity-H    CID Type 0C       Identity-H       yes yes yes     21  0
+QFWUDC+LMRoman10-Italic-Identity-H   CID Type 0C       Identity-H       yes yes yes     23  0
+CEAKLE+SimSun                        CID TrueType      Identity-H       yes yes yes     25  0
+YJTOZE+rtxmi                         Type 1C           Builtin          yes yes yes     36  0
+IVYHZN+txsy                          Type 1C           Builtin          yes yes yes     37  0
+NNEHEL+NimbusRomNo9L-Regu            Type 1C           WinAnsi          yes yes yes     38  0
+ROGGEW+LMRoman8-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes     54  0
+QCNJTA+rtxr                          Type 1C           Builtin          yes yes yes     69  0
+HLFIIV+NimbusRomNo9L-ReguItal        Type 1C           WinAnsi          yes yes yes     74  0
+WIXIHO+txex                          Type 1C           Builtin          yes yes no      76  0
+DMOOMY+TimesNewRomanPSMT             Type 3            Custom           yes yes no      81  0
+DMOOMY+TimesNewRomanPS-BoldMT        Type 3            Custom           yes yes no     125  0
+CGTJTI+LMRoman9-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes    163  0
+HMQWFA+LMMono10-Regular-Identity-H   CID Type 0C       Identity-H       yes yes yes    221  0

@@ -1,0 +1,7 @@
+task,total_samples,HV regression,HV-high,YS-high,UTS-high,EL-good,phase-risk
+HV regression,530,530,377,187,88,130,0
+HV-high,530,377,530,187,88,130,0
+YS-high,1067,187,187,1067,208,247,0
+UTS-high,538,88,88,208,538,133,0
+EL-good,617,130,130,247,133,617,0
+phase-risk,4957,0,0,0,0,0,4957

@@ -1,0 +1,10 @@
+source,description,used_for,location
+02_final_model_composition.csv,Sealed model metrics and final composition,Primary metric reference values,reports/feature_optimized_mainline_final_innovation_seal/
+03_full_benchmark_results.csv,Full benchmark results with per-seed per-model metrics,Diagnostic metric extraction,reports/feature_optimized_mainline_v2/
+final_hyperparameter_provenance_table.csv,Recovered hyperparameters with HIGH confidence,Model configuration verification,reports/derived_ml_hyperparameter_provenance_recovery_v1/
+03_task_best_candidates.csv,Task-wise best candidate summary with mean/std,Cross-reference for diagnostic metrics,reports/feature_optimized_mainline_v2/
+05_selected_models.csv,Selected model composition with selection scores,Selection score verification,reports/feature_optimized_mainline_v2/
+final_manuscript_framework_vc_mainline.md,Manuscript framework and evidence-line mapping,T1-T5 evidence-line definitions,manuscript/latex/planning/
+final_figure_table_plan_vc_mainline.md,Figure and table plan,Fig.4 design reference,manuscript/latex/planning/
+S4_1_TEXT_EVIDENCE_MAP.md,Paragraph text plan with sources,S4.1 writing reference,manuscript/latex/drafts/s4_1_surrogate_performance_material_pool_20260603/
+S4_1_METRIC_TABLE.csv,Sealed metric table,Primary metric values,manuscript/latex/drafts/s4_1_surrogate_performance_material_pool_20260603/

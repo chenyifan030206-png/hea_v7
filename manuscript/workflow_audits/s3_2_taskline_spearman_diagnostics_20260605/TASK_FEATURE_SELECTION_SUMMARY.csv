@@ -1,0 +1,6 @@
+task,evidence,subset,selected_count
+HV-high,T1 hardness-benefit,FS5_top120,120
+YS-high,T2 strength-threshold,FS4_135,135
+UTS-high,T2 strength-threshold,FS4_137,137
+EL-good,T3 ductility-safety,FS4_62,62
+phase-risk,T4 phase-safety,FS4_148,148

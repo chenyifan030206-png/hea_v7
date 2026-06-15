@@ -1,0 +1,7 @@
+task,expected_bar_hex,actual_bar_hex_list,cmap_low,cmap_mid,cmap_high,green_leakage_flag,pass_fail
+HV-reg,#5B5F97,,#F1F0EB,#C9C6D8,#5B5F97,PASS,PASS
+HV-high,#9A6A3A,,#F4EFE8,#CBB59A,#9A6A3A,PASS,PASS
+UTS-high,#9B3D4A,,#F2ECEC,#D4A0A8,#9B3D4A,PASS,PASS
+YS-high,#2F5F7F,,#EEF2F4,#9FB8C8,#2F5F7F,PASS,PASS
+EL-good,#7A4E8A,,#F1EDF3,#BFA7C9,#7A4E8A,PASS,PASS
+phase-risk,#4E4A59,,#F3EFE6,#B9B2C0,#4E4A59,PASS,PASS

@@ -1,0 +1,6 @@
+task_name,bar_color,cmap_name,style_note,dep_features,n_intrinsic,pass_status
+HV-high,#2E7D5B,HV-high_cmap_v2,green bar + dark purple / warm orange scatter,"['r_at mean', 'r_met mean', 'FCC prox.', 'VEC']",114,pass
+YS-high,#C44569,YS-high_cmap_v2,rose bar + navy / yellow scatter,"['r_at mean', 'VEC mean', 'delta_h_mix_pair', 'G std']",117,pass
+UTS-high,#7D8C3E,UTS-high_cmap_v2,olive-gold bar + blue / red scatter,"['r_at mean', 'r_met mean', 'VEC mean', 'delta_h_mix_pair']",119,pass
+EL-good,#008B8B,EL-good_cmap_v2,cyan bar + purple / orange scatter,"['r_at std', 'r_at std', 'delta_h_mix_pair', 'FCC prox.']",52,pass
+phase-risk,#6A3D9A,phase-risk_cmap_v2,violet bar + rich warm-cool scatter,"['r_at mean', 'VEC mean', 'delta_h_mix_pair', 'FCC prox.']",132,pass

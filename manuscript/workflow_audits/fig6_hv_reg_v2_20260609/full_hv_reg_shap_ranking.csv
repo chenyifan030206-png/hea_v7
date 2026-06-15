@@ -1,0 +1,49 @@
+rank,raw_feature,display,mean_abs_shap,intrinsic
+1,BCC_B2_stabilizer_sum,BCC B2 stabilizer sum,17.22209881392654,True
+2,FCC_stabilizer_sum,FCC stabilizer sum,21.363254599479525,True
+3,shear_modulus_GPa_weighted_std,shear modulus std.,14.493225396740137,True
+4,metallic_radius_weighted_mean,metallic radius mean,10.011172063131074,True
+5,atomic_radius_weighted_mean,atomic radius mean,12.602559134338124,True
+6,VEC,composition-weighted VEC,12.853432269552094,True
+7,valence_electrons_weighted_mean,VEC mean,8.896010800189497,True
+8,Cr_times_Al,Cr times Al,6.896571113869035,True
+9,melting_point_K_weighted_std,melting point std.,7.196939418277415,True
+10,bulk_modulus_GPa_weighted_std,bulk modulus std.,5.684998402786488,True
+11,atomic_radius_weighted_std,atomic radius std.,11.365209810295399,True
+12,atomic_size_mismatch_delta,atomic-size mismatch δ,10.197979470253957,True
+13,at_Al,Al (at.%),4.101698182511309,True
+14,metallic_radius_weighted_std,metallic radius std.,8.099712646041649,True
+15,Cr,Cr,6.213927707966707,True
+16,Al,Al,4.630896266581365,True
+17,at_Cr,Cr (at.%),6.514309203375731,True
+18,electronegativity_pauling_weighted_std,electronegativity std.,5.7941073530409115,True
+19,proc_POWDER,proc POWDER,7.711092244627777,False
+20,Ni_times_Ti,Ni times Ti,4.05916030009527,True
+21,refractory_fraction,refractory-element fraction,5.252830197508501,False
+22,atomic_number_weighted_std,weighted atomic-number std.,2.6546916850099618,True
+23,electronegativity_mismatch,electronegativity mismatch,5.774082245146659,True
+24,Laves_risk_heuristic,Laves risk heuristic,6.947932484929826,True
+25,metallic_radius_min,metallic radius min,1.4843649188551271,True
+26,density_weighted_mean,density weighted mean,3.6665817893472767,True
+27,density_g_cm3_weighted_std,density g cm3 weighted std.,1.4297568077204093,True
+28,at_V,at V,3.7134887558035774,True
+29,herfindahl_index,herfindahl index,2.938714945357959,True
+30,density_g_cm3_weighted_mean,density g cm3 weighted mean,3.390204362385695,True
+31,atomic_weight_weighted_mean,atomic weight weighted mean,1.3501281399761098,True
+32,Co,Co,1.8309671438995976,True
+33,FeCoNiCr_sum,Fe+Co+Ni+Cr sum,3.6489833007338754,True
+34,top2_fraction_sum,top2 fraction sum,2.5989514085267946,True
+35,atomic_weight_weighted_std,atomic weight weighted std.,1.7964646648573785,True
+36,max_fraction,maximum elemental fraction,2.157429852622592,True
+37,electronegativity_pauling_weighted_mean,electronegativity mean,3.142768808651291,True
+38,at_Fe,Fe (at.%),3.6633287367637424,True
+39,B2_risk_heuristic,B2 risk heuristic,2.044111223535403,True
+40,electronegativity_pauling_range,electronegativity pauling range,2.570340414654814,True
+41,electronegativity_pauling_max,electronegativity pauling max,2.7321927006775577,True
+42,atomic_radius_min,atomic radius min,2.763404129798458,True
+43,valence_electrons_weighted_std,VEC std.,2.727973826439728,True
+44,top3_fraction_sum,top3 fraction sum,2.560238862256022,True
+45,Fe,Fe,3.0004009906490547,True
+46,valence_electrons_range,valence electrons range,3.3364571746606875,True
+47,cohesive_energy_kj_mol_weighted_std,cohesive energy kj mol weighted std.,2.6579780637001096,True
+48,at_Co,Co (at.%),2.0156453898333746,True

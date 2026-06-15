@@ -1,0 +1,17 @@
+rank,feature,display_label,mean_abs_shap,feature_group
+1,FCC_stabilizer_sum,FCC prox.,0.03080870555375636,mechanism_proxy
+2,atomic_radius_weighted_std,r_at std,0.02736316410700655,physical_descriptor
+3,valence_electrons_weighted_mean,VEC mean,0.02508515871265683,physical_descriptor
+4,BCC_B2_stabilizer_sum,BCC/B2 prox.,0.022766665726658156,mechanism_proxy
+5,shear_modulus_GPa_weighted_std,G std,0.01990097634308188,physical_descriptor
+6,FeCoNi_sum,Base sum,0.016744533221046375,physical_descriptor
+7,atomic_radius_weighted_mean,r_at mean,0.013288152905468512,physical_descriptor
+8,Al_plus_Ti,Al+Ti,0.012736069005124463,physical_descriptor
+9,melting_point_K_weighted_std,T melt std,0.012586336931769568,physical_descriptor
+10,electronegativity_pauling_weighted_std,chi std,0.011532421595355585,physical_descriptor
+11,bulk_modulus_GPa_weighted_std,K std,0.01123016801707836,physical_descriptor
+12,Laves_risk_heuristic,Laves_risk_heuri,0.010909850331844346,mechanism_proxy
+13,shear_modulus_GPa_range,G mean,0.009056914538291064,physical_descriptor
+14,refractory_fraction,Refractory,0.008899702495800238,physical_descriptor
+15,at_Ni,Ni at.%,0.008733542566428347,composition
+16,max_fraction,max_fraction,0.008375137666885711,physical_descriptor

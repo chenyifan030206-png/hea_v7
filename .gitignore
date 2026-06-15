@@ -1,3 +1,7 @@
+```gitignore
+# ============================================================
+# Python cache / test / lint artifacts
+# ============================================================
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -6,35 +10,127 @@ __pycache__/
 .coverage
 htmlcov/
 
+# ============================================================
+# Python virtual environments
+# ============================================================
 .venv/
 venv/
 env/
 ENV/
+.conda/
+
+# Project-specific virtual environment
+.venv_hea_umap_py310/
+
+# Generic local virtual environments
+.venv_*/
+venv_*/
+
+# Python package metadata
 *.egg-info/
 
+# ============================================================
+# Jupyter
+# ============================================================
 .ipynb_checkpoints/
 
+# ============================================================
+# Data / generated outputs / large binary artifacts
+# ============================================================
 data/
+dataset/
 outputs/
 reports/
 paper_package/
+
 *.pkl
 *.joblib
 *.parquet
 *.feather
 *.npy
 *.npz
+*.zip
 
-dataset/
+# ============================================================
+# Logs
+# ============================================================
+*.log
+logs/
 
-.DS_Store
-Thumbs.db
+# ============================================================
+# LaTeX temporary files
+# Keep .tex, .bib, .cls, .sty, figures, and source files tracked.
+# Ignore only build/intermediate artifacts.
+# ============================================================
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
 
+# ============================================================
+# VS Code
+# Keep shared settings.json if needed, ignore other local files.
+# ============================================================
 .vscode/*
 !.vscode/settings.json
 
-*.log
-logs/
-.conda/
-*.zip
+# ============================================================
+# OS temporary files
+# ============================================================
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# Project-specific excluded audit/output file
+# ============================================================
 manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/09_REFERENCE_PROFILE_SCALARIZATION.csv
+```
+# ============================================================
+# LaTeX build artifacts inside manuscript/latex
+# ============================================================
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.spl
+*.synctex.gz
+*.toc
+*.xdv
+
+# Local manuscript build copies
+manuscript/latex/main_elsevier_audit.*
+manuscript/latex/main_elsevier_build*.*
+manuscript/latex/*_audit.*
+manuscript/latex/*_build*.*
+
+# Local trash / deprecated generated panels
+manuscript/trash/
+
+# Heavy editable design files; keep only if explicitly needed
+*.psd
+# Large external skill audit staging files
+manuscript/workflow_audits/_external_skill_audit_v2/staging/
+
+# Large local data/model/output artifacts
+dataset/
+outputs/
+reports/
+paper_package/
+*.joblib
+*.pkl
+*.zip

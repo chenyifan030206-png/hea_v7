@@ -1,0 +1,51 @@
+task,rank,feature,display,mean_abs_shap
+HV-high,1,atomic_radius_weighted_mean,atomic radius mean,0.028548914860762213
+HV-high,2,metallic_radius_weighted_mean,metallic radius mean,0.028203155170906408
+HV-high,3,metallic_radius_weighted_std,metallic radius std.,0.026943714816516216
+HV-high,4,VEC,VEC,0.019010394254712994
+HV-high,5,valence_electrons_weighted_mean,VEC mean,0.018534877768466088
+HV-high,6,shear_modulus_GPa_weighted_std,shear modulus std.,0.017226086082306594
+HV-high,7,atomic_size_mismatch_delta,atomic-size mismatch δ,0.017164179518403815
+HV-high,8,atomic_radius_weighted_std,atomic radius std.,0.01640089129146059
+HV-high,9,valence_electrons_weighted_std,VEC std.,0.01505371915554525
+HV-high,10,refractory_fraction,refractory-element fraction,0.013167021292530312
+YS-high,1,atomic_radius_weighted_std,atomic radius std.,0.029429570846615665
+YS-high,2,atomic_radius_weighted_mean,atomic radius mean,0.019417617601904826
+YS-high,3,melting_point_K_weighted_std,melting point std.,0.0185535463357515
+YS-high,4,shear_modulus_GPa_weighted_std,shear modulus std.,0.01800205547692477
+YS-high,5,bulk_modulus_GPa_weighted_std,bulk modulus std.,0.012404854906696272
+YS-high,6,valence_electrons_weighted_mean,VEC mean,0.011194335582715743
+YS-high,7,atomic_radius_range,atomic radius range,0.010606253404149885
+YS-high,8,max_fraction,max fraction,0.009560693706790588
+YS-high,9,shear_modulus_GPa_range,shear modulus range,0.008966996777215396
+YS-high,10,electronegativity_pauling_weighted_mean,electronegativity mean,0.008279724445858946
+UTS-high,1,atomic_radius_weighted_std,atomic radius std.,0.02736316410700655
+UTS-high,2,valence_electrons_weighted_mean,VEC mean,0.02508515871265683
+UTS-high,3,shear_modulus_GPa_weighted_std,shear modulus std.,0.01990097634308188
+UTS-high,4,FeCoNi_sum,Fe+Co+Ni sum,0.016744533221046375
+UTS-high,5,atomic_radius_weighted_mean,atomic radius mean,0.013288152905468512
+UTS-high,6,Al_plus_Ti,Al+Ti (at.%),0.012736069005124463
+UTS-high,7,melting_point_K_weighted_std,melting point std.,0.012586336931769568
+UTS-high,8,electronegativity_pauling_weighted_std,electronegativity std.,0.011532421595355585
+UTS-high,9,bulk_modulus_GPa_weighted_std,bulk modulus std.,0.01123016801707836
+UTS-high,10,shear_modulus_GPa_range,shear modulus range,0.009056914538291064
+EL-good,1,atomic_radius_weighted_std,atomic radius std.,0.02518823634475902
+EL-good,2,melting_point_K_weighted_std,melting point std.,0.024630998668921322
+EL-good,3,melting_point_K_range,melting point range,0.02338482241167043
+EL-good,4,metallic_radius_weighted_std,metallic radius std.,0.021547043437841522
+EL-good,5,melting_point_weighted_mean,melting point weighted mean,0.020427412413863595
+EL-good,6,melting_point_K_weighted_mean,melting point mean,0.020228232781610848
+EL-good,7,electronegativity_pauling_weighted_mean,electronegativity mean,0.019172770563710678
+EL-good,8,metallic_radius_max,metallic radius max.,0.018759847723218207
+EL-good,9,at_Al,Al (at.%),0.018262939026269083
+EL-good,10,atomic_number_weighted_std,atomic number weighted std.,0.016643918037075222
+phase-risk,1,valence_electrons_weighted_mean,VEC mean,0.007764678285394639
+phase-risk,2,shear_modulus_GPa_weighted_mean,shear modulus mean,0.007348618332550629
+phase-risk,3,atomic_radius_weighted_mean,atomic radius mean,0.007114011809249862
+phase-risk,4,electronegativity_pauling_weighted_mean,electronegativity mean,0.006695129178688496
+phase-risk,5,FeCoNiCr_sum,Fe+Co+Ni+Cr sum,0.006506638066235793
+phase-risk,6,atomic_number_weighted_mean,atomic number weighted mean,0.006011702220882614
+phase-risk,7,at_Fe,Fe (at.%),0.0058627577333634434
+phase-risk,8,boiling_point_K_weighted_std,boiling point weighted std.,0.005510367295927144
+phase-risk,9,electronegativity_pauling_weighted_std,electronegativity std.,0.0053216374042071
+phase-risk,10,at_Ni,Ni (at.%),0.005310847333208882

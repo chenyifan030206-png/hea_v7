@@ -1,0 +1,13 @@
+group_type,group_name,n_candidates,ood_metric_name,ood_median,ood_p90,ood_p95,ood_p99,supported_fraction,boundary_fraction,reference_threshold_used,source_file,notes
+all_candidates,all_75885_candidates,75885,knn_distance_q50,0.0,1.81,3.67,6.45,0.170,0.830,knn_distance_q90 per task reference,reports/deployment_ood_reference_summary.csv + candidate_ranking,OOD status: 17.0% near_domain 66.4% out_of_domain 16.6% extreme_ood
+pareto_rank,pareto_0,978,knn_distance_q50,—,—,—,—,0.127,0.873,same,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,124 near_domain / 553 out_of_domain / 301 extreme_ood
+pareto_rank,pareto_1,1217,knn_distance_q50,—,—,—,—,0.140,0.860,same,same,170 near / 682 out / 365 extreme
+pareto_rank,pareto_2,1401,knn_distance_q50,—,—,—,—,0.160,0.840,same,same,224 near / 788 out / 389 extreme
+pareto_rank,pareto_3plus,72289,knn_distance_q50,—,—,—,—,0.172,0.828,same,same,12409 near / 48365 out / 11515 extreme
+profile,high_strength,27687,knn_distance_q50,—,—,—,—,0.070,0.930,same,same,1934 near / 21753 out / 4000 extreme — very limited literature support
+profile,ductility_safe,25023,knn_distance_q50,—,—,—,—,0.139,0.861,same,same,3487 near / 16674 out / 4862 extreme
+profile,phase_safe,14462,knn_distance_q50,—,—,—,—,0.091,0.909,same,same,1309 near / 9458 out / 3695 extreme
+profile,balanced_strong_tough,1060,knn_distance_q50,—,—,—,—,0.050,0.950,same,same,53 near / 995 out / 12 extreme — most restricted profile
+profile,exploration_boundary,7653,knn_distance_q50,—,—,—,—,0.803,0.197,same,same,6144 near / 1508 out / 1 extreme — highest supported fraction
+validation_composition,all_10_VCs,10,knn_distance_q50,—,—,—,—,0.400,0.600,same,reports/derived_rep_cand_v1/12_REP_CAND_SHORTLIST.csv,4 near_domain 6 out_of_domain
+top_profile_candidates,top50_by_profile_score,50,knn_distance_q50,—,—,—,—,0.180,0.820,same,reports/derived_rep_cand_v1/09_REFERENCE_PROFILE_SCALARIZATION.csv,estimated from scalarization OOD distribution of top profile_rank

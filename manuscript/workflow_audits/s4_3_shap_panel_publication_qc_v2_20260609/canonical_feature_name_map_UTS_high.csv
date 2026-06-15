@@ -1,0 +1,120 @@
+raw_feature,display_feature,mean_abs_shap,kept_for_display,task
+at_Ag,Ag at.%,0.0,True,UTS-high
+at_Al,Al at.%,0.002199448457031016,True,UTS-high
+at_Au,Au at.%,0.0,True,UTS-high
+at_B,B at.%,0.0,True,UTS-high
+at_Be,Be at.%,0.0,True,UTS-high
+at_C,C at.%,3.30012985994284e-05,True,UTS-high
+at_Ca,Ca at.%,0.0,True,UTS-high
+at_Cd,Cd at.%,0.0,True,UTS-high
+at_Ce,Ce at.%,0.0,True,UTS-high
+at_Co,Co at.%,0.0022526050106761444,True,UTS-high
+at_Cr,Cr at.%,0.0032483172107274456,True,UTS-high
+at_Cu,Cu at.%,0.0011151804538106526,True,UTS-high
+at_Dy,Dy at.%,0.0,True,UTS-high
+at_Er,Er at.%,0.0,True,UTS-high
+at_Fe,Fe at.%,0.0015078989071846374,True,UTS-high
+at_Ga,Ga at.%,0.0,True,UTS-high
+at_Gd,Gd at.%,0.0,True,UTS-high
+at_Ge,Ge at.%,0.0,True,UTS-high
+at_Hf,Hf at.%,0.00046263928588543364,True,UTS-high
+at_Ho,Ho at.%,0.0,True,UTS-high
+at_In,In at.%,0.0,True,UTS-high
+at_La,La at.%,0.0,True,UTS-high
+at_Li,Li at.%,3.3148461609877955e-05,True,UTS-high
+at_Lu,Lu at.%,0.0,True,UTS-high
+at_Mn,Mn at.%,0.001713608145200185,True,UTS-high
+at_Mo,Mo at.%,0.0016290913109417292,True,UTS-high
+at_N,N at.%,0.0,True,UTS-high
+at_Na,Na at.%,0.0,True,UTS-high
+at_Nb,Nb at.%,0.002478496130925093,True,UTS-high
+at_Nd,Nd at.%,0.0,True,UTS-high
+at_Ni,Ni at.%,0.008733542566428347,True,UTS-high
+at_Pb,Pb at.%,0.0,True,UTS-high
+at_Pd,Pd at.%,0.0,True,UTS-high
+at_Pt,Pt at.%,0.0,True,UTS-high
+at_Re,Re at.%,0.0,True,UTS-high
+at_Rh,Rh at.%,0.0,True,UTS-high
+at_Ru,Ru at.%,0.0,True,UTS-high
+at_Sc,Sc at.%,0.0,True,UTS-high
+at_Si,Si at.%,0.00018033427830361487,True,UTS-high
+at_Sn,Sn at.%,0.0002824592187369792,True,UTS-high
+at_Ta,Ta at.%,0.0013460939882544089,True,UTS-high
+at_Tb,Tb at.%,0.0,True,UTS-high
+at_Ti,Ti at.%,0.002813579545454379,True,UTS-high
+at_V,V at.%,0.002408314065020053,True,UTS-high
+at_W,W at.%,0.0008660722817191951,True,UTS-high
+at_Y,Y at.%,0.0003973801510608962,True,UTS-high
+at_Yb,Yb at.%,0.0,True,UTS-high
+at_Zr,Zr at.%,0.0011411539373875619,True,UTS-high
+n_elements,n_elements,0.0014679073071027864,True,UTS-high
+max_fraction,max_fraction,0.008375137666885711,True,UTS-high
+min_nonzero_fraction,min_nonzero_frac,0.002529256980843766,True,UTS-high
+equiatomicity_score,equiatomicity_sc,0.004301466835522235,True,UTS-high
+atomic_number_weighted_mean,atomic_number,0.00538733865833095,True,UTS-high
+atomic_number_weighted_std,atomic_number_st,0.0063413395815971945,True,UTS-high
+atomic_number_min,atomic_number_mi,0.0011415339147822425,True,UTS-high
+atomic_number_max,atomic_number_ma,0.0012550473922526648,True,UTS-high
+atomic_number_range,atomic_number_ra,0.0012668705828171591,True,UTS-high
+atomic_radius_weighted_mean,r_at mean,0.013288152905468512,True,UTS-high
+atomic_radius_weighted_std,r_at std,0.02736316410700655,True,UTS-high
+atomic_radius_min,r_at mean,0.002119344286568008,False,UTS-high
+atomic_radius_max,r_at mean,0.005033633571062059,False,UTS-high
+atomic_radius_range,r_at mean,0.006343573418450576,False,UTS-high
+metallic_radius_range,r_met mean,0.005844493576638407,True,UTS-high
+electronegativity_pauling_weighted_mean,chi mean,0.005837896264792748,True,UTS-high
+electronegativity_pauling_weighted_std,chi std,0.011532421595355585,True,UTS-high
+electronegativity_pauling_min,chi mean,0.0018994887360729402,False,UTS-high
+electronegativity_pauling_max,chi mean,0.0038111468142673958,False,UTS-high
+electronegativity_pauling_range,chi mean,0.005677452027628081,False,UTS-high
+valence_electrons_weighted_mean,VEC mean,0.02508515871265683,True,UTS-high
+valence_electrons_weighted_std,VEC std,0.007444651667407364,True,UTS-high
+valence_electrons_min,VEC mean,0.001064290025909316,False,UTS-high
+valence_electrons_max,VEC mean,0.002472102607929995,False,UTS-high
+melting_point_K_weighted_mean,T melt mean,0.007428871834041847,True,UTS-high
+melting_point_K_weighted_std,T melt std,0.012586336931769568,True,UTS-high
+melting_point_K_min,T melt mean,0.0012118964879718214,False,UTS-high
+melting_point_K_max,T melt mean,0.0041092171296636185,False,UTS-high
+melting_point_K_range,T melt mean,0.002261817493266608,False,UTS-high
+boiling_point_K_weighted_mean,boiling_point_K,0.005098174162522462,True,UTS-high
+boiling_point_K_weighted_std,boiling_point_K_,0.006206608210107781,True,UTS-high
+boiling_point_K_min,boiling_point_K_,0.0011324183038624526,False,UTS-high
+boiling_point_K_max,boiling_point_K_,0.004200326072335417,False,UTS-high
+boiling_point_K_range,boiling_point_K_,0.004007210510792311,False,UTS-high
+density_g_cm3_weighted_mean,density_g_cm3,0.00810200723552666,True,UTS-high
+density_g_cm3_weighted_std,density_g_cm3_st,0.006195865315744317,True,UTS-high
+density_g_cm3_min,density_g_cm3_mi,0.0021001190584417685,True,UTS-high
+density_g_cm3_max,density_g_cm3_ma,0.001230122358857614,True,UTS-high
+density_g_cm3_range,density_g_cm3_ra,0.0051177043567748265,True,UTS-high
+bulk_modulus_GPa_weighted_mean,K mean,0.0038099014137641927,True,UTS-high
+bulk_modulus_GPa_weighted_std,K std,0.01123016801707836,True,UTS-high
+bulk_modulus_GPa_min,K mean,0.0013993631782976605,False,UTS-high
+bulk_modulus_GPa_max,K mean,0.0013266420635342417,False,UTS-high
+bulk_modulus_GPa_range,K mean,0.0035741045657143944,False,UTS-high
+shear_modulus_GPa_weighted_mean,G mean,0.004128027534288811,False,UTS-high
+shear_modulus_GPa_weighted_std,G std,0.01990097634308188,True,UTS-high
+shear_modulus_GPa_min,G mean,0.0023758592700081137,False,UTS-high
+shear_modulus_GPa_max,G mean,0.0030826454876067204,False,UTS-high
+shear_modulus_GPa_range,G mean,0.009056914538291064,True,UTS-high
+delta_h_mix_pair_coverage,delta_h_mix_pair,0.0,True,UTS-high
+delta_h_mix_available_pair_count,delta_h_mix_avai,0.0,True,UTS-high
+omega_missing_flag,omega_missing_fl,0.0,True,UTS-high
+Al_plus_Ti,Al+Ti,0.012736069005124463,True,UTS-high
+Al_over_Ti_safe,Al/Ti,0.0026205437988139923,True,UTS-high
+Ni_over_AlTi_safe,Ni/(Al+Ti),0.002741993627775351,True,UTS-high
+Cr_over_AlTi_safe,Cr_over_AlTi_saf,0.004138204929321342,True,UTS-high
+Ni_times_Al,Ni_times_Al,0.0011400723481715014,True,UTS-high
+Ni_times_Ti,Ni_times_Ti,0.0019411035785077042,True,UTS-high
+Cr_times_Al,Cr_times_Al,0.001195503677579757,True,UTS-high
+Cr_times_Ti,Cr_times_Ti,0.002114164264194005,True,UTS-high
+FeCoNi_sum,Base sum,0.016744533221046375,True,UTS-high
+FeCoNiCr_sum,Base sum,0.007345430081768739,False,UTS-high
+FCC_stabilizer_sum,FCC prox.,0.03080870555375636,True,UTS-high
+BCC_B2_stabilizer_sum,BCC/B2 prox.,0.022766665726658156,True,UTS-high
+refractory_fraction,Refractory,0.008899702495800238,True,UTS-high
+Laves_risk_heuristic,Laves_risk_heuri,0.010909850331844346,True,UTS-high
+proc_WROUGHT,proc_WROUGHT,0.005681601811382092,True,UTS-high
+proc_POWDER,proc_POWDER,0.001053867316841942,True,UTS-high
+proc_AM_OR_LASER,proc_AM_OR_LASER,0.0,True,UTS-high
+proc_OTHER,proc_OTHER,0.0002013816908859242,True,UTS-high
+proc_UNKNOWN,proc_UNKNOWN,3.859840395764531e-05,True,UTS-high

@@ -1,0 +1,7 @@
+task,metric_name,fs0_value,optimized_value,delta,fs0_features,optimized_features,feature_reduction,source_file,status
+HV regression,R²,0.7872,0.7955,0.008299999999999974,180,50,180→50,05_selected_models.csv,LOCKED
+HV-high,PR-AUC,0.9311,0.9381,0.007000000000000006,180,120,180→120,05_selected_models.csv,LOCKED
+YS-high,PR-AUC,0.8327,0.8589,0.0262,180,135,180→135,05_selected_models.csv,LOCKED
+UTS-high,PR-AUC,0.8267,0.8427,0.016000000000000014,180,137,180→137,05_selected_models.csv,LOCKED
+EL-good,PR-AUC,0.8342,0.8447,0.010499999999999954,180,62,180→62,05_selected_models.csv,LOCKED
+phase-risk,macro PR-AUC,0.7044,0.7074,0.0030000000000000027,179,148,179→148,05_selected_models.csv,LOCKED

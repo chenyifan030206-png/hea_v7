@@ -1,0 +1,7 @@
+task,fs0_metric,opt_metric,fs0_features,opt_features,metric_name
+HV regression,0.7872,0.7955,180,50,R²
+HV-high,0.9311,0.9381,180,120,PR-AUC
+YS-high,0.8327,0.8589,180,135,PR-AUC
+UTS-high,0.8267,0.8427,180,137,PR-AUC
+EL-good,0.8342,0.8447,180,62,PR-AUC
+phase-risk,0.7044,0.7074,179,148,macro PR-AUC

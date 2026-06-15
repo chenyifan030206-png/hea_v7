@@ -1,0 +1,4 @@
+panel,data_source,description
+a,03_full_benchmark_results.csv + 02_final_model_composition.csv,Sealed and diagnostic performance metrics for 6 frozen models
+b,03_full_benchmark_results.csv,Compact metric heatmap: tasks × (primary_metric, secondary_metric, ROC-AUC/RMSE)
+c,Section 3.4 text + final_manuscript_framework_vc_mainline.md,Task-to-evidence mapping: HV reg+HV-high→T1; YS-high+UTS-high→T2; EL-good→T3; phase-risk→T4; T5 boundary evidence

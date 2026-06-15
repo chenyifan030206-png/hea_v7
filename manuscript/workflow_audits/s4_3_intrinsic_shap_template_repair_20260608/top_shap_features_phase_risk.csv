@@ -1,0 +1,17 @@
+rank,feature,display_label,mean_abs_shap,feature_group
+1,valence_electrons_weighted_mean,VEC mean,0.007764678285394639,physical_descriptor
+2,shear_modulus_GPa_weighted_mean,G mean,0.007348618332550629,physical_descriptor
+3,atomic_radius_weighted_mean,r_at mean,0.007114011809249862,physical_descriptor
+4,L12_readiness_heuristic,L12_readiness_he,0.006790606711153681,mechanism_proxy
+5,electronegativity_pauling_weighted_mean,chi mean,0.006695129178688496,physical_descriptor
+6,FeCoNiCr_sum,Base sum,0.006506638066235793,physical_descriptor
+7,Ni_over_AlTi_safe,Ni/(Al+Ti),0.006035546180403851,mechanism_proxy
+8,atomic_number_weighted_mean,atomic_number,0.006011702220882614,physical_descriptor
+9,at_Fe,Fe at.%,0.0058627577333634434,composition
+10,boiling_point_K_weighted_std,boiling_point_K_,0.005510367295927144,physical_descriptor
+11,electronegativity_pauling_weighted_std,chi std,0.0053216374042071,physical_descriptor
+12,at_Ni,Ni at.%,0.005310847333208882,composition
+13,cohesive_energy_kj_mol_range,cohesive_energy_,0.005179442735040428,physical_descriptor
+14,atomic_radius_weighted_std,r_at std,0.005106197610411955,physical_descriptor
+15,melting_point_K_weighted_mean,T melt mean,0.00494162366880313,physical_descriptor
+16,bulk_modulus_GPa_weighted_mean,K mean,0.004879812295502346,physical_descriptor

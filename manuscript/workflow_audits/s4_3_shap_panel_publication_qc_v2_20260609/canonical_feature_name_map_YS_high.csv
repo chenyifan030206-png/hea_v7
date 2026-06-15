@@ -1,0 +1,118 @@
+raw_feature,display_feature,mean_abs_shap,kept_for_display,task
+at_Ag,Ag at.%,0.0,True,YS-high
+at_Al,Al at.%,0.0020695606567681987,True,YS-high
+at_Au,Au at.%,0.0,True,YS-high
+at_B,B at.%,0.0,True,YS-high
+at_Be,Be at.%,0.0,True,YS-high
+at_C,C at.%,0.0004039922901781911,True,YS-high
+at_Ca,Ca at.%,0.0,True,YS-high
+at_Cd,Cd at.%,0.0,True,YS-high
+at_Ce,Ce at.%,0.0,True,YS-high
+at_Co,Co at.%,0.0017940261197609247,True,YS-high
+at_Cr,Cr at.%,0.0032323672216903504,True,YS-high
+at_Cu,Cu at.%,0.0008297987408400191,True,YS-high
+at_Dy,Dy at.%,0.0,True,YS-high
+at_Er,Er at.%,0.0,True,YS-high
+at_Fe,Fe at.%,0.002891854896279709,True,YS-high
+at_Ga,Ga at.%,0.0,True,YS-high
+at_Gd,Gd at.%,0.0,True,YS-high
+at_Ge,Ge at.%,0.0,True,YS-high
+at_Hf,Hf at.%,0.0008831297169113767,True,YS-high
+at_Ho,Ho at.%,0.0,True,YS-high
+at_In,In at.%,0.0,True,YS-high
+at_La,La at.%,0.0,True,YS-high
+at_Li,Li at.%,1.0854733754795352e-05,True,YS-high
+at_Lu,Lu at.%,0.0,True,YS-high
+at_Mg,Mg at.%,8.05012699597167e-05,True,YS-high
+at_Mn,Mn at.%,0.0010407370888753885,True,YS-high
+at_Mo,Mo at.%,0.0022269621591040484,True,YS-high
+at_N,N at.%,0.0,True,YS-high
+at_Na,Na at.%,0.0,True,YS-high
+at_Nb,Nb at.%,0.002552761827591826,True,YS-high
+at_Nd,Nd at.%,0.0,True,YS-high
+at_Ni,Ni at.%,0.005930814267335982,True,YS-high
+at_Pb,Pb at.%,0.0,True,YS-high
+at_Pd,Pd at.%,0.0,True,YS-high
+at_Pt,Pt at.%,0.0,True,YS-high
+at_Re,Re at.%,0.0002353030530632378,True,YS-high
+at_Rh,Rh at.%,0.0,True,YS-high
+at_Ru,Ru at.%,0.0,True,YS-high
+at_Sc,Sc at.%,0.0,True,YS-high
+at_Si,Si at.%,0.0004837513662336286,True,YS-high
+at_Sn,Sn at.%,1.3020693868562055e-05,True,YS-high
+at_Ta,Ta at.%,0.0019204329579438641,True,YS-high
+at_Tb,Tb at.%,0.0,True,YS-high
+at_Ti,Ti at.%,0.003191931679514869,True,YS-high
+at_V,V at.%,0.0020971613118704853,True,YS-high
+at_W,W at.%,0.0004172329093395243,True,YS-high
+at_Y,Y at.%,0.0,True,YS-high
+at_Yb,Yb at.%,0.0,True,YS-high
+at_Zn,Zn at.%,0.00010647119541512782,True,YS-high
+at_Zr,Zr at.%,0.002126025489920594,True,YS-high
+n_elements,n_elements,0.004698892703569277,True,YS-high
+max_fraction,max_fraction,0.009560693706790588,True,YS-high
+min_nonzero_fraction,min_nonzero_frac,0.005346312135357549,True,YS-high
+equiatomicity_score,equiatomicity_sc,0.005031496131055447,True,YS-high
+atomic_number_weighted_mean,atomic_number,0.004128313753261379,True,YS-high
+atomic_number_weighted_std,atomic_number_st,0.006232130434020505,True,YS-high
+atomic_number_min,atomic_number_mi,0.0007670443754164186,True,YS-high
+atomic_number_max,atomic_number_ma,0.0009432151664373282,True,YS-high
+atomic_number_range,atomic_number_ra,0.0031087732666439847,True,YS-high
+atomic_radius_weighted_mean,r_at mean,0.019417617601904826,True,YS-high
+atomic_radius_weighted_std,r_at std,0.029429570846615665,True,YS-high
+atomic_radius_min,r_at mean,0.0036375776206825704,False,YS-high
+atomic_radius_max,r_at mean,0.004175446918651252,False,YS-high
+atomic_radius_range,r_at mean,0.010606253404149885,False,YS-high
+electronegativity_pauling_weighted_mean,chi mean,0.008279724445858946,True,YS-high
+electronegativity_pauling_weighted_std,chi std,0.007706806082757281,True,YS-high
+electronegativity_pauling_min,chi mean,0.001656995815326291,False,YS-high
+electronegativity_pauling_max,chi mean,0.0035281349347677494,False,YS-high
+electronegativity_pauling_range,chi mean,0.0036409841687517807,False,YS-high
+valence_electrons_weighted_mean,VEC mean,0.011194335582715743,True,YS-high
+valence_electrons_weighted_std,VEC std,0.006460192263596368,True,YS-high
+valence_electrons_min,VEC mean,0.0012071456975433373,False,YS-high
+valence_electrons_max,VEC mean,0.002980871420742088,False,YS-high
+melting_point_K_weighted_mean,T melt mean,0.007265957575796563,True,YS-high
+melting_point_K_weighted_std,T melt std,0.0185535463357515,True,YS-high
+melting_point_K_min,T melt mean,0.001605328719596762,False,YS-high
+melting_point_K_max,T melt mean,0.0034639866395024524,False,YS-high
+melting_point_K_range,T melt mean,0.003825175509950635,False,YS-high
+boiling_point_K_weighted_mean,boiling_point_K,0.0055656414652413295,True,YS-high
+boiling_point_K_weighted_std,boiling_point_K_,0.005709418626922121,True,YS-high
+boiling_point_K_min,boiling_point_K_,0.0020493614316865576,False,YS-high
+boiling_point_K_max,boiling_point_K_,0.00283081132827266,False,YS-high
+boiling_point_K_range,boiling_point_K_,0.004069213729190185,False,YS-high
+density_g_cm3_weighted_mean,density_g_cm3,0.003549553530767598,True,YS-high
+density_g_cm3_weighted_std,density_g_cm3_st,0.0049048095850878475,True,YS-high
+density_g_cm3_max,density_g_cm3_ma,0.0010503578722033497,True,YS-high
+density_g_cm3_range,density_g_cm3_ra,0.0013033412519091825,True,YS-high
+bulk_modulus_GPa_weighted_mean,K mean,0.004373065112065081,False,YS-high
+bulk_modulus_GPa_weighted_std,K std,0.012404854906696272,True,YS-high
+bulk_modulus_GPa_min,K mean,0.0015918654231675097,False,YS-high
+bulk_modulus_GPa_max,K mean,0.000806192798518502,False,YS-high
+bulk_modulus_GPa_range,K mean,0.004395507703691162,True,YS-high
+shear_modulus_GPa_weighted_mean,G mean,0.004646949125255653,False,YS-high
+shear_modulus_GPa_weighted_std,G std,0.01800205547692477,True,YS-high
+shear_modulus_GPa_max,G mean,0.0030612899309799195,False,YS-high
+shear_modulus_GPa_range,G mean,0.008966996777215396,True,YS-high
+delta_h_mix_pair_coverage,delta_h_mix_pair,0.0,True,YS-high
+delta_h_mix_available_pair_count,delta_h_mix_avai,0.0,True,YS-high
+omega_missing_flag,omega_missing_fl,0.0,True,YS-high
+Al_plus_Ti,Al+Ti,0.00671739392202768,True,YS-high
+Al_over_Ti_safe,Al/Ti,0.0009905868997785803,True,YS-high
+Ni_over_AlTi_safe,Ni/(Al+Ti),0.0040461489611957795,True,YS-high
+Cr_over_AlTi_safe,Cr_over_AlTi_saf,0.006501078160300767,True,YS-high
+Ni_times_Al,Ni_times_Al,0.0015582285887925343,True,YS-high
+Ni_times_Ti,Ni_times_Ti,0.0006454165912830258,True,YS-high
+Cr_times_Al,Cr_times_Al,0.001526533857447651,True,YS-high
+Cr_times_Ti,Cr_times_Ti,0.0019089694855073105,True,YS-high
+FeCoNi_sum,Base sum,0.005925431014930335,True,YS-high
+FCC_stabilizer_sum,FCC prox.,0.01527880645217847,True,YS-high
+BCC_B2_stabilizer_sum,BCC/B2 prox.,0.01357821703731544,True,YS-high
+refractory_fraction,Refractory,0.007917284291026698,True,YS-high
+Laves_risk_heuristic,Laves_risk_heuri,0.006275146037243098,True,YS-high
+proc_WROUGHT,proc_WROUGHT,0.007254210503465834,True,YS-high
+proc_POWDER,proc_POWDER,0.0027826137166322667,True,YS-high
+proc_AM_OR_LASER,proc_AM_OR_LASER,0.0,True,YS-high
+proc_OTHER,proc_OTHER,0.0014204324211094105,True,YS-high
+proc_UNKNOWN,proc_UNKNOWN,0.0011628912456311204,True,YS-high

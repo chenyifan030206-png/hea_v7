@@ -1,0 +1,70 @@
+raw,display
+FeCoNiCr_sum,Fe+Co+Ni+Cr sum
+base_sum,Fe+Co+Ni+Cr sum
+Al_plus_Ti,Al+Ti (at.%)
+at_Al,Al (at.%)
+at_Fe,Fe (at.%)
+at_Ni,Ni (at.%)
+at_Cr,Cr (at.%)
+at_Co,Co (at.%)
+at_Ti,Ti (at.%)
+FeCoNi_sum,Fe+Co+Ni sum
+VEC,composition-weighted VEC
+VEC_mean,VEC mean
+VEC_std,VEC std.
+r_at_mean,atomic radius mean
+r_at_std,atomic radius std.
+atomic_radius_mean,atomic radius mean
+atomic_radius_std,atomic radius std.
+atomic_radius,atomic radius mean
+atomic_radius_range,atomic radius range
+atomic_radius_weighted_mean,atomic radius mean
+atomic_radius_weighted_std,atomic radius std.
+atomic_size_mismatch_delta,atomic-size mismatch δ
+delta,atomic-size mismatch δ
+r_met_mean,metallic radius mean
+r_met_std,metallic radius std.
+metallic_radius_mean,metallic radius mean
+metallic_radius_std,metallic radius std.
+metallic_radius_weighted_mean,metallic radius mean
+metallic_radius_weighted_std,metallic radius std.
+metallic_radius_max,maximum metallic radius
+G_mean,shear modulus mean
+G_std,shear modulus std.
+shear_modulus_mean,shear modulus mean
+shear_modulus_std,shear modulus std.
+shear_modulus_range,shear modulus range
+shear_modulus_GPa_weighted_mean,shear modulus mean
+shear_modulus_GPa_weighted_std,shear modulus std.
+shear_modulus_GPa_range,shear modulus range
+K_std,bulk modulus std.
+bulk_modulus_std,bulk modulus std.
+bulk_modulus_GPa_weighted_mean,bulk modulus mean
+bulk_modulus_GPa_weighted_std,bulk modulus std.
+chi_mean,electronegativity mean
+chi_std,electronegativity std.
+electronegativity_mean,electronegativity mean
+electronegativity_std,electronegativity std.
+electronegativity_pauling_weighted_mean,electronegativity mean
+electronegativity_pauling_weighted_std,electronegativity std.
+T_melt_mean,melting point mean
+T_melt_std,melting point std.
+T_melt_range,melting point range
+melting_point_mean,melting point mean
+melting_point_std,melting point std.
+melting_point_range,melting point range
+melting_point_K_weighted_mean,melting point mean
+melting_point_K_weighted_std,melting point std.
+melting_point_K_range,melting point range
+melting_point_weighted_mean,weighted melting-point mean
+boiling_point_K_weighted_std,weighted boiling-point std.
+atomic_number_weighted_mean,weighted atomic-number mean
+atomic_number_weighted_std,weighted atomic-number std.
+boiling_point_K,boiling point
+max_fraction,maximum elemental fraction
+refractory_fraction,refractory-element fraction
+min_nonzero_fraction,minimum non-zero fraction
+Ni_over_AlTi,Ni/(Al+Ti)
+Al_over_Ti,Al/Ti
+valence_electrons_weighted_mean,VEC mean
+valence_electrons_weighted_std,VEC std.

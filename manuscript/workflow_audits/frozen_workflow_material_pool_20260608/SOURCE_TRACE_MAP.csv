@@ -1,0 +1,23 @@
+source_type,path,chain,used_for,status
+release,data/releases/performance_hv_regression.csv,A,Task definition + sample count,FROZEN
+release,data/releases/performance_hv_high_cls.csv,A,Task definition + label threshold,FROZEN
+release,data/releases/performance_ys_high_cls.csv,A,Task definition + label threshold,FROZEN
+release,data/releases/performance_uts_high_cls.csv,A,Task definition + label threshold,FROZEN
+release,data/releases/performance_elong_good_cls.csv,A,Task definition + label threshold,FROZEN
+release,data/releases/phase_risk_internal.csv,A,Phase label prevalence + multilabel data,FROZEN
+feature_matrix,data/features/*/X_all_active.parquet,B,Descriptor construction,FROZEN
+manifest,data/features/*/active_feature_manifest.json,B,Active feature columns,FROZEN
+benchmark,reports/feature_optimized_mainline_v2/03_full_benchmark_results.csv,C/D,Benchmark + feature optimization before/after,FROZEN
+tuning,reports/feature_optimized_mainline_v2/04_tuning_results.csv,E,Controlled tuning sensitivity,FROZEN
+selected,reports/feature_optimized_mainline_v2/05_selected_models.csv,C/D,Final model selection + metrics,FROZEN
+final_model,reports/feature_optimized_mainline_final_innovation_seal/02_final_model_composition.csv,C,Sealed metrics + final composition,FROZEN
+model_pipeline,models/feature_optimized_mainline_v2_refreeze_completion/*.joblib,C,Frozen surrogate models,FROZEN
+oof_predictions,manuscript/latex/drafts/s4_1_surrogate_performance_diagnostics_20260603/S4_1_*_OOF_PREDICTIONS.csv,F,OOF diagnostics,FROZEN
+phase_metrics,manuscript/latex/drafts/s4_1_surrogate_performance_diagnostics_20260603/S4_1_PHASE_RISK_LABELWISE_METRICS.csv,F,Phase-risk label-wise metrics,FROZEN
+task_stats,manuscript/workflow_audits/_ml_gap_closure_execution_v1/02_TASK_STATISTICS_FINAL_TABLE.csv,A,Task statistics,FROZEN
+hyperparams,reports/derived_ml_hyperparameter_provenance_recovery_v1/final_hyperparameter_provenance_table.csv,C,Model hyperparameters,FROZEN
+fig4_png,manuscript/latex/figures/fig4/fig4.png,J,Fig.4 dataset coverage,FROZEN
+fig5_png,manuscript/latex/figures/fig5/fig5.png,J,Fig.5 surrogate performance,FROZEN
+fig5a_png,manuscript/latex/figures/fig5/fig5a_model_building_evidence_bar.png,J,Fig.5a model-building evidence,FROZEN
+figS1_png,manuscript/latex/figures/si_spearman/figS_taskwise_spearman_maps.png,J,Supplementary Fig.S1 Spearman maps,FROZEN
+framework,manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,H,VC compositions and screening roles,FROZEN

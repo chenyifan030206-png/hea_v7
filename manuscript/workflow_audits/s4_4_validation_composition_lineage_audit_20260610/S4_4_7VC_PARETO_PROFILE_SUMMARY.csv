@@ -1,0 +1,12 @@
+summary_group,n_candidates,pareto_rank_distribution,profile_distribution,near_domain_fraction,out_domain_fraction,extreme_ood_fraction,notes
+all_candidates,75885,0:978 1:1217 2:1401 3+:72289,high_strength:27687 ductility_safe:25023 phase_safe:14462 exploration_boundary:7653 balanced_strong_tough:1060,0.170,0.664,0.166,from 11_REP_CAND_FULL_RANKING.csv
+pareto_rank_0,978,all rank 0,ductility_safe:519 phase_safe:194 high_strength:154 balanced_strong_tough:99 exploration_boundary:12,0.127,0.873,includes extreme_ood,124 near_domain / 553 out_of_domain / 301 extreme_ood
+pareto_rank_1,1217,all rank 1,high_strength:797 ductility_safe:199 phase_safe:129 balanced_strong_tough:81 exploration_boundary:11,0.140,0.860,includes extreme_ood,170 near / 682 out / 365 extreme
+pareto_rank_2,1401,all rank 2,high_strength:883 ductility_safe:238 phase_safe:173 balanced_strong_tough:96 exploration_boundary:11,0.160,0.840,includes extreme_ood,224 near / 788 out / 389 extreme
+pareto_rank_3plus,72289,all rank 3+,high_strength:25853 ductility_safe:24067 phase_safe:13966 exploration_boundary:7619 balanced_strong_tough:784,0.172,0.828,includes extreme_ood,12409 near / 48365 out / 11515 extreme
+profile_high_strength,27687,,,0.070,0.786,0.144,1934 near / 21753 out / 4000 extreme
+profile_ductility_safe,25023,,,0.139,0.666,0.194,3487 near / 16674 out / 4862 extreme
+profile_phase_safe,14462,,,0.091,0.654,0.255,1309 near / 9458 out / 3695 extreme
+profile_balanced_strong_tough,1060,,,0.050,0.939,0.011,53 near / 995 out / 12 extreme — most restricted
+profile_exploration_boundary,7653,,,0.803,0.197,0.000,6144 near / 1508 out / 1 extreme — highest supported
+7_validation_compositions,7,0:5 1:2,phase_safe:2 high_strength:2 ductility_safe:3,0.286,0.714,0.000,VC-1 VC-5 near_domain; VC-2 VC-3 VC-4 VC-6 VC-S1 out_of_domain

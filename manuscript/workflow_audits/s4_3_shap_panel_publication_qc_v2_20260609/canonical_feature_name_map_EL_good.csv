@@ -1,0 +1,53 @@
+raw_feature,display_feature,mean_abs_shap,kept_for_display,task
+at_Ag,Ag at.%,0.0,True,EL-good
+at_Al,Al at.%,0.018262939026269083,True,EL-good
+at_Ce,Ce at.%,0.0,True,EL-good
+at_Dy,Dy at.%,0.0,True,EL-good
+at_Ge,Ge at.%,0.0,True,EL-good
+at_Ho,Ho at.%,0.0,True,EL-good
+at_Lu,Lu at.%,0.0,True,EL-good
+at_Mg,Mg at.%,0.00020974402964272866,True,EL-good
+at_Na,Na at.%,0.0,True,EL-good
+at_Pb,Pb at.%,0.0,True,EL-good
+at_Re,Re at.%,0.00015060337118899195,True,EL-good
+at_Sc,Sc at.%,8.878251501171431e-06,True,EL-good
+at_V,V at.%,0.002491022839537305,True,EL-good
+n_elements,n_elements,0.0032598743402260013,True,EL-good
+top1_fraction,top1_fraction,0.006894265714761396,True,EL-good
+composition_entropy_J_molK,composition_entr,0.013559882977123173,True,EL-good
+atomic_number_weighted_mean,atomic_number,0.013788310270277177,True,EL-good
+atomic_number_weighted_std,atomic_number_st,0.016643918037075222,True,EL-good
+atomic_number_range,atomic_number_ra,0.005470343107178015,True,EL-good
+atomic_weight_weighted_mean,atomic_weight,0.010184268788231612,True,EL-good
+atomic_weight_range,atomic_weight_ra,0.008926050161536022,True,EL-good
+atomic_radius_weighted_std,r_at std,0.02518823634475902,True,EL-good
+metallic_radius_weighted_std,r_met std,0.021547043437841522,True,EL-good
+metallic_radius_min,r_met mean,0.004184210749885912,False,EL-good
+metallic_radius_max,r_met mean,0.018759847723218207,True,EL-good
+electronegativity_pauling_weighted_mean,chi mean,0.019172770563710678,True,EL-good
+melting_point_K_weighted_mean,T melt mean,0.020228232781610848,False,EL-good
+melting_point_K_weighted_std,T melt std,0.024630998668921322,True,EL-good
+melting_point_K_max,T melt mean,0.004020568702538769,False,EL-good
+melting_point_K_range,T melt mean,0.02338482241167043,True,EL-good
+boiling_point_K_range,boiling_point_K_,0.015148000319541145,True,EL-good
+cohesive_energy_kj_mol_min,cohesive_energy_,0.0052825986718459455,True,EL-good
+bulk_modulus_GPa_weighted_mean,K mean,0.011573761417708004,True,EL-good
+shear_modulus_GPa_max,G mean,0.005364658460245869,True,EL-good
+electronegativity_mismatch,chi mean,0.011880957660594814,False,EL-good
+melting_point_weighted_mean,T melt mean,0.020427412413863595,False,EL-good
+delta_h_mix_pair_coverage,delta_h_mix_pair,0.0,True,EL-good
+delta_h_mix_missing_pair_count,delta_h_mix_miss,0.0035613372717568856,True,EL-good
+delta_h_mix_total_pair_count,delta_h_mix_tota,0.004685461744479264,True,EL-good
+omega_missing_flag,omega_missing_fl,0.0,True,EL-good
+Fe,Fe,0.012161998718466275,True,EL-good
+Ni,Ni,0.010312609195464947,True,EL-good
+Ti,Ti,0.0059696507754174654,True,EL-good
+Ni_over_AlTi_safe,Ni/(Al+Ti),0.005199584985872863,True,EL-good
+Al_times_Ti,Al_times_Ti,0.002040863764726141,True,EL-good
+Cr_times_Ti,Cr_times_Ti,0.00405567922852811,True,EL-good
+FCC_stabilizer_sum,FCC prox.,0.006342846401025799,True,EL-good
+refractory_fraction,Refractory,0.00950185362849525,True,EL-good
+B2_risk_heuristic,B2_risk_heuristi,0.011787061469803793,True,EL-good
+proc_POWDER,proc_POWDER,0.006265669292073262,True,EL-good
+proc_AM_OR_LASER,proc_AM_OR_LASER,0.0,True,EL-good
+proc_OTHER,proc_OTHER,0.0026903586902128165,True,EL-good

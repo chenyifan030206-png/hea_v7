@@ -1,0 +1,32 @@
+item,value,source_file,source_column_or_section,manuscript_use,verified
+constrained_candidates,"75,885",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,row_count,Table 3 note,true
+pareto_rank_0,978,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,pareto_front_rank,Table 3 note,true
+pareto_rank_1,"1,217",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,pareto_front_rank,Table 3 note,true
+pareto_rank_2,"1,401",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,pareto_front_rank,Table 3 note,true
+lower_priority_candidates,"72,289",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,pareto_front_rank >= 3,Table 3 note,true
+near_domain_candidates,"12,927",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,OOD_warning near_domain,Table 3 note,true
+near_domain_fraction,17.0%,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_PARETO_PROFILE_SUMMARY.csv,applicability-domain fraction,Table 3 note,true
+out_of_domain_candidates,"50,388",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,OOD_warning out_of_domain,Table 3 note,true
+extreme_ood_candidates,"12,570",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,OOD_warning extreme_ood,Table 3 note,true
+rank0_near_domain_entries,124,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,pareto_front_rank and OOD_warning,Table 3 note,true
+rank0_near_domain_fraction,12.7%,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_PARETO_PROFILE_SUMMARY.csv,pareto rank 0 notes,Table 3 note,true
+profile_high_strength,"27,687",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,best_profile,Table 3 note,true
+profile_ductility_safe,"25,023",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,best_profile,Table 3 note,true
+profile_phase_safe,"14,462",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,best_profile,Table 3 note,true
+profile_balanced_strong_tough,"1,060",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,best_profile,Table 3 note,true
+profile_boundary_exploration,"7,653",reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,best_profile,Table 3 note,true
+VC-1 composition,Fe25Co19Ni23Cr23Al4Ti6,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_ROLE_TABLE.csv,composition,Table 3 row,true
+VC-1 rank,0,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_ROLE_TABLE.csv,pareto_front_rank,Table 3 row,true
+VC-1 profile,PS,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_ROLE_TABLE.csv,profile phase_safe,Table 3 row,true
+VC-1 AD,ND,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,domain_status near_domain,Table 3 row,true
+VC-1 T1,0.844,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,T1,Table 3 row,true
+VC-1 T2,0.945,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,T2,Table 3 row,true
+VC-1 T3,0.349,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,T3,Table 3 row,true
+VC-1 T4,0.979,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,T4,Table 3 row,true
+VC-1 T5,0.750,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,T5,Table 3 row,true
+VC-2 row,"Fe18Co15Ni29Cr24Al7Ti7; rank 1; HS; OOD; T1 1.000; T2 0.999; T3 0.215; T4 0.223; T5 0.350",manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,S4_4_7VC_T1_T5_AND_DOMAIN_TABLE plus role table,Table 3 row,true
+VC-3 row,"Fe22Co15Ni35Cr18Al5Ti5; rank 0; DS; OOD; T1 0.748; T2 0.539; T3 0.646; T4 0.619; T5 0.350",manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,S4_4_7VC_T1_T5_AND_DOMAIN_TABLE plus role table,Table 3 row,true
+VC-4 row,"Fe22Co21Ni32Cr16Al4Ti5; rank 0; DS; OOD; T1 0.541; T2 0.457; T3 0.751; T4 0.979; T5 0.350",manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,S4_4_7VC_T1_T5_AND_DOMAIN_TABLE plus role table,Table 3 row,true
+VC-5 row,"Fe24Co20Ni23Cr23Al4Ti6; rank 0; PS; ND; T1 0.712; T2 0.956; T3 0.396; T4 0.979; T5 0.750",manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,S4_4_7VC_T1_T5_AND_DOMAIN_TABLE plus role table,Table 3 row,true
+VC-6 row,"Fe20Co16Ni34Cr24Al4Ti2; rank 0; DS; OOD; T1 0.434; T2 0.292; T3 0.971; T4 0.933; T5 0.350",manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,S4_4_7VC_T1_T5_AND_DOMAIN_TABLE plus role table,Table 3 row,true
+VC-S1 row,"Fe19Co16Ni28Cr23Al6Ti8; rank 1; HS; OOD; T1 1.000; T2 0.999; T3 0.289; T4 0.485; T5 0.350",manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_T1_T5_AND_DOMAIN_TABLE.csv,S4_4_7VC_T1_T5_AND_DOMAIN_TABLE plus role table,Table 3 row,true

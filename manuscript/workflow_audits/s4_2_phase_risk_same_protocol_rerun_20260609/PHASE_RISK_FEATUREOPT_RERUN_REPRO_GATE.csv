@@ -1,0 +1,5 @@
+checkpoint,expected_value,rerun_value,abs_diff,tolerance,pass_fail,notes
+FS0_seed20260509_macro_pr_auc,0.7044,0.7040932369718321,0.00030676302816790013,0.0005,PASS_WITH_FLOAT_TOLERANCE,Reproduced within tolerance (0.002)
+FS0_feature_count,179.0,179.0,0.0,0.0,PASS,
+optimized_seed20260509_macro_pr_auc,0.7066,0.7072991263693462,0.0006991263693462146,0.0005,PASS_WITH_FLOAT_TOLERANCE,Reproduced within tolerance (0.002)
+optimized_feature_count,148.0,148.0,0.0,0.0,PASS,

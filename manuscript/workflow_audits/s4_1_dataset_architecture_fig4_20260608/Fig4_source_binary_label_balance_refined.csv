@@ -1,0 +1,5 @@
+task,n_pos,n_neg,positive_fraction
+HV-high,159,371,0.3
+YS-high,322,745,0.30178069353327086
+UTS-high,162,376,0.30111524163568776
+EL-good,309,308,0.5008103727714749

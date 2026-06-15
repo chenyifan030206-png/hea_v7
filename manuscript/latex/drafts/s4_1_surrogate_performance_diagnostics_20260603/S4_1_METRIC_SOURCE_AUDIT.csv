@@ -1,0 +1,34 @@
+task,metric_name,value_for_plot,source_file,source_column,alternative_value,alternative_source,abs_difference,metric_status,decision_for_plot,notes
+HV regression,R^2,0.8180,02_final_model_composition.csv,sealed_metric,0.7955,03_full_benchmark_results.csv per-seed mean,0.0225,DISCREPANCY,USE_SEALED,Sealed is manuscript primary; benchmark mean = diagnostic confirmation
+HV regression,MAE,61.6,03_full_benchmark_results.csv,MAE per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (60.48 + 62.80) / 2
+HV regression,Spearman rho,0.899,03_full_benchmark_results.csv,Spearman per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.905 + 0.893) / 2
+HV regression,RMSE,96.2,03_full_benchmark_results.csv,RMSE per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (96.27 + 96.09) / 2
+HV regression,Pearson r,0.892,03_full_benchmark_results.csv,Pearson per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.8924 + 0.8926) / 2
+HV-high,PR-AUC,0.9495,02_final_model_composition.csv,sealed_metric,0.9381,03_full_benchmark_results.csv per-seed mean,0.0114,OK,USE_SEALED,Sealed is manuscript primary
+HV-high,ROC-AUC,0.9634,03_full_benchmark_results.csv,ROC_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.9623 + 0.9646) / 2
+HV-high,F1,0.8618,03_full_benchmark_results.csv,F1 per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.8544 + 0.8693) / 2
+HV-high,balanced_accuracy,0.8951,03_full_benchmark_results.csv,balanced_accuracy per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.8908 + 0.8994) / 2
+YS-high,PR-AUC,0.8954,02_final_model_composition.csv,sealed_metric,0.8589,03_full_benchmark_results.csv per-seed mean,0.0365,DISCREPANCY,USE_SEALED,Sealed vs benchmark diff > 0.02; sealed is primary
+YS-high,ROC-AUC,0.9249,03_full_benchmark_results.csv,ROC_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.9163 + 0.9336) / 2
+YS-high,F1,0.7981,03_full_benchmark_results.csv,F1 per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.7943 + 0.8019) / 2
+YS-high,balanced_accuracy,0.8522,03_full_benchmark_results.csv,balanced_accuracy per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.8502 + 0.8542) / 2
+UTS-high,PR-AUC,0.8698,02_final_model_composition.csv,sealed_metric,0.8427,03_full_benchmark_results.csv per-seed mean,0.0271,DISCREPANCY,USE_SEALED,Sealed vs benchmark diff > 0.02; sealed is primary
+UTS-high,ROC-AUC,0.9113,03_full_benchmark_results.csv,ROC_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.9080 + 0.9146) / 2
+UTS-high,F1,0.7735,03_full_benchmark_results.csv,F1 per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.7643 + 0.7826) / 2
+UTS-high,balanced_accuracy,0.8357,03_full_benchmark_results.csv,balanced_accuracy per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.8278 + 0.8437) / 2
+EL-good,PR-AUC,0.8707,02_final_model_composition.csv,sealed_metric,0.8447,03_full_benchmark_results.csv per-seed mean,0.0260,DISCREPANCY,USE_SEALED,Sealed vs benchmark diff > 0.02; sealed is primary
+EL-good,ROC-AUC,0.8568,03_full_benchmark_results.csv,ROC_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.8538 + 0.8597) / 2
+EL-good,F1,0.7771,03_full_benchmark_results.csv,F1 per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.7854 + 0.7687) / 2
+EL-good,balanced_accuracy,0.7755,03_full_benchmark_results.csv,balanced_accuracy per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.7812 + 0.7699) / 2
+phase-risk,macro_PR_AUC,0.8585,02_final_model_composition.csv,sealed_metric,0.7074,03_full_benchmark_results.csv per-seed mean,0.1511,LARGE_DISCREPANCY,USE_BENCHMARK,Sealed computed pre-refreeze; per-seed benchmark is consistent with protocol. See PHASE_RISK_METRIC_DISCREPANCY_REPORT.md
+phase-risk,micro_PR_AUC,0.9248,03_full_benchmark_results.csv,micro_PR_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.9249 + 0.9248) / 2
+phase-risk,macro_ROC_AUC,0.9302,03_full_benchmark_results.csv,macro_ROC_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean (0.9309 + 0.9295) / 2
+phase-risk,FCC_PR_AUC,0.9695,03_full_benchmark_results.csv,FCC_present_PR_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean
+phase-risk,BCC_PR_AUC,0.9632,03_full_benchmark_results.csv,BCC_present_PR_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean
+phase-risk,SS_PR_AUC,0.9773,03_full_benchmark_results.csv,SS_present_PR_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean
+phase-risk,IM_PR_AUC,0.8182,03_full_benchmark_results.csv,IM_present_PR_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean
+phase-risk,B2_PR_AUC,0.6655,03_full_benchmark_results.csv,B2_present_PR_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean
+phase-risk,L12_PR_AUC,0.7200,03_full_benchmark_results.csv,L12_present_PR_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean
+phase-risk,Laves_PR_AUC,0.5781,03_full_benchmark_results.csv,Laves_present_PR_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean
+phase-risk,Sigma_PR_AUC,0.2690,03_full_benchmark_results.csv,Sigma_present_PR_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean; low prevalence — single-class risk
+phase-risk,unknown_PR_AUC,0.4061,03_full_benchmark_results.csv,unknown_phase_PR_AUC per-seed mean,NA,NA,NA,OK,USE_BENCHMARK,Per-seed mean; very low prevalence

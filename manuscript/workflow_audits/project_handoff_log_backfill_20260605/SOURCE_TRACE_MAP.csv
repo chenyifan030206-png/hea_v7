@@ -1,0 +1,7 @@
+source_type,path,used_for,read_only_confirmed
+project_handoff,manuscript/PROJECT_HANDOFF_LOG.md,baseline handoff and log backfill,true
+audit,manuscript/latex/drafts/s4_1_surrogate_performance_diagnostics_20260603,S4.1 diagnostic/performance status,true
+audit,manuscript/workflow_audits/fig4_surrogate_diagnostics_20260603,Fig.4 diagnostic figure status,true
+audit,manuscript/workflow_audits/s3_2_hv_reg_spearman_vif_template_20260605,HV-reg Spearman diagnostic status,true
+audit,manuscript/workflow_audits/s3_2_taskline_spearman_diagnostics_20260605,Five task-line Spearman diagnostic status,true
+local_skill,local_skills/hea-v7-work-logging-gate/SKILL.md,work logging gate created,true

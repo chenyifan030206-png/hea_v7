@@ -1,0 +1,11 @@
+rank,raw_feature,display,mean_abs_shap
+1,FCC_stabilizer_sum,FCC stabilizer sum,21.363254599479525
+2,BCC_B2_stabilizer_sum,BCC B2 stabilizer sum,17.22209881392654
+3,shear_modulus_GPa_weighted_std,shear modulus std.,14.493225396740137
+4,VEC,composition-weighted VEC,12.853432269552094
+5,atomic_radius_weighted_mean,atomic radius mean,12.602559134338124
+6,atomic_radius_weighted_std,atomic radius std.,11.365209810295399
+7,atomic_size_mismatch_delta,atomic-size mismatch δ,10.197979470253957
+8,metallic_radius_weighted_mean,metallic radius mean,10.011172063131074
+9,valence_electrons_weighted_mean,VEC mean,8.896010800189497
+10,metallic_radius_weighted_std,metallic radius std.,8.099712646041649

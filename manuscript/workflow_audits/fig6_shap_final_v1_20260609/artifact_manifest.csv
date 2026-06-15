@@ -1,0 +1,22 @@
+file,format,purpose,created_time,source
+fig6_shap_attribution_final.pdf,pdf,combined Fig.6,2026-06-09,generate_fig6_shap_final.py
+fig6_shap_attribution_final.svg,svg,combined Fig.6,2026-06-09,generate_fig6_shap_final.py
+fig6_shap_attribution_final.png,png,combined Fig.6,2026-06-09,generate_fig6_shap_final.py
+fig6a_hv_reg_shap_final.pdf,pdf,HV-reg panel,2026-06-09,generate_fig6_shap_final.py
+fig6a_hv_reg_shap_final.svg,svg,HV-reg panel,2026-06-09,generate_fig6_shap_final.py
+fig6a_hv_reg_shap_final.png,png,HV-reg panel,2026-06-09,generate_fig6_shap_final.py
+fig6b_hv_high_shap_final.pdf,pdf,HV-high panel,2026-06-09,generate_fig6_shap_final.py
+fig6b_hv_high_shap_final.svg,svg,HV-high panel,2026-06-09,generate_fig6_shap_final.py
+fig6b_hv_high_shap_final.png,png,HV-high panel,2026-06-09,generate_fig6_shap_final.py
+fig6c_uts_high_shap_final.pdf,pdf,UTS-high panel,2026-06-09,generate_fig6_shap_final.py
+fig6c_uts_high_shap_final.svg,svg,UTS-high panel,2026-06-09,generate_fig6_shap_final.py
+fig6c_uts_high_shap_final.png,png,UTS-high panel,2026-06-09,generate_fig6_shap_final.py
+fig6d_ys_high_shap_final.pdf,pdf,YS-high panel,2026-06-09,generate_fig6_shap_final.py
+fig6d_ys_high_shap_final.svg,svg,YS-high panel,2026-06-09,generate_fig6_shap_final.py
+fig6d_ys_high_shap_final.png,png,YS-high panel,2026-06-09,generate_fig6_shap_final.py
+fig6e_el_good_shap_final.pdf,pdf,EL-good panel,2026-06-09,generate_fig6_shap_final.py
+fig6e_el_good_shap_final.svg,svg,EL-good panel,2026-06-09,generate_fig6_shap_final.py
+fig6e_el_good_shap_final.png,png,EL-good panel,2026-06-09,generate_fig6_shap_final.py
+fig6f_phase_risk_shap_final.pdf,pdf,phase-risk panel,2026-06-09,generate_fig6_shap_final.py
+fig6f_phase_risk_shap_final.svg,svg,phase-risk panel,2026-06-09,generate_fig6_shap_final.py
+fig6f_phase_risk_shap_final.png,png,phase-risk panel,2026-06-09,generate_fig6_shap_final.py

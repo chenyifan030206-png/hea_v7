@@ -1,0 +1,15 @@
+section,title,data_ready,methods_documented,figures_ready,citations_ready,prose_status,build_status,blockers,next_action
+S1,Introduction,,,COMPLETE,COMPLETE,WRITTEN,PASS,none,None
+S2,Multi-objective collaborative screening framework,,,COMPLETE,COMPLETE,WRITTEN,PASS,none,None
+S3.1,Data curation and task definition,COMPLETE,COMPLETE,COMPLETE,COMPLETE,WRITTEN,PASS,none,None
+S3.2,Descriptor construction and feature subset optimization,COMPLETE,COMPLETE,COMPLETE,COMPLETE,WRITTEN,PASS,none,None
+S3.3,Surrogate-model development and evaluation,COMPLETE,COMPLETE,COMPLETE,COMPLETE,WRITTEN,PASS,none,None
+S3.4,Candidate prioritization and VC selection,COMPLETE,PARTIAL,,COMPLETE,WRITTEN,PASS,T1-T5 normalization bounds,Verify bounds
+S3.5,Laser-cladding validation,PENDING,PENDING,,PENDING,PLACEHOLDER,PASS,No experimental data,Collect experiments
+S4.1,Data adequacy and task-role support,COMPLETE,COMPLETE,COMPLETE,COMPLETE,WRITTEN,PASS,none,None
+S4.2,Feature-optimized surrogate performance,COMPLETE,COMPLETE,COMPLETE,COMPLETE,READY,PASS,none,Write prose from material pool
+S4.3,Descriptor interpretation and applicability domain,COMPLETE,COMPLETE,COMPLETE (Fig.7+T5 tables),PENDING,WRITING-READY,PASS,citations pending; all source data complete,Write S4.3 prose; plan citations; create T5 table
+S4.4,Selection of validation compositions,COMPLETE,COMPLETE,PENDING (Fig.8 script),PENDING,SOURCE_READY,PASS,VC lineage resolved (USE_7_VC_MAINLINE); Fig.8 generation pending,Write S4.4 prose; generate Fig.8; fill Table 3
+S4.5-S4.7,Experimental results,PENDING,PENDING,PENDING,PENDING,PLACEHOLDER,PASS,No experimental data,Collect experiments
+S5,Conclusions,PENDING,PENDING,PENDING,PENDING,PENDING,PASS,Depends on S4,Write after S4 complete
+SI,S1,Supplementary Spearman,COMPLETE,COMPLETE,COMPLETE,COMPLETE,COMPLETE,PASS,none,None

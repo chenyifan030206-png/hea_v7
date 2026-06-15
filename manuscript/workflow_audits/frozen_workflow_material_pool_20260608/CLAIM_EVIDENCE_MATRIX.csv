@@ -1,0 +1,12 @@
+claim,section,evidence_source,allowed_wording,forbidden_wording,status
+Task-wise data coverage supports multi-objective screening,S4.1,6 release CSVs + Fig4 source tables,"Dataset coverage supports task-role assignment for hardness, strength, ductility, and phase compatibility","Data is sufficient to guarantee model accuracy",VERIFIED
+Feature optimization preserved or improved primary metrics,S4.2,03_full_benchmark_results.csv (FS0 vs optimized),"Feature optimization preserved or improved all primary metrics while reducing descriptor count","Feature optimization eliminated all redundant descriptors",VERIFIED
+Benchmark-selected models provide task-specific surrogate evidence,S4.2,02_final_model_composition.csv,"Benchmark-selected tree-ensemble models serve as task-wise surrogate response generators","Models were selected via HPO or global optimization",VERIFIED
+Controlled tuning sensitivity check,S4.2,04_tuning_results.csv,"A controlled tuning sensitivity check showed marginal changes for most tasks","HPO improved model performance; tuned models were adopted as final",VERIFIED
+HV regression OOF diagnostics,S4.2,S4_1_HV_REGRESSION_OOF_PREDICTIONS.csv,"OOF evaluation yielded R²=0.811, MAE=59.5 HV, Spearman rho=0.907","Model predicts experimental coating hardness",VERIFIED
+Binary classifier diagnostics,S4.2,S4_1_BINARY_OOF_PREDICTIONS.csv,"PR-AUC ranged from 0.852 to 0.943; ROC-AUC from 0.865 to 0.967","Models predict experimental coating properties",VERIFIED
+EL-good is ductility-safety signal,S4.2,S4_1_BINARY_OOF_PREDICTIONS.csv,"EL-good provides a computational ductility-safety signal","EL-good predicts coating elongation",VERIFIED
+Phase-risk multilabel diagnostics,S4.2,S4_1_PHASE_RISK_OOF_PREDICTIONS.csv,"micro PR-AUC=0.932; label-wise PR-AUC from 0.977 (SS) to 0.269 (Sigma)","Phase-risk predicts phase fraction or actual phase constitution",VERIFIED
+Phase-risk macro/micro distinction,S4.2,S4_1_PHASE_RISK_LABELWISE_METRICS.csv,"micro PR-AUC (0.932) is used as summary; OOF macro PR-AUC approx 0.71","macro PR-AUC is 0.8585",VERIFIED_WITH_CAVEAT
+T1-T5 evidence lines,S3.4,S3.4 text,"T1-T4 are Pareto objectives; T5 is boundary evidence","T5 is a Pareto objective",VERIFIED
+VC compositions,S3.4,final_manuscript_framework_vc_mainline.md,"Seven role-defined validation compositions (VC-1 through VC-S1)","VC are globally optimal alloys",VERIFIED

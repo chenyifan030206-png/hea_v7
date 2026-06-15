@@ -1,0 +1,6 @@
+task,metric_type,brier_score,ece_or_available_calibration_metric,n_bins,lowest_confidence_bin,highest_confidence_bin,calibration_status,ranking_use_recommendation,source_file,notes
+HV-high,binary (isotonic),0.0576,isotonic_regression,10,0.0-0.1,0.9-1.0,good_calibration,ranking_and_evidence_safe,reports/deployment_probability_calibration.csv,Lowest Brier among binary tasks; positive_label_prevalence=0.30
+YS-high,binary (isotonic),0.0817,isotonic_regression,10,0.0-0.1,0.9-1.0,adequate_calibration,ranking_safe_evidence_caution,reports/deployment_probability_calibration.csv,Positive prevalence=0.30; moderate Brier
+UTS-high,binary (isotonic),0.0919,isotonic_regression,10,0.0-0.1,0.9-1.0,adequate_calibration,ranking_safe_evidence_caution,reports/deployment_probability_calibration.csv,Similar positive prevalence=0.30
+EL-good,binary (isotonic),0.1461,isotonic_regression,10,0.0-0.1,0.9-1.0,moderate_calibration,ranking_use_with_notice,reports/deployment_probability_calibration.csv,Highest Brier; balanced classes (50/50); broader transition zone
+phase-risk,multilabel (isotonic per label),varies_by_label,isotonic_regression,10,—,—,label_dependent,ranking_use_global_only,reports/deployment_probability_calibration.csv,Brier range 0.007 (AM) to 0.111 (SS_only); label prevalence strongly drives Brier

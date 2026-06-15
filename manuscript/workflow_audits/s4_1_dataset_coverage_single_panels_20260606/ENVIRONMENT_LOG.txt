@@ -1,0 +1,5 @@
+python 3.10.19 | packaged by conda-forge | (main, Jan 26 2026, 23:39:36) [MSC v.1944 64 bit (AMD64)]
+umap: installed 0.5.12 but crashes at runtime (exit code 127, likely numba JIT conflict)
+pacmap: 0.9.1, working
+pca: sklearn, working
+UMAP FAILED ¡ª replaced by PaCMAP and PCA

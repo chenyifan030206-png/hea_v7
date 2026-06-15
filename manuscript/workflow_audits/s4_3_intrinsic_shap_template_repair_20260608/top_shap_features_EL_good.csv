@@ -1,0 +1,17 @@
+rank,feature,display_label,mean_abs_shap,feature_group
+1,atomic_radius_weighted_std,r_at std,0.02518823634475902,physical_descriptor
+2,melting_point_K_weighted_std,T melt std,0.024630998668921322,physical_descriptor
+3,melting_point_K_range,T melt mean,0.02338482241167043,physical_descriptor
+4,metallic_radius_weighted_std,r_met std,0.021547043437841522,physical_descriptor
+5,melting_point_weighted_mean,T melt mean,0.020427412413863595,physical_descriptor
+6,melting_point_K_weighted_mean,T melt mean,0.020228232781610848,physical_descriptor
+7,electronegativity_pauling_weighted_mean,chi mean,0.019172770563710678,physical_descriptor
+8,metallic_radius_max,r_met mean,0.018759847723218207,physical_descriptor
+9,at_Al,Al at.%,0.018262939026269083,composition
+10,atomic_number_weighted_std,atomic_number_st,0.016643918037075222,physical_descriptor
+11,boiling_point_K_range,boiling_point_K_,0.015148000319541145,physical_descriptor
+12,atomic_number_weighted_mean,atomic_number,0.013788310270277177,physical_descriptor
+13,composition_entropy_J_molK,composition_entr,0.013559882977123173,active_thermo
+14,Fe,Fe,0.012161998718466275,physical_descriptor
+15,electronegativity_mismatch,chi mean,0.011880957660594814,physical_descriptor
+16,B2_risk_heuristic,B2_risk_heuristi,0.011787061469803793,mechanism_proxy

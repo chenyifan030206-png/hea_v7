@@ -23,8 +23,25 @@
       ]
     },
     {
+      "name": "pdflatex",
+      "command": "pdflatex",
+      "args": [
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "%DOC%"
+      ]
+    },
+    {
       "name": "bibtex",
       "command": "bibtex",
+      "args": [
+        "%DOCFILE%"
+      ]
+    },
+    {
+      "name": "bibtex8",
+      "command": "bibtex8",
       "args": [
         "%DOCFILE%"
       ]
@@ -32,7 +49,7 @@
   ],
   "latex-workshop.latex.recipes": [
     {
-      "name": "HEA_v7: xelatex → bibtex → xelatex×2",
+      "name": "HEA_v7 Chinese draft: xelatex → bibtex → xelatex×2",
       "tools": [
         "xelatex",
         "bibtex",
@@ -41,7 +58,16 @@
       ]
     },
     {
-      "name": "HEA_v7: xelatex only",
+      "name": "HEA_v7 Elsevier submission: pdflatex → bibtex → pdflatex×2",
+      "tools": [
+        "pdflatex",
+        "bibtex",
+        "pdflatex",
+        "pdflatex"
+      ]
+    },
+    {
+      "name": "HEA_v7: xelatex only (quick)",
       "tools": [
         "xelatex"
       ]

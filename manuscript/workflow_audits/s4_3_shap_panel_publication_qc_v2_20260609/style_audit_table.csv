@@ -1,0 +1,6 @@
+task,bar_color_requested,bar_color_used,cmap_low,cmap_high,green_leak_detected
+HV-high,#9C6B30,#9C6B30,#4B2E83,#E67817,no
+YS-high,#2F6F8F,#2F6F8F,#0B4F6C,#F2B134,no
+UTS-high,#8C2D3E,#8C2D3E,#2166AC,#B2182B,no
+EL-good,#6E4A8E,#6E4A8E,#542788,#E08214,no
+phase-risk,#6B5A7A,#6B5A7A,#FFF2A6,#3B0F70,no

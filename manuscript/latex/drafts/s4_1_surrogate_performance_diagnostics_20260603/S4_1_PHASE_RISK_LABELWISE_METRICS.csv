@@ -1,0 +1,10 @@
+phase_label,prevalence,pr_auc_seed1,pr_auc_seed2,pr_auc_mean,roc_auc_seed1,roc_auc_seed2,roc_auc_mean,notes
+FCC_present,0.742857,0.971593,0.967371,0.969482,NA,NA,NA,FCC dominant phase; high PR-AUC expected
+BCC_present,0.478571,0.962660,0.963769,0.963215,NA,NA,NA,BCC well discriminated
+SS_present,0.192857,0.977057,0.977619,0.977338,NA,NA,NA,SS (solid solution) well discriminated despite low prevalence
+IM_present,0.221429,0.820121,0.816346,0.818234,NA,NA,NA,Intermetallic moderate discrimination
+B2_present,0.257143,0.659260,0.671776,0.665518,NA,NA,NA,B2 borderline discrimination
+L12_present,0.178571,0.720631,0.719346,0.719989,NA,NA,NA,L12 borderline discrimination
+Laves_present,0.085714,0.556360,0.599833,0.578097,NA,NA,NA,Laves weak discrimination (low prevalence)
+Sigma_present,0.057143,0.309771,0.228131,0.268951,NA,NA,NA,Sigma very weak — single-class risk in folds
+unknown_phase_present,0.050000,0.381949,0.430278,0.406114,NA,NA,NA,Unknown phase very weak — single-class risk in folds

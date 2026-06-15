@@ -1,0 +1,7 @@
+task,metric_name,fs0_value,optimized_value,feature_gain,feature_from,feature_to,feature_text,plotting_metric_layer,status,notes
+HV regression,R2,0.787,0.811363,0.024362999999999913,180,50,180->50,final-performance-aligned OOF plotting layer,LOCKED_FOR_OFFICIAL_FIG5A_FEATURE_GAIN_ONLY_V7,HV regression uses R2.
+HV-high,PR-AUC,0.931,0.943145,0.012144999999999961,180,120,180->120,final-performance-aligned OOF plotting layer,LOCKED_FOR_OFFICIAL_FIG5A_FEATURE_GAIN_ONLY_V7,Binary task uses PR-AUC.
+YS-high,PR-AUC,0.833,0.866133,0.03313300000000008,180,135,180->135,final-performance-aligned OOF plotting layer,LOCKED_FOR_OFFICIAL_FIG5A_FEATURE_GAIN_ONLY_V7,Binary task uses PR-AUC.
+UTS-high,PR-AUC,0.827,0.860434,0.033434000000000075,180,137,180->137,final-performance-aligned OOF plotting layer,LOCKED_FOR_OFFICIAL_FIG5A_FEATURE_GAIN_ONLY_V7,Binary task uses PR-AUC.
+EL-good,PR-AUC,0.834,0.852259,0.018259000000000025,180,62,180->62,final-performance-aligned OOF plotting layer,LOCKED_FOR_OFFICIAL_FIG5A_FEATURE_GAIN_ONLY_V7,Binary task uses PR-AUC.
+phase-risk,micro PR-AUC,0.924,0.931596,0.007595999999999936,179,148,179->148,final-performance-aligned OOF plotting layer,LOCKED_FOR_OFFICIAL_FIG5A_FEATURE_GAIN_ONLY_V7,Phase-risk uses micro PR-AUC; macro PR-AUC is not used as plotting endpoint.

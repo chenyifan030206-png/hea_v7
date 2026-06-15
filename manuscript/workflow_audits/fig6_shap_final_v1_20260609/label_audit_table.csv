@@ -1,0 +1,61 @@
+task,raw_label,final_label,forbidden
+HV-reg,shear_modulus_GPa_weighted_std,shear modulus std.,False
+HV-reg,VEC,composition-weighted VEC,False
+HV-reg,atomic_radius_weighted_mean,atomic radius mean,False
+HV-reg,atomic_radius_weighted_std,atomic radius std.,False
+HV-reg,atomic_size_mismatch_delta,atomic-size mismatch δ,False
+HV-reg,metallic_radius_weighted_mean,metallic radius mean,False
+HV-reg,valence_electrons_weighted_mean,VEC mean,False
+HV-reg,metallic_radius_weighted_std,metallic radius std.,False
+HV-reg,proc_POWDER,proc POWDER,False
+HV-reg,melting_point_K_weighted_std,melting point std.,False
+HV-high,atomic_radius_weighted_mean,atomic radius mean,False
+HV-high,metallic_radius_weighted_mean,metallic radius mean,False
+HV-high,metallic_radius_weighted_std,metallic radius std.,False
+HV-high,VEC,composition-weighted VEC,False
+HV-high,valence_electrons_weighted_mean,VEC mean,False
+HV-high,shear_modulus_GPa_weighted_std,shear modulus std.,False
+HV-high,atomic_size_mismatch_delta,atomic-size mismatch δ,False
+HV-high,atomic_radius_weighted_std,atomic radius std.,False
+HV-high,valence_electrons_weighted_std,VEC std.,False
+HV-high,refractory_fraction,refractory-element fraction,False
+UTS-high,atomic_radius_weighted_std,atomic radius std.,False
+UTS-high,valence_electrons_weighted_mean,VEC mean,False
+UTS-high,shear_modulus_GPa_weighted_std,shear modulus std.,False
+UTS-high,FeCoNi_sum,Fe+Co+Ni sum,False
+UTS-high,atomic_radius_weighted_mean,atomic radius mean,False
+UTS-high,Al_plus_Ti,Al+Ti (at.%),False
+UTS-high,melting_point_K_weighted_std,melting point std.,False
+UTS-high,electronegativity_pauling_weighted_std,electronegativity std.,False
+UTS-high,bulk_modulus_GPa_weighted_std,bulk modulus std.,False
+UTS-high,shear_modulus_GPa_range,shear modulus range,False
+YS-high,atomic_radius_weighted_std,atomic radius std.,False
+YS-high,atomic_radius_weighted_mean,atomic radius mean,False
+YS-high,melting_point_K_weighted_std,melting point std.,False
+YS-high,shear_modulus_GPa_weighted_std,shear modulus std.,False
+YS-high,bulk_modulus_GPa_weighted_std,bulk modulus std.,False
+YS-high,valence_electrons_weighted_mean,VEC mean,False
+YS-high,atomic_radius_range,atomic radius range,False
+YS-high,max_fraction,maximum elemental fraction,False
+YS-high,shear_modulus_GPa_range,shear modulus range,False
+YS-high,electronegativity_pauling_weighted_mean,electronegativity mean,False
+EL-good,atomic_radius_weighted_std,atomic radius std.,False
+EL-good,melting_point_K_weighted_std,melting point std.,False
+EL-good,melting_point_K_range,melting point range,False
+EL-good,metallic_radius_weighted_std,metallic radius std.,False
+EL-good,melting_point_weighted_mean,weighted melting-point mean,False
+EL-good,melting_point_K_weighted_mean,melting point mean,False
+EL-good,electronegativity_pauling_weighted_mean,electronegativity mean,False
+EL-good,metallic_radius_max,maximum metallic radius,False
+EL-good,at_Al,Al (at.%),False
+EL-good,atomic_number_weighted_std,weighted atomic-number std.,False
+phase-risk,valence_electrons_weighted_mean,VEC mean,False
+phase-risk,shear_modulus_GPa_weighted_mean,shear modulus mean,False
+phase-risk,atomic_radius_weighted_mean,atomic radius mean,False
+phase-risk,electronegativity_pauling_weighted_mean,electronegativity mean,False
+phase-risk,FeCoNiCr_sum,Fe+Co+Ni+Cr sum,False
+phase-risk,atomic_number_weighted_mean,weighted atomic-number mean,False
+phase-risk,at_Fe,Fe (at.%),False
+phase-risk,boiling_point_K_weighted_std,weighted boiling-point std.,False
+phase-risk,electronegativity_pauling_weighted_std,electronegativity std.,False
+phase-risk,at_Ni,Ni (at.%),False

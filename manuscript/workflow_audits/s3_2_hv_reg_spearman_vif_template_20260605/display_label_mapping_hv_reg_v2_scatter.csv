@@ -1,0 +1,17 @@
+feature,display_label,group
+Fe,Fe,Chemistry
+Co,Co,Chemistry
+Ni,Ni,Chemistry
+Cr,Cr,Chemistry
+Al,Al,Chemistry
+Ti,Ti,Chemistry
+Al+Ti,Al+Ti,Ratio / precipitation
+Al/Ti,Al/Ti,Ratio / precipitation
+Ni/(Al+Ti),Ni/(Al+Ti),Ratio / precipitation
+VEC,VEC,Physical
+delta,delta,Physical
+electronegativity,electroneg.,Physical
+shear_modulus_GPa_weighted_std,shear modulus,Physical
+metallic_radius_weighted_mean,metallic radius,Physical
+atomic_radius_weighted_mean,atomic radius,Physical
+bulk_modulus_GPa_weighted_std,bulk modulus,Physical

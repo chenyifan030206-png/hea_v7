@@ -1,0 +1,12 @@
+source_file,source_type,contains,key_vc_data,notes
+manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,planning,7 VC table with compositions and roles,VC-1..VC-S1 compositions and role labels,Authoritative VC mainline definition
+manuscript/latex/sections/03_materials_methods.tex,manuscript text,S3.4 VC-1..VC-S1 with roles,VC roles and validation logic,Line 162: explicit 7-VC commitment
+manuscript/latex/sections/01_introduction.tex,manuscript text,Generic validation compositions reference,None specific,Consistent with 7 VC
+manuscript/latex/figures/fig1/fig1_framework.tex,figure wrapper,Role-defined validation compositions,None specific,Consistent with 7 VC
+reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,data,75885 candidates with T1-T5 + OOD + Pareto + profile,All 7 VC T1-T5 scores extracted,CAND_46825 CAND_00002 CAND_25895 CAND_28842 CAND_41073 CAND_13154 CAND_06516
+reports/derived_rep_cand_v1/12_REP_CAND_SHORTLIST.csv,data,10 REP with REP roles,7 VC as subset of 10 REP,REP_01=VC-1 REP_07=VC-2 REP_05=VC-3 REP_04=VC-4 REP_02=VC-5 REP_03=VC-6 REP_06=VC-S1
+reports/derived_rep_cand_v1/08_PARETO_FRONT_ASSIGNMENT.csv,data,75885 candidates with O1-O5 and Pareto rank,VC Pareto ranks,Ranks: 5 at 0 2 at 1
+reports/derived_rep_cand_v1/09_REFERENCE_PROFILE_SCALARIZATION.csv,data,379425 candidate-profile records,VC profile scores and OOD,Profiles: 2 phase_safe 2 high_strength 3 ductility_safe
+reports/track_a_track_b_integrated_table.csv,data,6 task Track A/B robustness,VC track assessment,Used for VC domain table calibration notes
+reports/deployment_probability_calibration.csv,data,Brier scores for all tasks,VC calibration context,Used for VC domain table
+manuscript/material_pool_repository/snapshot_20260608/MATERIAL_POOL_REPOSITORY_REGISTRY.csv,registry,R045=7 VC protected,VC compositions marked protected,Verification: R045 still valid

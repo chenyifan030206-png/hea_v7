@@ -1,0 +1,39 @@
+task,feature,display,mean_abs_shap,reason
+HV-high,BCC_B2_stabilizer_sum,BCC B2 stabilizer sum,0.012572503352559484,forbidden_token
+HV-high,FCC_stabilizer_sum,FCC stabilizer sum,0.023700781198303458,forbidden_token
+HV-high,B2_risk_heuristic,B2 risk heuristic,0.005063964010133851,forbidden_token
+HV-high,Laves_risk_heuristic,Laves risk heuristic,0.004873023274990285,forbidden_token
+HV-high,equiatomicity_score,equiatomicity score,0.0030584537676894455,forbidden_token
+HV-high,L12_readiness_heuristic,L12 readiness heuristic,0.0028626913228040293,forbidden_token
+HV-high,Cr_over_AlTi_safe,Cr over AlTi safe,0.0008808725040139632,forbidden_token
+HV-high,Ni_over_AlTi_safe,Ni over AlTi safe,0.0012493626683281439,forbidden_token
+YS-high,equiatomicity_score,equiatomicity score,0.005031496131055447,forbidden_token
+YS-high,omega_missing_flag,omega missing flag,0.0,forbidden_token
+YS-high,Al_over_Ti_safe,Al over Ti safe,0.0009905868997785803,forbidden_token
+YS-high,Ni_over_AlTi_safe,Ni over AlTi safe,0.0040461489611957795,forbidden_token
+YS-high,Cr_over_AlTi_safe,Cr over AlTi safe,0.006501078160300767,forbidden_token
+YS-high,FCC_stabilizer_sum,FCC stabilizer sum,0.01527880645217847,forbidden_token
+YS-high,BCC_B2_stabilizer_sum,BCC B2 stabilizer sum,0.01357821703731544,forbidden_token
+YS-high,Laves_risk_heuristic,Laves risk heuristic,0.006275146037243098,forbidden_token
+UTS-high,equiatomicity_score,equiatomicity score,0.004301466835522235,forbidden_token
+UTS-high,omega_missing_flag,omega missing flag,0.0,forbidden_token
+UTS-high,Al_over_Ti_safe,Al over Ti safe,0.0026205437988139923,forbidden_token
+UTS-high,Ni_over_AlTi_safe,Ni over AlTi safe,0.002741993627775351,forbidden_token
+UTS-high,Cr_over_AlTi_safe,Cr over AlTi safe,0.004138204929321342,forbidden_token
+UTS-high,FCC_stabilizer_sum,FCC stabilizer sum,0.03080870555375636,forbidden_token
+UTS-high,BCC_B2_stabilizer_sum,BCC B2 stabilizer sum,0.022766665726658156,forbidden_token
+UTS-high,Laves_risk_heuristic,Laves risk heuristic,0.010909850331844346,forbidden_token
+EL-good,omega_missing_flag,omega missing flag,0.0,forbidden_token
+EL-good,Ni_over_AlTi_safe,Ni over AlTi safe,0.005199584985872863,forbidden_token
+EL-good,FCC_stabilizer_sum,FCC stabilizer sum,0.006342846401025799,forbidden_token
+EL-good,B2_risk_heuristic,B2 risk heuristic,0.011787061469803793,forbidden_token
+phase-risk,equiatomicity_score,equiatomicity score,0.0032522832371356196,forbidden_token
+phase-risk,omega_missing_flag,omega missing flag,0.0,forbidden_token
+phase-risk,Al_over_Ti_safe,Al over Ti safe,0.00043804332047500666,forbidden_token
+phase-risk,Ni_over_AlTi_safe,Ni over AlTi safe,0.006035546180403851,forbidden_token
+phase-risk,Cr_over_AlTi_safe,Cr over AlTi safe,0.0030547638149601686,forbidden_token
+phase-risk,FCC_stabilizer_sum,FCC stabilizer sum,0.004162341450855698,forbidden_token
+phase-risk,BCC_B2_stabilizer_sum,BCC B2 stabilizer sum,0.0034842410444693808,forbidden_token
+phase-risk,L12_readiness_heuristic,L12 readiness heuristic,0.006790606711153681,forbidden_token
+phase-risk,B2_risk_heuristic,B2 risk heuristic,0.0028062206743590264,forbidden_token
+phase-risk,Laves_risk_heuristic,Laves risk heuristic,0.002813166609762734,forbidden_token

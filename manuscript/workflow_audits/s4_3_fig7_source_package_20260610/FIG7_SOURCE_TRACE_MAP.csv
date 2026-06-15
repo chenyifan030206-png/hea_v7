@@ -1,0 +1,20 @@
+# FIG7_SOURCE_TRACE_MAP
+## 2026-06-10
+
+| Source File | Used In | Status |
+|---|---|---|
+| s4_3_shap_completion_20260608/shap_summary_HV_high.csv | S4_3_FIG7_SHAP_TOP_FEATURES.csv | verified |
+| s4_3_shap_completion_20260608/shap_summary_YS_high.csv | S4_3_FIG7_SHAP_TOP_FEATURES.csv | verified |
+| s4_3_shap_completion_20260608/shap_summary_UTS_high.csv | S4_3_FIG7_SHAP_TOP_FEATURES.csv | verified |
+| s4_3_shap_completion_20260608/shap_summary_EL_good.csv | S4_3_FIG7_SHAP_TOP_FEATURES.csv | verified |
+| s4_3_shap_completion_20260608/shap_summary_phase_risk.csv | S4_3_FIG7_SHAP_TOP_FEATURES.csv | verified |
+| fig6_hv_reg_v2_20260609/hv_reg_intrinsic_shap_ranking_used_for_figure.csv | S4_3_FIG7_SHAP_TOP_FEATURES.csv | verified |
+| s4_3_shap_formal_final_v4_20260609/final_dependence_feature_table.csv | S4_3_FIG7_DEPENDENCE_SOURCE.csv | verified |
+| s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv | display names | verified |
+| s4_3_shap_completion_20260608/phase_risk_labelwise_shap_top10.csv | S4_3_PHASE_RISK_LABELWISE_SHAP_TOP10.csv | verified (copied) |
+| s4_3_shap_completion_20260608/shap_task_registry.csv | task registry | verified |
+| reports/deployment_ood_reference_summary.csv | S4_3_APPLICABILITY_EVIDENCE_STATUS.md | exists, not in Fig.7 |
+| reports/deployment_probability_calibration.csv | S4_3_APPLICABILITY_EVIDENCE_STATUS.md | exists, not in Fig.7 |
+| reports/track_a_track_b_integrated_table.csv | S4_3_APPLICABILITY_EVIDENCE_STATUS.md | exists, not in Fig.7 |
+| manuscript/latex/figures/fig7/fig7.png | Fig.7 wrapper | verified (user-uploaded composite) |
+| manuscript/latex/figures/fig7/fig6_shap_panels_formal_final_v4/ | per-panel source images | verified (PNG+SVG+PDF) |

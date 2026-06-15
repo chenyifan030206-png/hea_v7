@@ -1,0 +1,13 @@
+task,variant,metric_name,value_full_precision,value_display,feature_count,source_type,metric_layer,rounding_rule,manuscript_use,status
+HV regression,FS0,R2,0.78716,0.787,180,benchmark,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+HV regression,optimized,R2,0.811363,0.811,50,final_oof,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+HV-high,FS0,PR-AUC,0.931155,0.931,180,benchmark,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+HV-high,optimized,PR-AUC,0.943145,0.943,120,final_oof,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+YS-high,FS0,PR-AUC,0.832736,0.833,180,benchmark,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+YS-high,optimized,PR-AUC,0.866133,0.866,135,final_oof,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+UTS-high,FS0,PR-AUC,0.826692,0.827,180,benchmark,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+UTS-high,optimized,PR-AUC,0.860434,0.86,137,final_oof,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+EL-good,FS0,PR-AUC,0.834211,0.834,180,benchmark,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+EL-good,optimized,PR-AUC,0.852259,0.852,62,final_oof,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+phase-risk,FS0,micro PR-AUC,0.924,0.924,179,same_protocol_rerun,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED
+phase-risk,optimized,micro PR-AUC,0.931596,0.932,148,final_oof,final_performance_aligned_oof_plotting_layer,"round(value,3)",Fig.5a gain panel,LOCKED

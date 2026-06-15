@@ -1,0 +1,17 @@
+feature,raw_VIF
+Fe,3.093543791556914
+Co,2.1251969789652825
+Ni,4.3475109112859815
+Cr,2.8421699674415852
+Al,inf
+Ti,inf
+Al+Ti,inf
+Al/Ti,1.1440536637972054
+Ni/(Al+Ti),1.5004881415189213
+VEC,18.019790892174413
+delta,2.283213145719251
+electronegativity,6.872306717735067
+shear_modulus_GPa_weighted_std,8.853533674861788
+metallic_radius_weighted_mean,239.22624130176692
+atomic_radius_weighted_mean,216.6031350436805
+bulk_modulus_GPa_weighted_std,6.7500268459097335

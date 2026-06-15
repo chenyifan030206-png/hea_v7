@@ -1,0 +1,51 @@
+task,display_label,model_label,primary_metric_name,primary_component,stability_component,parsimony_component,selection_score,selection_score_check,check_abs_error,is_frozen_mainline_model
+HV regression,ExtraTreesRegressor,ExtraTreesRegressor,R2,0.7955,-6e-05,0.0004,0.7959,0.7958,5.7e-05,True
+HV regression,HGBRegressor,HGBRegressor,R2,0.7942,-4e-05,0.0004,0.7945,0.7946,5.7e-05,False
+HV regression,RandomForestRegressor,RandomForestRegressor,R2,0.7897,-0.00047,0.0004,0.7897,0.7896,7.1e-05,False
+HV regression,KNeighborsRegressor,KNeighborsRegressor,R2,0.7204,-0.00061,0.0004,0.7202,0.7202,1e-05,False
+HV regression,ElasticNet,ElasticNet,R2,0.6654,-0.00373,0.0004,0.6621,0.6621,3.1e-05,False
+HV regression,Ridge,Ridge,R2,0.6594,-0.00434,0.0004,0.6554,0.6555,5.9e-05,False
+HV regression,SVR,SVR,R2,0.5743,-0.00012,0.0004,0.5746,0.5746,1.7e-05,False
+HV regression,DummyRegressor,DummyRegressor,R2,-0.0091,-0.0008,0.0004,-0.0095,-0.0095,3e-06,False
+HV-high,RandomForestClassifier,RandomForestClassifier,PR_AUC,0.9381,-0.00034,0.00017,0.9379,0.9379,2.5e-05,True
+HV-high,GradientBoostingClassifier,GradientBoostingClassifier,PR_AUC,0.9345,-0.00061,0.00017,0.934,0.9341,5.9e-05,False
+HV-high,ExtraTreesClassifier,ExtraTreesClassifier,PR_AUC,0.9339,-0.00029,0.00017,0.9337,0.9338,7.4e-05,False
+HV-high,SVC,SVC,PR_AUC,0.9323,-0.00037,0.00017,0.9321,0.9321,1e-06,False
+HV-high,LogisticRegression,LogisticRegression,PR_AUC,0.9079,-0.00081,0.00017,0.9072,0.9073,5.4e-05,False
+HV-high,LinearSVC,LinearSVC,PR_AUC,0.8982,-0.00019,0.00017,0.8982,0.8982,2.1e-05,False
+HV-high,KNeighborsClassifier,KNeighborsClassifier,PR_AUC,0.8266,-0.00028,0.00017,0.8265,0.8265,1.5e-05,False
+HV-high,GaussianNB,GaussianNB,PR_AUC,0.7324,-0.00043,0.00017,0.7322,0.7321,5.9e-05,False
+HV-high,DummyClassifier,DummyClassifier,PR_AUC,0.2983,-0.00158,0.00017,0.2969,0.2969,1e-05,False
+YS-high,RandomForestClassifier,RandomForestClassifier,PR_AUC,0.8589,-0.00199,0.00015,0.8571,0.8571,3.9e-05,True
+YS-high,GradientBoostingClassifier,GradientBoostingClassifier,PR_AUC,0.8581,-0.00152,0.00015,0.8567,0.8567,2.9e-05,False
+YS-high,SVC,SVC,PR_AUC,0.8387,-0.00197,0.00015,0.8369,0.8369,1.8e-05,False
+YS-high,ExtraTreesClassifier,ExtraTreesClassifier,PR_AUC,0.8289,-0.00442,0.00015,0.8246,0.8246,2.8e-05,False
+YS-high,LogisticRegression,LogisticRegression,PR_AUC,0.8172,-0.00269,0.00015,0.8147,0.8147,4.1e-05,False
+YS-high,LinearSVC,LinearSVC,PR_AUC,0.8096,-0.0002,0.00015,0.8095,0.8096,5e-05,False
+YS-high,KNeighborsClassifier,KNeighborsClassifier,PR_AUC,0.7548,-0.00208,0.00015,0.7529,0.7529,3.4e-05,False
+YS-high,GaussianNB,GaussianNB,PR_AUC,0.6813,-0.00192,0.00015,0.6796,0.6795,7e-05,False
+YS-high,DummyClassifier,DummyClassifier,PR_AUC,0.3014,-0.00014,0.00015,0.3014,0.3014,9e-06,False
+UTS-high,RandomForestClassifier,RandomForestClassifier,PR_AUC,0.8427,-0.001,0.00015,0.8419,0.8418,5.3e-05,True
+UTS-high,GradientBoostingClassifier,GradientBoostingClassifier,PR_AUC,0.8368,-0.00245,0.00015,0.8345,0.8345,1e-06,False
+UTS-high,ExtraTreesClassifier,ExtraTreesClassifier,PR_AUC,0.8314,-0.00405,0.00015,0.8275,0.8275,5e-06,False
+UTS-high,SVC,SVC,PR_AUC,0.8063,-0.0031,0.00015,0.8034,0.8033,5.9e-05,False
+UTS-high,LogisticRegression,LogisticRegression,PR_AUC,0.7636,-0.00152,0.00015,0.7622,0.7622,2.8e-05,False
+UTS-high,LinearSVC,LinearSVC,PR_AUC,0.7398,-0.00429,0.00015,0.7356,0.7357,5.7e-05,False
+UTS-high,KNeighborsClassifier,KNeighborsClassifier,PR_AUC,0.708,-0.00119,0.00015,0.7069,0.707,5.2e-05,False
+UTS-high,GaussianNB,GaussianNB,PR_AUC,0.5886,-0.00084,0.00015,0.5879,0.5879,3e-06,False
+UTS-high,DummyClassifier,DummyClassifier,PR_AUC,0.2964,-0.00049,0.00015,0.296,0.2961,5.3e-05,False
+EL-good,RandomForestClassifier,RandomForestClassifier,PR_AUC,0.8447,-0.0006,0.00032,0.8444,0.8444,2.4e-05,True
+EL-good,GradientBoostingClassifier,GradientBoostingClassifier,PR_AUC,0.8394,-0.00082,0.00032,0.8389,0.8389,1e-06,False
+EL-good,ExtraTreesClassifier,ExtraTreesClassifier,PR_AUC,0.7969,-0.00132,0.00032,0.7959,0.7959,3e-06,False
+EL-good,SVC,SVC,PR_AUC,0.7949,-0.00136,0.00032,0.7939,0.7939,3.6e-05,False
+EL-good,LogisticRegression,LogisticRegression,PR_AUC,0.7697,-0.00195,0.00032,0.7681,0.7681,2.7e-05,False
+EL-good,KNeighborsClassifier,KNeighborsClassifier,PR_AUC,0.7678,-0.00025,0.00032,0.7679,0.7679,2.9e-05,False
+EL-good,LinearSVC,LinearSVC,PR_AUC,0.755,-0.00145,0.00032,0.7539,0.7539,2.6e-05,False
+EL-good,GaussianNB,GaussianNB,PR_AUC,0.7157,-0.00017,0.00032,0.7159,0.7159,4.7e-05,False
+EL-good,DummyClassifier,DummyClassifier,PR_AUC,0.5013,-0.00061,0.00032,0.501,0.501,1.2e-05,False
+phase-risk,ovr-RF,ovr-RF,macro_PR_AUC,0.7074,-0.00013,0.00014,0.7074,0.7074,9e-06,True
+phase-risk,ovr-ET,ovr-ET,macro_PR_AUC,0.697,-0.00042,0.00014,0.6967,0.6967,1.2e-05,False
+phase-risk,ovr-KNN,ovr-KNN,macro_PR_AUC,0.6323,-0.00063,0.00014,0.6318,0.6318,4e-06,False
+phase-risk,ovr-LogReg,ovr-LogReg,macro_PR_AUC,0.5971,-0.00069,0.00014,0.5966,0.5965,5.2e-05,False
+phase-risk,ovr-GNB,ovr-GNB,macro_PR_AUC,0.4309,-8e-05,0.00014,0.431,0.431,4.1e-05,False
+phase-risk,ovr-LinearSVC,ovr-LinearSVC,macro_PR_AUC,0.2959,-0.0,0.00014,0.296,0.296,3.2e-05,False

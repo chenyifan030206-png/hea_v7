@@ -1,0 +1,21 @@
+task,panel,feature,display,vn,ux,dom
+HV-high,1,atomic_radius_weighted_mean,atomic radius mean,530,351,0.022641509433962263
+HV-high,2,metallic_radius_weighted_mean,metallic radius mean,530,347,0.024528301886792454
+HV-high,3,metallic_radius_weighted_std,metallic radius std.,530,366,0.022641509433962263
+HV-high,4,shear_modulus_GPa_weighted_std,shear modulus std.,530,349,0.03962264150943396
+YS-high,1,atomic_radius_weighted_std,atomic radius std.,1067,377,0.04217432052483599
+YS-high,2,atomic_radius_weighted_mean,atomic radius mean,1067,366,0.03748828491096532
+YS-high,3,melting_point_K_weighted_std,melting point std.,1067,395,0.03748828491096532
+YS-high,4,shear_modulus_GPa_weighted_std,shear modulus std.,1067,353,0.053420805998125584
+UTS-high,1,electronegativity_pauling_weighted_std,electronegativity std.,538,233,0.03903345724907063
+UTS-high,2,atomic_radius_weighted_mean,atomic radius mean,538,221,0.040892193308550186
+UTS-high,3,melting_point_K_weighted_std,melting point std.,538,238,0.03717472118959108
+UTS-high,4,shear_modulus_GPa_weighted_std,shear modulus std.,538,205,0.0724907063197026
+EL-good,1,atomic_radius_weighted_std,atomic radius std.,617,241,0.05672609400324149
+EL-good,2,electronegativity_pauling_weighted_mean,electronegativity mean,617,246,0.05672609400324149
+EL-good,3,melting_point_K_weighted_std,melting point std.,617,253,0.05672609400324149
+EL-good,4,metallic_radius_weighted_std,metallic radius std.,617,237,0.06320907617504051
+phase-risk,1,valence_electrons_weighted_mean,VEC mean,1500,502,0.04733333333333333
+phase-risk,2,shear_modulus_GPa_weighted_mean,shear modulus mean,1500,685,0.056666666666666664
+phase-risk,3,atomic_radius_weighted_mean,atomic radius mean,1500,673,0.03933333333333333
+phase-risk,4,electronegativity_pauling_weighted_mean,electronegativity mean,1500,717,0.03933333333333333

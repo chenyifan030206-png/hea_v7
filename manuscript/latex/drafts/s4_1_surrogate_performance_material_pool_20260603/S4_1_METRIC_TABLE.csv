@@ -1,0 +1,7 @@
+task,screening_role,frozen_model,feature_subset,feature_count,primary_metric_name,primary_metric_value,selection_score,seed_protocol,cv_protocol,downstream_role,data_source
+HV regression,continuous hardness response,ExtraTreesRegressor,FS5_shap_permutation_consensus_top50,50,R^2,0.8180,0.7959,"2 seeds [20260509,20260510]",3-fold KFold,T1 hardness-benefit,02_final_model_composition.csv
+HV-high,high-hardness threshold evidence,RandomForestClassifier,FS5_shap_permutation_consensus_top120,120,PR_AUC,0.9495,0.9379,"2 seeds [20260509,20260510]",3-fold StratifiedKFold,T1 hardness-benefit,02_final_model_composition.csv
+YS-high,yield-strength threshold evidence,RandomForestClassifier,FS1_correlation_pruned_t0p95,135,PR_AUC,0.8954,0.8571,"2 seeds [20260509,20260510]",3-fold StratifiedKFold,T2 strength-threshold,02_final_model_composition.csv
+UTS-high,tensile-strength threshold evidence,RandomForestClassifier,FS1_correlation_pruned_t0p95,137,PR_AUC,0.8698,0.8419,"2 seeds [20260509,20260510]",3-fold StratifiedKFold,T2 strength-threshold,02_final_model_composition.csv
+EL-good,ductility-safety evidence,RandomForestClassifier,FS4_ga_multiobjective_pilot,62,PR_AUC,0.8707,0.8444,"2 seeds [20260509,20260510]",3-fold StratifiedKFold,T3 ductility-safety,02_final_model_composition.csv
+phase-risk,phase-compatibility evidence,MultiOutputClassifier(RandomForestClassifier),FS1_correlation_pruned_t0p975,148,macro_PR_AUC,0.8585,0.7074,"2 seeds [20260509,20260510]",3-fold KFold,T4 phase-safety,02_final_model_composition.csv

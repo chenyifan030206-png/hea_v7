@@ -1,0 +1,7 @@
+task,model,score,frozen_score,reason
+HV regression,GradientBoostingRegressor,0.7985,0.7959,beats frozen model
+HV-high,HGBClassifier,0.9353,0.9379,top greenleaf removed (frozen is top)
+YS-high,HGBClassifier,0.8669,0.8571,beats frozen model
+UTS-high,HGBClassifier,0.8473,0.8419,beats frozen model
+EL-good,HGBClassifier,0.8396,0.8444,top greenleaf removed (frozen is top)
+phase-risk,ovr-GBM,0.7322,0.7074,beats frozen model

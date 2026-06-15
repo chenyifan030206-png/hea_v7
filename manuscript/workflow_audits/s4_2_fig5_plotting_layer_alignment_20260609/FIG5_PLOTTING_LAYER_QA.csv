@@ -1,0 +1,10 @@
+checkpoint,expected,observed,pass_fail,notes
+HV regression optimized matches final panel,0.811363,0.811363,PASS,
+HV-high optimized matches final panel,0.943145,0.943145,PASS,
+YS-high optimized matches final panel,0.866133,0.866133,PASS,
+UTS-high optimized matches final panel,0.860434,0.860434,PASS,
+EL-good optimized matches final panel,0.852259,0.852259,PASS,
+phase-risk optimized matches final panel,0.931596,0.931596,PASS,
+phase-risk uses micro PR-AUC,micro,micro,PASS,
+no sealed macro 0.8585,absent,absent,PASS,
+no benchmark macro 0.7074 as display,absent,absent,PASS,Retained in audit only

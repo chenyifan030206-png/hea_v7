@@ -1,0 +1,16 @@
+candidate_id,composition,pareto_rank,profile,profile_score,penalty_total,track_a_level,track_b_level,combined_review_class,recommended_role,notes
+CAND_46825,Fe25Co19Ni23Cr23Al4Ti6,0,phase_safe,1.75,0.0,high_response,supported,high_response_supported,primary_validation,REP_01; near_domain; balanced high T1-T2-T4
+CAND_41073,Fe24Co20Ni23Cr23Al4Ti6,0,phase_safe,1.71,0.0,high_response,supported,high_response_supported,near_neighbor_validation,REP_02; near_domain; composition transfer from REP_01
+CAND_06636,Fe19Co16Ni33Cr20Al4Ti8,0,high_strength,1.745,0.02,high_response,supported,high_response_supported,reserve_validation,REP_08; near_domain; elite strength near domain
+CAND_45850,Fe25Co17Ni27Cr18Al5Ti8,0,high_strength,1.75,0.0,high_response,supported,high_response_supported,reserve_validation,REP_09; near_domain; excellent O2=0.960
+CAND_20891,Fe21Co19Ni27Cr24Al4Ti5,0,ductility_safe,1.75,0.025,high_response,supported,high_response_supported,reserve_validation,REP_10; near_domain; well-rounded profile
+CAND_13154,Fe20Co16Ni34Cr24Al4Ti2,0,ductility_safe,0.0,0.36,moderate_response,boundary,exploration_boundary,ductility_boundary_validation,REP_03; out_of_domain; extreme ductility focus
+CAND_28842,Fe22Co21Ni32Cr16Al4Ti5,0,ductility_safe,0.0,0.053,moderate_response,boundary,exploration_boundary,phase_boundary_validation,REP_04; out_of_domain; phase-safe extrapolation
+CAND_25895,Fe22Co15Ni35Cr18Al5Ti5,0,ductility_safe,0.0,0.023,moderate_response,boundary,exploration_boundary,exploration_validation,REP_05; out_of_domain; high-Ni low-Cr
+CAND_06516,Fe19Co16Ni28Cr23Al6Ti8,1,high_strength,0.0,0.0,high_response,boundary,boundary_high_response,high_strength_boundary_validation,REP_06; out_of_domain; Al6Ti8 extreme composition
+CAND_00002,Fe18Co15Ni29Cr24Al7Ti7,1,high_strength,0.0,3.2e-17,high_response,boundary,boundary_high_response,current_experiment_comparator,REP_07; out_of_domain; Al7Ti7 extreme
+CAND_06209,Fe19Co15Ni29Cr23Al6Ti8,0,balanced_strong_tough,0.0,0.0,moderate_response,boundary,exploration_boundary,balanced_profile_exploration,top balanced_strong_tough in Pareto 0 but out_of_domain
+CAND_07268,Fe19Co18Ni28Cr21Al6Ti8,3,balanced_strong_tough,0.0,0.0,moderate_response,supported,supported_balanced_response,supported_domain_balanced_example,near_domain top balanced_strong_tough example for text contrast
+CAND_56527,Fe27Co15Ni25Cr24Al3Ti6,0,exploration_boundary,0.0,0.045,moderate_response,boundary,exploration_boundary,exploration_profile_representative,top exploration_boundary REP rank 23; near_domain high Fe
+CAND_57554,Fe27Co17Ni24Cr21Al4Ti7,2,high_strength,0.0,0.006,high_response,supported,high_response_supported,high_strength_supported_representative,near_domain Pareto 2 high O1=0.903 O2=0.956
+CAND_08212,Fe19Co20Ni29Cr19Al5Ti8,2,high_strength,0.0,0.0,high_response,supported,high_response_supported,high_strength_supported_representative,near_domain Pareto 2 O1=0.982 O2=0.954

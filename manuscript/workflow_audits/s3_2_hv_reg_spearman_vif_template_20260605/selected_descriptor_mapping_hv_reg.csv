@@ -1,0 +1,21 @@
+display_name,actual_column_name,group,status,reason_selected,derived_for_diagnostic_only
+Fe,at_frac_Fe,Chemistry,found,core composition descriptor,False
+Co,at_frac_Co,Chemistry,found,core composition descriptor,False
+Ni,at_frac_Ni,Chemistry,found,core composition descriptor,False
+Cr,at_frac_Cr,Chemistry,found,core composition descriptor,False
+Al,at_frac_Al,Chemistry,found,core composition descriptor,False
+Ti,at_frac_Ti,Chemistry,found,core composition descriptor,False
+Al+Ti,derived_from_Al_Ti,Ratio / precipitation,derived,Al/Ti precipitation-window coordinate,True
+Al/Ti,derived_from_Al_Ti,Ratio / precipitation,derived,Al/Ti balance coordinate,True
+Ni/(Al+Ti),derived_from_Ni_Al_Ti,Ratio / precipitation,derived,Ni-Al-Ti precipitation-window coordinate,True
+VEC,VEC,Physical,found,HEA electronic descriptor; in HV-reg selected features,False
+delta,atomic_size_mismatch_delta,Physical,found,atomic-size mismatch; in HV-reg selected features,False
+electronegativity,electronegativity_pauling_weighted_std,Physical,found,electronegativity mismatch; in HV-reg selected features,False
+Tm,,Physical,missing,melting-temperature descriptor,False
+Hmix,delta_h_mix_pair_coverage,Thermodynamic / strengthening,found,mixing enthalpy; not selected but manuscript-facing,False
+Smix,,Thermodynamic / strengthening,missing,mixing entropy,False
+Omega,omega_missing_flag,Thermodynamic / strengthening,found,solid-solution stability; not selected but manuscript-facing,False
+shear_modulus_GPa_weighted_std,shear_modulus_GPa_weighted_std,Physical,found,"HV-reg selected feature, physically interpretable",False
+metallic_radius_weighted_mean,metallic_radius_weighted_mean,Physical,found,"HV-reg selected feature, physically interpretable",False
+atomic_radius_weighted_mean,atomic_radius_weighted_mean,Physical,found,"HV-reg selected feature, physically interpretable",False
+bulk_modulus_GPa_weighted_std,bulk_modulus_GPa_weighted_std,Physical,found,"HV-reg selected feature, physically interpretable",False

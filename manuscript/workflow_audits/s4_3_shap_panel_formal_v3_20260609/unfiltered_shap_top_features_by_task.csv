@@ -1,0 +1,101 @@
+task,rank,feature,display,mean_abs_shap,excluded
+HV-high,1,atomic_radius_weighted_mean,atomic radius mean,0.028548914860762213,False
+HV-high,2,metallic_radius_weighted_mean,metallic radius mean,0.028203155170906408,False
+HV-high,3,metallic_radius_weighted_std,metallic radius std.,0.026943714816516216,False
+HV-high,4,FCC_stabilizer_sum,FCC prox.,0.023700781198303458,True
+HV-high,5,VEC,VEC,0.019010394254712994,False
+HV-high,6,valence_electrons_weighted_mean,VEC mean,0.018534877768466088,False
+HV-high,7,shear_modulus_GPa_weighted_std,shear modulus std.,0.017226086082306594,False
+HV-high,8,atomic_size_mismatch_delta,atomic-size mismatch δ,0.017164179518403815,False
+HV-high,9,atomic_radius_weighted_std,atomic radius std.,0.01640089129146059,False
+HV-high,10,valence_electrons_weighted_std,VEC std.,0.01505371915554525,False
+HV-high,11,refractory_fraction,refractory_fraction,0.013167021292530312,False
+HV-high,12,melting_point_K_weighted_std,melting point std.,0.012605871110759816,False
+HV-high,13,BCC_B2_stabilizer_sum,BCC/B2 prox.,0.012572503352559484,True
+HV-high,14,electronegativity_mismatch,electronegativity_mismatch,0.010012145254619652,False
+HV-high,15,electronegativity_pauling_weighted_std,electronegativity std.,0.009965548483972159,False
+HV-high,16,density_weighted_mean,density_weighted_mean,0.009798172173494185,False
+HV-high,17,boiling_point_K_weighted_mean,boiling_point_K_weighted_mean,0.009546219940870895,False
+HV-high,18,bulk_modulus_GPa_weighted_std,bulk modulus std.,0.008906847682142298,False
+HV-high,19,atomic_number_weighted_mean,atomic_number_weighted_mean,0.008339277941264465,False
+HV-high,20,density_g_cm3_weighted_mean,density_g_cm3_weighted_mean,0.008226709450700182,False
+YS-high,1,atomic_radius_weighted_std,atomic radius std.,0.029429570846615665,False
+YS-high,2,atomic_radius_weighted_mean,atomic radius mean,0.019417617601904826,False
+YS-high,3,melting_point_K_weighted_std,melting point std.,0.0185535463357515,False
+YS-high,4,shear_modulus_GPa_weighted_std,shear modulus std.,0.01800205547692477,False
+YS-high,5,FCC_stabilizer_sum,FCC prox.,0.01527880645217847,True
+YS-high,6,BCC_B2_stabilizer_sum,BCC/B2 prox.,0.01357821703731544,True
+YS-high,7,bulk_modulus_GPa_weighted_std,bulk modulus std.,0.012404854906696272,False
+YS-high,8,valence_electrons_weighted_mean,VEC mean,0.011194335582715743,False
+YS-high,9,atomic_radius_range,atomic_radius_range,0.010606253404149885,False
+YS-high,10,max_fraction,maximum elemental fraction,0.009560693706790588,False
+YS-high,11,shear_modulus_GPa_range,shear_modulus_GPa_range,0.008966996777215396,False
+YS-high,12,electronegativity_pauling_weighted_mean,electronegativity mean,0.008279724445858946,False
+YS-high,13,refractory_fraction,refractory_fraction,0.007917284291026698,False
+YS-high,14,electronegativity_pauling_weighted_std,electronegativity std.,0.007706806082757281,False
+YS-high,15,melting_point_K_weighted_mean,melting point mean,0.007265957575796563,False
+YS-high,16,proc_WROUGHT,proc_WROUGHT,0.007254210503465834,False
+YS-high,17,Al_plus_Ti,Al_plus_Ti,0.00671739392202768,False
+YS-high,18,Cr_over_AlTi_safe,Cr_over_AlTi_safe,0.006501078160300767,False
+YS-high,19,valence_electrons_weighted_std,VEC std.,0.006460192263596368,False
+YS-high,20,Laves_risk_heuristic,Laves_risk_heuristic,0.006275146037243098,False
+UTS-high,1,FCC_stabilizer_sum,FCC prox.,0.03080870555375636,True
+UTS-high,2,atomic_radius_weighted_std,atomic radius std.,0.02736316410700655,False
+UTS-high,3,valence_electrons_weighted_mean,VEC mean,0.02508515871265683,False
+UTS-high,4,BCC_B2_stabilizer_sum,BCC/B2 prox.,0.022766665726658156,True
+UTS-high,5,shear_modulus_GPa_weighted_std,shear modulus std.,0.01990097634308188,False
+UTS-high,6,FeCoNi_sum,FeCoNi_sum,0.016744533221046375,False
+UTS-high,7,atomic_radius_weighted_mean,atomic radius mean,0.013288152905468512,False
+UTS-high,8,Al_plus_Ti,Al_plus_Ti,0.012736069005124463,False
+UTS-high,9,melting_point_K_weighted_std,melting point std.,0.012586336931769568,False
+UTS-high,10,electronegativity_pauling_weighted_std,electronegativity std.,0.011532421595355585,False
+UTS-high,11,bulk_modulus_GPa_weighted_std,bulk modulus std.,0.01123016801707836,False
+UTS-high,12,Laves_risk_heuristic,Laves_risk_heuristic,0.010909850331844346,False
+UTS-high,13,shear_modulus_GPa_range,shear_modulus_GPa_range,0.009056914538291064,False
+UTS-high,14,refractory_fraction,refractory_fraction,0.008899702495800238,False
+UTS-high,15,at_Ni,at_Ni,0.008733542566428347,False
+UTS-high,16,max_fraction,maximum elemental fraction,0.008375137666885711,False
+UTS-high,17,density_g_cm3_weighted_mean,density_g_cm3_weighted_mean,0.00810200723552666,False
+UTS-high,18,valence_electrons_weighted_std,VEC std.,0.007444651667407364,False
+UTS-high,19,melting_point_K_weighted_mean,melting point mean,0.007428871834041847,False
+UTS-high,20,FeCoNiCr_sum,FeCoNiCr_sum,0.007345430081768739,False
+EL-good,1,atomic_radius_weighted_std,atomic radius std.,0.02518823634475902,False
+EL-good,2,melting_point_K_weighted_std,melting point std.,0.024630998668921322,False
+EL-good,3,melting_point_K_range,melting point range,0.02338482241167043,False
+EL-good,4,metallic_radius_weighted_std,metallic radius std.,0.021547043437841522,False
+EL-good,5,melting_point_weighted_mean,melting_point_weighted_mean,0.020427412413863595,False
+EL-good,6,melting_point_K_weighted_mean,melting point mean,0.020228232781610848,False
+EL-good,7,electronegativity_pauling_weighted_mean,electronegativity mean,0.019172770563710678,False
+EL-good,8,metallic_radius_max,metallic_radius_max,0.018759847723218207,False
+EL-good,9,at_Al,at_Al,0.018262939026269083,False
+EL-good,10,atomic_number_weighted_std,atomic_number_weighted_std,0.016643918037075222,False
+EL-good,11,boiling_point_K_range,boiling_point_K_range,0.015148000319541145,False
+EL-good,12,atomic_number_weighted_mean,atomic_number_weighted_mean,0.013788310270277177,False
+EL-good,13,composition_entropy_J_molK,composition_entropy_J_molK,0.013559882977123173,False
+EL-good,14,Fe,Fe,0.012161998718466275,False
+EL-good,15,electronegativity_mismatch,electronegativity_mismatch,0.011880957660594814,False
+EL-good,16,B2_risk_heuristic,B2_risk_heuristic,0.011787061469803793,False
+EL-good,17,bulk_modulus_GPa_weighted_mean,bulk modulus mean,0.011573761417708004,False
+EL-good,18,Ni,Ni,0.010312609195464947,False
+EL-good,19,atomic_weight_weighted_mean,atomic_weight_weighted_mean,0.010184268788231612,False
+EL-good,20,refractory_fraction,refractory_fraction,0.00950185362849525,False
+phase-risk,1,valence_electrons_weighted_mean,VEC mean,0.007764678285394639,False
+phase-risk,2,shear_modulus_GPa_weighted_mean,shear modulus mean,0.007348618332550629,False
+phase-risk,3,atomic_radius_weighted_mean,atomic radius mean,0.007114011809249862,False
+phase-risk,4,L12_readiness_heuristic,L12_readiness_heuristic,0.006790606711153681,True
+phase-risk,5,electronegativity_pauling_weighted_mean,electronegativity mean,0.006695129178688496,False
+phase-risk,6,FeCoNiCr_sum,FeCoNiCr_sum,0.006506638066235793,False
+phase-risk,7,Ni_over_AlTi_safe,Ni_over_AlTi_safe,0.006035546180403851,False
+phase-risk,8,atomic_number_weighted_mean,atomic_number_weighted_mean,0.006011702220882614,False
+phase-risk,9,at_Fe,at_Fe,0.0058627577333634434,False
+phase-risk,10,boiling_point_K_weighted_std,boiling_point_K_weighted_std,0.005510367295927144,False
+phase-risk,11,electronegativity_pauling_weighted_std,electronegativity std.,0.0053216374042071,False
+phase-risk,12,at_Ni,at_Ni,0.005310847333208882,False
+phase-risk,13,cohesive_energy_kj_mol_range,cohesive_energy_kj_mol_range,0.005179442735040428,False
+phase-risk,14,atomic_radius_weighted_std,atomic radius std.,0.005106197610411955,False
+phase-risk,15,melting_point_K_weighted_mean,melting point mean,0.00494162366880313,False
+phase-risk,16,bulk_modulus_GPa_weighted_mean,bulk modulus mean,0.004879812295502346,False
+phase-risk,17,boiling_point_K_weighted_mean,boiling_point_K_weighted_mean,0.004836037069437803,False
+phase-risk,18,atomic_number_weighted_std,atomic_number_weighted_std,0.004646030793946134,False
+phase-risk,19,valence_electrons_weighted_std,VEC std.,0.004608358142526203,False
+phase-risk,20,bulk_modulus_GPa_weighted_std,bulk modulus std.,0.004518123689653291,False

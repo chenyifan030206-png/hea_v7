@@ -1,0 +1,2 @@
+task,metric_layer,metric_name,fs0_value,optimized_value,delta,source,status,notes
+phase-risk,feature_optimization_derived_micro,same-protocol micro PR-AUC,0.9239624858995463,0.924821915601064,0.0008594297015176444,PHASE_RISK_FEATUREOPT_RERUN_MICRO_MACRO_SUMMARY.csv,CANDIDATE_REQUIRES_USER_DECISION,Derived from same-protocol rerun. Macro PR-AUC remains official primary.

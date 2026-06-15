@@ -1,0 +1,6 @@
+source_type,path,used_for,read_only_confirmed
+figure,manuscript/latex/figures/spearman@2x@2x.png,source Spearman group figure,true
+latex,manuscript/latex/sections/03_materials_methods.tex,S3.2 supplementary figure citation,false
+latex,manuscript/latex/figures/si_spearman/figS_taskwise_spearman_maps.tex,SI figure wrapper,false
+latex,manuscript/latex/supplementary_information.tex,SI compilation entry,false
+handoff,manuscript/PROJECT_HANDOFF_LOG.md,project log update,false

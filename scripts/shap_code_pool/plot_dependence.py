@@ -129,6 +129,6 @@ def plot_dependence_panel(ax, x, shap_y, color_values, label, cmap, cbar_label,
     loc = choose_legend_location(x, shap_y)
     hh = [Line2D([0],[0],color=TREND_COLOR,lw=1.2,label="Trend fit")]
     if has_trans and tx is not None:
-        hh.append(Line2D([0],[0],color=TRANS_COLOR,lw=0.8,ls="dotted",label=f"Trans: {tx:.2f}"))
+        hh.append(Line2D([0],[0],color=TRANS_COLOR,lw=0.8,ls="dotted",label=f"Turning point: {tx:.2f}"))
     hh.append(Line2D([0],[0],color=MEDIAN_COLOR,lw=0.7,ls="--",label=f"Median: {med:.2f}"))
     ax.legend(handles=hh, fontsize=4.5, loc=loc, framealpha=0.60, edgecolor="none")

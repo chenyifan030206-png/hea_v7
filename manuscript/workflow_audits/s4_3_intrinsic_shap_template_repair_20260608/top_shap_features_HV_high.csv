@@ -1,0 +1,17 @@
+rank,feature,display_label,mean_abs_shap,feature_group
+1,atomic_radius_weighted_mean,r_at mean,0.028548914860762213,physical_descriptor
+2,metallic_radius_weighted_mean,r_met mean,0.028203155170906408,physical_descriptor
+3,metallic_radius_weighted_std,r_met std,0.026943714816516216,physical_descriptor
+4,FCC_stabilizer_sum,FCC prox.,0.023700781198303458,mechanism_proxy
+5,VEC,VEC,0.019010394254712994,physical_descriptor
+6,valence_electrons_weighted_mean,VEC mean,0.018534877768466088,physical_descriptor
+7,shear_modulus_GPa_weighted_std,G std,0.017226086082306594,physical_descriptor
+8,atomic_size_mismatch_delta,delta,0.017164179518403815,physical_descriptor
+9,atomic_radius_weighted_std,r_at std,0.01640089129146059,physical_descriptor
+10,valence_electrons_weighted_std,VEC std,0.01505371915554525,physical_descriptor
+11,refractory_fraction,Refractory,0.013167021292530312,physical_descriptor
+12,melting_point_K_weighted_std,T melt std,0.012605871110759816,physical_descriptor
+13,BCC_B2_stabilizer_sum,BCC/B2 prox.,0.012572503352559484,mechanism_proxy
+14,electronegativity_mismatch,chi mean,0.010012145254619652,physical_descriptor
+15,electronegativity_pauling_weighted_std,chi std,0.009965548483972159,physical_descriptor
+16,density_weighted_mean,density,0.009798172173494185,physical_descriptor

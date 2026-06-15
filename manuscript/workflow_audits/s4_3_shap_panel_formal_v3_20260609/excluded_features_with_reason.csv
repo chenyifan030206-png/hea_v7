@@ -1,0 +1,12 @@
+task,feature,display,mean_abs_shap,exclusion_reason
+HV-high,BCC_B2_stabilizer_sum,BCC/B2 prox.,0.012572503352559484,phase_proxy_or_readiness
+HV-high,FCC_stabilizer_sum,FCC prox.,0.023700781198303458,phase_proxy_or_readiness
+HV-high,L12_readiness_heuristic,L12_readiness_heuristic,0.0028626913228040293,phase_proxy_or_readiness
+YS-high,FCC_stabilizer_sum,FCC prox.,0.01527880645217847,phase_proxy_or_readiness
+YS-high,BCC_B2_stabilizer_sum,BCC/B2 prox.,0.01357821703731544,phase_proxy_or_readiness
+UTS-high,FCC_stabilizer_sum,FCC prox.,0.03080870555375636,phase_proxy_or_readiness
+UTS-high,BCC_B2_stabilizer_sum,BCC/B2 prox.,0.022766665726658156,phase_proxy_or_readiness
+EL-good,FCC_stabilizer_sum,FCC prox.,0.006342846401025799,phase_proxy_or_readiness
+phase-risk,FCC_stabilizer_sum,FCC prox.,0.004162341450855698,phase_proxy_or_readiness
+phase-risk,BCC_B2_stabilizer_sum,BCC/B2 prox.,0.0034842410444693808,phase_proxy_or_readiness
+phase-risk,L12_readiness_heuristic,L12_readiness_heuristic,0.006790606711153681,phase_proxy_or_readiness

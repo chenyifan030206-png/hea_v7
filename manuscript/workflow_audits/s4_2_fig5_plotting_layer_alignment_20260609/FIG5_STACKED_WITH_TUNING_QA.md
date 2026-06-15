@@ -1,0 +1,6 @@
+- phase-risk uses FS0 micro PR-AUC 0.924 and optimized micro PR-AUC 0.931596: PASS
+- no 0.704, 0.707, 0.8585 in source CSV or figure labels: PASS
+- legend outside plotting area: PASS
+- orange controlled tuning sensitivity segment present: PASS
+- negative tuning deltas preserved as leftward hatched segments: PASS
+- protected artifacts unchanged: PASS

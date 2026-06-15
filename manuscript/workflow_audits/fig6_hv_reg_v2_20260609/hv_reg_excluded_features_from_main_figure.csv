@@ -1,0 +1,3 @@
+rank,raw_feature,display,mean_abs_shap,intrinsic
+19,proc_POWDER,proc POWDER,7.711092244627777,False
+21,refractory_fraction,refractory-element fraction,5.252830197508501,False

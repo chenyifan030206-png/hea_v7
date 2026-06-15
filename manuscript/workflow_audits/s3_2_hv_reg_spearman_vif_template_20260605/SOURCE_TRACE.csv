@@ -1,0 +1,4 @@
+source_type,path,rows,columns,used_for,read_only_confirmed
+hv_reg_active_feature_matrix,C:\Users\user\Desktop\科研小论文\hea_v7\data\features\performance_hv_regression\X_all_active.parquet,530,180,Spearman/VIF diagnostic input,True
+hv_reg_release,C:\Users\user\Desktop\科研小论文\hea_v7\data\releases\performance_hv_regression.csv,530,51,target values and at_frac_ composition,True
+hv_reg_active_manifest,C:\Users\user\Desktop\科研小论文\hea_v7\data\features\performance_hv_regression\active_feature_manifest.json,180,1,active feature column list,True

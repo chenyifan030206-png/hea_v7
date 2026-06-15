@@ -1,0 +1,17 @@
+feature,VIF,vif_status,note
+Fe,3.093543791556914,computed,
+Co,2.1251969789652825,computed,
+Ni,4.3475109112859815,computed,
+Cr,2.8421699674415843,computed,
+Al,4.195995301328818,computed,
+Ti,3.373592169964606,computed,
+Al+Ti,,reference_or_deterministic_excluded,excluded from VIF-safe calculation only
+Al/Ti,1.1440536637972054,computed,
+Ni/(Al+Ti),1.5004881415189213,computed,
+VEC,18.019790892174413,computed,
+delta,2.2832131457192517,computed,
+electronegativity,6.872306717735067,computed,
+shear_modulus_GPa_weighted_std,8.853533674861788,computed,
+metallic_radius_weighted_mean,239.22624130176692,computed,
+atomic_radius_weighted_mean,216.6031350436805,computed,
+bulk_modulus_GPa_weighted_std,6.7500268459097335,computed,
