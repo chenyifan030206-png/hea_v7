@@ -1,0 +1,7 @@
+task,task_id,task_type,feature_count,model_key,model_label,primary_metric,primary_metric_mean,primary_metric_std,parsimony_bonus,selection_score,is_frozen_mainline_model,rank_by_selection_score,beats_frozen_model,display_label,keep_in_fig3,removal_reason
+phase-risk,phase_risk_internal,multilabel,148,ovr_random_forest,ovr-RF,micro_PR_AUC,0.9242019209870144,0.0001300337083912,0.006756756756756757,0.9243175510658909,True,1,False,ovr-RF,True,
+phase-risk,phase_risk_internal,multilabel,148,ovr_extra_trees,ovr-ET,micro_PR_AUC,0.8937681886739375,0.0007841475304119,0.006756756756756757,0.8937857016795109,False,2,False,ovr-ET,True,
+phase-risk,phase_risk_internal,multilabel,148,ovr_knn,ovr-KNN,micro_PR_AUC,0.8782365083704847,0.0048150995267722,0.006756756756756757,0.8776493785766041,False,3,False,ovr-KNN,True,
+phase-risk,phase_risk_internal,multilabel,148,ovr_logistic_l2,ovr-LogReg,micro_PR_AUC,0.7909694709564985,0.0012426808925745,0.006756756756756757,0.7909182039577475,False,4,False,ovr-LogReg,True,
+phase-risk,phase_risk_internal,multilabel,148,ovr_linear_svc,ovr-LinearSVC,micro_PR_AUC,0.7770459473993119,0.0020006868360874,0.006756756756756757,0.776880979509034,False,5,False,ovr-LinearSVC,True,
+phase-risk,phase_risk_internal,multilabel,148,ovr_gaussian_nb,ovr-GNB,micro_PR_AUC,0.5639473460575695,0.0015178626096382,0.006756756756756757,0.5638548018012589,False,6,False,ovr-GNB,True,

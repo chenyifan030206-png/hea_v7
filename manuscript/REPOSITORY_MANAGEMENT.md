@@ -1,4 +1,4 @@
-# Repository Management Record
+﻿# Repository Management Record
 
 **Created:** 2026-06-09
 **Status:** ACTIVE
@@ -107,13 +107,13 @@ Index: `manuscript/material_pool_repository/MATERIAL_POOL_REPOSITORY_INDEX.md`
 
 ## 9. Update protocol
 
-Every future CC task that creates files must state:
+Every future Codex task that creates files must state:
 - Whether output is demo or final
 - Exact output directory
 - Whether LaTeX insertion is expected
 - Whether handoff or repository management record needs updating
 
-## 10. Assistant and CC coordination rule
+## 10. Codex/assistant coordination rule
 
 1. Prompt must specify if output is `demo` or `final`.
 2. Demo outputs → `manuscript/figures_demo/`.
@@ -122,3 +122,14 @@ Every future CC task that creates files must state:
 5. Handoff remains the top-level control document.
 6. Material pool managed through handoff; never duplicated into figure-output folders.
 7. No script shall silently write into `manuscript/latex/figures/` unless the task explicitly says the output is final.
+
+## 11. Recent repository records
+
+- 2026-06-16: Minor manuscript text repair and phase-risk label-wise SHAP demo/supporting figure title update completed. Active Section 3/4 text patched; demo/supporting label-wise SHAP figure regenerated from existing CSV under `manuscript/figures_demo/s4_3_phase_labelwise_shap/20260616/` with `Unknown phase` display title. No formal figure promotion and no directory role changes. Audit path: `manuscript/workflow_audits/s4_3_minor_text_and_labelwise_shap_title_fix_20260616/`.
+
+- 2026-06-16: S4.3/S4.4 targeted text patch, formal Fig.8 replacement, and phase-risk label-wise SHAP demo/supporting figure generation completed. Active Fig.8 updated under formal LaTeX figure path using user-confirmed revised figure. Label-wise SHAP supporting figure generated under `manuscript/figures_demo/s4_3_phase_labelwise_shap/20260616/` and not promoted to formal LaTeX figures. Audit path: `manuscript/workflow_audits/s4_3_s4_4_fig8_labelwise_shap_update_20260616/`. No directory role changes.
+
+- 2026-06-15: Targeted manuscript repair completed after S3 Methods backfill. Resolved unresolved Git conflict markers in `manuscript/latex/sections/01_introduction.tex`; repaired S3.3 phase-risk micro-PR-AUC equation layout and separated micro precision/recall equation numbering in `manuscript/latex/sections/03_materials_methods.tex`; changed Table 2 to a selected-surrogate-model summary; cleaned Fig.3 caption to remove internal audit terminology without regenerating figure files. Build output updated: `manuscript/latex/main_elsevier.pdf`. Audit path: `manuscript/workflow_audits/s3_intro_formula_caption_repair_20260615/`. No directory role changes.
+
+- 2026-06-15: Formal manuscript text-backfill task completed for Methods Section 3. Active LaTeX section modified: `manuscript/latex/sections/03_materials_methods.tex`. Formal figures were not regenerated; Fig.3 active file was only referenced by the LaTeX build, not modified. Build output updated: `manuscript/latex/main_elsevier.pdf`. Audit path: `manuscript/workflow_audits/s3_methods_backfill_20260615/`. No directory role changes.
+

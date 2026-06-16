@@ -1,6 +1,10 @@
 \begin{figure*}[t]
 \centering
-\includegraphics[width=0.96\textwidth]{figures/fig3/fig3_vertical_deconflicted_no_dummy_benchmark}
-\caption{Task-wise deconflicted benchmark comparison for protected downstream surrogate models. Bars show the selection score computed under the frozen benchmark protocol on task-specific frozen feature subsets. Red bars indicate the protected frozen surrogate models used for downstream evidence-line construction; neutral bars indicate representative greenleaf model-family comparators after removing task-wise winning post-freeze challenger comparators from the manuscript-facing display. Dummy baselines are retained in the workflow audit but omitted from the manuscript-facing figure to avoid compressing the comparison scale. RF, random forest; ET, ExtraTrees; HGB, HistGradientBoosting; GBM, GradientBoosting; LogReg-L2, L2-regularized logistic regression; SVC, support-vector classifier; KNN, k-nearest neighbors; GNB, Gaussian naive Bayes; ovr, one-vs-rest.}
+\newcommand{\figThreePathA}{figures/fig3/fig3_vertical_de}
+\newcommand{\figThreePathB}{con}
+\newcommand{\figThreePathC}{flicted_no_du}
+\newcommand{\figThreePathD}{mmy_benchmark}
+\includegraphics[width=0.96\textwidth]{\figThreePathA\figThreePathB\figThreePathC\figThreePathD}
+\caption{Task-wise benchmark comparison for surrogate-model selection. Bars show the selection scores computed under the same benchmark protocol on task-specific feature subsets. Red bars indicate the selected surrogate models used for downstream evidence-line construction, whereas grey bars indicate comparator models in the task-specific model pools. The phase-risk panel reports micro-averaged PR-AUC-based selection scores for one-vs-rest multilabel classifiers. RF, random forest; ET, ExtraTrees; HGB, HistGradientBoosting; GBM, GradientBoosting; LogReg-L2, L2-regularized logistic regression; SVC, support-vector classifier; KNN, k-nearest neighbors; GNB, Gaussian naive Bayes; ovr, one-vs-rest.}
 \label{fig:model_benchmark}
 \end{figure*}

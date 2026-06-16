@@ -1,0 +1,73 @@
+﻿diff --git a/manuscript/latex/figures/fig3/fig3_model_benchmark.tex b/manuscript/latex/figures/fig3/fig3_model_benchmark.tex
+index b871633..488dfec 100644
+--- a/manuscript/latex/figures/fig3/fig3_model_benchmark.tex
++++ b/manuscript/latex/figures/fig3/fig3_model_benchmark.tex
+@@ -1,6 +1,6 @@
+ \begin{figure*}[t]
+ \centering
+-\includegraphics[width=\textwidth]{figures/fig3/fig3_model_benchmark}
+-\caption{Task-wise benchmark comparison for surrogate-model selection. Bars show the selection score used to compare candidate model and feature-subset combinations within each task; the score combines the primary validation metric, cross-seed stability penalty and feature-parsimony bonus. The highlighted bar indicates the frozen surrogate model selected for downstream evidence construction. Effective regression candidates include Ridge, ElasticNet, random forest and ExtraTrees. Effective binary-classification candidates include L2-regularized logistic regression, random forest and ExtraTrees. The multilabel phase-risk task compares one-vs-rest ExtraTrees and one-vs-rest random forest. RF, random forest; ET, ExtraTrees; LogReg-L2, L2-regularized logistic regression; ovr, one-vs-rest.}
++\includegraphics[width=0.96\textwidth]{figures/fig3/fig3_vertical_deconflicted_no_dummy_benchmark}
++\caption{Task-wise deconflicted benchmark comparison for protected downstream surrogate models. Bars show the selection score computed under the frozen benchmark protocol on task-specific frozen feature subsets. Red bars indicate the protected frozen surrogate models used for downstream evidence-line construction; neutral bars indicate representative greenleaf model-family comparators after removing task-wise winning post-freeze challenger comparators from the manuscript-facing display. Dummy baselines are retained in the workflow audit but omitted from the manuscript-facing figure to avoid compressing the comparison scale. RF, random forest; ET, ExtraTrees; HGB, HistGradientBoosting; GBM, GradientBoosting; LogReg-L2, L2-regularized logistic regression; SVC, support-vector classifier; KNN, k-nearest neighbors; GNB, Gaussian naive Bayes; ovr, one-vs-rest.}
+ \label{fig:model_benchmark}
+ \end{figure*}
+diff --git a/manuscript/latex/main_elsevier.tex b/manuscript/latex/main_elsevier.tex
+index bd15f27..deb85d1 100644
+--- a/manuscript/latex/main_elsevier.tex
++++ b/manuscript/latex/main_elsevier.tex
+@@ -43,6 +43,8 @@
+ %% The amsmath package provides various useful equation environments.
+ \usepackage{amsmath}
+ \usepackage{booktabs}
++\usepackage{array}
++\usepackage{tabularx}
+ \usepackage{stfloats}
+ \usepackage{placeins}
+ 
+diff --git a/manuscript/latex/sections/03_materials_methods.tex b/manuscript/latex/sections/03_materials_methods.tex
+index 883b483..d3c58ac 100644
+--- a/manuscript/latex/sections/03_materials_methods.tex
++++ b/manuscript/latex/sections/03_materials_methods.tex
+@@ -104,19 +104,35 @@ P_m = \frac{\mathrm{TP}_m}{\mathrm{TP}_m+\mathrm{FP}_m},
+ R_m = \frac{\mathrm{TP}_m}{\mathrm{TP}_m+\mathrm{FN}_m} .
+ \label{eq:precision_recall}
+ \end{equation}
+-相较于总体准确率，PR-AUC 更直接反映目标正类在不同阈值下的识别能力，因此适合用于高硬度、高强度或延性安全这类正类比例不均衡的筛选任务~\cite{Saito2015_PrecisionRecall}。对于 phase-risk，多标签主指标为各相标签 PR-AUC 的 macro average：
++相较于总体准确率，PR-AUC 更直接反映目标正类在不同阈值下的识别能力，适用于高硬度、高强度或延性安全这类正类比例不均衡的筛选任务~\cite{Saito2015_PrecisionRecall}。对于 phase-risk，多标签主指标采用 micro-averaged PR-AUC。该指标将所有相标签下的 label--sample decisions 统一汇总后计算 precision--recall 响应：
+ \begin{equation}
+ M_{\mathrm{primary}}^{(k)}
+-= \frac{1}{L}\sum_{\ell=1}^{L} \mathrm{PR\text{-}AUC}_{\ell}^{(k)} ,
+-\label{eq:macro_prauc}
++= \mathrm{micro\text{-}PR\text{-}AUC}^{(k)}
++= \sum_{m=1}^{T}
++\left(R_m^{\mathrm{micro}}-R_{m-1}^{\mathrm{micro}}\right)
++P_m^{\mathrm{micro}} ,
++\label{eq:micro_prauc}
+ \end{equation}
+-其中 \(L\) 为相风险标签数量，\(\mathrm{PR\text{-}AUC}_{\ell}^{(k)}\) 表示第 \(k\) 个随机种子下第 \(\ell\) 个相标签的 PR-AUC。
+-
+-候选模型池按照任务类型设置。HV regression 比较 Ridge、ElasticNet、random-forest regressor 和 ExtraTrees regressor；HV-high、YS-high、UTS-high 和 EL-good 比较 L2-regularized logistic regression、random-forest classifier 和 ExtraTrees classifier；phase-risk 则比较 one-vs-rest ExtraTrees 与 one-vs-rest random forest 多标签方案。
++其中 \(T\) 为 micro-averaged precision--recall 曲线上的有效操作点数量。第 \(m\) 个操作点的 \(P_m^{\mathrm{micro}}\) 和 \(R_m^{\mathrm{micro}}\) 由所有相标签的混淆矩阵元素汇总得到：
++\begin{align}
++P_m^{\mathrm{micro}}
++&=
++\frac{\sum_{\ell=1}^{L}\mathrm{TP}_{\ell,m}}
++{\sum_{\ell=1}^{L}\left(\mathrm{TP}_{\ell,m}+\mathrm{FP}_{\ell,m}\right)},
++\nonumber\\
++R_m^{\mathrm{micro}}
++&=
++\frac{\sum_{\ell=1}^{L}\mathrm{TP}_{\ell,m}}
++{\sum_{\ell=1}^{L}\left(\mathrm{TP}_{\ell,m}+\mathrm{FN}_{\ell,m}\right)} .
++\label{eq:micro_precision_recall}
++\end{align}
++其中 \(L\) 为相风险标签数量，\(\mathrm{TP}_{\ell,m}\)、\(\mathrm{FP}_{\ell,m}\) 和 \(\mathrm{FN}_{\ell,m}\) 分别表示第 \(\ell\) 个相标签在第 \(m\) 个阈值操作点下的 true positives、false positives 和 false negatives。
++
++候选模型池按照任务类型设置。HV regression 比较 Ridge、ElasticNet、random-forest regressor 和 ExtraTrees regressor；HV-high、YS-high、UTS-high 和 EL-good 比较 L2-regularized logistic regression、random-forest classifier 和 ExtraTrees classifier；phase-risk 比较 one-vs-rest ExtraTrees 与 one-vs-rest random forest 多标签方案，并以 micro-averaged PR-AUC 作为主选择指标。
+ 
+ \input{figures/fig3/fig3_model_benchmark}
+ 
+-图~\ref{fig:model_benchmark} 展示了六个任务的 benchmark selection scores。不同任务的候选模型池并不完全相同，但图中可以看到一个一致趋势：线性模型在提供基线参照的同时，整体低于树集成模型。对于 HV regression，ExtraTrees regressor 相比 random forest 和线性回归模型取得更高的综合选择分数；在四个阈值型任务中，random-forest classifier 均成为最终入选模型，其中 HV-high 和 UTS-high 中 ExtraTrees classifier 的分数接近但未超过 random forest；对于 phase-risk，多标签 random forest 也高于 one-vs-rest ExtraTrees。由此，最终冻结的 surrogate models 均落在树集成模型族内，说明在当前异源 HEA/MPEA 数据和任务特异特征子集条件下，能够处理非线性描述符响应和特征交互的模型更适合作为任务级响应生成器~\cite{Breiman2001_RandomForests,Geurts2006_ExtraTrees}。
++图~\ref{fig:model_benchmark} 汇总了六个任务的 benchmark selection scores，并据此确定 frozen surrogate models。HV regression 入选 ExtraTrees regressor；HV-high、YS-high、UTS-high 和 EL-good 入选 random-forest classifier；phase-risk 入选 one-vs-rest random forest multilabel classifier。phase-risk panel 使用 micro-averaged PR-AUC 口径更新后，其模型池与 benchmark protocol 保持不变，仅替换多标签 phase 任务的主指标结果。入选模型均属于树集成模型族，该类模型适用于处理非线性描述符响应和特征交互~\cite{Breiman2001_RandomForests,Geurts2006_ExtraTrees}。
+ 
+ Benchmark selection 之后，本文进一步进行了受控模型族敏感性检查。该步骤以已选模型为基准，并引入更高 estimator 数量的 ExtraTrees 变体作为对照，用于观察模型选择对有限模型族扰动的响应。最终用于后续预测和候选筛选的 frozen surrogate models 与 benchmark selection 的入选结果保持一致。
+ 

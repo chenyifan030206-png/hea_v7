@@ -1,4 +1,4 @@
-\section{Introduction}
+﻿\section{Introduction}
 \label{sec:introduction}
 
 具有超高强度的结构合金长期支撑航空航天、能源装备和极端服役部件的发展。近年来，先进钢已通过多种微结构设计把屈服强度推进到约 2~GPa 水平。Jiang 等通过降低马氏体基体与纳米析出物之间的晶格错配，并引入高密度纳米析出相，使马氏体钢获得接近 2~GPa 的屈服强度~\cite{Jiang2017_UltrastrongSteel}；Li 等构建多尺度层级亚结构，使中锰钢在 2~GPa 级屈服强度下仍保持可观拉伸延性~\cite{Li2023_Ductile2GPaSteels}。这些结果表明，高强度通常来自更密集或更强的位错障碍，包括细小析出物、位错胞/亚晶界、相界面以及变形诱导结构。然而，强障碍也会改变塑性分配路径。细小、弥散且界面相容的析出相能够提高位错运动阻力，并保留一定塑性响应~\cite{He2016_PrecipitationHEA,Liang2018_CoherentNanoprecipitates,Yang2021_BifunctionalNanoprecipitates}；当强化相尺度、分布或界面相容性失控时，局部化流动、裂纹萌生和脆性失稳更容易主导变形过程。因此，强度提升需要与稳定塑性、持续加工硬化和相结构可控性同步考虑。
@@ -10,3 +10,4 @@ FeCoNiCrAlTi 是 Al/Ti 调控型 HEA/MPEA 设计中的一个关键体系。Fe、
 机器学习为高维 HEA 成分空间提供了快速收缩候选的工具。Wen 等将成分与材料描述符输入监督学习模型，在大规模虚拟成分空间中识别具有目标硬度的 HEA 候选~\cite{Wen2019_HEAML}；Rao 等把机器学习与实验反馈结合，建立了从计算筛选到实验验证的 HEA discovery 流程~\cite{Rao2022_MLHEADiscovery}。近期 FeNiCoAlTa 研究进一步表明，领域知识约束的机器学习可以把强韧协同问题转化为更可执行的成分与工艺搜索~\cite{Sohail2025_FeNiCoAlTaML}。这些工作推动了 HEA 设计从经验试错转向数据驱动候选收缩。然而，对于 Al/Ti 敏感的 FeCoNiCrAlTi 空间，单目标预测或加权总分会压缩强化、延性、相风险和适用域边界之间的张力。本文构建多目标协同筛选框架，将特征优化后的 task-wise surrogate outputs 重新组织为五条 evidence lines：hardness-benefit evidence、strength-threshold evidence、ductility-safety evidence、phase-compatibility evidence 和 applicability-boundary evidence。T1--T4 进入 Pareto-guided prioritization，T5 作为 applicability-boundary evidence 参与 candidate review；reference-profile consensus 进一步将候选分配到可追踪的 validation roles。
 
 基于这一框架，本文从 Fe--Co--Ni--Cr--Al--Ti nominal candidate space 中筛选出一组 role-defined validation compositions，筛选结果以实验角色覆盖为目标，不压缩为单一最优配比。这些 validation compositions 覆盖 high-strength、phase-safe、ductility-preserving 和 boundary-exploration 等不同实验角色，并通过激光熔覆进入实验验证。激光熔覆为含 Al/Ti 的 HEA 涂层提供快速凝固、基板稀释和热循环共同作用的非平衡制备环境；其高能量密度和快速凝固特征有利于形成冶金结合良好的致密涂层，并可通过晶粒细化、过饱和固溶和非平衡析出提高涂层强度~\cite{Gong2023_LaserCladdingOverview,Kaspar2023_LaserCladdedAlCoCrFeNiTi}。同时，基板稀释、熔池流动和重复热循环会改变实际涂层成分与相选择路径，使 nominal composition 到 actual coating composition 的传递成为验证中的关键问题。实验结果将成分转移、相组成和力学响应联系起来，并揭示出纳米共格析出相介导的强化路径。细小共格析出相在 HEA 中可作为有效位错障碍，并在适当界面相容性下保留基体塑性响应~\cite{Liang2018_CoherentNanoprecipitates,Yang2021_BifunctionalNanoprecipitates}。由此，本文把 FeCoNiCrAlTi 的合金设计从单一性能预测推进到多证据协同筛选、激光熔覆验证和机制解释相结合的闭环路线。
+

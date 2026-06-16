@@ -1,0 +1,7 @@
+panel,n_bars,contains_dummy,has_negative_score,xticks_match,phase_metric,pass
+HV regression,7,False,False,True,,PASS
+HV-high,8,False,False,True,,PASS
+YS-high,8,False,False,True,,PASS
+UTS-high,8,False,False,True,,PASS
+EL-good,8,False,False,True,,PASS
+phase-risk,6,False,False,True,micro_PR_AUC,PASS

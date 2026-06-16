@@ -1,0 +1,7 @@
+index,task,task_id,model_key,feature_subset,feature_count,micro_PR_AUC_mean,micro_PR_AUC_std,parsimony_bonus,selection_score,rank_by_selection_score
+5,phase-risk,phase_risk_internal,ovr_random_forest,FS1_correlation_pruned_t0p975,148,0.9242019209870145,0.00013003370839124694,0.006756756756756757,0.924317551065891,1
+0,phase-risk,phase_risk_internal,ovr_extra_trees,FS1_correlation_pruned_t0p975,148,0.8937681886739375,0.0007841475304119604,0.006756756756756757,0.8937857016795109,2
+2,phase-risk,phase_risk_internal,ovr_knn,FS1_correlation_pruned_t0p975,148,0.8782365083704847,0.004815099526772273,0.006756756756756757,0.8776493785766041,3
+4,phase-risk,phase_risk_internal,ovr_logistic_l2,FS1_correlation_pruned_t0p975,148,0.7909694709564985,0.001242680892574549,0.006756756756756757,0.7909182039577475,4
+3,phase-risk,phase_risk_internal,ovr_linear_svc,FS1_correlation_pruned_t0p975,148,0.7770459473993119,0.0020006868360874785,0.006756756756756757,0.7768809795090339,5
+1,phase-risk,phase_risk_internal,ovr_gaussian_nb,FS1_correlation_pruned_t0p975,148,0.5639473460575695,0.0015178626096382375,0.006756756756756757,0.5638548018012589,6
