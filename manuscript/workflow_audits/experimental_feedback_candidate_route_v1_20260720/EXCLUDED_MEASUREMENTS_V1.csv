@@ -1,0 +1,6 @@
+sample_id,candidate_id,value,test_condition,exclusion_reason,source,exclusion_boundary
+VC-1_B_EDGE_01,VC-1,380.5,HV0.2,user-reported edge-affected measurement,user-provided experimental data; 2026-07-20 route registration,"excluded by location/edge status, not because the value is low"
+VC-1_B_EDGE_02,VC-1,413.1,HV0.2,user-reported edge-affected measurement,user-provided experimental data; 2026-07-20 route registration,"excluded by location/edge status, not because the value is low"
+VC-1_B_EDGE_03,VC-1,475.7,HV0.2,user-reported edge-affected measurement,user-provided experimental data; 2026-07-20 route registration,"excluded by location/edge status, not because the value is low"
+VC-1_B_EDGE_04,VC-1,439.5,HV0.2,user-reported edge-affected measurement,user-provided experimental data; 2026-07-20 route registration,"excluded by location/edge status, not because the value is low"
+VC-1_B_EDGE_05,VC-1,430.0,HV0.2,user-reported edge-affected measurement,user-provided experimental data; 2026-07-20 route registration,"excluded by location/edge status, not because the value is low"

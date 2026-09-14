@@ -14,14 +14,29 @@ The manuscript has exactly ONE active mainline. No alternative paths, no histori
 
 The only manuscript-facing mainline is:
 
-Multi-objective collaborative screening framework  
--> feature-optimized surrogate evidence **from frozen artifacts**  
--> validation-composition prioritization  
--> validation compositions  
--> laser-cladding validation  
--> coherent nanoprecipitation-mediated strengthening path
+```text
+Multi-objective collaborative screening framework
+-> feature-optimized surrogate evidence from frozen artifacts
+-> role-defined validation-composition prioritization
+-> four prior experimental anchors: A/VC-4, B/VC-1, C/VC-5, and D/VC-6
+-> laser-cladding experiments on a 316L stainless-steel substrate
+-> candidate-level experimental feedback for HV, YS, UTS, EL, phase, composition-transfer, and manufacturing evidence
+-> task-wise cross-process transfer calibration using the frozen source responses
+-> AL-CAL1 information-acquisition experiment
+-> five-point feedback update
+-> AL-OPT1 final optimized composition within the approved design and experimental constraints
+-> laser-cladding validation of the final composition and evidence-bounded composition--phase--microstructure--property interpretation
+```
 
 All future manuscript writing must follow this single mainline.
+
+The seven role-defined VC compositions remain the upstream screening and provenance set. They are not a second manuscript route. The current experimental closed-loop starts from four selected prior anchors (A/VC-4, B/VC-1, C/VC-5, and D/VC-6), then uses one AL-CAL1 information-acquisition experiment before proposing AL-OPT1. The intended experimental sequence is therefore four prior compositions + one calibration composition + one final optimized composition.
+
+`AL-CAL1` and `AL-OPT1` are auditable internal workflow identifiers. Manuscript prose should introduce them by scientific function (information-acquisition composition and final optimized composition) before using the identifiers. "Final optimized composition" means the composition prioritized within the frozen candidate space and approved feasibility constraints; it is not a global-optimality claim.
+
+The task-wise transfer/active-learning method is the accepted downstream continuation of the frozen screening artifacts. Frozen source models, source responses, T1--T5 evidence, Pareto ranks, reference profiles, and the seven-VC provenance set remain unchanged. Real experimental feedback calibrates a separate low-dimensional target-domain layer; it does not authorize source-model retraining or ranking overwrite.
+
+Current execution boundary: V3.1 establishes the approved workflow logic and software checks, but synthetic `CAND_36468` and `CAND_67951` are software-test outputs only and must never be reported as the real AL-CAL1 or final composition. A real final optimized composition may be reported only after the four prior candidate-level records are complete, a real AL-CAL1 is selected and measured, and the five-point update is executed from those real records.
 
 ## 1B. HPO exclusion policy
 
@@ -39,7 +54,11 @@ Recovering original model hyperparameters is allowed only as read-only provenanc
 
 ## 1E. Narrative assumption
 
-Official narrative is now written as if experiments have been completed and coherent nanoprecipitation-mediated strengthening is observed. This is a high-competition narrative assumption. If future experimental results differ, the Results/Discussion and the final paragraph of the Introduction must be downgraded accordingly.
+The substrate for the active experimental route is 316L stainless steel. 316L is the validation substrate and a source of process-dependent dilution/composition transfer; it is not the primary material innovation.
+
+Coherent nanoprecipitation is excluded from the active mechanism narrative by user decision dated 2026-09-07. The manuscript must not claim, imply, or require a coherent-nanoprecipitate contribution. The experimental interpretation must be limited to the evidence actually supplied by nominal and measured composition, process metadata, SEM/EDS, XRD, hardness, tensile response, coating integrity, and any other completed characterization. Cellular/columnar morphology, XRD peak broadening, or hardness changes alone cannot establish a specific strengthening mechanism.
+
+Experimental completion must be reported from candidate-level source records rather than assumed. Software-only or synthetic active-learning outcomes are method checks, not experimental validation.
 
 ## 2. Protected boundaries
 
@@ -97,10 +116,14 @@ Use:
 - evidence lines / 证据线路
 - phase compatibility / 相兼容性
 - applicability-domain boundary / 适用域边界
-- coherent nanoprecipitation / 纳米共格析出
 - laser-cladding validation / 激光熔覆验证
 - composition transfer / 成分转移
 - reference-profile consensus / 参考剖面共识
+- 316L validation substrate / 316L 验证基板
+- experimental feedback / 实验反馈
+- task-wise transfer calibration / 分任务迁移校准
+- information-acquisition composition / 信息获取成分
+- final optimized composition / 最终优化配比
 
 ## 5. Machine-learning workflow status
 
@@ -443,6 +466,43 @@ Future prompts to CC must include the exact handoff path, the target section, an
 - 202 legacy demo paths identified in `manuscript/latex/figures/` — migration pending.
 
 ## 14. Recent action log
+
+- 2026-09-14: GitHub repository synchronization initiated for the current workspace snapshot. The detached worktree was secured on `sync/current-workspace-20260914`; repository policy was normalized to exclude local environments, root-level bulk data/generated outputs, model binaries, PSD working files, LaTeX intermediates, build copies, and external-skill staging material. `manuscript/latex/main_elsevier.pdf` was designated for Git LFS. Scientific source files and current user edits were preserved; no datasets, models, candidate artifacts, rankings, SHAP artifacts, figure content, experimental source files, or manuscript claims were modified. Audit: `manuscript/workflow_audits/_github_repository_sync_20260914/`.
+
+### Unique mainline governance update (2026-09-07)
+
+- Replaced the previous manuscript-facing endpoint with the user-authorized closed-loop route: frozen multi-objective screening and role-defined VC provenance -> four prior experimental anchors (A/VC-4, B/VC-1, C/VC-5, D/VC-6) on 316L -> candidate-level experimental feedback -> task-wise transfer calibration -> AL-CAL1 information-acquisition experiment -> five-point update -> AL-OPT1 final optimized composition -> final laser-cladding validation and evidence-bounded composition--phase--microstructure--property interpretation.
+- Registered 316L as the only active validation substrate and excluded coherent-nanoprecipitate contribution from the active mechanism narrative.
+- Preserved the seven VC compositions as upstream screening/provenance outputs, not a competing experimental route. Preserved all frozen models, source responses, T1--T5 evidence, Pareto ranks, reference profiles, candidate artifacts, experimental files, and historical audit records.
+- Recorded the current execution boundary: V3.1 synthetic selections are software checks only; no real AL-CAL1 or final optimized composition is claimed until the real four-anchor records, AL-CAL1 measurement, and five-point update are complete.
+- Updated `manuscript/REPOSITORY_MANAGEMENT.md` with the authoritative mainline locations, cross-worktree provenance, precedence rule, and current material-pool pointer. Audit: `manuscript/workflow_audits/mainline_governance_update_20260907/`.
+
+The entries below are retained as historical audit records. If their route, substrate, mechanism endpoint, experiment status, or next gate conflicts with Sections 1A and 1E above, Sections 1A and 1E are authoritative.
+
+### A/VC-4 and B/VC-1 raw-data mechanism analysis without L1_2 (2026-07-29)
+
+- Completed a protected read-only inventory and integrated analysis of the user-mapped experimental package under `manuscript/latex/exp/raw data/` (A = VC-4; B = VC-1). Verified the frozen ML roles and scores directly from source candidate tables; parsed the tensile report/acquisition, SEM and EDS records; reused the byte-identical protected XRD audit; and generated four PDF/PNG/SVG demo figures under `manuscript/figures_demo/raw_data_vc4_vc1_mechanism/20260729/`. Prepared a Chinese evidence-gated mechanism report and a 30-paper DOI-verified literature matrix focused on FCC solid-solution/deformation, rapid-solidification hierarchy, composition transfer, local segregation, defect-controlled premature failure, and XRD line-broadening limits, explicitly excluding L1_2 from the analysis. The report separates measured facts from hypotheses and does not assign B's dark intercellular network to a crack or specific phase. No raw experimental files, datasets, models, frozen candidate predictions, T1--T5 scores, Pareto ranks, profiles, VC compositions/roles, SHAP artifacts, bibliography entries, active LaTeX prose, or formal figures were modified; all 24 raw-file SHA-256 hashes matched before/after. Audit: `manuscript/workflow_audits/raw_data_vc4_vc1_mechanism_analysis_20260729/`.
+
+### VC-4 / VC-1 XRD processing and ML comparison (2026-07-23)
+
+- Processed the user-mapped XRD sources A = VC-4 and B = VC-1 under `manuscript/latex/exp/XRD(1)/XRD/` without modifying raw files. Both patterns show an FCC-compatible (111)/(200)/(220) triplet and no resolved high-intensity BCC/B2, Laves or sigma peak set. The result is qualitatively consistent with high frozen T4 phase-safety evidence and FCC probabilities, but it does not validate model probabilities as phase fractions. VC-4's high L12 screening probability remains unconfirmed and not excluded because FCC/L12 fundamentals overlap; TEM/SAED/HRTEM/STEM-EDS remains required. VC-1 exhibits broader FCC peaks than VC-4, but no crystallite-size, residual-stress or mechanism claim was made. Generated processed CSVs and a demo XRD figure only; no LaTeX, bibliography, formal figure, model, frozen candidate response, T1--T5, Pareto/profile, VC composition/role or experimental raw data was modified. Audit: `manuscript/workflow_audits/xrd_vc4_vc1_analysis_20260723/`.
+
+### Candidate-space constraint provenance resolution (2026-07-20)
+
+- Resolved the conflict between the 75,885-row frozen candidate space and the 29,111-row narrow-window sensitivity subset as **B. manuscript-method wording defect**. The broad generator (`scripts/23_generate_candidates.py`, `src/hea_v7/candidate_space.py`, and `configs/candidate_space.yaml`) agrees one-to-one with the frozen nominal v2 score table and REP ranking. The 29,111 rows are a retrospective intersection with the narrower active-S3.4 envelope; the separate virtual-alloy Pool A/B/C artifact contains 14,726 rows and is not the source of the 75,885 count. All seven VCs remain members of the frozen space; VC-1, VC-5, and VC-6 fall outside the diagnostic 29,111 subset. No experimental eligibility mask was created because no approved eligibility policy defines that subset. VC-5/VC-6 may continue as fixed anchors; AL-CAL1 remains blocked. No LaTeX, frozen candidates, predictions, T1--T5 scores, Pareto ranks, profiles, VC compositions/roles, models, figures, or experimental artifacts were modified. Audit: `manuscript/workflow_audits/experimental_feedback_candidate_route_v1_20260720/constraint_provenance_resolution_20260720/`.
+
+### Experimental-feedback candidate route v1 (2026-07-20)
+
+- Purpose: registered user-provided VC-1 and VC-4 HV0.2 measurements, established a powder-constrained feedback queue, and prepared AL-CAL1/AL-OPT1 readiness gates as an independent route that does not replace the original seven-VC manuscript mainline.
+- Frozen-base rule: no model fitting/retraining, feature-selection change, candidate prediction change, T1--T5 change, Pareto/profile update, or seven-VC composition/role change was performed.
+- Fixed queue: VC-1 and VC-4 fabricated with HV0.2 data registered; VC-5 and VC-6 locked as the next provisional 100 g batches; AL-CAL1 remains a dry-run pending scenario/user review; AL-OPT1 remains withheld and blocked until five complete candidate-level records exist.
+- Powder status: no pre-alloy COA was found. Recipes are `PROVISIONAL_EQUIATOMIC_PREALLOY`; the supplied VC-5/VC-6 recipes were reproduced and the post-four-batch inventory was verified within 0.02 g per powder after rounding.
+- Experimental data available: VC-1 HV0.2 n=10 and VC-4 HV0.2 n=20 candidate-level repeat summaries; five edge-affected VC-1 values retained separately. Pending: original model HV load metadata, COA, EDS/actual composition, XRD, TEM, tensile YS/UTS/EL, process metadata, VC-5/VC-6/AL-CAL1 measurements.
+- Candidate-source gate: the 75,885-row frozen source was located, but its configured broad composition constraints conflict with the narrower active manuscript description (29,111 rows pass the latter). Dry-run full-pool and documented-window sensitivity results are both retained; no AL-CAL1 candidate is locked.
+- Audit: `manuscript/workflow_audits/experimental_feedback_candidate_route_v1_20260720/`. Material-pool current snapshot: `manuscript/material_pool_repository/snapshot_20260720/`.
+- Protected artifacts confirmed unchanged: six frozen models, feature selections, original candidate predictions, T1--T5 scores, Pareto ranks, reference profiles, original seven VC compositions/roles, formal figures, and existing experimental images.
+
+- 2026-07-14: Added a persistent Mihomo Party local YAML override for `PROCESS-NAME,Photoshop.exe,REJECT` and attached it to the active subscription. Mihomo Party was restarted with administrator approval; the generated runtime configuration contains exactly one matching rule as the first rule, and the Mihomo configuration test passed. Audit: `manuscript/workflow_audits/_mihomo_photoshop_process_rule_20260714/`. This was an environment-configuration task only: no manuscript prose, datasets, models, candidate/ranking artifacts, SHAP artifacts, figures, experimental files, frozen artifacts, or previous screening outputs were modified.
 
 - 2026-06-16: Minor S3.3/S4.3 text repair and phase-risk label-wise SHAP supporting-figure title update completed. Updated the Table 2 lead-in sentence so Table 2 is described as a selected-surrogate-model summary, with full comparator sets shown in Fig.3. Replaced the remaining defensive T2 SHAP sentence with a positive definition of context-conditioned strength-threshold response. Regenerated the demo/supporting phase-risk label-wise SHAP top-10 figure from the existing source CSV only to display `unknown_phase` as `Unknown phase`; no SHAP recomputation, model loading, model retraining, candidate scoring, T1--T5 update, Pareto/profile/VC modification, bibliography change, or formal Fig.7/Fig.8/Fig.9 modification performed. Audit: `manuscript/workflow_audits/s4_3_minor_text_and_labelwise_shap_title_fix_20260616/`.
 

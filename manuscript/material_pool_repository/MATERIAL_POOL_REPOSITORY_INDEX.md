@@ -8,9 +8,10 @@
 
 | Snapshot | Date | Files | Status |
 |---|---|---|---|
-| `snapshot_20260608/` | 2026-06-08 | 15 files | Current |
+| `snapshot_20260720/` | 2026-07-20 | 9 files | Current |
+| `snapshot_20260608/` | 2026-06-08 | 9 files present | Frozen historical snapshot |
 
-## Core Registry Files (snapshot_20260608/)
+## Core Registry Files (snapshot_20260720/)
 
 | File | Description |
 |---|---|
@@ -27,6 +28,11 @@
 | `CONSISTENCY_RECHECK_AFTER_REGISTRY.md` | Post-registry consistency check |
 | `ACTIVE_TEX_DEPENDENCIES.csv` | Files required for build |
 | `CLEANUP_PLAN.md` | Safe cleanup plan |
+
+## Current snapshot updates
+
+- 2026-07-23: Registered raw and processed XRD evidence for A = VC-4 and B = VC-1. The current interpretation is FCC-dominant at laboratory-XRD resolution; L12 confirmation remains blocked on TEM/SAED/HRTEM/STEM-EDS. Audit: `manuscript/workflow_audits/xrd_vc4_vc1_analysis_20260723/`.
+- 2026-07-20: Registered the candidate-space constraint provenance resolution. The frozen 75,885-row space is the broad generator output; the 29,111 rows are a diagnostic active-text intersection, not an experimental eligibility mask. See `manuscript/workflow_audits/experimental_feedback_candidate_route_v1_20260720/constraint_provenance_resolution_20260720/`.
 
 ## Upstream sources merged
 

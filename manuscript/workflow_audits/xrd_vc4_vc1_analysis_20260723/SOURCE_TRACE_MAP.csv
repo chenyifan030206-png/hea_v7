@@ -1,0 +1,14 @@
+source_path,source_type,used_for,modified,notes
+manuscript/latex/exp/XRD(1)/XRD/A.brml,raw_xrd,VC-4 proprietary Bruker source,false,user mapping A=VC-4
+manuscript/latex/exp/XRD(1)/XRD/A.raw,raw_xrd,VC-4 Diffrac source,false,protected
+manuscript/latex/exp/XRD(1)/XRD/A.uxd,raw_xrd,VC-4 metadata and intensity processing,false,4114 points
+manuscript/latex/exp/XRD(1)/XRD/B.brml,raw_xrd,VC-1 proprietary Bruker source,false,user mapping B=VC-1
+manuscript/latex/exp/XRD(1)/XRD/B.raw,raw_xrd,VC-1 Diffrac source,false,protected
+manuscript/latex/exp/XRD(1)/XRD/B.uxd,raw_xrd,VC-1 metadata and intensity processing,false,4114 points
+reports/feature_optimized_mainline_v2_refreeze_completion/03_v2_candidate_scores.csv,frozen_ml,nominal phase-label probabilities,false,dilution_level=0 only
+reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,frozen_screening,T1--T5 Pareto and domain context,false,no ranking update
+manuscript/workflow_audits/s4_3_fig7_source_package_20260610/S4_3_PHASE_RISK_LABELWISE_SHAP_TOP10.csv,frozen_shap,global attribution-boundary review,false,not used for candidate-specific causal interpretation
+https://link.springer.com/article/10.1007/s44210-023-00023-x,full_text_literature,adjacent six-element L-DED phase evolution,false,Kaspar et al. 2023
+https://www.nature.com/articles/s41467-021-23689-6,full_text_literature,FCC/B2 diffraction and multimodal confirmation reference,false,adjacent Al-Co-Cr-Fe-Ni alloy
+https://doi.org/10.1016/j.apmate.2023.100113,full_text_literature,L12 nanoprecipitate confirmation boundary,false,FeCoNiAlTi-type alloy; XRD plus SAED/TEM
+

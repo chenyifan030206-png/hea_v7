@@ -1,0 +1,18 @@
+source_path,source_type,used_for,modified,notes
+manuscript/latex/exp/raw data/A1.png,raw SEM composite,A/VC-4 region and fusion-boundary inventory,no,Read-only; embedded metadata and preview only
+manuscript/latex/exp/raw data/B1.png,raw SEM composite,B/VC-1 region and fusion-boundary inventory,no,Read-only; embedded metadata and preview only
+manuscript/latex/exp/raw data/A1-01.tif; A1-02.tif,raw SEM images,A/VC-4 morphology comparison,no,Original instrument scale bars retained
+manuscript/latex/exp/raw data/B1-11.tif; B1-12.tif,raw SEM images,B/VC-1 morphology comparison,no,Dark intercellular contrast not assigned to a phase or crack
+manuscript/latex/exp/raw data/A1-M1.docx; A1-X.docx; A1-X2.docx,raw EDS reports,A mapping and line-scan geometry,no,Media extracted to audit only
+manuscript/latex/exp/raw data/B1-D1.docx; B1-X1.docx; B1-X2.docx,raw EDS reports,B spectrum and line-scan geometry,no,Media extracted to audit only
+manuscript/latex/exp/raw data/线数据 1.csv; 线数据 2.csv; 线数据 3.csv; 线数据 4.csv,raw EDS counts,A/B interface and local modulation plots,no,Counts are not calibrated atomic fractions
+manuscript/latex/exp/raw data/AB.csv,raw tensile acquisition,recorded load/stress and crosshead trace,no,Video-extensometer reset/loss prevents full strain reconstruction
+manuscript/latex/exp/raw data/AB.doc,RTF tensile report,reported specimen geometry Rp0.2 UTS At and force,no,Instrument report parsed by shape coordinates
+manuscript/latex/exp/raw data/A*.brml; A*.raw; A*.uxd,raw XRD,A/VC-4 phase-pattern context,no,Byte-identical to prior XRD audit package
+manuscript/latex/exp/raw data/B*.brml; B*.raw; B*.uxd,raw XRD,B/VC-1 phase-pattern context,no,Byte-identical to prior XRD audit package
+manuscript/workflow_audits/xrd_vc4_vc1_analysis_20260723/,prior XRD audit,peak positions widths and interpretation limits,no,Reused without reprocessing
+reports/feature_optimized_mainline_v2_refreeze_completion/03_v2_candidate_scores.csv,frozen candidate scores,FCC/BCC and phase-response context,no,Read-only frozen artifact
+reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,frozen ranking,T1-T5 Pareto profile and AD context,no,Read-only frozen artifact
+manuscript/latex/sections/04_results_discussion.tex,active manuscript table,role wording cross-check,no,No LaTeX edit
+manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,planning control,VC role and mainline cross-check,no,No planning edit
+publisher and DOI pages listed in LITERATURE_EVIDENCE_MATRIX_30.csv,external primary literature,30-paper mechanism evidence gate,no,Metadata and evidence scope recorded; bibliography not edited

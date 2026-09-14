@@ -1,0 +1,25 @@
+﻿file_path,sample_mapping,data_type,extension,bytes,sha256_before,read_status,notes,image_format,image_width_px,image_height_px,image_mode,image_frames,image_dpi,derived_preview,docx_parser,docx_paragraphs,docx_tables,docx_media
+manuscript/latex/exp/raw data/A1-01.tif,A / VC-4,image,.tif,894287,3008ad9ba570eb2f7e743fec18983711a1f11929db5bec0ce06364cb0eff5c70,metadata_and_preview_complete,,TIFF,1024,768,P,1,,manuscript/workflow_audits/raw_data_vc4_vc1_mechanism_analysis_20260729/previews/A1-01.png,,,,
+manuscript/latex/exp/raw data/A1-02.tif,A / VC-4,image,.tif,894305,90cc4a4a4d9c04859d0153951c56f1d81f57e276c36746d95932ffc39fa697a1,metadata_and_preview_complete,,TIFF,1024,768,P,1,,manuscript/workflow_audits/raw_data_vc4_vc1_mechanism_analysis_20260729/previews/A1-02.png,,,,
+manuscript/latex/exp/raw data/A1.png,A / VC-4,image,.png,24888267,0e2b3d9cd538f13a5e083b17b2e38e403d51fd68bcd92e298078f03820b312b2,metadata_and_preview_complete,,PNG,5012,7697,RGBA,1,"(1199.9976, 1199.9976)",manuscript/workflow_audits/raw_data_vc4_vc1_mechanism_analysis_20260729/previews/A1.png,,,,
+manuscript/latex/exp/raw data/B1-11.tif,B / VC-1,image,.tif,894287,de95032320317f88ca56298f0b8a5046a6928b9182b1c58175a77668ac1ebcae,metadata_and_preview_complete,,TIFF,1024,768,P,1,,manuscript/workflow_audits/raw_data_vc4_vc1_mechanism_analysis_20260729/previews/B1-11.png,,,,
+manuscript/latex/exp/raw data/B1-12.tif,B / VC-1,image,.tif,894282,5db7a6137ab3293b35578e95456b2a9922d4405dbbdc2bc3a77c451f7572223e,metadata_and_preview_complete,,TIFF,1024,768,P,1,,manuscript/workflow_audits/raw_data_vc4_vc1_mechanism_analysis_20260729/previews/B1-12.png,,,,
+manuscript/latex/exp/raw data/B1.png,B / VC-1,image,.png,26185358,4a925cb8e7ea0559e8b4b20e985e0b98d5b871e942eb25a01b419277f8f34f1e,metadata_and_preview_complete,,PNG,5237,7991,RGBA,1,"(1199.9976, 1199.9976)",manuscript/workflow_audits/raw_data_vc4_vc1_mechanism_analysis_20260729/previews/B1.png,,,,
+manuscript/latex/exp/raw data/EDS/A1-M1.docx,A / VC-4,EDS_report_docx,.docx,19185410,4db0cb5961232968b2965a8d4a4c6e5add714d97eed45c8ab550fb37acc9affd,text_tables_media_extracted,,,,,,,,,python-docx,0,2,14
+manuscript/latex/exp/raw data/EDS/A1-X.docx,A / VC-4,EDS_report_docx,.docx,5047797,ac81689912c7cc8683edeb004e3abdceca40e060a9e4e0d117115fca955a1707,text_tables_media_extracted,,,,,,,,,python-docx,0,0,13
+manuscript/latex/exp/raw data/EDS/A1-X2.docx,A / VC-4,EDS_report_docx,.docx,5028714,5c88a6bfc08eedb06f7dd1af00dd938c608607b6577b97aa2b2db0f37129df09,text_tables_media_extracted,,,,,,,,,python-docx,0,0,13
+manuscript/latex/exp/raw data/EDS/B1-D1.docx,B / VC-1,EDS_report_docx,.docx,1872730,f0dc78ecb6502f8fded380649c99ffd03c6a4c11004402fbd8a4c674c7299ddd,text_tables_media_extracted,,,,,,,,,python-docx,0,0,4
+manuscript/latex/exp/raw data/EDS/B1-X1.docx,B / VC-1,EDS_report_docx,.docx,5260208,c16537e6c06e671a8290c9c070f595a316c8a517fe3802557e826ede532292b1,text_tables_media_extracted,,,,,,,,,python-docx,0,0,13
+manuscript/latex/exp/raw data/EDS/B1-X2.docx,B / VC-1,EDS_report_docx,.docx,4703922,71f3f2e8dfcaeca0e4fbec0ccea8c3e9d640f46483140194612b639de904c2ec,text_tables_media_extracted,,,,,,,,,python-docx,0,0,13
+manuscript/latex/exp/raw data/EDS/线数据 1.csv,mapping_pending,EDS_line_scan_csv,.csv,19835,93a2b7d2d9191425413b579c890e0f3e4563288cbc162256dd04d0ba32e825fc,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/EDS/线数据 2.csv,mapping_pending,EDS_line_scan_csv,.csv,19682,be2ade36dbfb50a4c02259d088773f372ce15524c53ca633eee106b54f5a4ba6,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/EDS/线数据 3.csv,mapping_pending,EDS_line_scan_csv,.csv,19361,93faa477409bf241f31c17f1f9974c8ce937ae4911456e69a60ca02d30f181cb,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/EDS/线数据 4.csv,mapping_pending,EDS_line_scan_csv,.csv,19671,8232445061e647931977aff5321b8a1aa49bd5131cce8c5ef0dab951d3942ff9,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/tensile/AB.csv,A / VC-4,tensile,.csv,771343,696fbe05ee0d9097dacdd5cba08b507d9c4af7a225b5c94df8702a6b3c98421b,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/tensile/AB.doc,A / VC-4,tensile,.doc,130428,c875167895d8c4bcedf0853c1e38878d421562846d199f236d225970a80e2f2d,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/XRD/A.brml,A / VC-4,XRD,.brml,480453,743a7c890dcd504d2e7c643cf042062fbe97b54cc2238c0e6e74e3f684b87a16,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/XRD/A.raw,A / VC-4,XRD,.raw,17512,7315e042246a3b801427ffecf37eb373db3211387eb3e51cf137778380bf024f,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/XRD/A.uxd,A / VC-4,XRD,.uxd,95940,612744f4f1b0c6c450171d091a662ba1ad1c099b6dac76f93dab3ce7e205b77e,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/XRD/B.brml,B / VC-1,XRD,.brml,480661,2a7a295722cb003ce753bc5ada3e9f9d6425d4506a8c36536476bf3473b769d6,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/XRD/B.raw,B / VC-1,XRD,.raw,17512,db5016ed6fcb0992ec5cb31629129fc4874c03eec45e917c3380d0b6c9448674,inventoried,,,,,,,,,,,,
+manuscript/latex/exp/raw data/XRD/B.uxd,B / VC-1,XRD,.uxd,95974,80db5cbe6a738c2c3d5745421f0535748241148456f98520d3e75d8c06fa64d8,inventoried,,,,,,,,,,,,

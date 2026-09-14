@@ -1,0 +1,20 @@
+source_path,source_type,used_for,modified,notes
+scripts/23_generate_candidates.py,script,frozen candidate-generation entry point,false,delegates to write_candidate_grid
+src/hea_v7/candidate_space.py,script,frozen candidate-generation implementation,false,reads candidate_space.yaml; inserts baselines; deduplicates
+configs/candidate_space.yaml,config,actual broad generation constraints,false,source of 75885 frozen nominal candidates
+reports/candidate_grid.csv,data,frozen candidate membership and observed ranges,false,75885 rows
+reports/feature_optimized_mainline_v2_refreeze_completion/03_v2_candidate_scores.csv,data,frozen nominal candidate response membership,false,531195 rows total; 75885 rows at dilution_level 0
+reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,data,frozen ranking membership and VC IDs,false,75885 rows
+configs/virtual_alloy_constraints.yaml,config,separate narrow Pool A/B/C design rules,false,not used by 23_generate_candidates.py
+src/hea_v7/virtual_alloy_constraints.py,script,separate virtual-alloy generator behavior,false,independent from frozen broad grid
+reports/virtual_alloy_pool.csv,data,separate virtual-alloy output and overlap,false,14726 rows
+manuscript/latex/sections/03_materials_methods.tex,active_tex,active S3.4 wording comparison,false,no LaTeX edit in this task
+manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,planning,mainline sequence and seven VC source,false,no numeric generation ranges stated
+docs/final_material_pool_gap_closure/S3_4_METHOD_NUMERIC_AND_FORMULA_PATCH.md,audit_material,first located combined narrow envelope tied incorrectly to 75885,false,source-lineage defect
+docs/final_material_pool_gap_closure/S3_4_PRIORITIZATION_MATERIAL_POOL.md,audit_material,earlier narrow-pool and 75885 conflation,false,dated 2026-05-29
+manuscript/workflow_audits/_candidate_scoring_formula_lineage_closure_v1/02_CANDIDATE_SPACE_CONFIG_AUDIT.md,audit,observed broad-grid ranges and row counts,false,confirms baseline exceptions
+manuscript/workflow_audits/_ml_gap_closure_execution_v1/09_CANDIDATE_SPACE_CONSTRAINT_SCORE_FORMULA_AUDIT.md,audit,observed ranges in frozen score and ranking artifacts,false,confirms 75885 rows
+manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/06_FEASIBLE_POOL_AND_FILTERING_SUMMARY.md,audit,REP retention and OOD handling,false,all 75885 retained
+manuscript/workflow_audits/experimental_feedback_candidate_route_v1_20260720/CANDIDATE_SOURCE_AUDIT.md,audit,prior 29111 sensitivity definition,false,AL-CAL1 remains blocked
+manuscript/workflow_audits/experimental_feedback_candidate_route_v1_20260720/DRY_RUN_DECISION_REPORT.md,audit,full-pool vs narrow-window sensitivity outcomes,false,no candidate locked
+manuscript/workflow_audits/experimental_feedback_candidate_route_v1_20260720/ACQUISITION_SENSITIVITY_PLAN.md,audit,feedback-route sensitivity policy,false,no acquisition rerun in this task

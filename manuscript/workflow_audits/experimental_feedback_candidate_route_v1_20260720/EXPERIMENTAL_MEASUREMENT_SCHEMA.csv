@@ -1,0 +1,60 @@
+table_level,field_name,data_type,definition,required_when_available
+measurement,measurement_id,string,unique measurement/scan/specimen/region ID,True
+measurement,candidate_id,string,nominal candidate ID,True
+measurement,measurement_type,enum,hardness_indent|tensile_specimen|EDS_region|XRD_scan|defect_measurement,True
+measurement,value,number_or_text,raw result,True
+measurement,unit,string,measurement unit,True
+measurement,test_condition,string,load/test/scan condition,True
+measurement,valid_for_candidate_summary,boolean,candidate-level aggregation inclusion,True
+measurement,exclusion_reason,string,required when excluded,True
+measurement,source,string,provenance,True
+candidate,nominal_Fe_at_pct,number,nominal Fe atomic percent,True
+candidate,nominal_Co_at_pct,number,nominal Co atomic percent,True
+candidate,nominal_Ni_at_pct,number,nominal Ni atomic percent,True
+candidate,nominal_Cr_at_pct,number,nominal Cr atomic percent,True
+candidate,nominal_Al_at_pct,number,nominal Al atomic percent,True
+candidate,nominal_Ti_at_pct,number,nominal Ti atomic percent,True
+candidate,actual_center_Fe_at_pct_mean,number,actual center Fe mean,True
+candidate,actual_center_Co_at_pct_mean,number,actual center Co mean,True
+candidate,actual_center_Ni_at_pct_mean,number,actual center Ni mean,True
+candidate,actual_center_Cr_at_pct_mean,number,actual center Cr mean,True
+candidate,actual_center_Al_at_pct_mean,number,actual center Al mean,True
+candidate,actual_center_Ti_at_pct_mean,number,actual center Ti mean,True
+candidate,actual_center_Fe_at_pct_SD,number,actual center Fe sample SD,True
+candidate,actual_center_Co_at_pct_SD,number,actual center Co sample SD,True
+candidate,actual_center_Ni_at_pct_SD,number,actual center Ni sample SD,True
+candidate,actual_center_Cr_at_pct_SD,number,actual center Cr sample SD,True
+candidate,actual_center_Al_at_pct_SD,number,actual center Al sample SD,True
+candidate,actual_center_Ti_at_pct_SD,number,actual center Ti sample SD,True
+candidate,powder_batch,string,powder batch/lot,True
+candidate,substrate_batch,string,substrate batch/lot,True
+candidate,laser_power,number,laser power,True
+candidate,scan_speed,number,scan speed,True
+candidate,powder_feed,number,powder feed,True
+candidate,spot_diameter,number,spot diameter,True
+candidate,overlap,number,track overlap,True
+candidate,layer_count,integer,layer count,True
+candidate,build_height,number,build height,True
+candidate,interlayer_strategy,string,interlayer strategy,True
+candidate,center_extraction_height,number,center extraction height,True
+candidate,HV0p2_mean,number,candidate-level HV0.2 mean,True
+candidate,HV0p2_SD,number,sample SD,True
+candidate,HV0p2_n,integer,valid indent count,True
+candidate,YS_mean,number,candidate-level YS mean,True
+candidate,YS_SD,number,candidate-level YS SD,True
+candidate,YS_n,number,candidate-level YS n,True
+candidate,UTS_mean,number,candidate-level UTS mean,True
+candidate,UTS_SD,number,candidate-level UTS SD,True
+candidate,UTS_n,number,candidate-level UTS n,True
+candidate,EL_mean,number,candidate-level EL mean,True
+candidate,EL_SD,number,candidate-level EL SD,True
+candidate,EL_n,number,candidate-level EL n,True
+candidate,fracture_mode,string,fracture mode,True
+candidate,XRD_phase_labels,string,observed XRD labels,True
+candidate,SEM_BSE_second_phase_descriptors,string,descriptive observations,True
+candidate,crack_status,string,crack status,True
+candidate,LOF_status,string,lack-of-fusion status,True
+candidate,porosity_isolated_feature_status,string,porosity/isolated features,True
+candidate,manufacturing_feasibility_label,string,candidate-level manufacturing feasibility,True
+candidate,OOD_T5_status,string,frozen applicability status,True
+candidate,source_provenance,string,source/provenance,True

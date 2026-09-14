@@ -1,0 +1,8 @@
+set_name,row_or_overlap_count,formal_interpretation
+frozen_nominal_candidate_grid,75885,broad generator output including configured baselines
+frozen_v2_nominal_rows,75885,dilution_level=0 rows
+REP_full_ranking_rows,75885,one row per frozen nominal candidate
+derived_active_tex_intersection,29111,"retrospective 29,111-row sensitivity subset; not a source pool"
+separate_virtual_alloy_pool,14726,"independent Pool A/B/C output; not the 29,111 subset"
+virtual_pool_overlap_with_frozen_75885,14726,composition-key overlap
+virtual_pool_overlap_with_derived_29111,14725,composition-key overlap

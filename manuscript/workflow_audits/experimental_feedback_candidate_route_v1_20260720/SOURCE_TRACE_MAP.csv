@@ -1,0 +1,10 @@
+source_path,source_type,used_for,exists,sha256,modified,notes
+reports/candidate_grid.csv,candidate source,"75,885-row grid and actual generation constraints",True,83f9a662204f3157a58753bd9ebc8864b13a0e423500fa92c9fbe5747241f834,False,read-only source
+configs/candidate_space.yaml,config,actual broad candidate-space constraints and 1 at.% step,True,6f15433a3e08dbcf0780f712e6f323af7fbf527bbcc4102837a9854f3477d046,False,read-only source
+src/hea_v7/candidate_space.py,script,candidate generation implementation,True,f8213a8955ccb8603c8ad004b492c1b4be3f5cb4e28f9ec1f6b78b8f9800043b,False,read-only source
+reports/feature_optimized_mainline_v2_refreeze_completion/03_v2_candidate_scores.csv,frozen predictions,nominal raw task responses and domain fields,True,f7f56951968ed7de9add0e46b32ea20ca059007d0ca3c5142c16b0a80aed0991,False,read-only source
+reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,frozen derived table,"T1--T5, Pareto rank, best profile, domain status",True,fc7b15f00148121c5292aee0a53c5033510de68ee97f125cafcbcfb082d685db,False,read-only source
+reports/derived_rep_cand_v1/08_PARETO_FRONT_ASSIGNMENT.csv,frozen Pareto,protected Pareto source,True,6af67ebbc3639b0e74811161793bda67f2530bdf580d244cd94f94b7c9a6eb2a,False,read-only source
+reports/derived_rep_cand_v1/09_REFERENCE_PROFILE_SCALARIZATION.csv,frozen profiles,protected profile source,True,3e38c68587ac95e78704ad788869e3b8566ff70cd7db88aed97b9cfea3b511f9,False,read-only source
+manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/,audit,seven-VC lineage and candidate-ID mapping,True,directory_or_user_record,False,read-only source
+user attachment pasted-text.txt,user record,"HV0.2 measurements, powder inventory, route requirements",True,directory_or_user_record,False,read-only source

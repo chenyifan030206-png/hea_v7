@@ -1,0 +1,5 @@
+item,source,usage,boundary
+Photoshop process name,"D:\Program Files\PS2024\Adobe Photoshop 2024\Photoshop.exe",Rule process identifier,Does not include Adobe helper processes
+Mihomo active profile,"C:\Users\user\AppData\Roaming\mihomo-party\profile.yaml",Attach persistent local override,Subscription URL is not recorded in this audit
+Runtime rule order,"C:\Users\user\AppData\Roaming\mihomo-party\work\config.yaml",Verify Photoshop rule is first,Generated file is not treated as the persistent source
+Override semantics,https://mihomo.party/docs/guide/override/yaml,Use +rules to prepend the rule,Official documentation

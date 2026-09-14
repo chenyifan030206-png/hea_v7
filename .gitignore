@@ -1,4 +1,3 @@
-```gitignore
 # ============================================================
 # Python cache / test / lint artifacts
 # ============================================================
@@ -93,30 +92,9 @@ Thumbs.db
 # Project-specific excluded audit/output file
 # ============================================================
 manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/09_REFERENCE_PROFILE_SCALARIZATION.csv
-```
-# ============================================================
-# LaTeX build artifacts inside manuscript/latex
-# ============================================================
-*.aux
-*.bbl
-*.bcf
-*.blg
-*.fdb_latexmk
-*.fls
-*.lof
-*.lot
-*.out
-*.run.xml
-*.spl
-*.synctex.gz
-*.toc
-*.xdv
-
-# Local manuscript build copies
+# Local manuscript build copies; keep main_elsevier.pdf via Git LFS
 manuscript/latex/main_elsevier_audit.*
 manuscript/latex/main_elsevier_build*.*
-manuscript/latex/*_audit.*
-manuscript/latex/*_build*.*
 
 # Local trash / deprecated generated panels
 manuscript/trash/
@@ -125,12 +103,3 @@ manuscript/trash/
 *.psd
 # Large external skill audit staging files
 manuscript/workflow_audits/_external_skill_audit_v2/staging/
-
-# Large local data/model/output artifacts
-dataset/
-outputs/
-reports/
-paper_package/
-*.joblib
-*.pkl
-*.zip

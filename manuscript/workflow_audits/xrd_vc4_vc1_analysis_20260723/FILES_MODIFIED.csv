@@ -1,0 +1,10 @@
+file_path,change_type,role
+manuscript/workflow_audits/xrd_vc4_vc1_analysis_20260723/,created,audit processing tables script reports and QA
+manuscript/figures_demo/xrd_vc4_vc1/20260723/vc4_vc1_xrd_comparison.pdf,created,demo XRD figure
+manuscript/figures_demo/xrd_vc4_vc1/20260723/vc4_vc1_xrd_comparison.png,created,demo XRD figure preview
+manuscript/figures_demo/xrd_vc4_vc1/20260723/vc4_vc1_xrd_comparison.svg,created,demo vector XRD figure
+manuscript/PROJECT_HANDOFF_LOG.md,updated,recent action log
+manuscript/material_pool_repository/MATERIAL_POOL_REPOSITORY_INDEX.md,updated,current snapshot note
+manuscript/material_pool_repository/snapshot_20260720/MATERIAL_POOL_REPOSITORY_REGISTRY.csv,updated,registered XRD sources outputs and report
+manuscript/material_pool_repository/snapshot_20260720/MISSING_DATA_ACQUISITION_LOG.md,updated,XRD availability and remaining gates
+manuscript/material_pool_repository/snapshot_20260720/PENDING_DATA_AND_DECISION_LEDGER.csv,updated,added current experimental characterization closure status

@@ -1,0 +1,13 @@
+﻿Metric,A / VC-4,B / VC-1,Interpretation
+Thickness (mm),1.43,1.4,Test-report value
+Width (mm),1.99,2.0,Test-report value
+Cross-sectional area (mm²),2.8457,2.8,Thickness × width
+Peak load Fm (kN),2.624228,2.015596,Reliable force metric
+Ultimate tensile strength Rm (MPa),922.1733,719.8557,Reliable strength metric
+0.2% proof strength Rp0.2 (MPa),762.4902134298804,,A reproduced; B not resolved before fracture
+Elastic-fit slope (GPa),11.828016115571364,58.9738042359422,Not accepted as intrinsic modulus
+Elastic-fit R²,0.9734667532265245,0.38375758887219324,B fit is especially poor
+Raw strain at UTS (%),60.43509,0.5713931,A channel contains tracking artifacts
+Raw fracture-onset strain (%),75.59391,0.7486241,A not publication-safe; B provisional
+Crosshead displacement at fracture onset (mm),3.23,0.5678167,System-level deformation indicator
+Crosshead work to fracture onset (J),6.587323743699243,0.43644156851160165,Includes machine/grip compliance

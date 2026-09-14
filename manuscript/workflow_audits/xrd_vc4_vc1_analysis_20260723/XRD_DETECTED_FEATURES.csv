@@ -1,0 +1,9 @@
+sample,validation_composition,prominence_rank,two_theta_deg_observed_max,raw_counts_at_max,prominence_corrected_counts,apparent_fwhm_deg,screening_assignment
+A,VC-4,1,43.820809,10759.0,6982.529524715925,0.34073341665340134,FCC(111)-region; BCC/B2(110) overlap cannot be excluded from this peak alone
+A,VC-4,2,50.938911,3437.0,2336.8274044429077,0.3512621305332966,FCC(200)-compatible
+A,VC-4,3,74.821504,550.0,403.88945729299905,0.417975253842416,FCC(220)-compatible
+A,VC-4,4,32.676895,456.0,207.70450170665757,11.53204968155838,broad low-intensity feature; not assigned as a crystalline phase
+A,VC-4,5,44.307018,480.0,173.62498490280507,0.5735487927233909,FCC(111)-region; BCC/B2(110) overlap cannot be excluded from this peak alone
+B,VC-1,1,43.645773,16432.0,12446.158689506039,0.35956688447750074,FCC(111)-region; BCC/B2(110) overlap cannot be excluded from this peak alone
+B,VC-1,2,50.783324,3450.0,2793.3851657245905,0.39771812758605085,FCC(200)-compatible
+B,VC-1,3,74.665917,670.0,459.63727842136296,0.47984755513244437,FCC(220)-compatible

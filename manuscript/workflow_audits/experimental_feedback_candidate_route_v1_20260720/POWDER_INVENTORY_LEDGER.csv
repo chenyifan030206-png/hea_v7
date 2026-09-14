@@ -1,0 +1,43 @@
+sequence,transaction,powder,change_g,remaining_g,accounting_basis,status
+0,INITIAL_PURCHASE,FeCoNiCr_prealloy,500.0,500.0,purchased mass,recorded
+0,INITIAL_PURCHASE,Fe,100.0,100.0,purchased mass,recorded
+0,INITIAL_PURCHASE,Co,100.0,100.0,purchased mass,recorded
+0,INITIAL_PURCHASE,Ni,100.0,100.0,purchased mass,recorded
+0,INITIAL_PURCHASE,Cr,100.0,100.0,purchased mass,recorded
+0,INITIAL_PURCHASE,Al,100.0,100.0,purchased mass,recorded
+0,INITIAL_PURCHASE,Ti,100.0,100.0,purchased mass,recorded
+1,CONSUME_VC-1_100G,FeCoNiCr_prealloy,-78.50485535559746,421.49514464440256,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+1,CONSUME_VC-1_100G,Fe,-6.140364319193434,93.85963568080656,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+1,CONSUME_VC-1_100G,Co,-0.0,100.0,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+1,CONSUME_VC-1_100G,Ni,-4.302370956900326,95.69762904309968,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+1,CONSUME_VC-1_100G,Cr,-3.811442351475378,96.18855764852462,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+1,CONSUME_VC-1_100G,Al,-1.9778133080531695,98.02218669194683,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+1,CONSUME_VC-1_100G,Ti,-5.263153708780232,94.73684629121976,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+2,CONSUME_VC-4_100G,FeCoNiCr_prealloy,-65.31066106562615,356.1844835787764,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+2,CONSUME_VC-4_100G,Fe,-6.066180373511557,87.793455307295,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+2,CONSUME_VC-4_100G,Co,-5.334697000494661,94.66530299950534,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+2,CONSUME_VC-4_100G,Ni,-17.001569875412937,78.69605916768674,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+2,CONSUME_VC-4_100G,Cr,-1.7763568394002505e-15,96.18855764852462,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+2,CONSUME_VC-4_100G,Al,-1.953918635459414,96.06826805648741,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+2,CONSUME_VC-4_100G,Ti,-4.332973049495296,90.40387324172447,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+3,CONSUME_VC-5_100G,FeCoNiCr_prealloy,-82.5899496691289,273.5945339096475,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+3,CONSUME_VC-5_100G,Fe,-4.091260843136578,83.70219446415842,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+3,CONSUME_VC-5_100G,Co,-0.0,94.66530299950534,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+3,CONSUME_VC-5_100G,Ni,-3.2249531180573783,75.47110604962936,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+3,CONSUME_VC-5_100G,Cr,-2.8569649197665044,93.33159272875812,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+3,CONSUME_VC-5_100G,Al,-1.9766946360933315,94.09157342039408,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+3,CONSUME_VC-5_100G,Ti,-5.260176813817316,85.14369642790716,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+4,CONSUME_VC-6_100G,FeCoNiCr_prealloy,-65.50754715867554,208.08698675097196,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+4,CONSUME_VC-6_100G,Fe,-4.056311689465623,79.64588277469281,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+4,CONSUME_VC-6_100G,Co,-0.0,94.66530299950534,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+4,CONSUME_VC-6_100G,Ni,-19.184425827113753,56.2866802225156,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+4,CONSUME_VC-6_100G,Cr,-7.553492281730634,85.7781004470275,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+4,CONSUME_VC-6_100G,Al,-1.9598089357564117,92.13176448463767,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+4,CONSUME_VC-6_100G,Ti,-1.7384141072580455,83.4052823206491,unrounded theoretical recipe; complete mixed batch consumed,PROVISIONAL_EQUIATOMIC_PREALLOY
+5,USER_EXPECTED_ROUNDED_SNAPSHOT,FeCoNiCr_prealloy,,208.09,user-provided expected provisional inventory after rounded recipes,verified_within_0p02g_rounding_tolerance
+5,USER_EXPECTED_ROUNDED_SNAPSHOT,Fe,,79.64,user-provided expected provisional inventory after rounded recipes,verified_within_0p02g_rounding_tolerance
+5,USER_EXPECTED_ROUNDED_SNAPSHOT,Co,,94.67,user-provided expected provisional inventory after rounded recipes,verified_within_0p02g_rounding_tolerance
+5,USER_EXPECTED_ROUNDED_SNAPSHOT,Ni,,56.3,user-provided expected provisional inventory after rounded recipes,verified_within_0p02g_rounding_tolerance
+5,USER_EXPECTED_ROUNDED_SNAPSHOT,Cr,,85.78,user-provided expected provisional inventory after rounded recipes,verified_within_0p02g_rounding_tolerance
+5,USER_EXPECTED_ROUNDED_SNAPSHOT,Al,,92.13,user-provided expected provisional inventory after rounded recipes,verified_within_0p02g_rounding_tolerance
+5,USER_EXPECTED_ROUNDED_SNAPSHOT,Ti,,83.41,user-provided expected provisional inventory after rounded recipes,verified_within_0p02g_rounding_tolerance

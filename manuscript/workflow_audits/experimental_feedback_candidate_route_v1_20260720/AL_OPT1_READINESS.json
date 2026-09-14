@@ -1,0 +1,17 @@
+{
+  "status": "BLOCKED_PENDING_FIVE_COMPLETE_CANDIDATES",
+  "complete_candidate_count": 0,
+  "missing_columns": [
+    "YS_mean",
+    "UTS_mean",
+    "EL_mean",
+    "manufacturing_feasibility_label"
+  ],
+  "routes": [
+    "calibrated_pareto_knee",
+    "conservative_lcb_utility",
+    "robust_rank_aggregation"
+  ],
+  "withheld_rule": "AL-OPT1 must not be included in calibration fitting",
+  "lock_timestamp_utc": null
+}

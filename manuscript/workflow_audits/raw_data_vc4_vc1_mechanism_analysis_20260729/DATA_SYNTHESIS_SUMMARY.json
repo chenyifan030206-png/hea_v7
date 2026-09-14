@@ -1,0 +1,106 @@
+{
+  "sample_mapping": {
+    "A": "VC-4",
+    "B": "VC-1"
+  },
+  "tensile": {
+    "A_VC4": {
+      "Rp0p2_MPa": 762.5,
+      "UTS_MPa": 922.2,
+      "At_pct": 75.5
+    },
+    "B_VC1": {
+      "Rp0p2_MPa": null,
+      "UTS_MPa": 719.9,
+      "At_pct": 0.7
+    },
+    "limitations": [
+      "single specimen per composition in the supplied report",
+      "B has no instrument-reported Rp0.2",
+      "reported elastic moduli are treated as setup-sensitive and are not used mechanistically",
+      "post-fracture video-extensometer points are excluded"
+    ]
+  },
+  "eds": {
+    "line_scan_mapping": {
+      "line_data_1": "A coating-local",
+      "line_data_2": "A substrate-to-coating",
+      "line_data_3": "B substrate-to-coating",
+      "line_data_4": "B coating-local"
+    },
+    "apparent_change_points": [
+      {
+        "sample": "A",
+        "validation_composition": "VC-4",
+        "scan_id": "A_interface",
+        "scan_length_um": 479.740621060487,
+        "apparent_transition_location_um": 124.021122478563,
+        "transition_index": 129,
+        "channels_used": "Al;Ti;Cr;Fe;Co;Ni",
+        "interpretation": "single change-point descriptor for scan registration; not a physical dilution width"
+      },
+      {
+        "sample": "B",
+        "validation_composition": "VC-1",
+        "scan_id": "B_interface",
+        "scan_length_um": 238.11542386698,
+        "apparent_transition_location_um": 55.8306705259251,
+        "transition_index": 117,
+        "channels_used": "Al;Ti;Cr;Fe;Co;Ni",
+        "interpretation": "single change-point descriptor for scan registration; not a physical dilution width"
+      }
+    ],
+    "limitation": "EDS line-scan counts are not converted to atomic fractions; actual bulk coating compositions remain unresolved."
+  },
+  "xrd": {
+    "relationship": "identical by SHA256 to the package processed on 2026-07-23",
+    "result": "both FCC-dominant; B has broader fitted FCC peaks; no resolved high-volume BCC/B2, Laves or sigma set"
+  },
+  "ml_roles": [
+    {
+      "sample": "A",
+      "validation_composition": "VC-4",
+      "candidate_id": "CAND_28842",
+      "nominal_composition": "Fe22Co21Ni32Cr16Al4Ti5",
+      "active_manuscript_role": "ductility-safe and phase-compatible",
+      "planning_role": "phase-conservative",
+      "best_profile": "ductility_safe",
+      "pareto_front_rank": 0,
+      "T1_hardness_benefit": 0.5407590432891876,
+      "T2_strength_threshold": 0.4569974303221981,
+      "T3_ductility_safety": 0.7510311655794953,
+      "T4_phase_safety": 0.9786716742439218,
+      "T5_applicability_boundary": 0.35,
+      "applicability_status": "out_of_domain",
+      "FCC_probability": 0.93,
+      "BCC_probability": 0.0014516003425809,
+      "B2_probability": 0.0,
+      "Laves_probability": 0.0,
+      "Sigma_probability": 0.0,
+      "phase_gate_status": "controlled"
+    },
+    {
+      "sample": "B",
+      "validation_composition": "VC-1",
+      "candidate_id": "CAND_46825",
+      "nominal_composition": "Fe25Co19Ni23Cr23Al4Ti6",
+      "active_manuscript_role": "near-domain phase-safe",
+      "planning_role": "Pareto-prioritized",
+      "best_profile": "phase_safe",
+      "pareto_front_rank": 0,
+      "T1_hardness_benefit": 0.8441622191473941,
+      "T2_strength_threshold": 0.945031956249588,
+      "T3_ductility_safety": 0.3486064439612572,
+      "T4_phase_safety": 0.9786716742439218,
+      "T5_applicability_boundary": 0.75,
+      "applicability_status": "near_domain",
+      "FCC_probability": 0.9015029251563444,
+      "BCC_probability": 0.254813241801168,
+      "B2_probability": 0.0,
+      "Laves_probability": 0.0,
+      "Sigma_probability": 0.0,
+      "phase_gate_status": "controlled"
+    }
+  ],
+  "mechanism_boundary": "L1_2 is excluded from the present mechanism comparison by user instruction."
+}

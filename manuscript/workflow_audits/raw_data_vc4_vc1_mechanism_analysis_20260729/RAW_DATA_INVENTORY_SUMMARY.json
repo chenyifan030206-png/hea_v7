@@ -1,0 +1,12 @@
+{
+  "raw_root": "manuscript/latex/exp/raw data",
+  "file_count": 24,
+  "total_bytes": 97917939,
+  "by_data_type": {
+    "image": 6,
+    "EDS_report_docx": 6,
+    "EDS_line_scan_csv": 4,
+    "tensile": 2,
+    "XRD": 6
+  }
+}

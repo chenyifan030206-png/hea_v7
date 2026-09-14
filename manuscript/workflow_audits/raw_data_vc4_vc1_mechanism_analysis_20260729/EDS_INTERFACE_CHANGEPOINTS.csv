@@ -1,0 +1,3 @@
+﻿sample,validation_composition,scan_id,scan_length_um,apparent_transition_location_um,transition_index,channels_used,interpretation
+A,VC-4,A_interface,479.740621060487,124.021122478563,129,Al;Ti;Cr;Fe;Co;Ni,single change-point descriptor for scan registration; not a physical dilution width
+B,VC-1,B_interface,238.11542386698,55.8306705259251,117,Al;Ti;Cr;Fe;Co;Ni,single change-point descriptor for scan registration; not a physical dilution width

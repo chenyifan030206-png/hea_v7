@@ -1,0 +1,43 @@
+{
+  "samples": {
+    "A": {
+      "validation_composition": "VC-4",
+      "composition": "Fe22Co21Ni32Cr16Al4Ti5",
+      "points": 4114,
+      "scan_start_deg": 10.0001,
+      "scan_end_deg": 89.99123,
+      "median_step_deg": 0.01944800000000413,
+      "max_raw_counts": 12544.0,
+      "fcc_lattice_parameter_A_with_fitted_zero_shift": 3.599195935664694,
+      "fitted_zero_shift_deg": 0.250557390222002,
+      "lattice_fit_rms_deg": 0.023625402574883426,
+      "mean_fcc_fwhm_deg": 0.1278542073168085,
+      "fitted_amplitude_ratio_200_to_111": 0.26867443085507065,
+      "fitted_amplitude_ratio_220_to_111": 0.0457362109317907,
+      "interpretation": "FCC-type fundamental triplet; ordered L12 cannot be confirmed or excluded from fundamental peaks alone"
+    },
+    "B": {
+      "validation_composition": "VC-1",
+      "composition": "Fe25Co19Ni23Cr23Al4Ti6",
+      "points": 4114,
+      "scan_start_deg": 10.0001,
+      "scan_end_deg": 89.99123,
+      "median_step_deg": 0.01944800000000413,
+      "max_raw_counts": 16687.0,
+      "fcc_lattice_parameter_A_with_fitted_zero_shift": 3.596751263802829,
+      "fitted_zero_shift_deg": 0.03146705706180486,
+      "lattice_fit_rms_deg": 0.021050602395775147,
+      "mean_fcc_fwhm_deg": 0.2515606342450689,
+      "fitted_amplitude_ratio_200_to_111": 0.18609603551590267,
+      "fitted_amplitude_ratio_220_to_111": 0.03291147663621789,
+      "interpretation": "FCC-type fundamental triplet; ordered L12 cannot be confirmed or excluded from fundamental peaks alone"
+    }
+  },
+  "raw_directory": "manuscript/latex/exp/XRD(1)/XRD",
+  "figure_directory": "manuscript/figures_demo/xrd_vc4_vc1/20260723",
+  "analysis_boundaries": [
+    "No Rietveld refinement or ICDD/PDF database search-match was performed.",
+    "No phase fraction was derived.",
+    "L12 nanoprecipitates require diffraction/microscopy confirmation beyond conventional XRD fundamentals."
+  ]
+}

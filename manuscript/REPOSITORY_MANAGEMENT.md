@@ -38,6 +38,37 @@ manuscript/
 └── chapter_audits/                 # Chapter-level audit records (legacy)
 ```
 
+## 2A. Unique-mainline governance and cross-worktree provenance
+
+`manuscript/PROJECT_HANDOFF_LOG.md`, especially Sections 1A and 1E, is the authoritative current-mainline record. Older planning documents, audit reports, worktree proposals, and historical action-log entries remain provenance sources but do not define a competing manuscript route.
+
+The only active mainline registered on 2026-09-07 is:
+
+```text
+frozen multi-objective screening artifacts
+-> role-defined validation-composition prioritization
+-> four prior experimental anchors (A/VC-4, B/VC-1, C/VC-5, D/VC-6)
+-> laser cladding on 316L
+-> candidate-level experimental feedback
+-> task-wise transfer calibration
+-> AL-CAL1 information-acquisition experiment
+-> five-point feedback update
+-> AL-OPT1 final optimized composition
+-> final laser-cladding validation and evidence-bounded interpretation
+```
+
+Folder and provenance mapping:
+
+| Content | Authoritative/current location | Management rule |
+|---|---|---|
+| Current unique mainline and scientific boundaries | `manuscript/PROJECT_HANDOFF_LOG.md`, Sections 1A and 1E | Read first; overrides conflicting historical route descriptions |
+| Frozen ML and candidate provenance | Existing main-repository model, report, and workflow-audit locations indexed by handoff | Read-only unless separately authorized; no refit, rescore, or ranking overwrite |
+| Four-anchor experimental bookkeeping | Main-repository experimental audits plus the validated feedback packages indexed by their provenance records | Use candidate-level records; do not infer completion from filenames |
+| Latest task-wise transfer/active-learning method provenance | `C:/Users/user/Desktop/科研小论文/hea_v7_worktrees/cross-process-transfer-active-learning-v3-1-20260801/`, commit `e5d35d84b90e263fe945ff6ebe6176f16b675427` | Method/provenance source; synthetic candidates are software checks, not real recommendations |
+| Current governance-update audit | `manuscript/workflow_audits/mainline_governance_update_20260907/` | Contains the source trace, change scope, checks, and protected-artifact confirmation |
+
+The 316L substrate and exclusion of coherent-nanoprecipitate contribution are active scientific boundaries. Folder names or older records containing AlSi10Mg, L1_2, precipitation-targeted, seven-VC-only, independent-route, or pre-closed-loop language are historical evidence only. Do not rename, move, or delete those historical folders solely to make their names match the current narrative.
+
 ## 3. Directory role table
 
 | Directory | Current role | Allowed content | Write rule | Status |
@@ -92,7 +123,7 @@ Handoff (`PROJECT_HANDOFF_LOG.md`) is the project-level control index. It points
 
 ## 7. Material pool linkage
 
-Current material pool: `manuscript/material_pool_repository/snapshot_20260608/`
+Current material pool: `manuscript/material_pool_repository/snapshot_20260720/`
 Index: `manuscript/material_pool_repository/MATERIAL_POOL_REPOSITORY_INDEX.md`
 
 ## 8. Legacy path issues
@@ -124,6 +155,8 @@ Every future Codex task that creates files must state:
 7. No script shall silently write into `manuscript/latex/figures/` unless the task explicitly says the output is final.
 
 ## 11. Recent repository records
+
+- 2026-09-07: Registered the unique closed-loop manuscript mainline in `manuscript/PROJECT_HANDOFF_LOG.md` and this repository-management record. The registered route uses the frozen screening provenance, four prior anchors A/VC-4, B/VC-1, C/VC-5, and D/VC-6 on 316L, task-wise transfer calibration, one AL-CAL1 information-acquisition experiment, a five-point update, and one AL-OPT1 final optimized composition followed by experimental validation. Coherent-nanoprecipitate contribution is excluded from the active mechanism narrative. Added cross-worktree provenance and version-precedence rules; updated the current material-pool pointer to `snapshot_20260720/`. No directory migration, file move, model fitting, candidate screening, ranking change, experimental-data edit, figure edit, or LaTeX edit was performed. Audit path: `manuscript/workflow_audits/mainline_governance_update_20260907/`.
 
 - 2026-06-16: Minor manuscript text repair and phase-risk label-wise SHAP demo/supporting figure title update completed. Active Section 3/4 text patched; demo/supporting label-wise SHAP figure regenerated from existing CSV under `manuscript/figures_demo/s4_3_phase_labelwise_shap/20260616/` with `Unknown phase` display title. No formal figure promotion and no directory role changes. Audit path: `manuscript/workflow_audits/s4_3_minor_text_and_labelwise_shap_title_fix_20260616/`.
 

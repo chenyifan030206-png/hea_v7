@@ -1,0 +1,15 @@
+﻿sample,validation_composition,scan_id,element,median_counts,p95_minus_p05_counts,relative_modulation,interpretation
+A,VC-4,A_local,Al,22.75064170089764,9.963848771762027,0.4379590212336252,within-scan spatial modulation of counts; not atomic concentration
+A,VC-4,A_local,Ti,31.62099131724964,13.48302281949557,0.42639469092610055,within-scan spatial modulation of counts; not atomic concentration
+A,VC-4,A_local,Cr,74.89746498538791,17.70239642093668,0.23635508123526372,within-scan spatial modulation of counts; not atomic concentration
+A,VC-4,A_local,Fe,90.95176491121464,19.990731956637376,0.21979487672561324,within-scan spatial modulation of counts; not atomic concentration
+A,VC-4,A_local,Co,57.06776037349275,34.730891400150455,0.6085904050351082,within-scan spatial modulation of counts; not atomic concentration
+A,VC-4,A_local,Ni,71.6783891094769,44.99066495048049,0.6276740522413902,within-scan spatial modulation of counts; not atomic concentration
+A,VC-4,A_local,C,7.064226187879486,6.9970722980937055,0.9904938080973398,within-scan spatial modulation of counts; not atomic concentration
+B,VC-1,B_local,Al,19.741109996074343,8.6517190976924,0.43825899857773215,within-scan spatial modulation of counts; not atomic concentration
+B,VC-1,B_local,Ti,19.111130503077227,6.069972511890057,0.31761451845628313,within-scan spatial modulation of counts; not atomic concentration
+B,VC-1,B_local,Cr,46.70616082726409,6.533673309107769,0.1398888967404451,within-scan spatial modulation of counts; not atomic concentration
+B,VC-1,B_local,Fe,37.83526768183836,5.519603011851537,0.14588513178409598,within-scan spatial modulation of counts; not atomic concentration
+B,VC-1,B_local,Co,34.54769685787943,7.344373663772842,0.21258649148120512,within-scan spatial modulation of counts; not atomic concentration
+B,VC-1,B_local,Ni,36.94050787556403,12.218543566473976,0.33076273904064224,within-scan spatial modulation of counts; not atomic concentration
+B,VC-1,B_local,C,4.472424625856552,7.142857454514137,1.5970883921036787,within-scan spatial modulation of counts; not atomic concentration
