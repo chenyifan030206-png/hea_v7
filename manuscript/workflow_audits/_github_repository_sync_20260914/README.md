@@ -57,7 +57,14 @@ No scientific source data, metrics, candidate scores, citations, or experimental
 - Git LFS availability: PASS (`git-lfs/3.7.1`).
 - Remote URL: PASS (`origin` points to the requested repository).
 - Branch recovery: PASS (detached worktree placed on `sync/current-workspace-20260914`).
-- Final staged-path, secret-pattern, large-object, LFS, and remote verification: pending completion.
+- Excluded-path gate: PASS (no tracked path remains under local environments, root-level bulk data/generated outputs, model-binary/archive patterns, PSD files, `manuscript/trash/`, or external-skill staging).
+- Ordinary Git object gate: PASS (largest final ordinary Git blob is approximately 40.5 MiB; no blob reaches GitHub's 50 MiB warning threshold or 100 MiB hard limit).
+- LFS gate: PASS (`manuscript/latex/main_elsevier.pdf`, approximately 62.5 MiB locally, is represented by LFS object `8f07a5095b`).
+- Secret-pattern gate: PASS (no common GitHub token, OpenAI key, AWS access-key, or private-key header pattern found in the indexed snapshot).
+- Whitespace check: NON-BLOCKING WARNINGS only, limited to pre-existing Markdown hard-break spacing, generated SVG path formatting, and blank lines at EOF; protected/generated files were not rewritten for cosmetic cleanup.
+- Manuscript build: not run because this task changed repository-management metadata only and preserved the user's existing manuscript/PDF snapshot.
+- Remote backup: PASS (`backup-remote-before-sync-20260914` preserves previous remote `master` at `9812eb4ab54ae7d0a6a57d2213c49a4a9e5fe582`).
+- Published snapshot: PASS (`c32dcc618e50b37c93b9ca2794d2c84111f5e597` was verified on remote `master`; the final audit-only commit is a direct descendant).
 
 ## Protected-artifact confirmation
 
