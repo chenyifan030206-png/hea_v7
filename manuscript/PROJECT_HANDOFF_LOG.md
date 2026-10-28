@@ -662,6 +662,14 @@ The entries below are retained as historical audit records. If their route, subs
 - Pending: exact additional rule reducing tighter-window arithmetic 30,271 entries to the user-confirmed >20,000 priority pool. Preserve original 75,885-row ranking data; do not pretend the frozen ranks were recomputed for the tighter subset.
 - No dataset, model, candidate, figure, experimental source, frozen score/ranking or active manuscript .tex modified. No retraining or screening run.
 
+### Codex Section 3.4 authoring handoff staged (2026-10-28)
+
+- The user delegated the final Section 3.4 writing/integration to Codex. Full author-approved baseline LaTeX, Codex instructions, README and source-trace index were staged in `manuscript/latex/drafts/ch03_s34_codex_handoff_20261028/`.
+- Codex is instructed to verify Li et al. DOI `10.1016/j.matdes.2022.111186` and Zeng et al. DOI `10.1063/5.0109491` against original publishers and against the 96-entry `references.bib` before adding new citations.
+- Must retain 75,884 constrained six-element grid + one quaternary baseline = 75,885 unique candidates, and distinguish the independently audited 30,271 tightened-window compositions from the 75,885 original frozen scored pool.
+- Current four A--D experiment anchors alone are manuscript-facing; D has Ni/(Al+Ti) = 34/6 > 5.0 and must not be claimed to belong to the tightened window. Current §1E of this handoff excludes coherent nanoprecipitation even if `AGENTS.md` retains old wording.
+- This preparation changed only new draft/handoff/audit files and this log. Active `03_materials_methods.tex`, `references.bib`, all frozen data/models/scores/rankings, figures and experimental files remain untouched. No screening rerun or compilation performed; Codex is assigned final manuscript edits, citation checks, compiled PDF QA and a reviewable PR.
+
 ## 15. How future chats should start
 
 Future Codex/assistant should first read:
