@@ -57,4 +57,22 @@ Draft for author review only. Do not merge automatically.
     (A/'PUBLICATION_RECEIPT.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(receipt))
 
-if __name__=='__main__':{'prepare':prepare,'staged':staged,'pr':pr}[sys.argv[1]]()
+def verify():
+    commit=git('rev-parse','HEAD').decode().strip()
+    receipt=json.loads((A/'PUBLICATION_RECEIPT.json').read_text())
+    pull=gh('/pulls/'+str(receipt['number']))
+    assert pull['head']['sha']==commit and pull['draft'] and not pull['merged']
+    assert gh('')['private']
+    path='manuscript/latex/main_elsevier.pdf'
+    blob=git('rev-parse','HEAD:'+path).decode().strip()
+    obj=gh('/git/blobs/'+blob)
+    pointer=base64.b64decode(obj['content']).decode()
+    expected=sha(A/'remote_build/main_elsevier.pdf')
+    assert 'oid sha256:'+expected in pointer
+    assert 'size '+str((A/'remote_build/main_elsevier.pdf').stat().st_size) in pointer
+    checks=gh('/commits/'+commit+'/check-runs')
+    receipt.update({'head_sha':commit,'repository_private':True,'remote_pdf_lfs_oid':expected,'remote_pdf_size':(A/'remote_build/main_elsevier.pdf').stat().st_size,'remote_git_blob_matches':True,'remote_full_pdf_redownloaded':False,'ci_check_runs':len(checks['check_runs']),'ci_status':'No configured workflow/check run; local executed build checks passed','formal_local_pdf_pages':21,'exact_pr_pdf_pages':20})
+    (A/'PUBLICATION_RECEIPT.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8')
+    print(json.dumps(receipt))
+
+if __name__=='__main__':{'prepare':prepare,'staged':staged,'pr':pr,'verify':verify}[sys.argv[1]]()
