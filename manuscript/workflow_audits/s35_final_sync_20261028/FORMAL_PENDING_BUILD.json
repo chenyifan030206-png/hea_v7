@@ -1,0 +1,69 @@
+{
+  "formal_source_compiled": true,
+  "default_pdf_updated": false,
+  "reason": "Default PDF write blocked by reader; compiled fresh formal source to an audit-local temporary output",
+  "commands": [
+    {
+      "command": [
+        "xelatex",
+        "-no-pdf",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "main_elsevier.tex"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "bibtex",
+        "main_elsevier"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "xelatex",
+        "-no-pdf",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "main_elsevier.tex"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "xelatex",
+        "-no-pdf",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "main_elsevier.tex"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "xdvipdfmx",
+        "-E",
+        "-o",
+        "C:\\Users\\user\\Desktop\\科研小论文\\hea_v7\\manuscript\\workflow_audits\\s35_final_sync_20261028\\.local_backups\\formal_compiled_pending.pdf",
+        "main_elsevier.xdv"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "pages": 21,
+  "counts": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 19,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "pending_pdf_sha256": "4c76809f385263baede67141064f8a1070bf2fed8e9fb8d9be35a352f12a7788"
+}

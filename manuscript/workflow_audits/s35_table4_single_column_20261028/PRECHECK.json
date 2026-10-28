@@ -1,0 +1,6 @@
+{
+  "base_commit": "8948fd64ae416c41936a5e0e9d8a0fee04da29e0",
+  "formal_pdf_sha256": "d4aa64d15287cd9922b236ede7e0f7cdd90392fe76fbc4dcfad1ca5f54f56317",
+  "source_prefix_sha256": "b35483046877a7ecf22d859022a1d5f69e0e2c3677528c43d5507c7bb2a9542d",
+  "scope": "Table4 float type/width/placement only; no font reduction or scientific text change"
+}

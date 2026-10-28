@@ -1,0 +1,23 @@
+{
+  "head_sha": "6cb1b0ea457764c6a5a9d19864da8d6ca4e0c582",
+  "pr_url": "https://github.com/chenyifan030206-png/hea_v7/pull/3",
+  "pdf_lfs_sha256": "0e3f109d2002f62e8fad3068666799bcca44a2c1d0f635657891e9f82a07a6a1",
+  "pdf_size": 65607312,
+  "single_column_table4_page": 9,
+  "formal_default_pdf_pending_reader_lock": false,
+  "formal_pdf_sha256": "b033e6b7804e8d3e43c905e74df9b281cc7fc75bd132d52ada5db4225bb8d371",
+  "formal_pdf_pages": 21,
+  "formal_counts": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 19,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "draft": true,
+  "pr1_pr2_unmerged": true,
+  "full_remote_pdf_redownloaded": false
+}

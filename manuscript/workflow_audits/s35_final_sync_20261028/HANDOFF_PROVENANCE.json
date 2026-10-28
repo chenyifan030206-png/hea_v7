@@ -1,0 +1,22 @@
+[
+  {
+    "path": "manuscript/latex/drafts/ch03_s35_review_20261028/CODEX_INTEGRATION_INSTRUCTIONS.md",
+    "commit": "1807077218d528444fb8b3de03b4804dd07a074f",
+    "sha256": "51e788999e7999ae64fb32f7b00da4e11a40071d46581f3c52fed06e49ffbc48"
+  },
+  {
+    "path": "manuscript/latex/drafts/ch03_s35_review_20261028/SECTION_3_5_REVISED_DRAFT.tex",
+    "commit": "1807077218d528444fb8b3de03b4804dd07a074f",
+    "sha256": "b87df38cf329cae9d51593f1c1a1325ae28fd6df631037c51a895e629248404c"
+  },
+  {
+    "path": "manuscript/latex/drafts/ch03_s35_review_20261028/REVIEW_AND_SOURCE_QA.md",
+    "commit": "1807077218d528444fb8b3de03b4804dd07a074f",
+    "sha256": "e76d95ab2236ffc7589ae508a2805b96d914b90be6ae5a3cc9174ce502de6a41"
+  },
+  {
+    "path": "manuscript/latex/drafts/ch03_s35_review_20261028/SOURCE_TRACE_MAP.csv",
+    "commit": "1807077218d528444fb8b3de03b4804dd07a074f",
+    "sha256": "259a9737feb4b30d284bba0f34f2cdd643ced65f45e44d64b78d1616a123696e"
+  }
+]
