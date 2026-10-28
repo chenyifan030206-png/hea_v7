@@ -684,6 +684,15 @@ The entries below are retained as historical audit records. If their route, subs
 - `REVIEW_AND_SOURCE_QA.md`, `SOURCE_TRACE_MAP.csv` and `CODEX_INTEGRATION_INSTRUCTIONS.md` in the S3.5 draft directory document provenance, remaining metadata and required local formal synchronization and XeLaTeX/PDF QA.
 - **No new compilation or rendered PDF visual review completed for this follow-on branch state.** The PR #1 3.4 build result does not attest to the new S3.5, and the 21-page Windows formal source is distinct from the older GitHub baseline. PR #1 remains unmerged; do not silently merge or overwrite the more advanced local source.
 
+### Section 4 Results and Discussion writing Skill staged (2026-10-28)
+
+- Added canonical research/writing skill: `local_skills/hea-v7-results-discussion-writing/SKILL.md`; Codex and Claude mirrors under `.agents/skills/hea_results_discussion_writer/` and `.claude/skills/hea_results_discussion_writer/`.
+- Eight unique user-provided English full-text paper benchmarks were analyzed (two MSEA, one Acta, one JAC, one Materials Chemistry and Physics, two npj Computational Materials, one Nature); duplicated npj PDF copy not double-counted. Quantitative literature example numbers are explicitly **not** HEA_v7 results. Official Elsevier MSEA journal scope was separated from general Elsevier author advice; exploratory numeric-token scan is expressly not a journal requirement.
+- Skill references: `journal_benchmark_analysis.md`, `chinese_rhetoric_and_paragraph_protocol.md`, `section_4_logic_and_evidence_gates.md`, `results_statistics_and_causality_audit.md`, plus claim-source CSV template and writing training rulebook.
+- Current accessible user PDF papers are English, so requested Chinese expression conventions were extracted from the user-approved Chinese Methods sections and current existing Chinese Section 4, not attributed to nonexistent Chinese-language articles.
+- Current manuscript Section 4 remains **unchanged**. Future writing must reopen actual frozen data and experimental source per section and mark GO/PROVISIONAL/NO-GO, preserve four A-D experimental anchors, avoid coherent nanoprecipitation claim, treat current post-A-D active learning as pending unless real five-point experimental feedback exists.
+- This skill-only branch starts from unmerged PR #2's head and is for review; it must not cause PR #1/#2 to merge automatically. No model/dataset/ranking/figure/experimental originals, BibTeX or active manuscript .tex were touched. No LaTeX compilation was attempted for Markdown-only changes. Audit directory: `manuscript/workflow_audits/results_discussion_skill_training_20261028/`.
+
 ## 15. How future chats should start
 
 Future Codex/assistant should first read:
