@@ -3,7 +3,7 @@
   "number": 3,
   "draft": true,
   "merged": false,
-  "head_sha": "a891bdfd57800291ddc5b029c7a1e4433a570064",
+  "head_sha": "32b3f575a04d688d5c38da9d034b42afdab90da5",
   "base": "review/s35-polish-20261028",
   "pr1_and_pr2_open_unmerged": true,
   "pdf_sha256_lfs_oid": "6ad1ccc9eba4d78caf11aef79870b91bd6000ac8ebb868a2c71c0697b5e68605",
@@ -12,7 +12,7 @@
   "full_remote_pdf_redownloaded": false,
   "ci_check_runs": 0,
   "formal_default_pdf_updated": true,
-  "formal_default_pdf_sha256": "e9c01bf5528f9a16f5ecebc465acff7589944f5129059eb29b8baf60ecc97abb",
+  "formal_default_pdf_sha256": "d4aa64d15287cd9922b236ede7e0f7cdd90392fe76fbc4dcfad1ca5f54f56317",
   "formal_pages": 21,
   "formal_counts": {
     "fatal": 0,

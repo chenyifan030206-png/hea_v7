@@ -1,5 +1,7 @@
 # PDF visual review
 
+Latest repeated-request recheck (2026-10-28): default PDF rebuilt and re-rendered,21pages,SHA256 `d4aa64d15287cd9922b236ede7e0f7cdd90392fe76fbc4dcfad1ca5f54f56317`. Source text unchanged. See REPEAT_REQUEST_RECHECK.md for cache/converter failure reproduction and recovery. Earlier completion hashes below are historical, not the latest PDF hash.
+
 ## Final default-file completion
 
 2026-10-28: After the author closed the reader, the complete formal XeLaTeX/BibTeX/latexmk build succeeded and updated the default `manuscript/latex/main_elsevier.pdf`:21pages,SHA256 `e9c01bf5528f9a16f5ecebc465acff7589944f5129059eb29b8baf60ecc97abb`. All21 pages were rendered again from that actual default file under `pdf_formal/`. S3.5/page9 and Table4/page10 were inspected at page scale. No fatal, undefined citation/reference, duplicate label, missing character or overfull hbox. All extracted page text agrees with the earlier fresh temporary build. Full3.1-3.4 bytes and protected-source hashes checked again. The default-file blocker is resolved; preceding temporary-build notes are historical provenance only.
