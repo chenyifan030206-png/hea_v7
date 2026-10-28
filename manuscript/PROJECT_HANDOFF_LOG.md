@@ -653,6 +653,15 @@ The entries below are retained as historical audit records. If their route, subs
 - Earlier manuscript planning: REP/validation-composition mainline adopted.
 - Earlier ML audit work: ML data packages and gap-closure audits completed.
 
+### Methods writing standard synchronized (2026-10-28)
+
+- Updated Codex and Claude `hea_manuscript_writer/SKILL.md` mirrors, `local_skills/hea-v7-literature-writing-audit/SKILL.md`, and `manuscript/latex/drafts/_writing_training/HEA_V7_TOP_JOURNAL_WRITING_RULEBOOK.md` to require source-grounded, quantitative, reproducible Methods writing with cross-chapter citation-claim de-duplication.
+- New binding skill reference: `local_skills/hea-v7-literature-writing-audit/references/methods_quantitative_reproducibility_standard.md`.
+- Read-only Section 3.4 rewrite and audit: `manuscript/workflow_audits/methods_quantification_and_s34_draft_20261028/`. Draft is **not** promoted to active LaTeX.
+- Verified 75,885 frozen candidate rows, T1--T5 implementation, first-three-front Pareto treatment, profile weights/formula and experimental anchor A--D mappings. Current Ni design-review bound 23--36 at.% is user-confirmed, separate from frozen original config.
+- Pending: exact additional rule reducing tighter-window arithmetic 30,271 entries to the user-confirmed >20,000 priority pool. Preserve original 75,885-row ranking data; do not pretend the frozen ranks were recomputed for the tighter subset.
+- No dataset, model, candidate, figure, experimental source, frozen score/ranking or active manuscript .tex modified. No retraining or screening run.
+
 ## 15. How future chats should start
 
 Future Codex/assistant should first read:
