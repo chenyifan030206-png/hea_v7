@@ -1,0 +1,87 @@
+{
+  "mode": "remote",
+  "success": true,
+  "commands": [
+    {
+      "command": [
+        "xelatex",
+        "-no-pdf",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "main_elsevier.tex"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "bibtex",
+        "main_elsevier"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "xelatex",
+        "-no-pdf",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "main_elsevier.tex"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "xelatex",
+        "-no-pdf",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "main_elsevier.tex"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "latexmk",
+        "-xelatex",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "main_elsevier.tex"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "pages": 20,
+  "counts": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 1,
+    "underfull_hbox": 28,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "citation_keys": 73,
+  "first_use_order": true,
+  "new_citation_numbers": {
+    "Li2022_DomainConstrainedHEA": 26,
+    "Zeng2022_ConstrainedHEAInverseDesign": 27
+  },
+  "s34_labels": [
+    "eq:vc_percentile_rank",
+    "eq:vc_objective_scores",
+    "tab:vc_reference_profiles",
+    "eq:vc_profile_score",
+    "eq:vc_window_deviation",
+    "eq:vc_penalty",
+    "eq:vc_perturbed_score",
+    "eq:vc_consensus_score"
+  ],
+  "pdf_sha256": "4d8abecc95c412c55b715199b3e87bd0bc4628bc45a48b739292af7830063039",
+  "pdf_bytes": 65597322,
+  "temporary_jobname": false
+}

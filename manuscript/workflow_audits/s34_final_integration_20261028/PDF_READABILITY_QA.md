@@ -1,0 +1,5 @@
+# PDF readability QA
+
+Formal21-page and exact-PR20-page PDFs rendered independently at150dpi, including physical p6-10 and reference tail. S3.4 begins physical p7 in both, weight Table3 is full width at p9 with caption above and all25 coefficients legible. S3.4 equations are(12)-(18), each unique and referenced; no equation/table column overflow. Formal S3.5 starts p9 right with retained experimental text and composition Table4. Original-repository S3.5 remains its historical placeholder on p9, independently verified as baseline content; not restored into the local manuscript. Surrounding Fig3/Table2 unchanged and readable. No cropped captions or abnormal blank column introduced by S3.4. Existing image/caption bytes were not edited. See pdf_formal/ and pdf_remote/ page images plus *_LABEL_PAGES.csv.
+
+Terminology check: new S3.4 uses A-D only, T1-T4 objectives and independent T5, nominal composition, no coherent-precipitate mechanism. Other S4 text still contains seven-VC historical narrative; source/paper-wide consistency is therefore NOT fully closed. Scope prohibits changing those sections; see BASELINE_AND_OPEN_ISSUES.md.

@@ -1,0 +1,22 @@
+﻿item,value_or_claim,source_path,source_column_or_function,verified,source_modified
+broad_element_bounds,Fe18-30 Co15-28 Ni20-38 Cr10-24 Al3-10 Ti1-8,configs/candidate_space.yaml,main_constraints; src/hea_v7/candidate_space.py:constraints_pass,True,False
+broad_ratios,Al+Ti4-14;Al/Ti0.5-4;Ni/(Al+Ti)2-7;base>=82,configs/candidate_space.yaml,mechanism_process_constraints,True,False
+grid_step_and_sum,1at%;sum100,configs/candidate_space.yaml;src/hea_v7/candidate_space.py,grid;generate_candidate_grid,True,False
+initial_counts,75884+1=75885;two other baselines duplicate grid,NUMERICAL_AUDIT.json;configs/candidate_space.yaml,independent count;required_baselines;drop_duplicates,True,False
+narrow_count,30271,handoff_package/USER_APPROVED_BASELINE_3_4.tex;NUMERICAL_AUDIT.json,author-specified review boundaries; integer/membership closure,True,False
+frozen_d0_records,75885,reports/feature_optimized_mainline_v2_refreeze_completion/03_v2_candidate_scores.csv,dilution_level==0;candidate_id,True,False
+percentile_ties,average-tie percentile;fillna0,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/rep_cand_utils.py,robust_percentile_high/low,True,False
+T1_T4,(R(HV)+R(pHV))/2;(R(pYS)+R(pUTS))/2;R(pEL);1-R(qphase),manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/run_rep_cand_v1.py,group_scores,True,False
+T5,1.00/0.75/0.35/0.05;fallback0.40,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/run_rep_cand_v1.py,group_scores:ood_map,True,False
+Pareto,four objectives;k3;remaining3;counts978/1217/1401/72289,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/rep_cand_utils.py;reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,assign_first_k_fronts;pareto_front_rank,True,False
+profile_weights,five25 coefficients;sum1 each,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/run_rep_cand_v1.py,PROFILES;NUMERICAL_AUDIT.json,True,False
+profile_score,sum(w*T)+0.03min(T/w)-P,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/run_rep_cand_v1.py,profile_scores,True,False
+chemical_penalty,10-14/2-3.2/0.6-1.5;weights0.25/0.25/0.20;base82weight0.20;individualclip1;totalclip1,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/run_rep_cand_v1.py,chemistry_audit:add_window_penalty,True,False
+total_penalty,0.12chem;AD0/.03/.08/.18;fallback.08;gate.10;missing.05,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/run_rep_cand_v1.py,profile_scores,True,False
+profile_rows,75885x5=379425,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/09_REFERENCE_PROFILE_SCALARIZATION.csv,all existing rows;no recomputation,True,False
+sensitivity,200/profile;seed20260514;uniform0.8-1.2;normalize;weighted-minus-fixed-penalty,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/run_rep_cand_v1.py,sensitivity;baseline min correction not included;missing count0 in actual frozen scores,True,False
+consensus,f20+0.5f50+0.25f100;median/IQR,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/10_WEIGHT_SENSITIVITY_CONSENSUS.csv,all existing frequencies/scores checked;no200-draw rerun,True,False
+A_D_boundary,A/B/C in narrow;D outsideNi/(Al+Ti)34/6=5.6667,AD_CONSTRAINT_CHECK.csv;manuscript/PROJECT_HANDOFF_LOG.md,1A mapping;nominal composition membership,True,False
+D_role,ductility-preserving;candidateCAND_13154,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_ROLE_TABLE.csv,VC6 upstream role only;current D mapping from handoff,True,False
+opening_reference_A,10.1016/j.matdes.2022.111186,https://www.sciencedirect.com/science/article/pii/S0264127522008085,Methods2.1;Results3.2;Crossref JSON,True,False
+opening_reference_B,10.1063/5.0109491,https://pubs.aip.org/aip/apm/article/10/10/101104/2835057/Machine-learning-based-inverse-design-for-single,SectionsII-III;Crossref JSON,True,False

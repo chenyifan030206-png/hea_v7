@@ -1,0 +1,41 @@
+{
+  "formal": {
+    "active_tex_files": 17,
+    "before_keys": 72,
+    "after_keys": 73,
+    "added_keys": [
+      "Li2022_DomainConstrainedHEA",
+      "Zeng2022_ConstrainedHEAInverseDesign"
+    ],
+    "removed_keys": [
+      "Xu2022_CoCrFeNiAlTiPrecipitation"
+    ],
+    "old_bib_entries": 95,
+    "new_bib_entries": 97,
+    "old_entries_unchanged": true,
+    "missing_keys": [],
+    "existing_duplicate_doi_aliases": {},
+    "new_DOI_duplicates": false
+  },
+  "remote": {
+    "active_tex_files": 17,
+    "before_keys": 71,
+    "after_keys": 73,
+    "added_keys": [
+      "Li2022_DomainConstrainedHEA",
+      "Zeng2022_ConstrainedHEAInverseDesign"
+    ],
+    "removed_keys": [],
+    "old_bib_entries": 96,
+    "new_bib_entries": 98,
+    "old_entries_unchanged": true,
+    "missing_keys": [],
+    "existing_duplicate_doi_aliases": {
+      "10.1002/adem.200700240": [
+        "Zhang2008_SolidSolutionHEA",
+        "Zhang2008_SolidSolutionRules"
+      ]
+    },
+    "new_DOI_duplicates": false
+  }
+}

@@ -1,0 +1,27 @@
+--- remote_before/references.bib
++++ remote_after/references.bib
+@@ -913,3 +913,24 @@
+ }
+ 
+ >>>>>>> 04f769c (version 2)
++
++@article{Li2022_DomainConstrainedHEA,
++  author = {Li, Hongchao and Yuan, Ruihao and Liang, Hang and Wang, William Yi and Li, Jinshan and Wang, Jun},
++  title = {Towards high entropy alloy with enhanced strength and ductility using domain knowledge constrained active learning},
++  journal = {Materials \& Design},
++  volume = {223},
++  pages = {111186},
++  year = {2022},
++  doi = {10.1016/j.matdes.2022.111186}
++}
++
++@article{Zeng2022_ConstrainedHEAInverseDesign,
++  author = {Zeng, Yingzhi and Man, Mengren and Ng, Chee Koon and Wuu, Delvin and Lee, Jing Jun and Wei, Fengxia and Wang, Pei and Bai, Kewu and Cheh Tan, Dennis Cheng and Zhang, Yong-Wei},
++  title = {Machine learning-based inverse design for single-phase high entropy alloys},
++  journal = {APL Materials},
++  volume = {10},
++  number = {10},
++  pages = {101104},
++  year = {2022},
++  doi = {10.1063/5.0109491}
++}

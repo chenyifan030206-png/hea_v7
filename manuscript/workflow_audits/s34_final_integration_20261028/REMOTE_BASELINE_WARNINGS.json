@@ -1,0 +1,72 @@
+{
+  "commands": [
+    [
+      "xelatex",
+      "-no-pdf",
+      "-interaction=nonstopmode",
+      "-file-line-error",
+      "-halt-on-error",
+      "main_elsevier.tex"
+    ],
+    [
+      "bibtex",
+      "main_elsevier"
+    ],
+    [
+      "xelatex",
+      "-no-pdf",
+      "-interaction=nonstopmode",
+      "-file-line-error",
+      "-halt-on-error",
+      "main_elsevier.tex"
+    ],
+    [
+      "xelatex",
+      "-no-pdf",
+      "-interaction=nonstopmode",
+      "-file-line-error",
+      "-halt-on-error",
+      "main_elsevier.tex"
+    ]
+  ],
+  "fatal": false,
+  "overfull_hbox": 1,
+  "underfull_hbox": 30,
+  "overfull_vbox": 2,
+  "warning_lines": [
+    "Underfull \\hbox (badness 5133) in paragraph at lines 10--11",
+    "Underfull \\hbox (badness 1314) in paragraph at lines 177--178",
+    "Underfull \\hbox (badness 1789) in paragraph at lines 177--178",
+    "Underfull \\hbox (badness 1226) in paragraph at lines 182--183",
+    "Overfull \\hbox (0.22649pt too wide) in paragraph at lines 182--183",
+    "Overfull \\vbox (5.6866pt too high) has occurred while \\output is active []",
+    "Overfull \\vbox (5.6866pt too high) has occurred while \\output is active []",
+    "Underfull \\hbox (badness 1681) in paragraph at lines 63--64",
+    "Underfull \\hbox (badness 1082) in paragraph at lines 65--66",
+    "Underfull \\hbox (badness 7925) in paragraph at lines 67--67",
+    "Underfull \\hbox (badness 1389) in paragraph at lines 74--75",
+    "Underfull \\hbox (badness 3954) in paragraph at lines 80--81",
+    "Underfull \\hbox (badness 2126) in paragraph at lines 115--116",
+    "Underfull \\hbox (badness 1430) in paragraph at lines 115--116",
+    "Underfull \\hbox (badness 2772) in paragraph at lines 141--147",
+    "Underfull \\hbox (badness 1939) in paragraph at lines 215--220",
+    "Underfull \\hbox (badness 1394) in paragraph at lines 255--260",
+    "Underfull \\hbox (badness 4036) in paragraph at lines 255--260",
+    "Underfull \\hbox (badness 1072) in paragraph at lines 291--296",
+    "Underfull \\hbox (badness 2042) in paragraph at lines 311--316",
+    "Underfull \\hbox (badness 1303) in paragraph at lines 351--355",
+    "Underfull \\hbox (badness 1852) in paragraph at lines 357--362",
+    "Underfull \\hbox (badness 1478) in paragraph at lines 371--375",
+    "Underfull \\hbox (badness 4279) in paragraph at lines 390--394",
+    "Underfull \\hbox (badness 1622) in paragraph at lines 390--394",
+    "Underfull \\hbox (badness 1092) in paragraph at lines 443--448",
+    "Underfull \\hbox (badness 2818) in paragraph at lines 457--462",
+    "Underfull \\hbox (badness 6910) in paragraph at lines 457--462",
+    "Underfull \\hbox (badness 10000) in paragraph at lines 484--488",
+    "Underfull \\hbox (badness 3460) in paragraph at lines 484--488",
+    "Underfull \\hbox (badness 10000) in paragraph at lines 484--488",
+    "Underfull \\hbox (badness 1048) in paragraph at lines 490--495",
+    "Underfull \\hbox (badness 1028) in paragraph at lines 490--495"
+  ],
+  "purpose": "Original GitHub baseline XDV-only control; did not replace either final PDF"
+}

@@ -1,0 +1,4 @@
+.local_backups/
+_sync_runtime/
+__pycache__/
+remote_build/

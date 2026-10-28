@@ -1,0 +1,11 @@
+﻿label,physical_page,aux
+subsec:vc_prioritization,7,{{3.4}{5}{Candidate prioritization and validation-composition selection}{subsection.3.4}{}}
+eq:vc_percentile_rank,7,{{12}{5}{Candidate prioritization and validation-composition selection}{equation.12}{}}
+eq:vc_objective_scores,7,{{13}{5}{Candidate prioritization and validation-composition selection}{equation.13}{}}
+eq:vc_profile_score,8,{{14}{6}{Candidate prioritization and validation-composition selection}{equation.14}{}}
+tab:vc_reference_profiles,9,{{3}{7}{Weight coefficients of the five screening indicators for different reference profiles}{table.caption.6}{}}
+eq:vc_window_deviation,9,{{15}{7}{Candidate prioritization and validation-composition selection}{equation.15}{}}
+eq:vc_penalty,9,{{16}{7}{Candidate prioritization and validation-composition selection}{equation.16}{}}
+eq:vc_perturbed_score,9,{{17}{7}{Candidate prioritization and validation-composition selection}{equation.17}{}}
+eq:vc_consensus_score,9,{{18}{7}{Candidate prioritization and validation-composition selection}{equation.18}{}}
+subsec:laser_validation,9,{{3.5}{7}{Laser-cladding validation and characterization}{subsection.3.5}{}}
