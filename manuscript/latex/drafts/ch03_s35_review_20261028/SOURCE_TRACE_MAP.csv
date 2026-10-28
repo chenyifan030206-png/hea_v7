@@ -1,0 +1,13 @@
+item,source,status,confidence
+"A-D nominal at.% compositions","latest handoff;formal_PDF_EXTRACTED.txt",cross-checked,high
+"316L plate 200x200x5 mm","formal_PDF_EXTRACTED.txt",formal manuscript source only,medium
+"Laser power 1800 W; scan 5 mm/s; line energy 360 J/mm","formal_PDF_EXTRACTED.txt",formal manuscript source and arithmetic,medium
+"XRD Cu Kalpha 40 kV 40 mA 2theta 10-90 deg step 0.01945 deg","formal_PDF_EXTRACTED.txt",formal manuscript source only,medium
+"OM SEM; etch HCl:HNO3 = 3:1; 30 s twice","formal_PDF_EXTRACTED.txt",formal manuscript source only,medium
+"EDS A vertical; B/C/D horizontal approx 50x; local area/line maps","formal_PDF_EXTRACTED.txt",formal manuscript source only,medium
+"HV0.2 = 0.2 kgf = 1.961 N","formal_PDF_EXTRACTED.txt",formal manuscript source only,medium
+"A effective HV0.2 indents n=20; B n=10","experimental_feedback_candidate_route_v1_20260720/CANDIDATE_LEVEL_EXPERIMENTAL_SUMMARY_V1.csv",archive-backed,high
+"C and D effective HV0.2 indents","candidate-level original measurements required",unverified,pending
+"Tensile thickness 1.5 mm width 2 mm speed 0.8 mm/min","formal_PDF_EXTRACTED.txt",formal manuscript source only,medium
+"Tensile gauge length; independent specimen count","raw tensile reports required",unverified,pending
+"Powder route / COA / actual mixing","experimental_feedback_candidate_route_v1_20260720/POWDER_ASSUMPTION_AND_COA_STATUS.md",provisional recipe only,pending
