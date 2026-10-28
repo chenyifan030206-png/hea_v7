@@ -693,6 +693,14 @@ The entries below are retained as historical audit records. If their route, subs
 - Current manuscript Section 4 remains **unchanged**. Future writing must reopen actual frozen data and experimental source per section and mark GO/PROVISIONAL/NO-GO, preserve four A-D experimental anchors, avoid coherent nanoprecipitation claim, treat current post-A-D active learning as pending unless real five-point experimental feedback exists.
 - This skill-only branch starts from unmerged PR #2's head and is for review; it must not cause PR #1/#2 to merge automatically. No model/dataset/ranking/figure/experimental originals, BibTeX or active manuscript .tex were touched. No LaTeX compilation was attempted for Markdown-only changes. Audit directory: `manuscript/workflow_audits/results_discussion_skill_training_20261028/`.
 
+### Section 4.1 figure-led review staged (2026-10-28)
+
+- Reopened the active 4.1 `04_results_discussion.tex`, its LaTeX figure wrapper `figures/fig4/fig4_data_task_role.tex`, **the actual compiled Figure 4 shown on PR #1 PDF physical page 10** (`s34_final_integration_20261028/pdf_remote/page-10.png`), the v4 plotting script and archived Fig4 counts/distributions/phase prevalence tables. The raw 13.6-MB `fig4.png` was too large for the file connector; compiled page plus same generator/source table were used.
+- Six tasks but five visual trajectories in Fig4a because HV regression and HV-high share hardness records; the plotted ratios are `log(1+Al/Ti)` and `log(1+Ni/(Al+Ti))` with percentile-normalized y. 4b label positives HV159/530, YS322/1067, UTS162/538, EL309/617. Phase label risk nine frequencies verified by release audit. Current 4.1 has overly large citation clusters and qualitative claims not directly supported by class count data.
+- **Blocker for final Fig4a task-coverage conclusion**: `plot_fig4_coverage_v4.py` globally deduplicates by composition, then attributes each shared composition only to its first-seen task while per-task curves rely on the `task` column, and nine-axis complete-case drops may exclude Ti=0/undefined-ratio rows. Revise the visual source before presenting median/IQR tracks as complete task distributions. No source data, models or frozen artifacts were changed.
+- Standalone complete 4.1 manuscript-style Chinese rewrite, evidence matrix, detailed audit and figure repair specification staged under `manuscript/latex/drafts/ch04_s41_figure_led_review_20261028/`. **Status: PROVISIONAL (Fig4b/c claims supported; Fig4a correction pending)**. Actual `04_results_discussion.tex`, Figure4 and other manuscript text remain unchanged; no LaTeX rebuild claimed.
+- This review branch derives from the unmerged Skills PR #4 and does not authorize merging PR #1/#2/#4. Future publication integration requires figure correction, image QA and local-formal manuscript comparison.
+
 ## 15. How future chats should start
 
 Future Codex/assistant should first read:
