@@ -1,0 +1,24 @@
+--- formal_before/Methods
++++ formal_after/Methods
+@@ -253,11 +253,11 @@
+ 
+ 选取 A、B、C 和 D 四组 Fe--Co--Ni--Cr--Al--Ti 名义成分开展激光熔覆实验，各元素的原子百分含量如表~\ref{tab:validation_alloy_compositions} 所示。四组合金的元素原子分数之和均为 100 at.\%。
+ 
+-\begin{table*}[t]
++\begin{table}[!htbp]
+ \centering
+ \caption{Nominal chemical compositions of the four validation alloys (at.\%).}
+ \label{tab:validation_alloy_compositions}
+-\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{}}
++\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc@{}}
+ \toprule
+ Alloy & Fe & Co & Ni & Cr & Al & Ti \\
+ \midrule
+@@ -267,7 +267,7 @@
+ D & 20 & 16 & 34 & 24 & 4 & 2 \\
+ \bottomrule
+ \end{tabular*}
+-\end{table*}
++\end{table}
+ 
+ 采用尺寸为 $200\times200\times5$ mm 的 316L 不锈钢板作为基板，通过激光熔覆制备多道多层合金沉积体。四组合金采用相同的设定工艺参数，激光功率为 1800 W，扫描速度为 5 mm/s，熔覆 3 层，熔覆层厚度$\geq 6$ mm。熔覆完成后，分别从沉积体截取用于相结构分析、截面组织观察、显微硬度测量及室温拉伸测试的试样；组织与硬度测试位置以沉积体中间区域为主。

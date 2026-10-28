@@ -1,0 +1,7 @@
+main_elsevier.xdv -> C:\Users\user\Desktop\科研小论文\hea_v7\manuscript\workflow_audits\s35_table4_single_column_20261028\.local_backups\formal_compiled_pending.pdf
+[1][2][3
+xdvipdfmx:warning: Object @page.1 already defined.
+][4
+xdvipdfmx:warning: Object @page.2 already defined.
+][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19][20][21]
+72789311 bytes written
