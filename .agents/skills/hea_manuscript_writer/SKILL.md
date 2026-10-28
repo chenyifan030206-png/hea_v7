@@ -21,3 +21,12 @@ Every section plan must include:
 3. data sources
 4. claim boundaries
 5. figure/table linkage
+
+## Mandatory Methods quantification and reproducibility gate (2026-10-28)
+
+- Follow `local_skills/hea-v7-literature-writing-audit/references/methods_quantitative_reproducibility_standard.md` whenever writing, editing, or auditing any Methods subsection (especially candidate-space prioritization).
+- Draft from verified **inputs → operations/formulas → exact constraints/parameters → intermediate counts → decision rule → outputs**. Provide implementation-level detail and traceability, not high-level “multiple evidence / improve reliability” slogans.
+- Audit cross-chapter citations and eliminate duplicated **claim–evidence pairs**, not merely repeated citation keys. Preserve previously approved wording elsewhere.
+- Check upstream/downstream sample counts and the latest handoff's A–D/active-learning boundaries. Do not conflate profile rows with candidate counts or audit outputs with the frozen mainline.
+- If a formula, threshold, weight, count or selection rule cannot be verified, flag the specific gap and deliver a marked draft; never invent it or silently rewrite existing frozen results.
+- This editorial update does not authorize changing active manuscript files, candidate artifacts, models or rankings.
