@@ -1,0 +1,14 @@
+{
+  "tracked_changes": [
+    "manuscript/PROJECT_HANDOFF_LOG.md",
+    "manuscript/latex/bib/references.bib",
+    "manuscript/latex/main_elsevier.pdf",
+    "manuscript/latex/sections/04_results_discussion.tex"
+  ],
+  "transport_other_section_bytes_preserved": true,
+  "transport_Methods_unchanged": true,
+  "source_matched_PDF": true,
+  "formal_and_PR_versions_intentionally_distinct": true,
+  "prior_PR3_base": "17ec2eef80a209b430c0e2909d0ed045953dc238",
+  "draft_PR_not_merged": true
+}

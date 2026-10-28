@@ -1,4 +1,4 @@
-﻿# HEA_v7 Project Handoff Log
+# HEA_v7 Project Handoff Log
 
 ## 0. Purpose of this file
 
@@ -466,6 +466,9 @@ Future prompts to CC must include the exact handoff path, the target section, an
 - 202 legacy demo paths identified in `manuscript/latex/figures/` — migration pending.
 
 ## 14. Recent action log
+
+- 2026-10-28: Section4.1 author-final integration from pinned handoff2515c4bb0fbd10b3fe17d0297f39d747c374cfc0 completed by subsection only;other sections and Methods3.4/3.5 preserved independently in formal and older original-repository baselines. Seven DOI identities verified;limited metadata and historical empty-side BibTeX marker cleanup audited. Both source-matched PDFs20pages;0fatal/undefined cite/ref/duplicate labels/overfullhbox. Figure4a task membership bias and EL sufficiency/multitask wording remain PROVISIONAL;no redraw or silent author-text changes. FloatBarrier trial rejected for major blank column;Figure4 remains one page after first mention within4.2 flow.843 formal protected hashes checked,no model/data/ranking/figure/experiment edits. Audit:manuscript/workflow_audits/s41_final_integration_20261028/. Independent Draft PR;no existing PR merged.
+
 
 - 2026-10-28: User-authorized Table4 layout changed to a normal-size single-column table[!htbp]/columnwidth in formal and PR3 Methods. Caption,label,A-D values and all scientific prose including3.4 unchanged. Table4 and3.5 first paragraph share physical page9 in formal PDF and page9 in exact-PR PDF. Builds passed:formal21pages/PR21pages; no fatal/undefined cite/ref/duplicate label/overfullhbox. Formal default PDF updated.841 protected-file hashes checked. No font reduction/global layout hack/model/data/figure/experiment change. Supersedes only the prior full-width Table4 setting. Audit: manuscript/workflow_audits/s35_table4_single_column_20261028/. PR1/PR2 remain unmerged.
 

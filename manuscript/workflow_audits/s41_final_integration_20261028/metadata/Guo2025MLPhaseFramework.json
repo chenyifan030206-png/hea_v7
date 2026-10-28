@@ -1,0 +1,88 @@
+{
+  "DOI": "10.1007/s40745-025-00657-1",
+  "title": [
+    "A ML-Driven Framework for Phase Prediction in High-Entropy Alloys"
+  ],
+  "author": [
+    {
+      "given": "Yingting",
+      "family": "Guo",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9462-580X",
+      "authenticated-orcid": false,
+      "given": "Yan",
+      "family": "Xu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Annals of Data Science"
+  ],
+  "volume": "13",
+  "issue": "4",
+  "page": "963-985",
+  "article-number": null,
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        11,
+        3
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2025,
+        11,
+        3
+      ]
+    ]
+  },
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        8
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1007/s40745-025-00657-1",
+  "link": [
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s40745-025-00657-1.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://link.springer.com/article/10.1007/s40745-025-00657-1",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s40745-025-00657-1.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ]
+}

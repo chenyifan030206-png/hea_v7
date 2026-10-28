@@ -1,0 +1,7 @@
+﻿task,rows,valid_six_element_rows,unique_six_element_projection,min,max,median,positive_rows,positive_fraction
+HV regression,530,530,315,94.7,1183.0,479.15,,
+HV-high,530,530,315,94.7,1183.0,479.15,159,0.3
+YS-high,1067,1067,288,24.0,3416.0,822.0,322,0.30178069353327086
+UTS-high,538,538,181,80.0,3929.0,1004.0,162,0.30111524163568776
+EL-good,617,617,204,0.0,98.0,27.5,309,0.5008103727714749
+phase-risk,4957,4957,1161,,,,,

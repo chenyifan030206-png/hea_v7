@@ -1,0 +1,17 @@
+﻿source_path,sha256,columns,used_for,modified
+data/releases/performance_hv_regression.csv,bf911dca597d846cf6a524fdd76c9c1e8e95cf4676d907ddc3843a424d89c200,at_frac_Fe/Co/Ni/Cr/Al/Ti; target_value; label; phase indicators,HV regression count and Figure4 membership audit,False
+data/releases/performance_hv_high_cls.csv,6af3f7e69ef1407e1c3788d1bfb1d26538cbfa29a6baafaec747a80a7b986076,at_frac_Fe/Co/Ni/Cr/Al/Ti; target_value; label; phase indicators,HV-high count and Figure4 membership audit,False
+data/releases/performance_ys_high_cls.csv,76e4cef461ea52f0dd27e7fa78c114183febb8c1f7a6d37d41fe3b7f0b58f5b4,at_frac_Fe/Co/Ni/Cr/Al/Ti; target_value; label; phase indicators,YS-high count and Figure4 membership audit,False
+data/releases/performance_uts_high_cls.csv,c17e6c06fc00f3b235f28b2ca229f18f1a35ab3b122107a5d9784d0372b2bc9d,at_frac_Fe/Co/Ni/Cr/Al/Ti; target_value; label; phase indicators,UTS-high count and Figure4 membership audit,False
+data/releases/performance_elong_good_cls.csv,f49a2049557b92800f8b2d592b274746cf712dd670c4e495edacc628f0babb7b,at_frac_Fe/Co/Ni/Cr/Al/Ti; target_value; label; phase indicators,EL-good count and Figure4 membership audit,False
+data/releases/phase_risk_internal.csv,2df4b80606f440869d849af4cbe637934f5e3a87916ad6d58e431bc39b29d784,at_frac_Fe/Co/Ni/Cr/Al/Ti; target_value; label; phase indicators,phase-risk count and Figure4 membership audit,False
+manuscript/workflow_audits/s4_1_fig4_dataset_coverage_final_v4/plot_fig4_coverage_v4.py,7de59903476ba8dd69e9b038d4424a2d5b707edb7a4a5636c30a99e880517c9e,static source inspection,Figure4 lineage/visual/source-bug audit; not executed,False
+manuscript/latex/figures/fig4/fig4_data_task_role.tex,02f2e8af823b2e7420db705ec4a4a265e84f0b7081bab833f38e693082628108,static source inspection,Figure4 lineage/visual/source-bug audit; not executed,False
+manuscript/latex/figures/fig4/fig4.png,c19a94beb6b19e277ca6c3e74f266dfb6d8582bd5ef63f266dac4f5de2955889,static source inspection,Figure4 lineage/visual/source-bug audit; not executed,False
+metadata/SmallDataMaterialsML2023.json,b805febec0c1c34788fe9a61fb21197bac676af284c05cf1e52029ef435111b9,"DOI,title,author,journal,volume,issue,page,date",reference identity 10.1038/s41524-023-01000-z,False
+metadata/Alvi2025_UncertaintyAwareHEA.json,010232d3a732c5ad065a8c87927f8b444674e3276eca5f8814790069392bb5dd,"DOI,title,author,journal,volume,issue,page,date",reference identity 10.1038/s41524-025-01811-2,False
+metadata/CompositionHardnessHEA2023.json,1799fb7a2a7923094425d47d8e79d15c9266f8b28bb2710cdf50060743df5e40,"DOI,title,author,journal,volume,issue,page,date",reference identity 10.1016/j.jallcom.2023.171735,False
+metadata/Liu2025_MLCladdingStrengthDuctility.json,f9143a59273898b57250c86ef50dcdb2ceb988be064d9c80a12429fd3b77a9d0,"DOI,title,author,journal,volume,issue,page,date",reference identity 10.1016/j.msea.2025.148788,False
+metadata/Guo2025MLPhaseFramework.json,0766976dc828c54e74daab5227b0ae93460d168f1bd42fa0645cf635eba8db8d,"DOI,title,author,journal,volume,issue,page,date",reference identity 10.1007/s40745-025-00657-1,False
+metadata/Wu2025GANPhasePrediction.json,0ac7a98fe93c3e790e659444b9cce43b21960eb714a6836cd3fbae19f3440fe6,"DOI,title,author,journal,volume,issue,page,date",reference identity 10.1039/D4CP04496G,False
+metadata/B2AnalyticalParameterHEA2025.json,c1be481c55ac3402662f0c0841653bc0f40fe44f2da36b11eb6c2ef3ad438aac,"DOI,title,author,journal,volume,issue,page,date",reference identity 10.1016/j.jallcom.2025.179950,False

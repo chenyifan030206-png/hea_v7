@@ -1,0 +1,9 @@
+{
+  "base": "17ec2eef80a209b430c0e2909d0ed045953dc238",
+  "branch": "codex/s41-final-integration-20261028",
+  "remote_other_section_bytes_preserved": true,
+  "unrelated_remote_bibliography_entries_preserved": true,
+  "historical_marker_lines_removed": 3,
+  "dependencies": 27,
+  "formal_wholesale_copy": false
+}

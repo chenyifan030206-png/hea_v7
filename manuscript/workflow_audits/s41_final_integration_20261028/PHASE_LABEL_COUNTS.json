@@ -1,0 +1,13 @@
+{
+  "FCC_present": 2106,
+  "BCC_present": 2465,
+  "SS_present": 4090,
+  "IM_present": 1616,
+  "AM_present": 198,
+  "B2_present": 448,
+  "L12_present": 176,
+  "Laves_present": 207,
+  "Sigma_present": 64,
+  "Laves_or_sigma_present": 271,
+  "unknown_phase": 251
+}

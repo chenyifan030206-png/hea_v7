@@ -1,0 +1,19 @@
+--- before_marker_cleanup
++++ after_marker_cleanup
+@@ -494,8 +494,6 @@
+   pages = {585--609},
+   doi = {10.1007/s11047-018-9685-y}
+ }
+-<<<<<<< HEAD
+-=======
+ 
+ % ==== Added for S4.2 citation patch (2026-06-10): verified via DOI/Crossref ====
+ 
+@@ -922,7 +920,6 @@
+   doi = {10.1038/s41524-025-01573-x}
+ }
+ 
+->>>>>>> 04f769c (version 2)
+ 
+ @article{Li2022_DomainConstrainedHEA,
+   author = {Li, Hongchao and Yuan, Ruihao and Liang, Hang and Wang, William Yi and Li, Jinshan and Wang, Jun},

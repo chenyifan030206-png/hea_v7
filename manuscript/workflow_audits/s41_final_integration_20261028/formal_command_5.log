@@ -1,0 +1,265 @@
+perl: warning: Setting locale failed.
+perl: warning: Please check that your locale settings:
+	LC_ALL = "C.UTF-8",
+	LC_CTYPE = "C",
+	LC_NUMERIC = "C",
+	LC_COLLATE = "C",
+	LC_TIME = (unset),
+	LC_MONETARY = (unset),
+	LANG = "C.UTF-8"
+    are supported and installed on your system.
+perl: warning: Falling back to the system default locale ("Chinese (Simplified)_China.936").
+Initial Win CP for (console input, console output, system): (CP936, CP65001, CP936)
+I changed them all to CP936
+Rc files read (in order):
+  NONE
+Latexmk: This is Latexmk, John Collins, 9 March 2026. Version 4.88.
+Latexmk: applying rule 'bibtex main_elsevier'...
+Rule 'bibtex main_elsevier':  Reasons for rerun
+Changed files or newly in use/created:
+  ./bib/references.bib
+  main_elsevier.aux
+Category 'changed_user':
+  ./bib/references.bib
+
+------------
+Run number 1 of rule 'bibtex main_elsevier'
+------------
+------------
+Running 'bibtex  "main_elsevier.aux"'
+------------
+This is BibTeX, Version 0.99e (TeX Live 2026)
+The top-level auxiliary file: main_elsevier.aux
+The style file: elsarticle-num.bst
+Database file #1: bib/references.bib
+Latexmk: applying rule 'xelatex'...
+Rule 'xelatex':  Reasons for rerun
+Changed files or newly in use/created:
+  main_elsevier.aux
+  main_elsevier.bbl
+  sections/04_results_discussion.tex
+Category 'changed_user':
+  sections/04_results_discussion.tex
+
+------------
+Run number 1 of rule 'xelatex'
+------------
+------------
+Running 'xelatex -no-pdf -interaction=nonstopmode -file-line-error -halt-on-error -recorder  "main_elsevier.tex"'
+------------
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main_elsevier.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-03-20>
+(c:/texlive/2026/texmf-dist/tex/latex/elsarticle/elsarticle.cls
+Document Class: elsarticle 2026/01/09, 3.5: Elsevier Ltd
+(c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+(c:/texlive/2026/texmf-dist/tex/latex/lm/t1lmr.fd))
+(c:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+(c:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-xetex.def))
+(c:/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(c:/texlive/2026/texmf-dist/tex/latex/base/size10.clo))
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-def/xetex.def)))
+(./main_elsevier.spl) (c:/texlive/2026/texmf-dist/tex/latex/natbib/natbib.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+(c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+(c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)))
+(c:/texlive/2026/texmf-dist/tex/latex/base/fleqn.clo))
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/txfonts.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/sttools/stfloats.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(c:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(c:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(c:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(c:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(c:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(c:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(c:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(c:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(c:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(c:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(c:/texlive/2026/texmf-dist/tex/latex/hyperref/hxetex.def
+(c:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(c:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(c:/texlive/2026/texmf-dist/tex/latex/caption/caption.sty
+(c:/texlive/2026/texmf-dist/tex/latex/caption/caption3.sty
+(c:/texlive/2026/texmf-dist/tex/latex/caption/caption-elsarticle.sto)))
+(c:/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK.sty
+(c:/texlive/2026/texmf-dist/tex/latex/ctex/ctexhook.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/l3packages/xtemplate/xtemplate.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.sty
+(c:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+(c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(c:/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK.cfg))
+(./styles/journal_macros.tex) (./styles/notation.tex) (./main_elsevier.aux)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/omltxmi.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/omstxsy.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/omxtxex.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/utxexa.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(./main_elsevier.out) (./main_elsevier.out) [1] [2]
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/ot1txr.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/utxmia.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/utxsyc.fd)
+(./sections/01_introduction.tex)
+(./sections/02_collaborative_screening_framework.tex [1]
+(./figures/fig1/fig1_framework.tex)) (./sections/03_materials_methods.tex
+[2] (./figures/fig2/fig2_descriptor_feature.tex) [3] [4]
+(./figures/fig3/fig3_model_benchmark.tex) [5] [6])
+(./sections/04_results_discussion.tex [7]
+(./figures/fig4/fig4_data_task_role.tex) (./figures/fig5/fig5.tex)
+(./figures/fig6/fig6.tex) [8] [9] (./figures/fig7/fig7.tex) [10]
+
+LaTeX Warning: Text page 11 contains only floats.
+
+
+Overfull \vbox (5.6866pt too high) has occurred while \output is active
+
+LaTeX Warning: Text page 11 contains only floats.
+
+
+Overfull \vbox (5.6866pt too high) has occurred while \output is active
+[11] [12]
+Underfull \hbox (badness 1681) in paragraph at lines 63--64
+\TU/lmr/m/n/10 trast\TU/SimSun(0)/m/n/10 、| \TU/lmr/m/n/10 metallic-radius rang
+e \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/n/10 size mismatch\TU/SimSun(0)/m/n/10 ，|  符
+ 合
+
+Underfull \hbox (badness 1082) in paragraph at lines 65--66
+\TU/lmr/m/n/10 FCC/BCC stabilizer descriptors \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/
+n/10 refractory-element
+
+Underfull \hbox (badness 7925) in paragraph at lines 67--67
+[]\TU/lmr/m/it/10 Applicability-aware candidate prioritization and
+(./figures/fig8/fig8.tex)
+Underfull \hbox (badness 1389) in paragraph at lines 74--75
+[]\TU/lmr/m/n/10 Fig. []8[] \TU/SimSun(0)/m/n/10 将 \TU/lmr/m/n/10 75,885 \TU/Si
+mSun(0)/m/n/10 个 \TU/lmr/m/n/10 nominal candidates \TU/SimSun(0)/m/n/10 映 射 到
+[13]
+Underfull \hbox (badness 3954) in paragraph at lines 80--81
+[]\TU/lmr/m/n/10 Applicability-boundary evidence \TU/SimSun(0)/m/n/10 为 \TU/lmr
+/m/n/10 Pareto-ranked
+(./figures/fig9/fig9.tex)
+Underfull \hbox (badness 2126) in paragraph at lines 115--116
+\TU/lmr/m/n/10 ture\TU/SimSun(0)/m/n/10 ，| \TU/lmr/m/n/10 Fig. []8[](c) \TU/Sim
+Sun(0)/m/n/10 引 入 \TU/lmr/m/n/10 applicability-boundary support\TU/SimSun(0)/m/
+n/10 ，|
+
+Underfull \hbox (badness 1430) in paragraph at lines 115--116
+\TU/SimSun(0)/m/n/10 比 较 \TU/lmr/m/n/10 high-strength\TU/SimSun(0)/m/n/10 、| \T
+U/lmr/m/n/10 phase-safe \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/n/10 ductility-preserv
+ing
+[14]) (./sections/05_conclusions.tex) (./main_elsevier.bbl
+
+Package xeCJK Warning: Unknown CJK family `\CJKttdefault' is being ignored.
+(xeCJK)                
+(xeCJK)                Try to use `\setCJKmonofont[<...>]{<...>}' to define
+(xeCJK)                it.
+
+[15]
+Underfull \hbox (badness 1342) in paragraph at lines 152--157
+\TU/lmr/m/n/10 S. Gao, Y. Yang, X. Fan, H. Zhang, G. Liu,
+
+Underfull \hbox (badness 1484) in paragraph at lines 152--157
+\TU/lmr/m/n/10 tile FeNiCoAlTa alloys with high strength, Na-
+
+Underfull \hbox (badness 2772) in paragraph at lines 167--173
+[]\TU/lmr/m/n/10 S. M. A. A. Alvi, M. Mulukutla, N. Flores,
+[16]
+Underfull \hbox (badness 1838) in paragraph at lines 244--248
+\TU/lmr/m/n/10 Science 13 (4) (2026) 963–985.  []$[][][] [] [][] [] [][][][] []
+
+
+Underfull \hbox (badness 1783) in paragraph at lines 250--255
+\TU/lmr/m/n/10 chine learning and data augmentation, Physical
+
+Underfull \hbox (badness 1019) in paragraph at lines 257--264
+[]\TU/lmr/m/n/10 A. Oñate, H. Seidou, J. Tchoufang-Tchuindjang,
+
+Underfull \hbox (badness 10000) in paragraph at lines 257--264
+\TU/lmr/m/n/10 V. Tuninetti, A. Miranda, J. P. Sanhueza,
+[17]
+Underfull \hbox (badness 1092) in paragraph at lines 356--362
+\TU/lmr/m/n/10 high-entropy alloys through CALPHAD, machine
+
+Underfull \hbox (badness 2818) in paragraph at lines 371--376
+[]\TU/lmr/m/n/10 Q.-J. Li, H. Sheng, E. Ma, Strengthening in
+
+Underfull \hbox (badness 10000) in paragraph at lines 413--417
+[]\TU/lmr/m/n/10 M. Greenacre, Compositional data analy-
+
+Underfull \hbox (badness 10000) in paragraph at lines 413--417
+\TU/lmr/m/n/10 sis, Annual Review of Statistics and Its
+
+Underfull \hbox (badness 10000) in paragraph at lines 413--417
+\TU/lmr/m/n/10 Application 8 (1) (2021) 271–299.  []$[][][] []
+) [18] (./main_elsevier.aux) )
+(see the transcript file for additional information)
+Output written on main_elsevier.xdv (20 pages, 719812 bytes).
+Transcript written on main_elsevier.log.
+Latexmk: Getting log file 'main_elsevier.log'
+Latexmk: Examining 'main_elsevier.fls'
+Latexmk: Examining 'main_elsevier.log'
+Latexmk: Found input bbl file 'main_elsevier.bbl'
+Latexmk: Log file says output to 'main_elsevier.xdv'
+Latexmk: Using bibtex to make bibliography file(s).
+  ===Source file 'main_elsevier.bbl' for 'xelatex'
+Latexmk: Found bibliography file(s):
+  ./bib/references.bib
+Latexmk: applying rule 'xdvipdfmx'...
+Rule 'xdvipdfmx':  Reasons for rerun
+Changed files or newly in use/created:
+  main_elsevier.xdv
+Category 'changed_source_rules':
+  xelatex
+
+------------
+Run number 1 of rule 'xdvipdfmx'
+------------
+------------
+Running 'xdvipdfmx -E -o "main_elsevier.pdf"  "main_elsevier.xdv"'
+------------
+main_elsevier.xdv -> main_elsevier.pdf
+[1][2][3
+xdvipdfmx:warning: Object @page.1 already defined.
+][4
+xdvipdfmx:warning: Object @page.2 already defined.
+][5][6][7][8][9][10][11][12][13][14][15][16][17][18][19][20]
+72782483 bytes written
+Latexmk: All targets (main_elsevier.xdv main_elsevier.pdf) are up-to-date
+
+Reverting Windows console CPs to (in,out) = (936,65001)
