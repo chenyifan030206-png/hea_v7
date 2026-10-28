@@ -48,6 +48,10 @@ def verify():
     pointer=base64.b64decode(t.api.gh('/git/blobs/'+blob)['content']).decode()
     expected=t.sha(t.A/'remote_build/main_elsevier.pdf');assert 'oid sha256:'+expected in pointer
     rec.update({'head_sha':commit,'pr1_and_pr2_open_unmerged':True,'pdf_sha256_lfs_oid':expected,'pdf_bytes':(t.A/'remote_build/main_elsevier.pdf').stat().st_size,'remote_lfs_pointer_verified':True,'full_remote_pdf_redownloaded':False,'ci_check_runs':len(t.api.gh('/commits/'+commit+'/check-runs')['check_runs'])})
+    formal=t.A/'BUILD_formal.json'
+    if formal.exists():
+        f=json.loads(formal.read_text());assert f['success'] and t.sha(t.L/'main_elsevier.pdf')==f['pdf_sha256']
+        rec.update({'formal_default_pdf_updated':True,'formal_default_pdf_sha256':f['pdf_sha256'],'formal_pages':f['pages'],'formal_counts':f['counts']})
     t.js('PUBLICATION_RECEIPT.json',rec);print(json.dumps(rec))
 
 if __name__=='__main__':{'prepare':prepare,'check':check,'pr':pr,'verify':verify}[sys.argv[1]]()

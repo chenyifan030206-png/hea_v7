@@ -1,0 +1,27 @@
+{
+  "pr_url": "https://github.com/chenyifan030206-png/hea_v7/pull/3",
+  "number": 3,
+  "draft": true,
+  "merged": false,
+  "head_sha": "a891bdfd57800291ddc5b029c7a1e4433a570064",
+  "base": "review/s35-polish-20261028",
+  "pr1_and_pr2_open_unmerged": true,
+  "pdf_sha256_lfs_oid": "6ad1ccc9eba4d78caf11aef79870b91bd6000ac8ebb868a2c71c0697b5e68605",
+  "pdf_bytes": 65607281,
+  "remote_lfs_pointer_verified": true,
+  "full_remote_pdf_redownloaded": false,
+  "ci_check_runs": 0,
+  "formal_default_pdf_updated": true,
+  "formal_default_pdf_sha256": "e9c01bf5528f9a16f5ecebc465acff7589944f5129059eb29b8baf60ecc97abb",
+  "formal_pages": 21,
+  "formal_counts": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 19,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  }
+}

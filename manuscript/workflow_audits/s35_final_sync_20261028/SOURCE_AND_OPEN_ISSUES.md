@@ -1,6 +1,6 @@
 # Source and scientific boundaries
 
-Fresh formal source fully compiled to audit-local temporary PDF; default formal PDF remains reader-locked and has NOT been updated.
+Default formal PDF updated and checked.
 
 GO for exact approved3.5 synchronization only. Local3.1-3.4 prefix preserved byte-for-byte, including approved3.4. PR2 already contains this exact3.5; publication adds audit/build results on a child branch, not a duplicate rewrite. Original repository retains its other historically older subsections. No whole Methods transplant.
 

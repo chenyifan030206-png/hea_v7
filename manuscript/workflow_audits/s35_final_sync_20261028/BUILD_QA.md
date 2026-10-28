@@ -1,13 +1,12 @@
 # Build QA
 
-Fresh formal source fully compiled to audit-local temporary PDF; default formal PDF remains reader-locked and has NOT been updated.
+Default formal PDF updated and checked.
 
 ## Formal source
 ```json
 {
-  "formal_source_compiled": true,
-  "default_pdf_updated": false,
-  "reason": "Default PDF write blocked by reader; compiled fresh formal source to an audit-local temporary output",
+  "mode": "formal",
+  "success": true,
   "commands": [
     {
       "command": [
@@ -51,11 +50,12 @@ Fresh formal source fully compiled to audit-local temporary PDF; default formal 
     },
     {
       "command": [
-        "xdvipdfmx",
-        "-E",
-        "-o",
-        "C:\\Users\\user\\Desktop\\科研小论文\\hea_v7\\manuscript\\workflow_audits\\s35_final_sync_20261028\\.local_backups\\formal_compiled_pending.pdf",
-        "main_elsevier.xdv"
+        "latexmk",
+        "-xelatex",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "main_elsevier.tex"
       ],
       "exit_code": 0
     }
@@ -71,7 +71,25 @@ Fresh formal source fully compiled to audit-local temporary PDF; default formal 
     "overfull_vbox": 2,
     "missing_characters": 0
   },
-  "pending_pdf_sha256": "4c76809f385263baede67141064f8a1070bf2fed8e9fb8d9be35a352f12a7788"
+  "citation_keys": 73,
+  "first_use_order": true,
+  "new_citation_numbers": {
+    "Li2022_DomainConstrainedHEA": 29,
+    "Zeng2022_ConstrainedHEAInverseDesign": 30
+  },
+  "s34_labels": [
+    "eq:vc_percentile_rank",
+    "eq:vc_objective_scores",
+    "eq:vc_profile_score",
+    "tab:vc_reference_profiles",
+    "eq:vc_window_deviation",
+    "eq:vc_penalty",
+    "eq:vc_perturbed_score",
+    "eq:vc_consensus_score"
+  ],
+  "pdf_sha256": "e9c01bf5528f9a16f5ecebc465acff7589944f5129059eb29b8baf60ecc97abb",
+  "pdf_bytes": 72789073,
+  "temporary_jobname": false
 }
 ```
 
