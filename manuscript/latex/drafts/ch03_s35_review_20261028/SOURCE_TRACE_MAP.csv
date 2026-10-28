@@ -11,3 +11,6 @@ item,source,status,confidence
 "Tensile thickness 1.5 mm width 2 mm speed 0.8 mm/min","formal_PDF_EXTRACTED.txt",formal manuscript source only,medium
 "Tensile gauge length; independent specimen count","raw tensile reports required",unverified,pending
 "Powder route / COA / actual mixing","experimental_feedback_candidate_route_v1_20260720/POWDER_ASSUMPTION_AND_COA_STATUS.md",provisional recipe only,pending
+"Cladding layer count = 3","author-approved 2026-10-28 Section 3.5 text","user-confirmed exact count",high
+"Cladding thickness >= 6 mm","author-approved 2026-10-28 Section 3.5 text","user-confirmed threshold; original thickness record pending",author-confirmed
+"Wire-cut dogbone tensile specimens","author-approved 2026-10-28 Section 3.5 text","user-confirmed cutting method and shape",high
