@@ -1,0 +1,85 @@
+{
+  "pages": 20,
+  "citations": [
+    {
+      "key": "SmallDataMaterialsML2023",
+      "rendered_number": 28,
+      "doi": "10.1038/s41524-023-01000-z",
+      "version": "remote"
+    },
+    {
+      "key": "Alvi2025_UncertaintyAwareHEA",
+      "rendered_number": 19,
+      "doi": "10.1038/s41524-025-01811-2",
+      "version": "remote"
+    },
+    {
+      "key": "CompositionHardnessHEA2023",
+      "rendered_number": 29,
+      "doi": "10.1016/j.jallcom.2023.171735",
+      "version": "remote"
+    },
+    {
+      "key": "Liu2025_MLCladdingStrengthDuctility",
+      "rendered_number": 30,
+      "doi": "10.1016/j.msea.2025.148788",
+      "version": "remote"
+    },
+    {
+      "key": "Guo2025MLPhaseFramework",
+      "rendered_number": 31,
+      "doi": "10.1007/s40745-025-00657-1",
+      "version": "remote"
+    },
+    {
+      "key": "Wu2025GANPhasePrediction",
+      "rendered_number": 32,
+      "doi": "10.1039/D4CP04496G",
+      "version": "remote"
+    },
+    {
+      "key": "B2AnalyticalParameterHEA2025",
+      "rendered_number": 33,
+      "doi": "10.1016/j.jallcom.2025.179950",
+      "version": "remote"
+    }
+  ],
+  "relevant_labels": [
+    {
+      "label": "tab:vc_reference_profiles",
+      "physical_page": 9,
+      "aux": "{{3}{7}{Weight coefficients of the five screening indicators for different reference profiles}{table.caption.6}{}}"
+    },
+    {
+      "label": "tab:validation_alloy_compositions",
+      "physical_page": 9,
+      "aux": "{{4}{7}{Nominal chemical compositions of the four validation alloys (at.\\%)}{table.caption.7}{}}"
+    },
+    {
+      "label": "subsec:data_task_role",
+      "physical_page": 10,
+      "aux": "{{4.1}{8}{Data adequacy and task-role support}{subsection.4.1}{}}"
+    },
+    {
+      "label": "subsec:surrogate_performance",
+      "physical_page": 10,
+      "aux": "{{4.2}{8}{Feature-optimized surrogate performance and final out-of-fold diagnostics}{subsection.4.2}{}}"
+    },
+    {
+      "label": "fig:data_task_role",
+      "physical_page": 11,
+      "aux": "{{4}{9}{Dataset coverage and task-role support for Fe--Co--Ni--Cr--Al--Ti alloy screening. (a) Parallel-coordinate representation of task records across elemental concentrations and Al/Ti-derived composition descriptors. Thin trajectories denote individual records, shaded regions indicate task-level coverage, and bold curves summarize task-wise central trends. (b) Violin and strip distributions of the mechanical responses used to define hardness, strength, and ductility task lines; dashed lines mark the working thresholds for HV-high, YS-high, UTS-high, and EL-good. (c) Phase-label coverage in the phase-risk dataset. The outer ring reports the size of each phase label, internal links indicate label co-occurrence within multilabel records, and the inset summarizes positive-record counts for the phase labels}{figure.caption.8}{}}"
+    },
+    {
+      "label": "fig:feature_optimization_gain",
+      "physical_page": 12,
+      "aux": "{{5}{10}{Feature-optimization gain in the task-wise surrogate response layer. Each horizontal bar is decomposed into the FS0 primary metric and the OOF gain obtained after feature engineering. Numbers inside the bars indicate the descriptor reduction from the FS0 feature pool to the task-specific feature subset. HV regression is evaluated by \\(R^{2}\\), the binary threshold tasks by PR-AUC, and the multilabel phase-risk task by micro PR-AUC}{figure.caption.9}{}}"
+    },
+    {
+      "label": "fig:surrogate_oof_diagnostics",
+      "physical_page": 13,
+      "aux": "{{6}{11}{Final out-of-fold diagnostics of the feature-optimized task-wise surrogate models. (a1) HV regression parity and residual analysis based on out-of-fold predictions for literature-derived HV records. (a2) HV-high precision--recall, ROC, calibration and confusion-matrix diagnostics. (b1,b2) UTS-high and YS-high diagnostics for strength-threshold responses. (c) EL-good diagnostics for the ductility-safety response. (d) Multilabel phase-risk diagnostics, including label-wise PR-AUC, label prevalence, prevalence-dependent response behaviour and micro-average PR/ROC performance. The panels establish the task-response layer used for downstream evidence-line construction}{figure.caption.10}{}}"
+    }
+  ],
+  "full_page_render_count": 20
+}

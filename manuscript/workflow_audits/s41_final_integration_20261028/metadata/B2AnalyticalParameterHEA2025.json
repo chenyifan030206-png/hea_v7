@@ -1,0 +1,131 @@
+{
+  "DOI": "10.1016/j.jallcom.2025.179950",
+  "title": [
+    "New analytical parameters for B2 phase prediction as a complement to multiclass phase prediction using machine learning in multicomponent alloys: A computational approach with experimental validation"
+  ],
+  "author": [
+    {
+      "given": "Angelo",
+      "family": "Oñate",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Herrim",
+      "family": "Seidou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jérome",
+      "family": "Tchoufang-Tchuindjang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Víctor",
+      "family": "Tuninetti",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alejandra",
+      "family": "Miranda",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Juan Pablo",
+      "family": "Sanhueza",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Anne",
+      "family": "Mertens",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Journal of Alloys and Compounds"
+  ],
+  "volume": "1022",
+  "issue": null,
+  "page": "179950",
+  "article-number": "179950",
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        4
+      ]
+    ]
+  },
+  "published-online": null,
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        4
+      ]
+    ]
+  },
+  "URL": "https://doi.org/10.1016/j.jallcom.2025.179950",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0925838825015087?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0925838825015087?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ]
+}

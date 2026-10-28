@@ -1,0 +1,7 @@
+# Precheck
+
+Pinned handoff2515c4bb0fbd10b3fe17d0297f39d747c374cfc0 read directly from GitHub. Author SHA2565e7db7253f5b1306ee42a7bc754d12e03a80c09b91e6d0549f32e494e8b13e4d verified. Formal21-page baseline backed up before edits. Formal Methods3.4/3.5 and single-column Table4 inspected and preserved. Formal references.bib had no conflict markers; older transport baseline had an empty HEAD conflict side and historical entries on its other side. Full diff separates its cleanup. No source-first overwrite from snapshot.
+
+Read project handoff, active Introduction/Methods/Results, current planning maps, writer/literature/citation/metadata skills and author handoff. Results-writing skill and three references were read from pinned handoff because absent locally; copies archived without installing over source governance. Quantitative writing standard absent locally was read from the prior immutable S34 remote archive. Historical plans still mention seven-VC/coherent mechanisms; latest dated handoff excludes that mechanism and governs current A-D; no obsolete wording restored.
+
+One isolated exact-PR staging build was attempted before dependency staging completed, then another lacked its BibTeX database because .fls does not list BibTeX inputs. Both stopped, no formal source affected. Dependency manifest explicitly includes bib/references.bib now; only final successful results are accepted. Raw failed logs were overwritten by final command logs; this paragraph preserves the error provenance rather than claiming all trials succeeded.

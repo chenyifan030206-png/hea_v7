@@ -1,0 +1,18 @@
+{
+  "pages": 21,
+  "trial": "FloatBarrier at end4.1; author prose untouched; no production edit",
+  "locations": [
+    {
+      "label": "subsec:data_task_role",
+      "physical_page": 10
+    },
+    {
+      "label": "fig:data_task_role",
+      "physical_page": 11
+    },
+    {
+      "label": "subsec:surrogate_performance",
+      "physical_page": 11
+    }
+  ]
+}

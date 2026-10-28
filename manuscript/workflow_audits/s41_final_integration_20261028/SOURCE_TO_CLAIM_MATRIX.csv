@@ -1,0 +1,9 @@
+﻿claim,source_and_columns,verification_and_boundary
+composition coverage and task median/IQR,FIG4A_MEMBERSHIP_AUDIT.csv;FIG4A_QUANTILE_BIAS.csv,BLOCKED for full-task representation; no data repair authorized
+"HV530,min94.7,max1183,positive159/530=30%","data/releases/performance_hv_regression.csv;performance_hv_high_cls.csv:target_value,label",verified; labels exactly match >=586
+"YS1067,UTS538,working thresholds1170/1344","performance_ys_high_cls.csv;performance_uts_high_cls.csv:target_value,label","verified positives322/1067 and162/538,about30%"
+"EL617,threshold27.5%,sufficient local density","performance_elong_good_cls.csv:target_value,composition_fingerprint_1e-3","count verified; +/-1pp13/617,+/-2.5pp41/617;sufficiency undefined"
+"SS4090,BCC2465,FCC2106,IM1616,B2448,Laves207,L12176,Sigma64",data/releases/phase_risk_internal.csv:*_present,verified; multilabel counts not mutually exclusive
+phase-label cooccurrence,phase_risk_internal.csv:indicator intersections;plot_fig4_coverage_v4.py:cooc_mat,supported locally; external multiclass papers are contextual not direct proof
+multiobjective task-learning advantage,formal Methods3.3;CompositionHardness andLiu publisher evidence,"wording risk:separate surrogates,not joint trained model"
+dataset meets screening input requirements,all release counts and source/label coverage,author-approved interpretation preserved;cannot certify adequacy from size alone whileFig4a biased

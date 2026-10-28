@@ -1,0 +1,6 @@
+﻿threshold_percent,half_width_percentage_points,lower_inclusive,upper_inclusive,n_records,fraction_of_617,unique_source_compositions,interpretation
+27.5,0,27.5,27.5,1,0.0016207455429497568,1,descriptive count only; no predeclared criterion for sufficient density
+27.5,0.5,27.0,28.0,10,0.01620745542949757,10,descriptive count only; no predeclared criterion for sufficient density
+27.5,1,26.5,28.5,13,0.02106969205834684,12,descriptive count only; no predeclared criterion for sufficient density
+27.5,2.5,25.0,30.0,41,0.06645056726094004,31,descriptive count only; no predeclared criterion for sufficient density
+27.5,5,22.5,32.5,75,0.12155591572123177,53,descriptive count only; no predeclared criterion for sufficient density

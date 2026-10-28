@@ -1,0 +1,11 @@
+--- before/bib/references.bib
++++ after/bib/references.bib
+@@ -855,7 +855,7 @@
+ }
+ 
+ @article{B2AnalyticalParameterHEA2025,
+-  author = {O帽ate, Angelo and Seidou, Herrim and Tchoufang-Tchuindjang, J茅rome and Tuninetti, V铆ctor and Miranda, Alejandra and Sanhueza, Juan Pablo and Mertens, Anne},
++  author = {O{\~n}ate, Angelo and Seidou, Herrim and Tchoufang-Tchuindjang, J{\'e}rome and Tuninetti, V{\'i}ctor and Miranda, Alejandra and Sanhueza, Juan Pablo and Mertens, Anne},
+   title = {New analytical parameters for B2 phase prediction as a complement to multiclass phase prediction using machine learning in multicomponent alloys: A computational approach with experimental validation},
+   journal = {Journal of Alloys and Compounds},
+   year = {2025},

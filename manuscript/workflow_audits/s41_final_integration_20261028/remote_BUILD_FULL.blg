@@ -1,0 +1,48 @@
+This is BibTeX, Version 0.99e (TeX Live 2026)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main_elsevier.aux
+The style file: elsarticle-num.bst
+Database file #1: bib/references.bib
+Warning--empty pages in Lundberg2017_SHAP
+You've used 57 entries,
+            2952 wiz_defined-function locations,
+            1079 strings with 21087 characters,
+and the built_in function-call counts, 19011 in all, are:
+= -- 1728
+> -- 1008
+< -- 0
++ -- 374
+- -- 317
+* -- 1658
+:= -- 2840
+add.period$ -- 114
+call.type$ -- 57
+change.case$ -- 57
+chr.to.int$ -- 0
+cite$ -- 58
+duplicate$ -- 456
+empty$ -- 1816
+format.name$ -- 371
+if$ -- 4651
+int.to.chr$ -- 0
+int.to.str$ -- 57
+missing$ -- 57
+newline$ -- 236
+num.names$ -- 57
+pop$ -- 257
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 1142
+stack$ -- 0
+substring$ -- 773
+swap$ -- 170
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 1
+while$ -- 119
+width$ -- 59
+write$ -- 577
+(There was 1 warning)

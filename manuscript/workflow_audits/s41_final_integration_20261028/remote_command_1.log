@@ -1,0 +1,539 @@
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex)
+ restricted \write18 enabled.
+entering extended mode
+(./main_elsevier.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2026-03-20>
+(c:/texlive/2026/texmf-dist/tex/latex/elsarticle/elsarticle.cls
+Document Class: elsarticle 2026/01/09, 3.5: Elsevier Ltd
+(c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty
+(c:/texlive/2026/texmf-dist/tex/latex/lm/t1lmr.fd))
+(c:/texlive/2026/texmf-dist/tex/latex/l3kernel/expl3.sty
+(c:/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-xetex.def))
+(c:/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(c:/texlive/2026/texmf-dist/tex/latex/base/size10.clo))
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/graphics.sty
+(c:/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(c:/texlive/2026/texmf-dist/tex/latex/graphics-def/xetex.def)))
+(./main_elsevier.spl) (c:/texlive/2026/texmf-dist/tex/latex/natbib/natbib.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty
+(c:/texlive/2026/texmf-dist/tex/generic/iftex/ifvtex.sty
+(c:/texlive/2026/texmf-dist/tex/generic/iftex/iftex.sty)))
+(c:/texlive/2026/texmf-dist/tex/latex/base/fleqn.clo))
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/txfonts.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amstext.sty
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(c:/texlive/2026/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/tools/array.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/tools/tabularx.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/sttools/stfloats.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/placeins/placeins.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty
+(c:/texlive/2026/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(c:/texlive/2026/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(c:/texlive/2026/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(c:/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/hyperref/nameref.sty
+(c:/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(c:/texlive/2026/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(c:/texlive/2026/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(c:/texlive/2026/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/hyperref/puenc.def)
+(c:/texlive/2026/texmf-dist/tex/latex/url/url.sty)
+(c:/texlive/2026/texmf-dist/tex/generic/bitset/bitset.sty
+(c:/texlive/2026/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(c:/texlive/2026/texmf-dist/tex/latex/hyperref/hxetex.def
+(c:/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(c:/texlive/2026/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(c:/texlive/2026/texmf-dist/tex/latex/caption/caption.sty
+(c:/texlive/2026/texmf-dist/tex/latex/caption/caption3.sty
+(c:/texlive/2026/texmf-dist/tex/latex/caption/caption-elsarticle.sto)))
+(c:/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK.sty
+(c:/texlive/2026/texmf-dist/tex/latex/ctex/ctexhook.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/l3packages/xtemplate/xtemplate.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.sty
+(c:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+(c:/texlive/2026/texmf-dist/tex/latex/base/fontenc.sty)
+(c:/texlive/2026/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(c:/texlive/2026/texmf-dist/tex/xelatex/xecjk/xeCJK.cfg))
+(./styles/journal_macros.tex) (./styles/notation.tex) (./main_elsevier.aux)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/omltxmi.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/omstxsy.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/omxtxex.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/utxexa.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(./main_elsevier.out) (./main_elsevier.out) [1] [2]
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/ot1txr.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/utxmia.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(c:/texlive/2026/texmf-dist/tex/latex/txfonts/utxsyc.fd)
+(./sections/01_introduction.tex
+
+Package natbib Warning: Citation `Jiang2017_UltrastrongSteel' on page 1 undefin
+ed on input line 4.
+
+
+Package natbib Warning: Citation `Li2023_Ductile2GPaSteels' on page 1 undefined
+ on input line 4.
+
+
+Package natbib Warning: Citation `He2016_PrecipitationHEA' on page 1 undefined 
+on input line 4.
+
+
+Package natbib Warning: Citation `Liang2018_CoherentNanoprecipitates' on page 1
+ undefined on input line 4.
+
+
+Package natbib Warning: Citation `Yang2021_BifunctionalNanoprecipitates' on pag
+e 1 undefined on input line 4.
+
+
+Package natbib Warning: Citation `Yeh2004_HEA' on page 1 undefined on input lin
+e 6.
+
+
+Package natbib Warning: Citation `Cantor2004_Equiatomic' on page 1 undefined on
+ input line 6.
+
+
+Package natbib Warning: Citation `MaLiu2024_ChemicalInhomogeneity' on page 1 un
+defined on input line 6.
+
+
+Package natbib Warning: Citation `Li2016_TRIPHEA' on page 1 undefined on input 
+line 6.
+
+
+Package natbib Warning: Citation `MaWu2019_HeterogeneityStrengthDuctility' on p
+age 1 undefined on input line 6.
+
+
+Package natbib Warning: Citation `Joseph2022_AlTiWindow' on page 1 undefined on
+ input line 8.
+
+
+Package natbib Warning: Citation `Joseph2021_ComputationalAlCoCrFeNiTi' on page
+ 1 undefined on input line 8.
+
+
+Package natbib Warning: Citation `Xu2022_CoCrFeNiAlTiPrecipitation' on page 1 u
+ndefined on input line 8.
+
+
+Package natbib Warning: Citation `Wen2019_HEAML' on page 1 undefined on input l
+ine 10.
+
+
+Package natbib Warning: Citation `Rao2022_MLHEADiscovery' on page 1 undefined o
+n input line 10.
+
+
+Package natbib Warning: Citation `Sohail2025_FeNiCoAlTaML' on page 1 undefined 
+on input line 10.
+
+
+Underfull \hbox (badness 5133) in paragraph at lines 10--11
+\TU/lmr/m/n/10 strength-threshold evidence\TU/SimSun(0)/m/n/10 、| \TU/lmr/m/n/1
+0 ductility-safety evidence\TU/SimSun(0)/m/n/10 、|
+
+Package natbib Warning: Citation `Gong2023_LaserCladdingOverview' on page 1 und
+efined on input line 12.
+
+
+Package natbib Warning: Citation `Kaspar2023_LaserCladdedAlCoCrFeNiTi' on page 
+1 undefined on input line 12.
+
+
+Package natbib Warning: Citation `Liang2018_CoherentNanoprecipitates' on page 1
+ undefined on input line 12.
+
+
+Package natbib Warning: Citation `Yang2021_BifunctionalNanoprecipitates' on pag
+e 1 undefined on input line 12.
+
+) (./sections/02_collaborative_screening_framework.tex
+
+Package natbib Warning: Citation `Alvi2025_UncertaintyAwareHEA' on page 1 undef
+ined on input line 4.
+
+
+Package natbib Warning: Citation `Wen2019_HEAML' on page 1 undefined on input l
+ine 4.
+
+
+Package natbib Warning: Citation `Solomou2018_MultiObjectiveBayesianMaterialsDi
+scovery' on page 1 undefined on input line 4.
+
+[1] (./figures/fig1/fig1_framework.tex)) (./sections/03_materials_methods.tex
+
+Package natbib Warning: Citation `Alvi2025_UncertaintyAwareHEA' on page 2 undef
+ined on input line 7.
+
+
+Package natbib Warning: Citation `Dunn2020_Matbench' on page 2 undefined on inp
+ut line 34.
+
+
+Package natbib Warning: Citation `Qi2022_HEAIntermetallicML' on page 2 undefine
+d on input line 34.
+
+[2] (./figures/fig2/fig2_descriptor_feature.tex) [3] [4]
+
+Package natbib Warning: Citation `Saito2015_PrecisionRecall' on page 5 undefine
+d on input line 105.
+
+(./figures/fig3/fig3_model_benchmark.tex)
+
+Package natbib Warning: Citation `Breiman2001_RandomForests' on page 5 undefine
+d on input line 136.
+
+
+Package natbib Warning: Citation `Geurts2006_ExtraTrees' on page 5 undefined on
+ input line 136.
+
+
+Package natbib Warning: Citation `Li2022_DomainConstrainedHEA' on page 5 undefi
+ned on input line 167.
+
+
+Package natbib Warning: Citation `Zeng2022_ConstrainedHEAInverseDesign' on page
+ 5 undefined on input line 167.
+
+[5] [6] [7]) (./sections/04_results_discussion.tex
+
+Package natbib Warning: Citation `SmallDataMaterialsML2023' on page 8 undefined
+ on input line 7.
+
+
+Package natbib Warning: Citation `Alvi2025_UncertaintyAwareHEA' on page 8 undef
+ined on input line 7.
+
+(./figures/fig4/fig4_data_task_role.tex)
+
+Package natbib Warning: Citation `CompositionHardnessHEA2023' on page 8 undefin
+ed on input line 13.
+
+
+Package natbib Warning: Citation `Liu2025_MLCladdingStrengthDuctility' on page 
+8 undefined on input line 13.
+
+
+Package natbib Warning: Citation `Guo2025MLPhaseFramework' on page 8 undefined 
+on input line 15.
+
+
+Package natbib Warning: Citation `Wu2025GANPhasePrediction' on page 8 undefined
+ on input line 15.
+
+
+Package natbib Warning: Citation `B2AnalyticalParameterHEA2025' on page 8 undef
+ined on input line 15.
+
+
+Package natbib Warning: Citation `MatFold2025' on page 8 undefined on input lin
+e 22.
+
+
+Package natbib Warning: Citation `Hu2024FeatureFilter' on page 8 undefined on i
+nput line 22.
+
+
+Package natbib Warning: Citation `Zhang2024SmallSampleML' on page 8 undefined o
+n input line 22.
+
+(./figures/fig5/fig5.tex)
+
+Package natbib Warning: Citation `Wang2025TwoStepHEAPhase' on page 8 undefined 
+on input line 26.
+
+
+Package natbib Warning: Citation `Zhao2024DescriptorPhaseMap' on page 8 undefin
+ed on input line 26.
+
+
+Package natbib Warning: Citation `Guo2025MLPhaseFramework' on page 8 undefined 
+on input line 26.
+
+[8] (./figures/fig6/fig6.tex) [9]
+
+Package natbib Warning: Citation `Li2016_TRIPHEA' on page 10 undefined on input
+ line 34.
+
+
+Package natbib Warning: Citation `MaWu2019_HeterogeneityStrengthDuctility' on p
+age 10 undefined on input line 34.
+
+
+Package natbib Warning: Citation `George2019_NatRev' on page 10 undefined on in
+put line 34.
+
+
+Package natbib Warning: Citation `Liu2024HEAPhaseFraction' on page 10 undefined
+ on input line 36.
+
+
+Package natbib Warning: Citation `Umoru2026HEAPhaseML' on page 10 undefined on 
+input line 36.
+
+
+Package natbib Warning: Citation `Wu2025GANPhasePrediction' on page 10 undefine
+d on input line 36.
+
+
+Package natbib Warning: Citation `Lundberg2017_SHAP' on page 10 undefined on in
+put line 43.
+
+
+Package natbib Warning: Citation `Chen2023_ShapleyAttribution' on page 10 undef
+ined on input line 43.
+
+
+Package natbib Warning: Citation `Varvenne2016_StrengtheningFCC' on page 10 und
+efined on input line 45.
+
+
+Package natbib Warning: Citation `Maresca2020_EdgeStrengtheningRHEA' on page 10
+ undefined on input line 45.
+
+
+Package natbib Warning: Citation `Lee2021_EdgeDislocationRHEA' on page 10 undef
+ined on input line 45.
+
+
+Package natbib Warning: Citation `George2019_NatRev' on page 10 undefined on in
+put line 45.
+
+
+Package natbib Warning: Citation `Zhang2008_SolidSolutionRules' on page 10 unde
+fined on input line 47.
+
+
+Package natbib Warning: Citation `Varvenne2016_StrengtheningFCC' on page 10 und
+efined on input line 47.
+
+
+Package natbib Warning: Citation `Maresca2020_EdgeStrengtheningRHEA' on page 10
+ undefined on input line 47.
+
+
+Package natbib Warning: Citation `He2025_BCCFCC_RHEA' on page 10 undefined on i
+nput line 47.
+
+[10]
+
+LaTeX Warning: Text page 11 contains only floats.
+
+
+Overfull \vbox (5.6866pt too high) has occurred while \output is active
+
+LaTeX Warning: Text page 11 contains only floats.
+
+
+Overfull \vbox (5.6866pt too high) has occurred while \output is active
+[11] (./figures/fig7/fig7.tex)
+
+Package natbib Warning: Citation `Zhang2008_SolidSolutionRules' on page 12 unde
+fined on input line 51.
+
+
+Package natbib Warning: Citation `Guo2011_VEC' on page 12 undefined on input li
+ne 51.
+
+
+Package natbib Warning: Citation `He2025_BCCFCC_RHEA' on page 12 undefined on i
+nput line 51.
+
+
+Package natbib Warning: Citation `Li2016_TRIPHEA' on page 12 undefined on input
+ line 59.
+
+
+Package natbib Warning: Citation `MaWu2019_HeterogeneityStrengthDuctility' on p
+age 12 undefined on input line 59.
+
+
+Package natbib Warning: Citation `George2019_NatRev' on page 12 undefined on in
+put line 59.
+
+
+Package natbib Warning: Citation `Li2019_LCOStrengthening' on page 12 undefined
+ on input line 59.
+
+
+Package natbib Warning: Citation `Guo2011_VEC' on page 12 undefined on input li
+ne 61.
+
+
+Package natbib Warning: Citation `Zhao2024DescriptorPhaseMap' on page 12 undefi
+ned on input line 61.
+
+
+Package natbib Warning: Citation `Wang2025TwoStepHEAPhase' on page 12 undefined
+ on input line 61.
+
+
+Package natbib Warning: Citation `Maresca2020_EdgeStrengtheningRHEA' on page 12
+ undefined on input line 61.
+
+
+Package natbib Warning: Citation `Lee2021_EdgeDislocationRHEA' on page 12 undef
+ined on input line 61.
+
+
+Package natbib Warning: Citation `He2025_BCCFCC_RHEA' on page 12 undefined on i
+nput line 61.
+
+
+Package natbib Warning: Citation `Zhang2008_SolidSolutionRules' on page 12 unde
+fined on input line 61.
+
+
+Package natbib Warning: Citation `Guo2011_VEC' on page 12 undefined on input li
+ne 61.
+
+
+Package natbib Warning: Citation `Zhao2024DescriptorPhaseMap' on page 12 undefi
+ned on input line 61.
+
+
+Package natbib Warning: Citation `Guo2011_VEC' on page 12 undefined on input li
+ne 63.
+
+
+Package natbib Warning: Citation `Zhao2024DescriptorPhaseMap' on page 12 undefi
+ned on input line 63.
+
+
+Package natbib Warning: Citation `Wang2025TwoStepHEAPhase' on page 12 undefined
+ on input line 63.
+
+
+Package natbib Warning: Citation `Yang2021_BifunctionalNanoprecipitates' on pag
+e 12 undefined on input line 63.
+
+
+Package natbib Warning: Citation `Sohail2025_FeNiCoAlTaML' on page 12 undefined
+ on input line 63.
+
+
+Package natbib Warning: Citation `He2025_BCCFCC_RHEA' on page 12 undefined on i
+nput line 63.
+
+
+Package natbib Warning: Citation `Zhang2008_SolidSolutionRules' on page 12 unde
+fined on input line 63.
+
+
+Package natbib Warning: Citation `Gao2024_LW_RHEA' on page 12 undefined on inpu
+t line 63.
+
+
+Package natbib Warning: Citation `He2025_BCCFCC_RHEA' on page 12 undefined on i
+nput line 63.
+
+
+Package natbib Warning: Citation `Sohail2025_FeNiCoAlTaML' on page 12 undefined
+ on input line 65.
+
+
+Package natbib Warning: Citation `George2019_NatRev' on page 12 undefined on in
+put line 65.
+
+
+Package natbib Warning: Citation `Yang2021_BifunctionalNanoprecipitates' on pag
+e 12 undefined on input line 65.
+
+
+Underfull \hbox (badness 1082) in paragraph at lines 65--66
+\TU/lmr/m/n/10 FCC/BCC stabilizer descriptors \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/
+n/10 refractory-element
+[12]
+Underfull \hbox (badness 7925) in paragraph at lines 67--67
+[]\TU/lmr/m/it/10 Applicability-aware candidate prioritization and
+
+Package natbib Warning: Citation `Merchant2023_ScalingDeepLearningMaterialsDisc
+overy' on page 13 undefined on input line 70.
+
+
+Package natbib Warning: Citation `Rao2022_MLHEADiscovery' on page 13 undefined 
+on input line 70.
+
+
+Package natbib Warning: Citation `Khatamsaz2023_ConstrainedMOBO' on page 13 und
+efined on input line 70.
+
+[13] (./figures/fig8/fig8.tex)
+
+Package natbib Warning: Citation `Aitchison1982_CompositionalData' on page 14 u
+ndefined on input line 74.
+
+
+Package natbib Warning: Citation `Greenacre2021_CompositionalData' on page 14 u
+ndefined on input line 74.
+
+
+Underfull \hbox (badness 1389) in paragraph at lines 74--75
+[]\TU/lmr/m/n/10 Fig. []8[] \TU/SimSun(0)/m/n/10 将 \TU/lmr/m/n/10 75,885 \TU/Si
+mSun(0)/m/n/10 个 \TU/lmr/m/n/10 nominal candidates \TU/SimSun(0)/m/n/10 映 射 到
+
+Package natbib Warning: Citation `Emmerich2018_MultiobjectiveOptimizationTutori
+al' on page 14 undefined on input line 78.
+
+
+Package natbib Warning: Citation `Khatamsaz2023_ConstrainedMOBO' on page 14 und
+efined on input line 78.
+
+
+Package natbib Warning: Citation `Schultz2025_ApplicabilityDomain' on page 14 u
+ndefined on input line 80.
+
+
+Package natbib Warning: Citation `MatFold2025' on page 14 undefined on input li
+ne 80.
+
+
+Underfull \hbox (badness 3954) in paragraph at lines 80--81
+[]\TU/lmr/m/n/10 Applicability-boundary evidence \TU/SimSun(0)/m/n/10 为 \TU/lmr
+/m/n/10 Pareto-ranked
+(./figures/fig9/fig9.tex) [14]
+Underfull \hbox (badness 2126) in paragraph at lines 115--116
+\TU/lmr/m/n/10 ture\TU/SimSun(0)/m/n/10 ，| \TU/lmr/m/n/10 Fig. []8[](c) \TU/Sim
+Sun(0)/m/n/10 引 入 \TU/lmr/m/n/10 applicability-boundary support\TU/SimSun(0)/m/
+n/10 ，|
+
+Underfull \hbox (badness 1430) in paragraph at lines 115--116
+\TU/SimSun(0)/m/n/10 比 较 \TU/lmr/m/n/10 high-strength\TU/SimSun(0)/m/n/10 、| \T
+U/lmr/m/n/10 phase-safe \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/n/10 ductility-preserv
+ing
+) (./sections/05_conclusions.tex) (./main_elsevier.bbl
+
+Package natbib Warning: Empty `thebibliography' environment on input line 8.
+
+)
+
+Package natbib Warning: There were undefined citations.
+
+[15] (./main_elsevier.aux) )
+(see the transcript file for additional information)
+Output written on main_elsevier.xdv (17 pages, 545932 bytes).
+Transcript written on main_elsevier.log.

@@ -1,0 +1,107 @@
+{
+  "DOI": "10.1038/s41524-023-01000-z",
+  "title": [
+    "Small data machine learning in materials science"
+  ],
+  "author": [
+    {
+      "given": "Pengcheng",
+      "family": "Xu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiaobo",
+      "family": "Ji",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5048-6211",
+      "authenticated-orcid": false,
+      "given": "Minjie",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5361-6122",
+      "authenticated-orcid": false,
+      "given": "Wencong",
+      "family": "Lu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "npj Computational Materials"
+  ],
+  "volume": "9",
+  "issue": "1",
+  "page": null,
+  "article-number": "42",
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        3,
+        25
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2023,
+        3,
+        25
+      ]
+    ]
+  },
+  "published-print": null,
+  "URL": "https://doi.org/10.1038/s41524-023-01000-z",
+  "link": [
+    {
+      "URL": "https://www.nature.com/articles/s41524-023-01000-z.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41524-023-01000-z",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41524-023-01000-z.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ]
+}

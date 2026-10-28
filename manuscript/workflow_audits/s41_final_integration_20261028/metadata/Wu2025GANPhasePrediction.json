@@ -1,0 +1,125 @@
+{
+  "DOI": "10.1039/d4cp04496g",
+  "title": [
+    "Enhanced phase prediction of high-entropy alloys through machine learning and data augmentation"
+  ],
+  "author": [
+    {
+      "given": "Song",
+      "family": "Wu",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "School of Materials and Energy, University of Electronic Science and Technology of China, Chengdu 611731, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zihao",
+      "family": "Song",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Materials and Energy, University of Electronic Science and Technology of China, Chengdu 611731, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6094-376X",
+      "authenticated-orcid": false,
+      "given": "Jianwei",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Materials and Energy, University of Electronic Science and Technology of China, Chengdu 611731, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1317-9391",
+      "authenticated-orcid": false,
+      "given": "Xiaobin",
+      "family": "Niu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Materials and Energy, University of Electronic Science and Technology of China, Chengdu 611731, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0491-0592",
+      "authenticated-orcid": false,
+      "given": "Haiyuan",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Materials and Energy, University of Electronic Science and Technology of China, Chengdu 611731, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "container-title": [
+    "Physical Chemistry Chemical Physics"
+  ],
+  "volume": "27",
+  "issue": "2",
+  "page": "717-729",
+  "article-number": null,
+  "published": {
+    "date-parts": [
+      [
+        2025
+      ]
+    ]
+  },
+  "published-online": {
+    "date-parts": [
+      [
+        2025
+      ]
+    ]
+  },
+  "published-print": null,
+  "URL": "https://doi.org/10.1039/d4cp04496g",
+  "link": [
+    {
+      "URL": "http://pubs.rsc.org/en/content/articlepdf/2025/CP/D4CP04496G",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ]
+}

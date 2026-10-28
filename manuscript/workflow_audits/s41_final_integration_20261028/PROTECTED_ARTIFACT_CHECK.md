@@ -1,0 +1,3 @@
+# Protected artifacts
+
+843 current before/after SHA256 records checked. Only authorized Section4.1 source and bibliography differ. Full Methods including3.4/3.5, Introduction, Sections2/5,4.2-4.7, all figure wrappers/images, styles, experimental files under the LaTeX tree, release CSVs, frozen candidate scores and ranking files remain hash-identical. Full inventory:PROTECTED_AFTER.csv. No model loaded or fitted; no retraining,screening,ranking/profile/SHAP recomputation; no experimental source edited; no generated image promoted or figure redrawn. Original dirty author Git checkout was not switched, reset, staged or committed. A clean transport branch receives only scoped patches.

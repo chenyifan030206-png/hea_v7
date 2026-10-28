@@ -1,0 +1,6 @@
+﻿plot_group,true_unique_task_compositions,legacy_first_assigned_compositions,lost_cross_task_membership,legacy_complete_cases_before_minimum_three_gate,legacy_drawn_trajectories,legacy_summary_drawn,correct_membership_complete_cases,true_Ti_zero,true_AlTi_zero,correct_complete_case_fraction
+HV (reg.+high),315,315,0,104,104,True,104,211,54,0.33015873015873015
+YS-high,288,135,153,45,45,True,115,173,74,0.3993055555555556
+UTS-high,181,18,163,12,12,True,85,96,57,0.4696132596685083
+EL-good,204,4,200,1,0,False,71,133,64,0.3480392156862745
+phase-risk,1161,689,472,226,140,True,388,773,259,0.3341946597760551
