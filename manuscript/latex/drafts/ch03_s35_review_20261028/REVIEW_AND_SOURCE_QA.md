@@ -1,17 +1,17 @@
 # Section 3.5 source-preserving review — 2026-10-28
 
 ## Status
-**EDITORIAL DRAFT, not released to active manuscript.** Source of previous polished manuscript text is **formal 21-page PDF extraction**, committed for audit in:
+**AUTHOR-APPROVED SECTION INTEGRATED INTO ACTIVE 03_materials_methods.tex ON review/s35-polish-20261028 BRANCH; not merged, final local formal synchronization pending.** Source of previous polished manuscript text is **formal 21-page PDF extraction**, committed for audit in:
 - \`manuscript/workflow_audits/s34_final_integration_20261028/formal_PDF_EXTRACTED.txt\`, search heading \`3.5. Laser-cladding validation and characterization\` (compiled from local P08 formal text)
 - \`manuscript/workflow_audits/s34_final_integration_20261028/PDF_READABILITY_QA.md\` confirms local formal 3.5 and Table 4
-- GitHub \`manuscript/latex/sections/03_materials_methods.tex\` at PR #1 currently contains **only a placeholder** for 3.5; this is intentionally not overwritten from an extracted PDF without the formal source \`.tex\` and original instrument records.
+- PR #1 retains the old Section 3.5 placeholder. On the separate review branch, the placeholder was replaced after explicit author approval. The more current formal-local P08 source must be synchronized separately by Codex.
 
 ## Scope and changes
 - Reconstruct the already polished formal subsection into natural, concise Chinese while retaining its **actual reported facts**, source order, labels and units.
 - A–D four validation alloys; nominal-at.% table; 316L plate; P/v laser parameters; XRD, OM/SEM, EDS, HV0.2, tensile and post-tensile SEM.
 - Remove redundant planning phrases and defensive “不能/不是” statements; maintain 3.4/3.5 division.
 - Do **not** use earlier historical seven-VC routes, synthetic active-learning results, or coherent nanoprecipitation mechanism.
-- No automatic merge, no overwrite of active 3.4, \`references.bib\`, models, frozen scores, ranking, figures, images or experimental files.
+- No merge, no change to 3.4 or bibliography, models, frozen scores, ranking, figures, images or experimental files.
 
 ## Key verified discrepancy
 - Former formal manuscript says '**每组合金选取 10 个有效压痕**'.
@@ -26,11 +26,11 @@
 
 ## Missing instrument/protocol metadata before formal release
 1. Powder source, purity/particle size, batch numbers, actual mixing procedure and COA for FeCoNiCr prealloy.
-2. Laser equipment model, beam/spot diameter, powder-feed rate, shielding gas and flow, layer count, path overlap and interlayer treatment; identical **set** power and speed alone do not document full process reproducibility.
+2. Laser equipment model, beam/spot diameter, powder-feed rate, shielding gas and flow, path overlap and interlayer treatment. Author-confirmed: three cladding layers and total thickness ≥6 mm, pending original laboratory source.
 3. XRD instrument/model, scan time or scan rate, specimen preparation, phase indexing criteria.
 4. OM/SEM/EDS model, accelerating voltage, calibration/quantification settings; whether composition map gives quantitative at.% mean±SD.
 5. HV0.2 dwell time, location spacing, C/D effective-indent counts, independent sample count per alloy.
-6. Tensile gauge length, full specimen dimensions/shape, strain-measurement definition, number of independent tests and applicable test standard, test-machine/extensometer model.
+6. Tensile gauge length, complete dogbone specimen dimensions (grip length, transition radius), strain-measurement definition, number of independent tests, applicable standard and equipment. Author-confirmed: wire-cut dogbone-shaped tensile specimens.
 7. Whether formal 21-page Section 3.5 text can be recovered verbatim as \`.tex\`; currently only compiled text extraction is available in the repository.
 
 ## Cross-chapter edits excluded
@@ -39,4 +39,11 @@
 - PR #1 is unmerged; new work is on an isolated follow-on review branch from PR #1 HEAD.
 
 ## Build status
-No active LaTeX file or compiled PDF changed in this review. The new isolated 3.5 draft has not been compiled in place. Compilation and rendered-PDF QA are mandatory before integration into the local formal manuscript.
+The active Section 3.5 LaTeX and matching draft have now been updated on the separate review branch. The complete preceding Section 3.1–3.4 prefix was byte-identical after replacement. **No full-document compilation/PDF QA was completed during this GitHub edit.** Codex must compile and visually inspect before merge.
+
+## Author-approved targeted changes (2026-10-28)
+- Three laser-cladding layers, coating thickness ≥6 mm, and wire-cut dogbone-shaped room-temperature tensile specimens: directly authorized by the current user. The user omitted the earlier derived 360 J/mm line-energy wording; it has not been reintroduced.
+- Table 4 converted to unique booktabs table with automatic cross-reference; A-D composition values preserved.
+- Prior formal 21-page PDF is a different, more current baseline. Codex must synchronize the same confirmed edits into its local Section 3.5 without overwriting any unrelated local revisions.
+- Old n=10-for-all HV0.2 conflict corrected by recording per-alloy valid indentation counts; archived A n=20, B n=10. C/D require original data.
+- No build is claimed; audit current until compile and review complete.
