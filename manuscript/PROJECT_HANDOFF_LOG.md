@@ -675,6 +675,15 @@ The entries below are retained as historical audit records. If their route, subs
 - Current four A--D experiment anchors alone are manuscript-facing; D has Ni/(Al+Ti) = 34/6 > 5.0 and must not be claimed to belong to the tightened window. Current §1E of this handoff excludes coherent nanoprecipitation even if `AGENTS.md` retains old wording.
 - This preparation changed only new draft/handoff/audit files and this log. Active `03_materials_methods.tex`, `references.bib`, all frozen data/models/scores/rankings, figures and experimental files remain untouched. No screening rerun or compilation performed; Codex is assigned final manuscript edits, citation checks, compiled PDF QA and a reviewable PR.
 
+### Author-approved Section 3.5 integrated on review branch (2026-10-28)
+
+- User supplied a complete final Chinese Section 3.5 and explicitly requested its insertion into the formal manuscript. This version has been committed **only** on follow-on branch `review/s35-polish-20261028`, based on the unmerged PR #1 head.
+- `manuscript/latex/sections/03_materials_methods.tex`: replaced only the old Section 3.5 placeholder; full Section 3.1–3.4 prefix confirmed byte-identical. `manuscript/latex/drafts/ch03_s35_review_20261028/SECTION_3_5_REVISED_DRAFT.tex` carries identical approved text. Other source and frozen scientific artifacts unchanged.
+- New author-confirmed facts: **three laser-cladding layers**, **cladding thickness ≥6 mm**, **wire-cut dogbone-shaped tensile specimens**. The four A–D at.% compositions, 316L substrate, 1800 W / 5 mm/s, XRD/SEM/EDS/HV0.2/tensile settings follow the user's submitted final passage. User omitted previously derived line-energy sentence; the new approved version follows the omission.
+- Earlier formal local Methods 3.5 says ten HV0.2 indents per alloy, whereas archived candidate-level A/VC-4 has n=20, B/VC-1 has n=10. New text uses valid count per alloy; C/D and machine/protocol metadata remain to be checked from experimental originals.
+- `REVIEW_AND_SOURCE_QA.md`, `SOURCE_TRACE_MAP.csv` and `CODEX_INTEGRATION_INSTRUCTIONS.md` in the S3.5 draft directory document provenance, remaining metadata and required local formal synchronization and XeLaTeX/PDF QA.
+- **No new compilation or rendered PDF visual review completed for this follow-on branch state.** The PR #1 3.4 build result does not attest to the new S3.5, and the 21-page Windows formal source is distinct from the older GitHub baseline. PR #1 remains unmerged; do not silently merge or overwrite the more advanced local source.
+
 ## 15. How future chats should start
 
 Future Codex/assistant should first read:
