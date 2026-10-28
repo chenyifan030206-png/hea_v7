@@ -1,0 +1,8 @@
+section,paragraph_id,central_claim,figure_panel_or_table,primary_source_path,record_or_column,source_sha_or_version,evidence_type,units,experimental_condition,independent_specimens_n,technical_repeats_n,estimate,dispersion_and_definition,comparator_and_basis,calculation,mechanism_strength,citation_key_if_needed,claim_status,missing_fact_or_conflict
+4.1,P1,,,,,,frozen task release,,,,,,,,,,,PROVISIONAL,
+4.2,P1,,,,,,frozen OOF prediction,,,,,,,,,,,PROVISIONAL,
+4.3,P1,,,,,,frozen SHAP attribution,,,,,,,,,,,PROVISIONAL,
+4.4,P1,,,,,,frozen candidate ranking,,,,,,,,,,,PROVISIONAL,
+4.5,P1,,,,,,experiment EDS/XRD,,,,,,,,,,,PROVISIONAL,
+4.6,P1,,,,,,experiment HV0.2/tensile,,,,,,,,,,,PROVISIONAL,
+4.7,P1,,,,,,evidence synthesis,,,,,,,,,,,PROVISIONAL,

@@ -1,0 +1,16 @@
+source_type,artifact_or_url,used_for,status
+publisher,https://shop.elsevier.com/journals/materials-science-and-engineering-a/0921-5093,MSEA scope microstructure mechanical processing relation,verified web
+publisher,https://www.elsevier.com/subject/next/guide-for-authors,generic Elsevier combined result discussion advice,verified web not MSEA-specific
+publisher,https://www-prod.elsevier.com/connect/11-steps-to-structuring-a-science-paper-editors-will-take-seriously,results figs/values and discussion principle,verified web
+user_upload,/mnt/data/1-s2.0-S0921509325010123-main.pdf,MSEA2025 model performance and validation logic,text extracted
+user_upload,/mnt/data/1-s2.0-S0921509326002182-main.pdf,MSEA2026 predicted/measured alloy validation logic,text extracted
+user_upload,/mnt/data/1-s2.0-S0925838825034206-main.pdf,JAC25 uncertainty-bearing tensile results,text extracted
+user_upload,/mnt/data/1-s2.0-S1359645419301430-main.pdf,Acta19 seven experiment baseline logic,text extracted
+user_upload,/mnt/data/1-s2.0-S0254058424014111-main.pdf,MCP25 coating classification and validation logic,text extracted
+user_upload,/mnt/data/s41524-024-01457-6.pdf,npjCM24 layered multiobjective selection,text extracted duplicate -1 excluded
+user_upload,/mnt/data/s41586-025-09160-2.pdf,Nature25 mechanical microstructural evidence chain,text extracted no transfer of precipitate claim
+user_upload,/mnt/data/s41524-025-01811-2.pdf,npjCM25 uncertainty heterogeneous data logic,text extracted
+github,manuscript/latex/sections/04_results_discussion.tex,current seven Section4 headings and Chinese draft voice,read only
+github,manuscript/PROJECT_HANDOFF_LOG.md,current A-D and no-coherent-precipitation boundary,read only
+github,manuscript/latex/drafts/ch03_s35_review_20261028/SECTION_3_5_REVISED_DRAFT.tex,author-approved Chinese experimental Methods voice,read only
+github,manuscript/workflow_audits/experimental_feedback_candidate_route_v1_20260720/CANDIDATE_LEVEL_EXPERIMENTAL_SUMMARY_V1.csv,old A and B actual HV0.2 indents source,read only

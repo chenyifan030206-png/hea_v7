@@ -1,0 +1,9 @@
+paper_id,journal,year,doi,pdf_attachment,original_paper_quantitative_example,logic_transfer,heav7_claim_allowed
+MSEA25_148788,Materials Science and Engineering A,2025,10.1016/j.msea.2025.148788,1-s2.0-S0921509325010123-main.pdf,"EL R2 0.938 RMSE 4.76 percent; YS R2 0.858 RMSE 184.82 MPa","task-metric-evidence-to-experiment",no
+MSEA26_149938,Materials Science and Engineering A,2026,10.1016/j.msea.2026.149938,1-s2.0-S0921509326002182-main.pdf,"experimental UTS 1058.1 MPa elongation 18.5 percent","predicted-versus-measured-to-microstructure",no
+JAC25_181859,Journal of Alloys and Compounds,2025,10.1016/j.jallcom.2025.181859,1-s2.0-S0925838825034206-main.pdf,"experimental UTS 728 +/- 3 MPa elongation 13.9 +/- 0.2 percent","uncertainty-aware-property-to-microstructure",no
+ACTA19_109,Acta Materialia,2019,10.1016/j.actamat.2019.03.010,1-s2.0-S1359645419301430-main.pdf,"seven experiments approx 10 percent hardness improvement versus original training max","baseline-and-experimental-loop",no
+MCP25_130282,Materials Chemistry and Physics,2025,10.1016/j.matchemphys.2024.130282,1-s2.0-S0254058424014111-main.pdf,"513 HEA dataset ten unexplored phases validation","classifier-attribution-and-independent-phase-check",no
+NPJCM24_01457,npj Computational Materials,2024,10.1038/s41524-024-01457-6,s41524-024-01457-6.pdf,"Cr >12 at percent signal three validation alloys highest hardness 593 HV","screening-to-phase-hardness-validation",no
+NATURE25_09160,Nature,2025,10.1038/s41586-025-09160-2,s41586-025-09160-2.pdf,"1.8 GPa yield strength and 25 percent uniform elongation","stress-strain-and-imaging-mechanism-chain",no
+NPJCM25_01811,npj Computational Materials,2025,10.1038/s41524-025-01811-2,s41524-025-01811-2.pdf,"four surrogate approaches eight component HEA","data-heterogeneity-and-uncertainty-reporting",no
