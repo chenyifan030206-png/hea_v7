@@ -6,5 +6,5 @@
   "same_page": true,
   "total_pdf_pages": 21,
   "width": "single column; no font change",
-  "formal_default_pdf_pending": true
+  "formal_default_pdf_pending": false
 }

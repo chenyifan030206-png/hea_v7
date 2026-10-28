@@ -81,6 +81,18 @@ def prepare():
     shutil.copytree(A,T/'manuscript/workflow_audits'/A.name,dirs_exist_ok=True,ignore=shutil.ignore_patterns('.local_backups','remote_build','__pycache__'))
     shutil.copy2(A/'remote_build/main_elsevier.pdf',T/'manuscript/latex/main_elsevier.pdf')
     print('Exact-PR PDF and audit ready; no full-source baseline replacement.')
+def verify():
+    import base64
+    git=lambda *a:subprocess.check_output(['git',*a],cwd=T)
+    head=git('rev-parse','HEAD').decode().strip();pull=prior.api.gh('/pulls/3')
+    assert pull['head']['sha']==head and pull['draft'] and not pull['merged']
+    assert all(not prior.api.gh('/pulls/'+str(n))['merged'] for n in [1,2])
+    path='manuscript/latex/main_elsevier.pdf';blob=git('rev-parse','HEAD:'+path).decode().strip()
+    pointer=base64.b64decode(prior.api.gh('/git/blobs/'+blob)['content']).decode();expected=sha(A/'remote_build/main_elsevier.pdf')
+    assert 'oid sha256:'+expected in pointer
+    f=json.loads((A/'BUILD_formal.json').read_text());assert f['success'] and sha(L/'main_elsevier.pdf')==f['pdf_sha256']
+    result={'head_sha':head,'pr_url':pull['html_url'],'pdf_lfs_sha256':expected,'pdf_size':(A/'remote_build/main_elsevier.pdf').stat().st_size,'single_column_table4_page':9,'formal_default_pdf_pending_reader_lock':False,'formal_pdf_sha256':f['pdf_sha256'],'formal_pdf_pages':f['pages'],'formal_counts':f['counts'],'draft':True,'pr1_pr2_unmerged':True,'full_remote_pdf_redownloaded':False}
+    js('PUBLICATION_RECEIPT.json',result);print(json.dumps(result))
 if __name__=='__main__':
     if sys.argv[1]=='render':render(sys.argv[2])
-    else:{'init':init,'check':check,'assemble':assemble,'report':report,'prepare':prepare}[sys.argv[1]]()
+    else:{'init':init,'check':check,'assemble':assemble,'report':report,'prepare':prepare,'verify':verify}[sys.argv[1]]()

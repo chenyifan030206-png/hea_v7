@@ -1,13 +1,12 @@
 # Build and physical placement
 
-Formal source compiled successfully to audit-local temporary PDF; default PDF remains reader-locked and is NOT updated. Exact-PR PDF compiled and ready to upload.
+Formal default PDF updated.
 
 ## Formal
 ```json
 {
-  "formal_source_compiled": true,
-  "default_pdf_updated": false,
-  "reason": "Default PDF write blocked by reader; compiled fresh formal source to an audit-local temporary output",
+  "mode": "formal",
+  "success": true,
   "commands": [
     {
       "command": [
@@ -51,11 +50,12 @@ Formal source compiled successfully to audit-local temporary PDF; default PDF re
     },
     {
       "command": [
-        "xdvipdfmx",
-        "-E",
-        "-o",
-        "C:\\Users\\user\\Desktop\\\u79d1\u7814\u5c0f\u8bba\u6587\\hea_v7\\manuscript\\workflow_audits\\s35_table4_single_column_20261028\\.local_backups\\formal_compiled_pending.pdf",
-        "main_elsevier.xdv"
+        "latexmk",
+        "-xelatex",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "main_elsevier.tex"
       ],
       "exit_code": 0
     }
@@ -71,7 +71,25 @@ Formal source compiled successfully to audit-local temporary PDF; default PDF re
     "overfull_vbox": 2,
     "missing_characters": 0
   },
-  "pending_pdf_sha256": "1b32187f820cdd393ef71dbbe845a5193b7c476ae02f1213c9bb5752b0387b94"
+  "citation_keys": 73,
+  "first_use_order": true,
+  "new_citation_numbers": {
+    "Li2022_DomainConstrainedHEA": 29,
+    "Zeng2022_ConstrainedHEAInverseDesign": 30
+  },
+  "s34_labels": [
+    "eq:vc_percentile_rank",
+    "eq:vc_objective_scores",
+    "eq:vc_profile_score",
+    "tab:vc_reference_profiles",
+    "eq:vc_window_deviation",
+    "eq:vc_penalty",
+    "eq:vc_perturbed_score",
+    "eq:vc_consensus_score"
+  ],
+  "pdf_sha256": "b033e6b7804e8d3e43c905e74df9b281cc7fc75bd132d52ada5db4225bb8d371",
+  "pdf_bytes": 72789325,
+  "temporary_jobname": false
 }
 ```
 {
@@ -82,7 +100,7 @@ Formal source compiled successfully to audit-local temporary PDF; default PDF re
   "same_page": true,
   "total_pdf_pages": 21,
   "width": "single column; no font change",
-  "formal_default_pdf_pending": true
+  "formal_default_pdf_pending": false
 }
 
 ## Exact PR

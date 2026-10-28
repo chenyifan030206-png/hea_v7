@@ -1,0 +1,24 @@
+1011: LaTeX Warning: Text page 11 contains only floats.
+1014: Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+1018: LaTeX Warning: Text page 11 contains only floats.
+1021: Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+1025: Underfull \hbox (badness 1681) in paragraph at lines 63--64
+1032: Underfull \hbox (badness 1082) in paragraph at lines 65--66
+1038: Underfull \hbox (badness 7925) in paragraph at lines 67--67
+1046: Underfull \hbox (badness 1389) in paragraph at lines 74--75
+1052: Underfull \hbox (badness 3954) in paragraph at lines 80--81
+1061: Underfull \hbox (badness 2126) in paragraph at lines 115--116
+1068: Underfull \hbox (badness 1430) in paragraph at lines 115--116
+1076: Package xeCJK Warning: Unknown CJK family `\CJKttdefault' is being ignored.
+1082: Underfull \hbox (badness 1342) in paragraph at lines 152--157
+1087: Underfull \hbox (badness 1484) in paragraph at lines 152--157
+1092: Underfull \hbox (badness 2772) in paragraph at lines 167--173
+1097: Underfull \hbox (badness 1629) in paragraph at lines 250--255
+1102: Underfull \hbox (badness 1838) in paragraph at lines 343--347
+1108: Underfull \hbox (badness 1783) in paragraph at lines 349--354
+1113: Underfull \hbox (badness 10000) in paragraph at lines 362--369
+1118: Underfull \hbox (badness 1092) in paragraph at lines 454--460
+1123: Underfull \hbox (badness 2818) in paragraph at lines 469--474
+1128: Underfull \hbox (badness 10000) in paragraph at lines 511--515
+1133: Underfull \hbox (badness 10000) in paragraph at lines 511--515
+1138: Underfull \hbox (badness 10000) in paragraph at lines 511--515

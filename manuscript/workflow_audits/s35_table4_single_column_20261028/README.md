@@ -1,6 +1,6 @@
 # Table4 single-column placement
 
-Formal source compiled successfully to audit-local temporary PDF; default PDF remains reader-locked and is NOT updated. Exact-PR PDF compiled and ready to upload.
+Formal default PDF updated.
 
 Date2026-10-28. Explicit user authorization supersedes the earlier full-width layout only. Source-first formal Methods and matching existing PR3 source modified by exactly three settings:table* to table[!htbp],textwidth to columnwidth,and closing environment. Caption,label,all compositions,scientific prose,all3.1-3.4 bytes,fonts/global layout remain unchanged. No resizebox,negative space,forced page break or font reduction.
 
