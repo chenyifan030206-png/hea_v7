@@ -52,3 +52,7 @@ description: HEA_v7 manuscript literature verification, claim-boundary audit, se
 - `references/hea_v7_claim_boundaries.md` — project-specific claim rules
 - `references/benchmark_literature_mining.md` — benchmark paper analysis
 - `manuscript/PROJECT_HANDOFF_LOG.md` — project state, boundaries, terminology
+
+## Methods writing gate — quantitative, executable, and cross-chapter de-duplicated (2026-10-28)
+
+Read `references/methods_quantitative_reproducibility_standard.md` before any Methods drafting or rewrite. Produce inputs/units/counts, transformations and formulas, constraints, algorithm settings, selection rules and experiment interface traceable to frozen sources. Check latest handoff first (A–D experimental anchors and current mechanism restrictions), and compare every citation claim against the active manuscript. If a critical formula or count is unverified, label the resulting draft pending verification; do not invent a plausible implementation or imply completed evidence. A draft explicitly marked non-final may be supplied for user review without overriding the source-verification gate.
