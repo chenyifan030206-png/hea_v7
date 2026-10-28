@@ -55,3 +55,8 @@
 
 ## 6. 引用/语言和版权
 中文表述示例均为本技能原创的**可选句型**，不含用户 PDF 的逐字译文。用户未要求复制论文原文，也不应这样做。若后来补充真正的中文已发表论文，按作者/DOI/页码/图段建立单独的中文出处矩阵后再比对，禁止逆向冒认来源。
+
+## 7. Lessons from Section 4.1 author revision (2026-10-28)
+The author rejected a Figure 4 passage that merely enumerated sample sizes, medians, quartiles and phase-label counts with a long primer on how to read each panel. In Results and Discussion, **do not spend the main text narrating graphic encodings or transcribing the whole source table**. Reserve chart-mark definitions, normalization and panel construction for the caption/Methods. Select only quantitative contrasts with explanatory value, then state what those differences require of the scientific design and what they do not establish.
+
+For Figure 4, the actual logical argument is: differing property-label coverage under common chemistry → justification for complementary task-specific evidence; high-tail HV/YS/UTS thresholds versus median-level EL threshold → different candidate-ranking roles but no empirical strength–ductility correlation proof; phase-data volume versus rare-phase label counts → value of multilabel risk representation but low support for rare labels. Unverified gains ('improved accuracy', 'sufficient samples for all rare phases') are still forbidden. The plotting bug in panel a remains a scientific gate.
