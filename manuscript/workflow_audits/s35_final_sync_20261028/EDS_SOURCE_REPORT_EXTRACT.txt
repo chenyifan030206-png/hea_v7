@@ -1,0 +1,19 @@
+## manuscript/latex/exp/raw data/EDS/A1-X.docx
+SHA256: ac81689912c7cc8683edeb004e3abdceca40e060a9e4e0d117115fca955a1707
+
+线总谱图 元素 信号类型 Wt% Wt% Sigma C EDS 5.18 0.22 Al EDS 1.40 0.05 Ti EDS 3.71 0.07 Cr EDS 14.75 0.13 Fe EDS 28.09 0.20 Co EDS 17.35 0.20 Ni EDS 29.52 0.24 总量 100.00
+
+## manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/B2-X.docx
+SHA256: e2a92c5c0af43acbe2eb6f87e273a237717da89c59b0bae5a1d38bff7aaa9638
+
+线总谱图 元素 信号类型 Wt% Wt% Sigma Al EDS 2.45 0.07 Ti EDS 7.79 0.11 Cr EDS 20.19 0.19 Fe EDS 27.24 0.25 Co EDS 18.88 0.26 Ni EDS 23.46 0.29 总量 100.00
+
+## manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/C2-X1.docx
+SHA256: 85f4dbb3bbb64588928dfaa798744ece35e119c3d2444aa74c705c221e006c66
+
+线总谱图 元素 信号类型 Wt% Wt% Sigma Al EDS 1.62 0.08 Ti EDS 5.08 0.13 Cr EDS 21.81 0.26 Fe EDS 27.90 0.33 Co EDS 22.62 0.36 Ni EDS 20.97 0.38 总量 100.00
+
+## manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+SHA256: d1b6ba912ec68a1ab7c978cbde7c3695e2fd66ed6b9bbce67b72ef3a835141b6
+
+线总谱图 元素 信号类型 Wt% Wt% Sigma Al EDS 1.93 0.09 Ti EDS 1.78 0.11 Cr EDS 22.54 0.27 Fe EDS 22.87 0.32 Co EDS 16.30 0.35 Ni EDS 34.58 0.42 总量 100.00
