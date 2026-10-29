@@ -1,0 +1,9 @@
+﻿id,source_url,status,new_claim_resolver,oa_pdf_urls
+N01,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1038/nmat5021/citations?fields=citingPaper.title,citingPaper.externalIds&limit=20",ACCESS_OR_RATE_LIMIT_FAILED,NONE,
+N03,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.msea.2025.149096/citations?fields=citingPaper.title,citingPaper.externalIds&limit=20",ACCESS_OR_RATE_LIMIT_FAILED,NONE,
+N05,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.msea.2025.149021/citations?fields=citingPaper.title,citingPaper.externalIds&limit=20",ACCESS_OR_RATE_LIMIT_FAILED,NONE,
+N15,"https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jmrt.2025.10.074/citations?fields=citingPaper.title,citingPaper.externalIds&limit=20",ACCESS_OR_RATE_LIMIT_FAILED,NONE,
+A04,https://api.openalex.org/works/https://doi.org/10.1038/s41467-025-56710-3,LEGAL_PDF_LOCATION_FOUND,EXISTING_A04_L3_REUSED,https://www.nature.com/articles/s41467-025-56710-3.pdf; https://pmc.ncbi.nlm.nih.gov/articles/PMC11807212/pdf/41467_2025_Article_56710.pdf; https://scholars.cityu.edu.hk/files/275673142/273198512.pdf
+A09,https://api.openalex.org/works/https://doi.org/10.1016/j.msea.2025.148303,NO_NEW_LEGAL_PDF_LOCATION_OR_LOOKUP_FAILED,FULLTEXT_GATE_OPEN,
+C23,https://api.openalex.org/works/https://doi.org/10.1016/j.surfcoat.2025.131828,NO_NEW_LEGAL_PDF_LOCATION_OR_LOOKUP_FAILED,FULLTEXT_GATE_OPEN,
+C24,https://api.openalex.org/works/https://doi.org/10.1016/j.surfcoat.2025.132885,NO_NEW_LEGAL_PDF_LOCATION_OR_LOOKUP_FAILED,FULLTEXT_GATE_OPEN,
