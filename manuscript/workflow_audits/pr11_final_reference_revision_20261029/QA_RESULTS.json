@@ -1,0 +1,36 @@
+{
+  "pages": 20,
+  "pdf_sha256": "44139883ad675096e3091bc627b752cf3ceb654ded99b4d75e7defd6b95f32f6",
+  "pdf_bytes": 72782192,
+  "baseline_warnings": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 20,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "final_warnings": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 20,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "bibtex_warnings": 0,
+  "citation_question_marks": 0,
+  "ch1_3_occurrences": 34,
+  "ch1_3_unique": 34,
+  "ch1_3_repeated_keys": [],
+  "all_reference_entries": 61,
+  "protected_files": 734,
+  "unauthorized_changes": 0,
+  "four_required_keys_once": true,
+  "s32_to_s35_byte_identical": true,
+  "s2_byte_identical": true
+}

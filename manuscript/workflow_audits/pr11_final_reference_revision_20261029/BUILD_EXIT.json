@@ -1,0 +1,1 @@
+{"command": ["latexmk", "-g", "-xelatex", "-interaction=nonstopmode", "-file-line-error", "-halt-on-error", "main_elsevier.tex"], "exit_code": 0, "seconds": 79.01}
