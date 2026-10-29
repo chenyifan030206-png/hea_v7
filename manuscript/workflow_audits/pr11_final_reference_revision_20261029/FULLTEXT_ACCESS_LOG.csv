@@ -1,0 +1,9 @@
+﻿name,url,status,bytes,sha256
+Zhao2025,https://scholars.cityu.edu.hk/ws/portalfiles/portal/306509266/306485895.pdf,200,2902544,cb9be081d6e57d7be8abcef34d9bfcca4cabbe151223bc7b43466ad2382448a6
+Wu2022Publisher,https://api.elsevier.com/content/article/PII:S0925838822031425?httpAccept=text/xml,200,1879,d41f70577bf8de86082b0eccdb40b7dec039e31ee38f3fc0b6fc4a574aae8e5f
+Wu2022PDF,https://www.sciencedirect.com/science/article/pii/S0925838822031425/pdfft,403,832804,
+JosephFigshare,https://api.figshare.com/v2/articles/20625780,403,118,
+Li2023PDF,https://www.science.org/doi/pdf/10.1126/science.add7857,403,5573,
+LiPubmed,https://pubmed.ncbi.nlm.nih.gov/36634172/,200,108621,d42c3b53f6f30ded3c4f9e862bb72b6d465cb82312eae3eadd2c831a44c85ae5
+Du2021Crossref,https://api.crossref.org/works/10.1016/j.surfcoat.2021.127617,200,13065,d5adf738478f2303e8673b56cac4c8e9ccf66f0139dd41446dcb7731665d0497
+Du2021Openalex,https://api.openalex.org/works/https://doi.org/10.1016/j.surfcoat.2021.127617,200,15199,471cec3b3b87c93c853d1b597a6a1992b273422ac77418b6e5ad962079abd825

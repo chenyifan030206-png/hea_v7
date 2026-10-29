@@ -1,0 +1,23 @@
+name: Literature integration checks
+on:
+  push:
+    branches: [codex/ch1-3-literature-integration-20261029]
+  pull_request:
+    paths:
+      - manuscript/latex/**
+      - manuscript/workflow_audits/ch1_3_literature_expansion_execution_20261029/**
+      - .github/workflows/literature-integration.yml
+permissions:
+  contents: read
+jobs:
+  provenance-and-citations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check citations, dependencies and protected source hashes
+        run: python manuscript/workflow_audits/ch1_3_literature_expansion_execution_20261029/validate_integration.py
+      - name: Check audit script syntax without executing network or scientific code
+        run: python -m compileall -q manuscript/workflow_audits/ch1_3_literature_expansion_execution_20261029

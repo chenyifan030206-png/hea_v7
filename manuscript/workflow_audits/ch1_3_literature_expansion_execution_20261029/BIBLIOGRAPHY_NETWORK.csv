@@ -1,0 +1,777 @@
+﻿seed_doi,related_doi,direction,source,title,date
+10.1016/j.msea.2025.148788,10.1109/4235.996017,backward,OpenAlex,A fast and elitist multiobjective genetic algorithm: NSGA-II,2026-10-29
+10.1016/j.msea.2025.148788,10.1214/aos/1013203451,backward,OpenAlex,Greedy function approximation: A gradient boosting machine.,2026-10-29
+10.1016/j.msea.2025.148788,10.1002/adem.200300567,backward,OpenAlex,Nanostructured High‐Entropy Alloys with Multiple Principal Elements: Novel Alloy Design Concepts and Outcomes,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.intermet.2011.01.004,backward,OpenAlex,Mechanical properties of Nb25Mo25Ta25W25 and V20Nb20Mo20Ta20W20 refractory high entropy alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.mattod.2015.11.026,backward,OpenAlex,High-entropy alloy: challenges and prospects,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.actamat.2016.06.063,backward,OpenAlex,Ductile CoCrFeNiMox high entropy alloys strengthened by hard intermetallic phases,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.actamat.2019.11.067,backward,OpenAlex,Phase prediction in high entropy alloys with a rational selection of materials descriptors and machine learning models,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.actamat.2021.117431,backward,OpenAlex,A machine learning-based alloy design system to facilitate the rational design of high entropy alloys with enhanced hardness,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jmst.2016.09.016,backward,OpenAlex,Effect of Niobium on Microstructure and Properties of the CoCrFeNb Ni High Entropy Alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1038/srep06367,backward,OpenAlex,On-the-fly machine-learning for high-throughput experiments: search for rare-earth-free permanent magnets,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jallcom.2020.158436,backward,OpenAlex,Al0.3CrxFeCoNi high-entropy alloys with high corrosion resistance and good mechanical properties,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jallcom.2015.07.185,backward,OpenAlex,Effect of Mo and Ni elements on microstructure evolution and mechanical properties of the CoFeNixVMoy high entropy alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.surfcoat.2017.09.072,backward,OpenAlex,Direct laser deposition cladding of Al CoCrFeNi high entropy alloys on a high-temperature stainless steel,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.triboint.2022.107574,backward,OpenAlex,Microstructure and high-temperature wear behavior of CoCrFeNiWx high-entropy alloy coatings fabricated by laser cladding,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.surfcoat.2020.126522,backward,OpenAlex,Effect of Si addition on microstructure and wear behavior of AlCoCrFeNi high-entropy alloy coatings prepared by laser cladding,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.scriptamat.2013.05.020,backward,OpenAlex,Enhanced hardness and fracture toughness of the laser-solidified FeCoNiCrCuTiMoAlSiB0.5 high-entropy alloy by martensite strengthening,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matdes.2017.06.007,backward,OpenAlex,Design of a nickel-base superalloy using a neural network,2026-10-29
+10.1016/j.msea.2025.148788,10.1134/s0031918x20080098,backward,OpenAlex,"Structure, Stability, and Properties of High-Entropy Alloys",2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.mtcomm.2020.101871,backward,OpenAlex,Yield strength prediction of high-entropy alloys using machine learning,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.surfcoat.2020.125758,backward,OpenAlex,Effect of heat treatment on phase stability and wear behavior of laser clad AlCoCrFeNiTi0.8 high-entropy alloy coatings,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jallcom.2019.152986,backward,OpenAlex,Microstructure and properties of laser cladding and CoCr2.5FeNi2Tix high-entropy alloy composite coatings,2026-10-29
+10.1016/j.msea.2025.148788,10.1007/s00339-014-8964-4,backward,OpenAlex,Effects of Nb addition on structural evolution and properties of the CoFeNi2V0.5 high-entropy alloy,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.commatsci.2022.111185,backward,OpenAlex,Hardness prediction of high entropy alloys with machine learning and material descriptors selection by improved genetic algorithm,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.scriptamat.2019.07.008,backward,OpenAlex,A novel face-centered-cubic high-entropy alloy strengthened by nanoscale precipitates,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jmst.2020.07.009,backward,OpenAlex,Tailoring nanoprecipitates for ultra-strong high-entropy alloys via machine learning and prestrain aging,2026-10-29
+10.1016/j.msea.2025.148788,10.1038/s41524-022-00779-7,backward,OpenAlex,Composition design of high-entropy alloys with deep sets learning,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.actamat.2021.116988,backward,OpenAlex,Bridging microstructure and crystallography with the micromechanics of cleavage fracture in a lamellar pearlitic steel,2026-10-29
+10.1016/j.msea.2025.148788,10.1088/2053-1591/ac5a9c,backward,OpenAlex,Effect of Al content on microstructure and wear properties of FeCrNiMnAlx high-entropy alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1557/jmr.2012.314,backward,OpenAlex,Combinatorial search of structural transitions: Systematic investigation of morphotropic phase boundaries in chemically substituted BiFeO3,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.intermet.2020.107039,backward,OpenAlex,Annealing-induced microstructure and properties evolution of refractory MoFeCrTiWAlNb3 eutectic high-entropy alloy coating by laser cladding,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.msea.2021.140959,backward,OpenAlex,Effect of niobium addition upon microstructure and tensile properties of CrMnFeCoNix high entropy alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matdes.2019.107644,backward,OpenAlex,Probabilistic neural network identification of an alloy for direct laser deposition,2026-10-29
+10.1016/j.msea.2025.148788,10.1179/1432891714z.000000000517,backward,OpenAlex,Microstructure and corrosion resistance of Cu 0·9 NiAlCoCrFe high entropy alloy coating on AZ91D magnesium alloys by laser cladding,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.mtcomm.2022.103328,backward,OpenAlex,"Evolution of phase, microstructure and mechanical properties of as-cast Al0.3CoCrFeNiTix high entropy alloys",2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.surfcoat.2023.130105,backward,OpenAlex,The gradient high entropy alloy coating prepared in-situ by bidirectional diffusion of Mo/Nb and FeCoCrNi,2026-10-29
+10.1016/j.msea.2025.148788,10.1557/s43578-022-00557-7,backward,OpenAlex,Integrating atomistic simulations and machine learning to design multi-principal element alloys with superior elastic modulus,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jmrt.2019.11.033,backward,OpenAlex,Microstructure and wear characteristics of novel Fe-Ni matrix wear-resistant composites on the middle chute of the scraper conveyor,2026-10-29
+10.1016/j.msea.2025.148788,10.1088/2053-1591/aba6c2,backward,OpenAlex,Study on microstructure and mechanical properties of Ni60 + WC/Ni35/AISI1040 functional surface gradient structure of remanufacturing chute plate for the mining scraper by a low cost high power CO2 laser cladding technique,2026-10-29
+10.1016/j.msea.2025.148788,10.1088/2051-672x/abe210,backward,OpenAlex,"Effect of phase transition on the mechanical properties of FeCoCrNiMnAl x (x = 0.5, 0.75) high-entropy alloy cladding layer",2026-10-29
+10.1016/j.msea.2025.148788,10.1038/s41597-020-00768-9,backward,OpenAlex,Expanded dataset of mechanical properties and observed phases of multi-principal element alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matchar.2023.113464,backward,OpenAlex,Tensile properties and strengthening mechanisms of eutectic high-entropy alloys induced by heterostructure,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jmrt.2024.03.164,backward,OpenAlex,Enhancing flow stress predictions in CoCrFeNiV high entropy alloy with conventional and machine learning techniques,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matchemphys.2024.130282,backward,OpenAlex,Phase prediction in laser-clad high-entropy alloy coatings through metaheuristic optimization algorithms and interpretable machine learning,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.mtcomm.2024.109712,backward,OpenAlex,Microstructure and mechanical property of CoCrFeNiAlxMn(1-x) dual-phase gradient high-entropy alloy coatings prepared by laser cladding,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.intermet.2023.108170,backward,OpenAlex,Machine-learning assisted design of as-cast NiCoFeCrAlTi multi-principal element alloys with tensile yield strength over 1.35 GPa,2026-10-29
+10.1016/j.msea.2025.148788,10.1007/s12666-024-03450-5,backward,OpenAlex,Machine Learning-Based Prediction of High-Entropy Alloy Hardness: Design and Experimental Validation of Superior Hardness,2026-10-29
+10.1016/j.msea.2025.148788,10.1007/s43452-024-00997-4,backward,OpenAlex,"Characterization of NbTiCrFeMoX high entropy coating processed by laser cladding in pipeline: investigation of microstructural, tensile, creep, wear, and corrosion properties",2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.triboint.2025.111345,forward,OpenAlex,"Microstructure and tribocorrosion properties of TiZrNbTaFe, TiZrNbTaFeC, and TiZrNbTaFeCN high entropy alloy coatings",2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.surfcoat.2025.132885,forward,OpenAlex,Controlling microstructural gradients in laser-clad AlCoCrFeNi2.1 EHEAs: The role of faceted B2 and non-faceted FCC phase growth under rapid solidification,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matdes.2026.115548,forward,OpenAlex,Machine learning-driven design of refractory high-entropy alloys with high performance of hardness and corrosion resistance,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jallcom.2026.188638,forward,OpenAlex,Predicting yield strength of laser cladding specimens using random forest regression with SHAP-based explainability,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.msea.2025.149670,forward,OpenAlex,Tailoring strength-ductility synergy in laser directed energy deposited Ni-rich high-entropy alloys through hierarchical precipitation strategy,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matchar.2026.116265,forward,OpenAlex,Design of process parameters for laser cladded high entropy alloy coatings on deep ground component surface based on machine learning collaborative performance improvement,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.scriptamat.2026.117291,forward,OpenAlex,Identification and mechanistic understanding of key elements governing the thermal expansion coefficient in Ni-based superalloys: a combined machine learning and first principles study,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.compstruct.2026.120311,forward,OpenAlex,A machine learning-based approach for multi-physics coupling analysis of laser ablation in carbon fiber reinforced polymer composites,2026-10-29
+10.1016/j.msea.2025.148788,10.2478/adms-2025-0022,forward,OpenAlex,Interpretable Machine Learning and Genetic Algorithm-Based Optimization of Ultimate Tensile Strength And Melting Completion In Alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1007/s11665-025-13107-z,forward,OpenAlex,Influence of Laser Scanning Speed on Properties of Laser-Clad Wear-Resistant Coatings on Cast Iron,2026-10-29
+10.1016/j.msea.2025.148788,10.1039/d6ta01000h,forward,OpenAlex,Synergistic prediction of phase and hardness in high-entropy alloys via the integration of machine learning and active learning strategies,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.optlastec.2026.115755,forward,OpenAlex,Data-driven optimization of selective laser melting parameters for high-entropy alloy coatings on magnesium alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.intermet.2026.109476,forward,OpenAlex,Molecular dynamics-assisted machine learning for designing CoCrFeNiTi high-entropy alloys with exceptional strength-ductility synergy,2026-10-29
+10.1016/j.msea.2025.148788,10.3390/met16080864,forward,OpenAlex,Impact of Fabrication Processes on the Mechanical Performance of AlCoCrFeNi-Based High-Entropy Alloys: A Review,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jmrt.2026.09.083,forward,OpenAlex,Strength and process parameter optimization of active cooling-assisted laser directed energy deposited CoCrNi medium-entropy alloy based on SOO-SVM and NSGA-II algorithms,2026-10-29
+10.1016/j.msea.2025.148788,10.1080/17452759.2026.2737563,forward,OpenAlex,Machine learning assisted prediction and optimisation of quality for laser directed energy deposition,2026-10-29
+10.1016/j.msea.2025.148788,10.1021/acs.iecr.6c03172,forward,OpenAlex,Multiobjective Optimization of Roll Materials via Data Analytics-Mechanism Integration,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/s0043-1648(00)00488-9,backward,OpenAlex,On the significance of the H/E ratio in wear control: a nanocomposite coating approach to optimised tribological behaviour,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.tsf.2006.03.033,backward,OpenAlex,Ionized physical vapor deposition (IPVD): A review of technology and applications,2026-10-29
+10.1038/s41529-025-00709-0,10.1126/science.abo4940,backward,OpenAlex,Machine learning–enabled high-entropy alloy discovery,2026-10-29
+10.1038/s41529-025-00709-0,10.1080/21663831.2018.1434248,backward,OpenAlex,Microstructures and properties of high-entropy alloy films and coatings: a review,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.corsci.2009.03.013,backward,OpenAlex,A review of steel corrosion by liquid lead and lead–bismuth,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2007.06.019,backward,OpenAlex,Review of the studies on fundamental issues in LBE corrosion,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.pmatsci.2022.100920,backward,OpenAlex,Environmental degradation of structural materials in liquid lead- and lead-bismuth eutectic-cooled reactors,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.pnucene.2013.11.011,backward,OpenAlex,Overview of lead-cooled fast reactor activities,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jallcom.2012.11.100,backward,OpenAlex,Microstructure and properties of Al2CrFeCoCuTiNi high-entropy alloys prepared by laser cladding,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2019.01.044,backward,OpenAlex,Microstructural characterization and corrosion behaviour of AlCoCrFeNiTix high-entropy alloy coatings fabricated by laser cladding,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2011.04.028,backward,OpenAlex,Long term corrosion on T91 and AISI1 316L steel in flowing lead alloy and corrosion protection barrier development: Experiments and models,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.matdes.2017.07.045,backward,OpenAlex,Manufacturing of FeCoCrNiCux medium-entropy alloy coating using laser cladding technology,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.corsci.2019.108378,backward,OpenAlex,Microstructure and high-temperature steam oxidation properties of thick Cr coatings prepared by magnetron sputtering for accident tolerant fuel claddings: The role of bias in the deposition process,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2018.04.037,backward,OpenAlex,"Preparation, structure, and properties of an AlCrMoNbZr high-entropy alloy coating for accident-tolerant fuel cladding",2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.actamat.2013.10.035,backward,OpenAlex,"Evolution of shear bands, free volume and hardness during cold rolling of a Zr-based bulk metallic glass",2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.apsusc.2015.05.110,backward,OpenAlex,Wear and corrosion resistance of CrN/TiN superlattice coatings deposited by a combined deep oscillation magnetron sputtering and pulsed dc magnetron sputtering,2026-10-29
+10.1038/s41529-025-00709-0,10.1038/s43246-020-00074-2,backward,OpenAlex,Accelerated discovery of high-strength aluminum alloys by machine learning,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.scriptamat.2019.02.002,backward,OpenAlex,Identifying the origin of strain rate sensitivity in a high entropy bulk metallic glass,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2022.128884,backward,OpenAlex,Corrosion behavior of refractory TiNbZrMoV high-entropy alloy coating in static lead‑bismuth eutectic alloy: A novel design strategy of LBE corrosion-resistant coating?,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.tra.2020.09.013,backward,OpenAlex,The effects of high-speed rail development on regional equity in China,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2021.127252,backward,OpenAlex,"Effect of Au-ion irradiation on the surface morphology, microstructure and mechanical properties of amorphous AlCrFeMoTi HEA coating",2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.matdes.2022.111513,backward,OpenAlex,Interpretable machine learning workflow for evaluation of the transformation temperatures of TiZrHfNiCoCu high entropy shape memory alloys,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.intermet.2022.107649,backward,OpenAlex,"Influence of Si addition on the microstructure, mechanical and lead-bismuth eutectic corrosion properties of an amorphous AlCrFeMoTiSix high-entropy alloy coating",2026-10-29
+10.1038/s41529-025-00709-0,10.1021/acsomega.2c01839,backward,OpenAlex,Machine Learning-Assisted Design of Yttria-Stabilized Zirconia Thermal Barrier Coatings with High Bonding Strength,2026-10-29
+10.1038/s41529-025-00709-0,10.1111/jace.18843,backward,OpenAlex,Simultaneous enhancement of hardness and wear and corrosion resistance of high‐entropy transition‐metal nitride,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2022.153888,backward,OpenAlex,A high-entropy alloy nitride protective coating for fuel cladding in high temperature lead-bismuth eutectic alloy,2026-10-29
+10.1038/s41529-025-00709-0,10.1039/c5ta08015k,backward,OpenAlex,Enhancing the crystallization and optimizing the orientation of perovskite films via controlling nucleation dynamics,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2006.01.014,backward,OpenAlex,Corrosion of steels with surface treatment and Al-alloying by GESA exposed in lead–bismuth,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2016.01.003,backward,OpenAlex,Effect of carbon content on structure and properties of WCN coatings prepared by RF magnetron sputtering,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.ijrmhm.2016.06.005,backward,OpenAlex,Effect of Ti content on the microstructure and mechanical properties of TiAlSiN nanocomposite coatings,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.vacuum.2011.04.021,backward,OpenAlex,Plasticity characterization of the modified layer produced by plasma nitrocarburizing of nanocrystallized 18Ni maraging steel,2026-10-29
+10.1038/s41529-025-00709-0,10.13182/nt12-a13481,backward,OpenAlex,A Functionally Graded Composite for Service in High-Temperature Lead- and Lead-Bismuth–Cooled Nuclear Reactors—I: Design,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2014.07.039,backward,OpenAlex,"Microstructure, mechanical and anti-corrosion property evaluation of iron-based thin film metallic glasses",2026-10-29
+10.1038/s41529-025-00709-0,10.1088/1741-2552/acb084,backward,OpenAlex,"Methods of poly(3,4)-ethylenedioxithiophene (PEDOT) electrodeposition on metal electrodes for neural stimulation and recording",2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2013.07.005,backward,OpenAlex,Fretting corrosion of steels for lead alloys cooled ADS,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2012.01.007,backward,OpenAlex,Fretting corrosion in liquid lead of structural steels for lead-cooled nuclear systems: Preliminary study of the influence of temperature and time,2026-10-29
+10.1038/s41529-025-00709-0,10.1021/acsomega.2c05375,backward,OpenAlex,Computation of Binding Energy of MCS and GO-Grafted MCS with Waterborne Epoxy Resin Using Density Functional Theory Method: Investigating the Corrosion Resistance of the Composite Coatings,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jallcom.2018.02.227,backward,OpenAlex,Effects of annealing on hardness and corrosion resistance of 60NiTi film deposited by magnetron sputtering,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.nucengdes.2014.05.043,backward,OpenAlex,Fretting of fuel cladding materials for Pb cooled fast reactors—Approach to long term prediction using fretting maps,2026-10-29
+10.1038/s41529-025-00709-0,10.4262/denkiseiko.79.187,backward,OpenAlex,Influence of Nitrogen and Carbon Contents on Quenched and Tempered Hardness and Corrosion Resistance of High Nitrogen Martensitic Stainless Steels,2026-10-29
+10.1016/j.msea.2025.148788,10.1088/2053-1591/aba6c2,backward,Crossref publisher-deposited references fallback,Study on microstructure and mechanical properties of Ni60+WC/Ni35/AISI1040 functional surface gradient structure of remanufacturing chute plate for the mining scraper by a low cost high power CO2 laser cladding technique,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jmrt.2019.11.033,backward,Crossref publisher-deposited references fallback,Microstructure and wear characteristics of novel Fe-Ni matrix wear-resistant composites on the middle chute of the scraper conveyor,2026-10-29
+10.1016/j.msea.2025.148788,10.1002/adem.200300567,backward,Crossref publisher-deposited references fallback,Nanostructured high-entropy alloys with multiple principal elements: novel alloy design concepts and outcomes,2026-10-29
+10.1016/j.msea.2025.148788,10.1134/s0031918x20080098,backward,Crossref publisher-deposited references fallback,"Structure, stability, and properties of high-entropy alloys",2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.intermet.2011.01.004,backward,Crossref publisher-deposited references fallback,Mechanical properties of Nb25Mo25Ta25W25 and V20Nb20Mo20Ta20W20 refractory high entropy alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.scriptamat.2013.05.020,backward,Crossref publisher-deposited references fallback,Enhanced hardness and fracture toughness of the laser-solidified FeCoNiCrCuTiMoAlSiB0.5 high-entropy alloy by martensite strengthening,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.surfcoat.2020.126522,backward,Crossref publisher-deposited references fallback,Effect of Si addition on microstructure and wear behavior of AlCoCrFeNi high-entropy alloy coatings prepared by laser cladding,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jallcom.2020.158436,backward,Crossref publisher-deposited references fallback,Al0.3CrxFeCoNi high-entropy alloys with high corrosion resistance and good mechanical properties,2026-10-29
+10.1016/j.msea.2025.148788,10.1179/1432891714z.000000000517,backward,Crossref publisher-deposited references fallback,Microstructure and corrosion resistance of Cu0.9NiAlCoCrFe high entropy alloy coating on AZ91D magnesium alloys by laser cladding,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.intermet.2020.107039,backward,Crossref publisher-deposited references fallback,Annealing-induced microstructure and properties evolution of refractory MoFeCrTiWAlNb3 eutectic high-entropy alloy coating by laser cladding,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.surfcoat.2020.125758,backward,Crossref publisher-deposited references fallback,Effect of heat treatment on phase stability and wear behavior of laser clad AlCoCrFeNiTi0.8 high-entropy alloy coatings,2026-10-29
+10.1016/j.msea.2025.148788,10.1088/2051-672x/abe210,backward,Crossref publisher-deposited references fallback,"Effect of phase transition on the mechanical properties of FeCoCrNiMnAlx (x=0.5, 0.75) high-entropy alloy cladding layer",2026-10-29
+10.1016/j.msea.2025.148788,10.1007/s43452-024-00997-4,backward,Crossref publisher-deposited references fallback,"Characterization of NbTiCrFeMox high entropy coating processed by laser cladding in pipeline: investigation of microstructural, tensile, creep, wear, and corrosion properties",2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.mattod.2015.11.026,backward,Crossref publisher-deposited references fallback,High-entropy alloy: challenges and prospects,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matchemphys.2024.130282,backward,Crossref publisher-deposited references fallback,Phase prediction in laser-clad high-entropy alloy coatings through metaheuristic optimization algorithms and interpretable machine learning,2026-10-29
+10.1016/j.msea.2025.148788,10.1007/s12666-024-03450-5,backward,Crossref publisher-deposited references fallback,Machine learning-based prediction of high-entropy alloy hardness: design and experimental validation of superior hardness,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jmrt.2024.03.164,backward,Crossref publisher-deposited references fallback,Enhancing flow stress predictions in CoCrFeNiV high entropy alloy with conventional and machine learning techniques,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.actamat.2021.117431,backward,Crossref publisher-deposited references fallback,A machine learning-based alloy design system to facilitate the rational design of high entropy alloys with enhanced hardness,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.commatsci.2022.111185,backward,Crossref publisher-deposited references fallback,Hardness prediction of high entropy alloys with machine learning and material descriptors selection by improved genetic algorithm,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.actamat.2019.11.067,backward,Crossref publisher-deposited references fallback,Phase prediction in high entropy alloys with a rational selection of materials descriptors and machine learning models,2026-10-29
+10.1016/j.msea.2025.148788,10.1557/jmr.2012.314,backward,Crossref publisher-deposited references fallback,Combinatorial search of structural transitions: systematic investigation of morphotropic phase boundaries in chemically substituted BiFeO3,2026-10-29
+10.1016/j.msea.2025.148788,10.1038/srep06367,backward,Crossref publisher-deposited references fallback,On-the-fly machine-learning for high-throughput experiments: search for rare-earth-free permanent magnets,2026-10-29
+10.1016/j.msea.2025.148788,10.1038/s41597-020-00768-9,backward,Crossref publisher-deposited references fallback,Expanded dataset of mechanical properties and observed phases of multi-principal element alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jmst.2020.07.009,backward,Crossref publisher-deposited references fallback,Tailoring nanoprecipitates for ultra-strong high-entropy alloys via machine learning and prestrain aging,2026-10-29
+10.1016/j.msea.2025.148788,10.1557/s43578-022-00557-7,backward,Crossref publisher-deposited references fallback,Integrating atomistic simulations and machine learning to design multi-principal element alloys with superior elastic modulus,2026-10-29
+10.1016/j.msea.2025.148788,10.1038/s41524-022-00779-7,backward,Crossref publisher-deposited references fallback,Composition design of high-entropy alloys with deep sets learning,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.surfcoat.2017.09.072,backward,Crossref publisher-deposited references fallback,Direct laser deposition cladding of AlxCoCrFeNi high entropy alloys on a high-temperature stainless steel,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jallcom.2019.152986,backward,Crossref publisher-deposited references fallback,Microstructure and properties of laser cladding and CoCr2.5FeNi2Tix high-entropy alloy composite coatings,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.actamat.2016.06.063,backward,Crossref publisher-deposited references fallback,Ductile CoCrFeNiMox high entropy alloys strengthened by hard intermetallic phases,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.triboint.2022.107574,backward,Crossref publisher-deposited references fallback,Microstructure and high-temperature wear behavior of CoCrFeNiWx high-entropy alloy coatings fabricated by laser cladding,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jallcom.2015.07.185,backward,Crossref publisher-deposited references fallback,Effect of Mo and Ni elements on microstructure evolution and mechanical properties of the CoFeNixVMoy high entropy alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.intermet.2023.108170,backward,Crossref publisher-deposited references fallback,Machine-learning assisted design of as-cast NiCoFeCrAlTi multi-principal element alloys with tensile yield strength over 1.35 GPa,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matchar.2023.113464,backward,Crossref publisher-deposited references fallback,Tensile properties and strengthening mechanisms of eutectic high-entropy alloys induced by heterostructure,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.scriptamat.2019.07.008,backward,Crossref publisher-deposited references fallback,A novel face-centered-cubic high-entropy alloy strengthened by nanoscale precipitates,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.msea.2021.140959,backward,Crossref publisher-deposited references fallback,Effect of niobium addition upon microstructure and tensile properties of CrMnFeCoNix high entropy alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matdes.2017.06.007,backward,Crossref publisher-deposited references fallback,Design of a nickel-base superalloy using a neural network,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matdes.2019.107644,backward,Crossref publisher-deposited references fallback,Probabilistic neural network identification of an alloy for direct laser deposition,2026-10-29
+10.1016/j.msea.2025.148788,10.1109/4235.996017,backward,Crossref publisher-deposited references fallback,A fast and elitist multiobjective genetic algorithm: NSGA-II,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.surfcoat.2023.130105,backward,Crossref publisher-deposited references fallback,The gradient high entropy alloy coating prepared in-situ by bidirectional diffusion of Mo/Nb and FeCoCrNi,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.actamat.2021.116988,backward,Crossref publisher-deposited references fallback,Bridging microstructure and crystallography with the micromechanics of cleavage fracture in a lamellar pearlitic steel,2026-10-29
+10.1016/j.msea.2025.148788,10.1088/2053-1591/ac5a9c,backward,Crossref publisher-deposited references fallback,Effect of Al content on microstructure and wear properties of FeCrNiMnAlx high-entropy alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1007/s00339-014-8964-4,backward,Crossref publisher-deposited references fallback,Effects of Nb addition on structural evolution and properties of the CoFeNi2V0.5 high-entropy alloy,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jmst.2016.09.016,backward,Crossref publisher-deposited references fallback,Effect of niobium on microstructure and properties of the CoCrFeNbxNi high entropy alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1214/aos/1013203451,backward,Crossref publisher-deposited references fallback,Greedy function approximation: a gradient boosting machine,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matchar.2026.116265,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Design of process parameters for laser cladded high entropy alloy coatings on deep ground component surface based on machine learning collaborative performance improvement,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.triboint.2025.111345,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations","Microstructure and tribocorrosion properties of TiZrNbTaFe, TiZrNbTaFeC, and TiZrNbTaFeCN high entropy alloy coatings",2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.surfcoat.2025.132885,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Controlling microstructural gradients in laser-clad AlCoCrFeNi2.1 EHEAs: The role of faceted B2 and non-faceted FCC phase growth under rapid solidification,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.matdes.2026.115548,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Machine learning-driven design of refractory high-entropy alloys with high performance of hardness and corrosion resistance,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jallcom.2026.188638,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Predicting yield strength of laser cladding specimens using random forest regression with SHAP-based explainability,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.msea.2025.149670,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Tailoring strength-ductility synergy in laser directed energy deposited Ni-rich high-entropy alloys through hierarchical precipitation strategy,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.scriptamat.2026.117291,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Identification and mechanistic understanding of key elements governing the thermal expansion coefficient in Ni-based superalloys: a combined machine learning and first principles study,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.compstruct.2026.120311,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",A machine learning-based approach for multi-physics coupling analysis of laser ablation in carbon fiber reinforced polymer composites,2026-10-29
+10.1016/j.msea.2025.148788,10.2478/adms-2025-0022,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Interpretable Machine Learning and Genetic Algorithm-Based Optimization of Ultimate Tensile Strength And Melting Completion In Alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1007/s11665-025-13107-z,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Influence of Laser Scanning Speed on Properties of Laser-Clad Wear-Resistant Coatings on Cast Iron,2026-10-29
+10.1016/j.msea.2025.148788,10.1039/d6ta01000h,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Synergistic prediction of phase and hardness in high-entropy alloys via the integration of machine learning and active learning strategies,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.optlastec.2026.115755,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Data-driven optimization of selective laser melting parameters for high-entropy alloy coatings on magnesium alloys,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.intermet.2026.109476,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Molecular dynamics-assisted machine learning for designing CoCrFeNiTi high-entropy alloys with exceptional strength-ductility synergy,2026-10-29
+10.1016/j.msea.2025.148788,10.3390/met16080864,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Impact of Fabrication Processes on the Mechanical Performance of AlCoCrFeNi-Based High-Entropy Alloys: A Review,2026-10-29
+10.1016/j.msea.2025.148788,10.1016/j.jmrt.2026.09.083,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Strength and process parameter optimization of active cooling-assisted laser directed energy deposited CoCrNi medium-entropy alloy based on SOO-SVM and NSGA-II algorithms,2026-10-29
+10.1016/j.msea.2025.148788,10.1080/17452759.2026.2737563,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Machine learning assisted prediction and optimisation of quality for laser directed energy deposition,2026-10-29
+10.1016/j.msea.2025.148788,10.1021/acs.iecr.6c03172,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Multiobjective Optimization of Roll Materials via Data Analytics-Mechanism Integration,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.pnucene.2013.11.011,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.pmatsci.2022.100920,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.corsci.2009.03.013,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2012.01.007,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2013.07.005,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.nucengdes.2014.05.043,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2007.06.019,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2006.01.014,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2011.04.028,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1007/s11665-024-10465-y,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1007/s11665-025-10757-x,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.13182/nt12-a13481,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2021.127252,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.intermet.2022.107649,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2023.154844,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2022.128884,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jallcom.2012.11.100,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1039/c5ta08015k,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.tsf.2006.03.033,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.matdes.2017.07.045,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2019.01.044,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2024.155458,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.engappai.2024.109807,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jmst.2024.03.033,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.corsci.2024.112286,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.engfracmech.2023.109802,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.corsci.2024.112546,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jnucmat.2022.153888,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1021/acsomega.2c05375,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1088/1741-2552/acb084,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.matdes.2022.111513,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1021/acsomega.2c01839,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1038/s43246-020-00074-2,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.actamat.2021.117118,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.vacuum.2011.04.021,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1080/21663831.2018.1434248,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2018.04.037,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.ijrmhm.2016.06.005,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.actamat.2013.10.035,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.scriptamat.2019.02.002,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.apsusc.2015.05.110,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2016.01.003,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/s0043-1648(00)00488-9,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.tra.2020.09.013,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.corsci.2021.109524,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.corsci.2019.108378,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2014.07.039,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.ijrmhm.2023.106156,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.nme.2023.101499,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.surfcoat.2021.127228,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.4262/denkiseiko.79.187,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1111/jace.18843,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1016/j.jallcom.2018.02.227,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1126/science.abo4940,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41529-025-00709-0,10.1063/5.0051307,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1038/s41467-021-24523-9,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.actamat.2016.04.005,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.corsci.2018.01.030,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1557/s43577-022-00280-y,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1007/s42247-021-00249-8,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1038/s41529-020-00129-2,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.msea.2017.12.004,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.actamat.2023.119445,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.matchemphys.2011.11.021,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.48550/arxiv.2408.16337,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1007/s11837-023-06174-x,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.actamat.2025.121886,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.matchemphys.2025.131308,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1038/s41586-025-09422-z,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.4236/jdaip.2019.74012,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.3233/aic-170729,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1201/9781420089653-10,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1504/ijids.2020.108141,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1023/a:1010933404324,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/s0167-9473(01)00065-2,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1145/2939672.2939785,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.4249/scholarpedia.1883,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.jallcom.2013.03.253,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.corsci.2022.110595,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.scriptamat.2006.01.026,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.corcom.2023.09.003,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1007/bf00603388,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1007/s40195-021-01235-z,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.jallcom.2025.184740,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.matchar.2025.115653,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.intermet.2025.108817,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.corsci.2022.110935,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.corsci.2020.108492,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.jallcom.2008.01.111,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.jmrt.2025.05.017,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.corsci.2025.113124,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1007/s11085-004-3198-z,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.vacuum.2021.110364,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.corsci.2023.111481,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.jmrt.2024.11.250,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.actamat.2020.08.023,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.micromeso.2009.11.021,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1002/pssa.2210500148,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1007/s00269-011-0468-6,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1007/s11085-016-9616-1,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1155/2020/8847831,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.jpowsour.2023.234020,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.msea.2004.09.033,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.mtla.2022.101497,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.corsci.2010.02.040,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1361/105994906x117170,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1063/1.3141511,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1038/s41529-023-00410-0,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.actamat.2013.05.012,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.jeurceramsoc.2018.05.007,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-026-02071-4,10.1016/j.jmst.2017.11.023,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1002/adem.200300567,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.surfcoat.2004.08.023,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1007/s11661-004-0254-x,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1002/adem.200300507,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1007/s11661-006-0234-4,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.msea.2003.10.257,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1007/978-3-319-27013-5_1,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.msea.2012.12.018,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.msea.2017.12.021,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.jallcom.2016.10.014,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.actamat.2016.01.018,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.3390/e18030102,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1007/s11665-017-2799-z,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1007/s11837-012-0366-5,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1038/s41467-019-09700-1,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.actamat.2016.08.081,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1557/jmr.2018.153,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.matchemphys.2011.11.021,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1007/s11661-017-4386-1,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1038/s41598-018-26830-6,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.jallcom.2016.11.188,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.jmst.2017.07.013,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1080/09506608.2016.1191808,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.msea.2018.12.077,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.actamat.2017.09.035,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1007/s11661-019-05131-1,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.actamat.2015.08.076,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.48550/arxiv.2008.11671,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.actamat.2022.118132,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.matdes.2020.109260,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.actamat.2019.03.012,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1038/s41524-019-0265-1,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.actamat.2019.03.010,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1021/acs.jpclett.2c00929,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1023/a:1008202821328,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.dib.2018.10.071,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.actamat.2019.10.015,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.commatsci.2018.05.018,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1038/s41467-020-20095-2,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1023/a:1010933404324,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/0167-8655(94)90127-9,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1111/j.2517-6161.1996.tb02080.x,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1080/00401706.1970.10488635,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1214/aos/1013203451,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.48550/arxiv.1705.07874,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1038/s42256-019-0138-9,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.actamat.2019.10.007,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1080/14786437208227366,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.matdes.2017.11.033,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.matdes.2015.06.072,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1007/s10853-012-6260-2,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1073/pnas.2110596118,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1038/s41598-021-83953-z,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1103/physrevmaterials.1.023404,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.jallcom.2011.02.171,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1088/0370-1301/64/9/303,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.ijrmhm.2014.07.009,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.matlet.2016.08.060,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1038/s41592-019-0686-2,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.msea.2016.07.102,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-022-00926-0,10.1038/s41524-024-01457-6,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Data-driven design of novel lightweight refractory high-entropy alloys with superb hardness and corrosion resistance,2026-10-29
+10.1038/s41524-022-00926-0,10.1038/s41524-025-01856-3,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Electronic structure prediction of medium and high entropy alloys across composition space,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.msea.2026.149938,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",A machine learning framework augmented by generative models for accelerated design of refractory high-entropy alloys with superior strength-ductility synergy,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.jallcom.2024.176282,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Machine learning-assisted design of high-entropy alloys for optimal strength and ductility,2026-10-29
+10.1038/s41524-022-00926-0,10.1016/j.matdes.2023.112454,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Prediction and design of high hardness high entropy alloy through machine learning,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.actamat.2016.08.081,backward,Crossref publisher-deposited references fallback,A critical review of high entropy alloys and related concepts,2026-10-29
+10.1016/j.msea.2026.149938,10.1038/s41578-024-00763-1,backward,Crossref publisher-deposited references fallback,Designing ductile refractory high-entropy alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1038/s41467-019-13311-1,backward,Crossref publisher-deposited references fallback,Tailoring heterogeneities in high-entropy alloys to promote strength–ductility synergy,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.scriptamat.2024.116240,backward,Crossref publisher-deposited references fallback,Accelerated discovery of refractory high-entropy alloys for strength–ductility co-optimization: an exploration in NbTaZrHfMo system by machine learning,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.pmatsci.2022.101018,backward,Crossref publisher-deposited references fallback,"Machine learning for high-entropy alloys: progress, challenges and opportunities",2026-10-29
+10.1016/j.msea.2026.149938,10.1038/s41586-025-09160-2,backward,Crossref publisher-deposited references fallback,Machine-learning design of ductile FeNiCoAlTa alloys with high strength,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.commatsci.2024.113024,backward,Crossref publisher-deposited references fallback,A novel design for refractory complex concentrated alloys based on multi-objective bi-level optimization,2026-10-29
+10.1016/j.msea.2026.149938,10.1038/s41524-022-00926-0,backward,Crossref publisher-deposited references fallback,Machine-learning-based intelligent framework for discovering refractory high-entropy alloys with improved high-temperature yield strength,2026-10-29
+10.1016/j.msea.2026.149938,10.1038/s41578-021-00340-w,backward,Crossref publisher-deposited references fallback,Machine learning for alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.actamat.2021.117431,backward,Crossref publisher-deposited references fallback,A machine learning-based alloy design system to facilitate the rational design of high entropy alloys with enhanced hardness,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.matdes.2024.113260,backward,Crossref publisher-deposited references fallback,Efficient alloy design strategy for fast searching for high-entropy alloys with desired mechanical properties,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jallcom.2025.179284,backward,Crossref publisher-deposited references fallback,Screening the TiZrHfNbVMoTa refractory high-entropy alloys with multi-property constraints,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.actamat.2025.120926,backward,Crossref publisher-deposited references fallback,Deformation twinning in a refractory high entropy alloy with B2-ordered crystal structure,2026-10-29
+10.1016/j.msea.2026.149938,10.1002/adem.202402021,backward,Crossref publisher-deposited references fallback,Design of VNbTaMox body-centered-cubic refractory high-entropy alloys with excellent ultrahigh-temperature mechanical properties and ductility,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.ijrmhm.2025.107178,backward,Crossref publisher-deposited references fallback,Microstructures and dynamic compression properties of a WTaTiCrV refractory high-entropy alloys as an energetic structural materials,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.actamat.2023.119177,backward,Crossref publisher-deposited references fallback,Rapid discovery of high hardness multi-principal-element alloys using a generative adversarial network model,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.commatsci.2024.112976,backward,Crossref publisher-deposited references fallback,Phase prediction of high-entropy alloys based on machine learning and an improved information fusion approach,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.commatsci.2023.112064,backward,Crossref publisher-deposited references fallback,A two-step data augmentation method based on generative adversarial network for hardness prediction of high entropy alloy,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.matdes.2024.112634,backward,Crossref publisher-deposited references fallback,Machine learning assisted design of high-entropy alloys with ultra-high microhardness and unexpected low density,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.actamat.2023.119351,backward,Crossref publisher-deposited references fallback,Data-augmented modeling for yield strength of refractory high entropy alloys: a Bayesian approach,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.ijrmhm.2024.106673,backward,Crossref publisher-deposited references fallback,"Design and validation of refractory alloys using machine learning, CALPHAD, and experiments",2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.dib.2018.11.111,backward,Crossref publisher-deposited references fallback,Database on the mechanical properties of high entropy alloys and complex concentrated alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.engappai.2024.107902,backward,Crossref publisher-deposited references fallback,Alloy manufacturing net for discovery and design of hardness-elongation synergy in multi-principal element alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1007/s40192-024-00354-6,backward,Crossref publisher-deposited references fallback,Multi-objective optimization-oriented generative adversarial design for multi-principal element alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1021/acs.jcim.3c00916,backward,Crossref publisher-deposited references fallback,Accelerated design for high-entropy alloys based on machine learning and multiobjective optimization,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.mtla.2024.102162,backward,Crossref publisher-deposited references fallback,Optimizing high-entropy alloys using deep neural networks,2026-10-29
+10.1016/j.msea.2026.149938,10.1039/d1mh01912k,backward,Crossref publisher-deposited references fallback,Performance-oriented multistage design for multi-principal element alloys with low cost yet high efficiency,2026-10-29
+10.1016/j.msea.2026.149938,10.1038/s41597-020-00768-9,backward,Crossref publisher-deposited references fallback,Expanded dataset of mechanical properties and observed phases of multi-principal element alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1002/adma.201701678,backward,Crossref publisher-deposited references fallback,Phase-transformation ductilization of brittle high-entropy alloys via metastability engineering,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.intermet.2022.107735,backward,Crossref publisher-deposited references fallback,Excellent room-temperature tensile ductility in as-cast Ti37V15Nb22Hf23W3 refractory high entropy alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.ijplas.2024.104079,backward,Crossref publisher-deposited references fallback,Achieving excellent uniform tensile ductility and strength in dislocation-cell-structured high-entropy alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.ijplas.2022.103505,backward,Crossref publisher-deposited references fallback,Dual enhancement in strength and ductility of Ti-V-Zr medium entropy alloy by fracture mode transformation via a heterogeneous structure,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jallcom.2019.04.291,backward,Crossref publisher-deposited references fallback,Grain growth and Hall-Petch relationship in a refractory HfNbTaZrTi high-entropy alloy,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jallcom.2015.07.209,backward,Crossref publisher-deposited references fallback,Microstructure and properties of a refractory high-entropy alloy after cold working,2026-10-29
+10.1016/j.msea.2026.149938,10.1063/1.4966659,backward,Crossref publisher-deposited references fallback,Alloy design for intrinsically ductile refractory high-entropy alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jmst.2021.09.016,backward,Crossref publisher-deposited references fallback,Dislocation glide and mechanical twinning in a ductile VNbTi medium entropy alloy,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jmst.2021.08.034,backward,Crossref publisher-deposited references fallback,Ultrastrong and ductile BCC high-entropy alloys with low-density via dislocation regulation and nanoprecipitates,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.matlet.2016.08.060,backward,Crossref publisher-deposited references fallback,Simultaneously increasing the strength and ductility of a refractory high-entropy alloy via grain refining,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.matlet.2014.05.134,backward,Crossref publisher-deposited references fallback,A refractory Hf25Nb25Ti25Zr25 high-entropy alloy with excellent structural stability and tensile properties,2026-10-29
+10.1016/j.msea.2026.149938,10.1080/21663831.2016.1221861,backward,Crossref publisher-deposited references fallback,Design and tensile properties of a bcc Ti-rich high-entropy alloy with transformation-induced plasticity,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.msea.2015.12.017,backward,Crossref publisher-deposited references fallback,Elastic and plastic properties of as-cast equimolar TiHfZrTaNb high-entropy alloy,2026-10-29
+10.1016/j.msea.2026.149938,10.1038/s41586-018-0685-y,backward,Crossref publisher-deposited references fallback,Enhanced strength and ductility in a high-entropy alloy via ordered oxygen complexes,2026-10-29
+10.1016/j.msea.2026.149938,10.1038/s41563-020-0750-4,backward,Crossref publisher-deposited references fallback,Natural-mixing guided design of refractory high-entropy alloys with as-cast tensile ductility,2026-10-29
+10.1016/j.msea.2026.149938,10.1126/sciadv.adq0083,backward,Crossref publisher-deposited references fallback,Integrated design of aluminum-enriched high-entropy refractory B2 alloys with synergy of high strength and ductility,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.scriptamat.2019.11.059,backward,Crossref publisher-deposited references fallback,A body-centered cubic Zr50Ti35Nb15 medium-entropy alloy with unique properties,2026-10-29
+10.1016/j.msea.2026.149938,10.1080/21663831.2024.2441337,backward,Crossref publisher-deposited references fallback,"Enhancing the strength, ductility and strain hardening of B2-strengthened refractory multi-principal-element alloys by suppressing dislocation glide channels",2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jallcom.2024.176075,backward,Crossref publisher-deposited references fallback,Combined effect of silicon doping and thermal treatment on microstructures and mechanical properties of Ti50Nb20V20Al10 refractory high-entropy alloy,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.matchar.2025.115748,backward,Crossref publisher-deposited references fallback,Effect of long-time aging treatment on the microstructure and mechanical properties of Nb38Ti35Al15V6Cr4(TaHfMoW)2 refractory high-entropy alloy with BCC/B2 structure,2026-10-29
+10.1016/j.msea.2026.149938,10.1007/s40195-024-01805-x,backward,Crossref publisher-deposited references fallback,A novel BCC/B2 structural Nb38Ti35Al15V6Cr4(TaHfMoW)2 refractory high-entropy alloy with excellent specific yield strength-plasticity synergy,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jmst.2024.02.058,backward,Crossref publisher-deposited references fallback,Toward ultra-high strength high entropy alloys via feature engineering,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jallcom.2025.181160,backward,Crossref publisher-deposited references fallback,The effect of primary and secondary O phase on the mechanical properties and deformation behavior of Ti2AlNb alloy,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jmst.2021.01.054,backward,Crossref publisher-deposited references fallback,Machine learning of phases and mechanical properties in complex concentrated alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.intermet.2023.108030,backward,Crossref publisher-deposited references fallback,Predicting phases and hardness of high entropy alloys based on machine learning,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jallcom.2011.02.171,backward,Crossref publisher-deposited references fallback,Microstructure and room temperature properties of a high-entropy TaNbHfZrTi alloy,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.actamat.2023.118728,backward,Crossref publisher-deposited references fallback,CALPHAD-aided design for superior thermal stability and mechanical behavior in a TiZrHfNb refractory high-entropy alloy,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.matchar.2021.110877,backward,Crossref publisher-deposited references fallback,Lattice distortion as an estimator of solid solution strengthening in high-entropy alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.pmatsci.2013.10.001,backward,Crossref publisher-deposited references fallback,Microstructures and properties of high-entropy alloys,2026-10-29
+10.1016/j.msea.2026.149938,10.1126/science.adn2428,backward,Crossref publisher-deposited references fallback,Kink bands promote exceptional fracture resistance in a NbTaTiHf refractory medium-entropy alloy,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.actamat.2012.12.026,backward,Crossref publisher-deposited references fallback,Crystallographic classification of kink bands in an extruded Mg–Zn–Y alloy using intragranular misorientation axis analysis,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jallcom.2021.159982,backward,Crossref publisher-deposited references fallback,A novel deformation mechanism in Ti-V binary metastable β-Ti alloys: deformation kinking promoted by dislocation accumulation,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.actamat.2020.10.044,backward,Crossref publisher-deposited references fallback,Mechanical instability and tensile properties of TiZrHfNbTa high entropy alloy at cryogenic temperatures,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.jmst.2025.02.096,backward,Crossref publisher-deposited references fallback,Ti35Zr35Nb10Hf20−xTax high-entropy alloys with exceptional performance as biomedical load-bearing materials,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.ijplas.2025.104245,backward,Crossref publisher-deposited references fallback,Unique transitions in uniform elongation and deformation mechanisms of a refractory medium-entropy alloy at cryogenic temperatures,2026-10-29
+10.1016/j.msea.2026.149938,10.1016/j.matlet.2020.127369,backward,Crossref publisher-deposited references fallback,Kinking in a refractory TiZrHfNb0.7 medium-entropy alloy,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1002/adem.200300567,backward,Crossref publisher-deposited references fallback,Nanostructured high-entropy alloys with multiple principal elements: novel alloy design concepts and outcomes,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.msea.2003.10.257,backward,Crossref publisher-deposited references fallback,Microstructural development in equiatomic multicomponent alloys,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.scriptamat.2019.09.028,backward,Crossref publisher-deposited references fallback,Towards V-based high-entropy alloys for nuclear fusion applications,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1557/jmr.2018.153,backward,Crossref publisher-deposited references fallback,Development and exploration of refractory high entropy alloys-A review,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.matlet.2020.128746,backward,Crossref publisher-deposited references fallback,Microstructure and dislocation density of AlCoCrFeNiSix high entropy alloy coatings by laser cladding,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.triboint.2022.107574,backward,Crossref publisher-deposited references fallback,Microstructure and high-temperature wear behavior of CoCrFeNiWx high-entropy alloy coatings fabricated by laser cladding,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.jallcom.2021.161251,backward,Crossref publisher-deposited references fallback,Microstructural evolution and corrosion behavior of CoCrFeNiAlxMn(1-x) dual-phase high-entropy alloy coatings prepared by laser cladding,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1007/s11665-020-04586-3,backward,Crossref publisher-deposited references fallback,Microstructure and properties of AlCoCrFeNiSi high-entropy alloy coating on AISI 304 Stainless steel by laser cladding,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.jallcom.2013.11.146,backward,Crossref publisher-deposited references fallback,Mechanical alloying synthesis and spark plasma sintering consolidation of CoCrFeNiAl high-entropy alloy,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.matchemphys.2024.129325,backward,Crossref publisher-deposited references fallback,Microstructure characterization and phase evolution of equiatomic AlCoMoFeNi high entropy alloy synthesized by mechanical alloying,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.intermet.2024.108488,backward,Crossref publisher-deposited references fallback,Microstructure evolution and magnetic characteristics of a novel high entropy alloy produced by mechanical alloying and spark plasma sintering,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.ijleo.2023.170899,backward,Crossref publisher-deposited references fallback,"Microstructure, thermostability and tribological behavior of composite CoCrFeNiTix high-entropy alloy coatings fabricated by laser cladding",2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.actamat.2019.11.067,backward,Crossref publisher-deposited references fallback,Phase prediction in high entropy alloys with a rational selection of materials descriptors and machine learning models,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1007/s11665-019-03949-9,backward,Crossref publisher-deposited references fallback,Microstructure and properties of AlCoCrFeNiTi high-entropy alloy coating on AISI1045 steel fabricated by laser cladding,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.actamat.2018.07.042,backward,Crossref publisher-deposited references fallback,The search for high entropy alloys: a high-throughput ab-initio approach,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.commatsci.2020.110135,backward,Crossref publisher-deposited references fallback,Monte Carlo simulation of order-disorder transition in refractory high entropy alloys: a data-driven approach,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.matlet.2019.127175,backward,Crossref publisher-deposited references fallback,CALPHAD aided eutectic high-entropy alloy design,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1038/s41586-018-0337-2,backward,Crossref publisher-deposited references fallback,Machine learning for molecular and materials science,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1002/inf2.12028,backward,Crossref publisher-deposited references fallback,Machine learning in materials science,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.actamat.2019.03.012,backward,Crossref publisher-deposited references fallback,Machine-learning phase prediction of high-entropy alloys,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.jallcom.2023.170193,backward,Crossref publisher-deposited references fallback,Machine-learning-guided phase identification and hardness prediction of Al-Co-Cr-Fe-Mn-Nb-Ni-V containing high entropy alloys,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.apsusc.2019.03.092,backward,Crossref publisher-deposited references fallback,Preparation and high temperature tribological properties of laser in-situ synthesized self-lubricating composite coatings containing metal sulfides on Ti6Al4V alloy,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.3390/coatings10040373,backward,Crossref publisher-deposited references fallback,Microstructure evolution and properties of laser cladding CoCrFeNiTiAlx high-entropy alloy coatings,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.jallcom.2022.163901,backward,Crossref publisher-deposited references fallback,Vacuum arc melted and heat treated AlCoCrFeNiTix based high-entropy alloys: thermodynamic and microstructural investigations,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.jallcom.2020.155449,backward,Crossref publisher-deposited references fallback,Design and characterization of FeCrCoAlMn0.5Mo0.1 high-entropy alloy coating by ultrasonic assisted laser cladding,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.jmapro.2021.06.041,backward,Crossref publisher-deposited references fallback,"A review on laser cladding of high-entropy alloys, their recent trends and potential applications",2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.jmapro.2022.04.014,backward,Crossref publisher-deposited references fallback,"Laser-aided additive manufacturing of high entropy alloys: processes, properties, and emerging applications",2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.optlastec.2021.107447,backward,Crossref publisher-deposited references fallback,Laser deposition of high-entropy alloys: a comprehensive review,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.apsusc.2018.08.264,backward,Crossref publisher-deposited references fallback,Modified criterions for phase prediction in the multi-component laser-clad coatings and investigations into microstructural evolution/wear resistance of FeCrCoNiAlMox laser-clad coatings,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.matdes.2018.01.007,backward,Crossref publisher-deposited references fallback,Influence of dilution rate on the microstructure and properties of FeCrCoNi high-entropy alloy coating,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.jallcom.2018.10.091,backward,Crossref publisher-deposited references fallback,Evolution in microstructure and corrosion behavior of AlCoCrxFeNi high-entropy alloy coatings fabricated by laser cladding,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.jallcom.2022.166149,backward,Crossref publisher-deposited references fallback,Phase prediction and effect of intrinsic residual strain on phase stability in high-entropy alloys with machine learning,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1002/adem.200700240,backward,Crossref publisher-deposited references fallback,Solid-solution phase formation rules for multi-component alloys,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1007/s11837-014-0953-8,backward,Crossref publisher-deposited references fallback,Phase selection in high-entropy alloys: from nonequilibrium to equilibrium,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.intermet.2014.04.019,backward,Crossref publisher-deposited references fallback,A geometrical parameter for the formation of disordered solid solutions in multi-component alloys,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1007/s12540-022-01220-w,backward,Crossref publisher-deposited references fallback,Phase prediction in high entropy alloys by various machine learning modules using thermodynamic and configurational parameters,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1038/s41467-019-10533-1,backward,Crossref publisher-deposited references fallback,Materials informatics for the screening of multi-principal elements and high-entropy alloys,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1038/s41524-017-0061-8,backward,Crossref publisher-deposited references fallback,Data analytics and parallel-coordinate materials property charts,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.matdes.2021.109532,backward,Crossref publisher-deposited references fallback,Revealing high-fidelity phase selection rules for high entropy alloys: a combined CALPHAD and machine learning study,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.matchemphys.2011.11.021,backward,Crossref publisher-deposited references fallback,Prediction of high-entropy stabilized solid-solution in multi-component alloys,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.intermet.2015.04.014,backward,Crossref publisher-deposited references fallback,Atomic-size and lattice-distortion effects in newly developed high-entropy alloys with multiple principal elements,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1007/s40195-020-01040-0,backward,Crossref publisher-deposited references fallback,Designing rules of laser-clad high-entropy alloy coatings with simple solid solution phases,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1063/1.3587228,backward,Crossref publisher-deposited references fallback,Effect of valence electron concentration on stability of fcc or bcc phase in high entropy alloys,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1016/j.msea.2025.148788,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Machine learning-enhanced laser cladding process for high-entropy alloy coatings with concurrent strength and ductility optimization,2026-10-29
+10.1016/j.matchemphys.2024.130282,10.1039/d6ta01000h,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Synergistic prediction of phase and hardness in high-entropy alloys via the integration of machine learning and active learning strategies,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.commatsci.2016.10.028,backward,Crossref publisher-deposited references fallback,Mechanical properties of zirconium-based random alloys: alloying elements and composition dependencies,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1590/1516-1439.058815,backward,Crossref publisher-deposited references fallback,"Marzouki, development and applications of highly functional Al-based materials by use of metastable phases",2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.actbio.2009.07.039,backward,Crossref publisher-deposited references fallback,Design strategy for biodegradable Fe-based alloys for medical applications,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jallcom.2018.01.224,backward,Crossref publisher-deposited references fallback,Microstructural and compositional design of Ni-based single crystalline superalloys-A review,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.matdes.2013.10.050,backward,Crossref publisher-deposited references fallback,Effects of composition and heat treatment on the mechanical behavior of Ti-Cu alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1002/adem.200300567,backward,Crossref publisher-deposited references fallback,Nanostructured high-entropy alloys with multiple principal elements: novel alloy design concepts and outcomes,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.msea.2003.10.257,backward,Crossref publisher-deposited references fallback,Microstructural development in equiatomic multi-component alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1126/science.1254581,backward,Crossref publisher-deposited references fallback,A fracture-resistant high-entropy alloy for cryogenic applications,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.corsci.2010.06.025,backward,Crossref publisher-deposited references fallback,Pitting corrosion of the high-entropy alloy Co1.5CrFeNi1.5Ti0.5Mo0.1 in chloride-containing sulphate solutions,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.matlet.2014.05.134,backward,Crossref publisher-deposited references fallback,"A refractory Hf25Nb25Ti25Zr25, high-entropy alloy with excellent structural stability and tensile properties",2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.triboint.2015.06.013,backward,Crossref publisher-deposited references fallback,Tribological behavior of AlCoCrCuFeNi and AlCoCrFeNiTi0.5 high entropy alloys under hydrogen peroxide solution against different counterparts,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.mattod.2015.11.026,backward,Crossref publisher-deposited references fallback,High-entropy alloy: challenges and prospects,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.actamat.2016.08.081,backward,Crossref publisher-deposited references fallback,A critical review of high entropy alloys and related concepts,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.actamat.2015.08.050,backward,Crossref publisher-deposited references fallback,"Ab initio, thermodynamics of the CoCrFeMnNi high entropy alloy: importance of entropy contributions beyond the configurational one",2026-10-29
+10.1016/j.actamat.2019.03.010,10.1103/physrevlett.116.105501,backward,Crossref publisher-deposited references fallback,Efficient ab initio modeling of random multicomponent alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.scriptamat.2017.10.027,backward,Crossref publisher-deposited references fallback,Equilibrium high entropy alloy phase stability from experiments and thermodynamic modeling,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.actamat.2018.07.042,backward,Crossref publisher-deposited references fallback,The search for high entropy alloys: a high-throughput ab-initio approach,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.intermet.2018.07.009,backward,Crossref publisher-deposited references fallback,An approach for screening single phase high-entropy alloys using an inhouse thermodynamic database,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/ncomms7529,backward,Crossref publisher-deposited references fallback,Accelerated exploration of multiprincipal element alloys with solid solution phases,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.scriptamat.2017.07.024,backward,Crossref publisher-deposited references fallback,Crystallization kinetics in AlxCrCoFeNi (0≤ x≤40) high-entropy alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.intermet.2016.12.007,backward,Crossref publisher-deposited references fallback,Predicting single phase CrMoWX high entropy alloys from empirical relations in combination with first-principles calculations,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.actamat.2017.08.045,backward,Crossref publisher-deposited references fallback,Phase selection rule for Al-doped CrMnFeCoNi high-entropy alloys from first-principles,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/s41524-017-0056-5,backward,Crossref publisher-deposited references fallback,Machine learning in materials informatics: recent applications and prospects,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1103/physrevb.89.094104,backward,Crossref publisher-deposited references fallback,Combinatorial screening for new materials in unconstrained composition space with machine learning,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1021/acs.jpclett.7b01046,backward,Crossref publisher-deposited references fallback,Machine learning approach for the prediction and understanding of glass forming ability,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1103/physrevlett.114.108001,backward,Crossref publisher-deposited references fallback,Identifying structural flow defects in disordered solids using machine-learning methods,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/nature17439,backward,Crossref publisher-deposited references fallback,Machine-learning-assisted materials discovery using failed experiments,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.matdes.2016.11.049,backward,Crossref publisher-deposited references fallback,Designing high entropy alloys employing thermodynamics and Gaussian process statistical analysis,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.commatsci.2018.04.003,backward,Crossref publisher-deposited references fallback,Machine learning for phase selection in multi-principal element alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.cossms.2016.10.002,backward,Crossref publisher-deposited references fallback,Statistical inference and adaptive design for materials discovery,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/ncomms11241,backward,Crossref publisher-deposited references fallback,Accelerated search for materials with targeted properties by adaptive design,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.actamat.2016.12.009,backward,Crossref publisher-deposited references fallback,An informatics approach to transformation temperatures of NiTi-based shape memory alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1002/adma.201702884,backward,Crossref publisher-deposited references fallback,Accelerated discovery of large electrostrains in BaTiO3-based piezoelectrics using active learning,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1080/21663831.2014.912690,backward,Crossref publisher-deposited references fallback,High-entropy alloys: a critical review,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.matlet.2006.03.140,backward,Crossref publisher-deposited references fallback,On the elemental effect of AlCoCrCuFeNi high-entropy alloy system,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.msea.2011.11.044,backward,Crossref publisher-deposited references fallback,Alloying behavior in multi-component AlCoCrCuFe and NiCoCrCuFe high entropy alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.wear.2005.12.008,backward,Crossref publisher-deposited references fallback,Adhesive wear behavior of AlxCoCrCuFeNi high-entropy alloys as a function of aluminum content,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.intermet.2016.09.003,backward,Crossref publisher-deposited references fallback,Compositional dependence of phase formation and mechanical properties in three CoCrFeNi-(Mn/Al/Cu) high entropy alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jallcom.2010.03.111,backward,Crossref publisher-deposited references fallback,Effect of aluminum contents on microstructure and properties of AlxCoCrFeNi alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.msea.2011.10.110,backward,Crossref publisher-deposited references fallback,Effect of Nb addition on the microstructure and properties of AlCoCrFeNi high-entropy alloy,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jallcom.2009.08.090,backward,Crossref publisher-deposited references fallback,"Microstructure and mechanical property of as-cast, -homogenized, and -deformed AlxCoCrFeNi(0≤x≤2) high-entropy alloys",2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jallcom.2013.01.007,backward,Crossref publisher-deposited references fallback,Anomalous solidification microstructures in Co-free AlxCrCuFeNi2 high-entropy alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1023/a:1008306431147,backward,Crossref publisher-deposited references fallback,Efficient global optimization of expensive black-box functions,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1179/1743284715y.0000000018,backward,Crossref publisher-deposited references fallback,Phase selection rules for cast high entropy alloys: an overview,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.actamat.2014.11.014,backward,Crossref publisher-deposited references fallback,Modelling solid solution hardening in high entropy alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jmst.2017.07.013,backward,Crossref publisher-deposited references fallback,Effect of lattice distortion on solid solution strengthening of BCC high-entropy alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.actamat.2016.07.040,backward,Crossref publisher-deposited references fallback,Theory of strengthening in fcc high entropy alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/s41524-017-0024-0,backward,Crossref publisher-deposited references fallback,Atomic and electronic basis for the serrations of refractory high-entropy alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1162/neco.1992.4.1.1,backward,Crossref publisher-deposited references fallback,Neural networks and the bias/variance dilemma,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.matdes.2022.111186,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Towards high entropy alloy with enhanced strength and ductility using domain knowledge constrained active learning,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jmst.2020.07.009,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Tailoring nanoprecipitates for ultra-strong high-entropy alloys via machine learning and prestrain aging,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.actamat.2019.11.067,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Phase prediction in high entropy alloys with a rational selection of materials descriptors and machine learning models,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.actamat.2021.117431,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",A machine learning-based alloy design system to facilitate the rational design of high entropy alloys with enhanced hardness,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.mtcomm.2020.101871,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Yield strength prediction of high-entropy alloys using machine learning,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.commatsci.2022.111185,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Hardness prediction of high entropy alloys with machine learning and material descriptors selection by improved genetic algorithm,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1557/s43578-022-00557-7,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Integrating atomistic simulations and machine learning to design multi-principal element alloys with superior elastic modulus,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/s41597-020-00768-9,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Expanded dataset of mechanical properties and observed phases of multi-principal element alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.intermet.2023.108170,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Machine-learning assisted design of as-cast NiCoFeCrAlTi multi-principal element alloys with tensile yield strength over 1.35 GPa,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jallcom.2025.181859,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Synergistic enhancement of strength and ductility of Al-Zn-Mg-Cu alloys by machine learning,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1007/s12540-022-01220-w,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Phase Prediction in High Entropy Alloys by Various Machine Learning Modules Using Thermodynamic and Configurational Parameters,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1007/s40843-024-3204-5,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Machine learning strategies for small sample size in materials science,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1039/d3ta06402f,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Descriptors for phase prediction of high entropy alloys using interpretable machine learning,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/s43246-020-00074-2,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Accelerated discovery of high-strength aluminum alloys by machine learning,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/s41524-025-01811-2,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Accurate and uncertainty-aware multi-task prediction of HEA properties using prior-guided deep Gaussian processes,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jallcom.2024.176282,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Machine learning-assisted design of high-entropy alloys for optimal strength and ductility,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1007/s44210-025-00055-5,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Machine Learning-Based Computational Design Methods for High-Entropy Alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/s41524-022-00926-0,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Machine-learning-based intelligent framework for discovering refractory high-entropy alloys with improved high-temperature yield strength,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jallcom.2023.171735,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations","Hardness prediction of high entropy alloys with periodic table representation of composition, processing, structure and physical parameters",2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.matdes.2023.112454,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Prediction and design of high hardness high entropy alloy through machine learning,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1007/s40745-025-00657-1,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",A ML-Driven Framework for Phase Prediction in High-Entropy Alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jallcom.2022.166149,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Phase prediction and effect of intrinsic residual strain on phase stability in high-entropy alloys with machine learning,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/s41524-024-01335-1,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",A comparative study of predicting high entropy alloy phase fractions with traditional machine learning and deep neural networks,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1007/s44210-023-00017-9,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations","Machine Learning-Based Classification, Interpretation, and Prediction of High-Entropy-Alloy Intermetallic Phases",2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.matdes.2022.111513,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Interpretable machine learning workflow for evaluation of the transformation temperatures of TiZrHfNiCoCu high entropy shape memory alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jmapro.2022.04.014,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations","Laser-aided additive manufacturing of high entropy alloys: Processes, properties, and emerging applications",2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/s41598-024-57094-y,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Designing of high entropy alloys with high hardness: a metaheuristic approach,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1007/s40195-025-01876-4,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Machine-Learning-Assisted Phase Prediction in High-Entropy Alloys Using Two-Step Feature Selection Strategy,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1038/s43246-024-00487-3,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",High-throughput and data-driven machine learning techniques for discovering high-entropy alloys,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.jallcom.2025.181898,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations","Machine learning-driven design of high-entropy alloys: Phase prediction, performance optimization, and challenges",2026-10-29
+10.1016/j.actamat.2019.03.010,10.1039/d6ta01000h,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Synergistic prediction of phase and hardness in high-entropy alloys via the integration of machine learning and active learning strategies,2026-10-29
+10.1016/j.actamat.2019.03.010,10.1016/j.matdes.2021.109532,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Revealing high-fidelity phase selection rules for high entropy alloys: A combined CALPHAD and machine learning study,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.actamat.2016.08.081,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1038/s41578-019-0121-4,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.jmrt.2024.10.034,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.actamat.2019.03.010,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1038/s41524-023-01010-x,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1038/s41524-024-01457-6,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.7551/mitpress/3206.001.0001,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1145/2939672.2939785,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1039/d5dd00166h,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1126/science.abo4940,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.actamat.2025.120908,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.matlet.2023.135067,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.matlet.2023.135236,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.actamat.2020.116619,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.actamat.2019.09.009,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.actamat.2021.117472,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.actamat.2016.07.040,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1561/2200000036,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.actamat.2025.121173,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1007/s40192-024-00357-3,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1557/s43579-022-00288-0,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.actamat.2023.119351,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.48550/arxiv.1807.02811,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1109/jproc.2015.2494218,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1017/9781108348973,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1023/a:1008306431147,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1007/s40192-017-0098-z,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1038/ncomms11241,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01811-2,10.1016/j.trechm.2019.02.007,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jallcom.2018.11.286,backward,Crossref publisher-deposited references fallback,Recent advances in ageing of 7xxx series aluminum alloys: A physical metallurgy perspective,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.matdes.2013.12.002,backward,Crossref publisher-deposited references fallback,Recent developments in advanced aircraft aluminium alloys,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.matdes.2023.112395,backward,Crossref publisher-deposited references fallback,The evolution mechanism of the second phase during homogenization of Al-Zn-Mg-Cu aluminum alloy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmst.2022.09.033,backward,Crossref publisher-deposited references fallback,Strength and ductility enhancement of twin-roll cast Al-Zn-Mg-Cu alloys with high solidification intervals through a synergistic segregation-controlling strategy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1038/s43246-020-00074-2,backward,Crossref publisher-deposited references fallback,Accelerated discovery of high-strength aluminum alloys by machine learning,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jallcom.2023.169546,backward,Crossref publisher-deposited references fallback,Genetic design of new aluminum alloys to overcome strength-ductility trade-off dilemma,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmrt.2025.04.096,backward,Crossref publisher-deposited references fallback,The effect of Zn content on tensile properties and fracture toughness of Al–Zn–Mg–Cu alloy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.msea.2016.01.039,backward,Crossref publisher-deposited references fallback,Tailored Mg and Cu contents affecting the microstructures and mechanical properties of high-strength Al-Zn-Mg-Cu alloys,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.matdes.2010.04.006,backward,Crossref publisher-deposited references fallback,"The microstructure, hardness and tensile properties of a new super high strength aluminum alloy with Zr addition",2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jallcom.2024.178219,backward,Crossref publisher-deposited references fallback,A novel method for improving the plastic flow and mechanical properties of spray-formed 7055-T76 (Sc-added) aluminum alloy FSW joint by rotating magnetic field,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmst.2024.02.046,backward,Crossref publisher-deposited references fallback,"High-pressure-torsion-induced segregation, precipitation and grain refinement of Al-(Si, Mg and Cu) binary alloys",2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jallcom.2023.169536,backward,Crossref publisher-deposited references fallback,Enhancing mechanical properties of 7055 Al alloy by adding 1 wt% Mg and tailoring the precipitations,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.actamat.2024.119786,backward,Crossref publisher-deposited references fallback,Influence of microstructure heterogeneity on the tensile response of an aluminium alloy designed for laser powder bed fusion,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.corsci.2010.09.015,backward,Crossref publisher-deposited references fallback,Effect of solution treatment on the corrosion behaviour of aluminium alloy AA7150: optimisation for corrosion resistance,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1007/s11595-018-1878-9,backward,Crossref publisher-deposited references fallback,Combined effects of pre-deformation and pre-aging on the mechanical properties of al-cu-mg alloy with sc and zr addition,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.actamat.2019.03.010,backward,Crossref publisher-deposited references fallback,Machine learning assisted design of high entropy alloys with desired property,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmst.2021.09.004,backward,Crossref publisher-deposited references fallback,A strategy assisted machine learning to process multi-objective optimization for improving mechanical properties of carbon steels,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.corsci.2024.112077,backward,Crossref publisher-deposited references fallback,Statistical analysis of metastable pitting behavior of 2024 aluminum alloy based on deep learning,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.actamat.2024.120046,backward,Crossref publisher-deposited references fallback,Unveiling yield strength of metallic materials using physics-enhanced machine learning under diverse experimental conditions,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.msea.2024.147381,backward,Crossref publisher-deposited references fallback,Investigation of age-hardening behaviour of Al alloys via feature screening-assisted machine learning,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmst.2021.05.011,backward,Crossref publisher-deposited references fallback,Discovery of aluminum alloys with ultra-strength and high-toughness via a property-oriented design strategy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jallcom.2022.163828,backward,Crossref publisher-deposited references fallback,High strength aluminum alloys design via explainable artificial intelligence,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1038/s41467-023-44674-1,backward,Crossref publisher-deposited references fallback,Machine-learning-accelerated design of high-performance platinum intermetallic nanoparticle fuel cell catalysts,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.matdes.2022.110935,backward,Crossref publisher-deposited references fallback,An intelligent design for Ni-based superalloy based on machine learning and multi-objective optimization,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmst.2023.04.072,backward,Crossref publisher-deposited references fallback,Simultaneous enhancement in mechanical and corrosion properties of Al-Mg-Si alloys using machine learning,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.bspc.2021.103456,backward,Crossref publisher-deposited references fallback,hyOPTXg: optuna hyper-parameter optimization framework for predicting cardiovascular disease using XGBoost,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1109/4235.996017,backward,Crossref publisher-deposited references fallback,A fast and elitist multiobjective genetic algorithm: nsga-II,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.matchar.2020.110205,backward,Crossref publisher-deposited references fallback,Geometrically necessary dislocations distribution in face-centred cubic alloy with varied grain size,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmst.2021.10.057,backward,Crossref publisher-deposited references fallback,Tailoring precipitation/properties and related mechanisms for a high-strength aluminum alloy plate via low-temperature retrogression and re-aging processes,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmst.2022.10.074,backward,Crossref publisher-deposited references fallback,Synergetic effect of natural ageing and pre-stretching on the ageing behavior in T′/η′ phase-strengthened Al-Zn-Mg-Cu alloys,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.actamat.2004.06.025,backward,Crossref publisher-deposited references fallback,Early-stage precipitation in Al-Zn-Mg-Cu alloy (7050),2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jallcom.2023.173368,backward,Crossref publisher-deposited references fallback,Effect of Zn/Mg ratio on aging precipitates and mechanical property of high Mg content Al-Mg-Zn alloys with Sc and Zr additions,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.matdes.2022.110640,backward,Crossref publisher-deposited references fallback,Experimental and modeling investigations of the non-isothermal and isothermal precipitations in an Al-Cu-Mg-Zr alloy with various pre-precipitation microstructures,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.msea.2016.01.089,backward,Crossref publisher-deposited references fallback,Role of Mg in simultaneously improving the strength and ductility of Al-Mg alloys,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1088/0370-1301/64/9/303,backward,Crossref publisher-deposited references fallback,The deformation and ageing of mild steel: I11 discussion of results,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1080/14786436008238300,backward,Crossref publisher-deposited references fallback,"The dislocation distribution, flow stress, and stored energy in cold-worked polycrystalline silver",2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.actamat.2011.07.057,backward,Crossref publisher-deposited references fallback,Coarsening resistance at 400 °C of precipitation-strengthened Al-Zr-Sc-Er alloys,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jallcom.2022.167356,backward,Crossref publisher-deposited references fallback,Coupling precipitation strengthening and transformation induced plasticity to produce a superior combination of strength and ductility in a high entropy alloy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.msea.2024.146130,backward,Crossref publisher-deposited references fallback,Improving creep-aging behavior and mechanical properties of AA7150 alloy via pre-aging,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.ijplas.2024.104085,backward,Crossref publisher-deposited references fallback,Probing the micro-mechanism of precipitate-strengthened alloys with precipitate free zone: an experimental and theoretical study,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmrt.2024.06.196,backward,Crossref publisher-deposited references fallback,Effect of non-isothermal retrogression and re-aging treatment on microstructure evolution and mechanical properties of Al-Zn-Mg-Cu alloy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.msea.2022.143342,backward,Crossref publisher-deposited references fallback,Effects of rolling deformation on precipitation behavior and mechanical properties of Al-Zn-Mg-Cu alloy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1179/174328405x18584,backward,Crossref publisher-deposited references fallback,Effects of homogenisation treatment on microstructure and hot ductility of aluminium alloy 6063,2026-10-29
+10.1016/j.jallcom.2025.181859,10.3390/met10020197,backward,Crossref publisher-deposited references fallback,Evolution of the second-phase particles and their effect on tensile fracture behavior of 2219 Al-x Cu Alloys,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmst.2024.03.021,backward,Crossref publisher-deposited references fallback,Unravelling precipitation behavior and mechanical properties of Al-Zn-Mg-Cu alloy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.msea.2023.145384,backward,Crossref publisher-deposited references fallback,Unusual secondary precipitation within the primary precipitation free zone substantially enhances the ductility of Al-Zn-Mg-Cu alloy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1038/nature22032,backward,Crossref publisher-deposited references fallback,Ultrastrong steel via minimal lattice misfit and high-density nanoprecipitation,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.msea.2017.12.067,backward,Crossref publisher-deposited references fallback,Effects of minor Sc addition on the microstructure and mechanical properties of 7055 Al alloy during aging,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.msea.2025.148285,backward,Crossref publisher-deposited references fallback,Investigation of secondary phases evolution and mechanical properties of ultra-high strength aluminum alloy driven by Cu element,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmrt.2023.09.274,backward,Crossref publisher-deposited references fallback,Development and applications of aluminum alloys for aerospace industry,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jmrt.2024.07.027,backward,Crossref publisher-deposited references fallback,Mechanism and optimization for the effect of solid solution treatment on microstructure and properties of recycled 7050-T7451 plate,2026-10-29
+10.1016/j.jallcom.2025.181859,10.3390/met14111226,backward,Crossref publisher-deposited references fallback,Microstructure and properties of 7050-T74 Aluminum Alloys with different Zn/Mg Ratios,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.matchar.2022.111819,backward,Crossref publisher-deposited references fallback,"Effect of retrogression treatment with different heating rates on microstructure, strength and corrosion behaviors of 7050 alloy",2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.msea.2004.02.052,backward,Crossref publisher-deposited references fallback,The effect of RRA on the strength and SCC resistance on AA7050 and AA7150 aluminium alloys,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.mseb.2012.04.008,backward,Crossref publisher-deposited references fallback,Influence of grain-boundary pre-precipitation and corrosion characteristics of inter-granular phases on corrosion behaviors of an Al-Zn-Mg-Cu alloy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.3390/ma17081754,backward,Crossref publisher-deposited references fallback,Effect of Multistage Solution Aging Heat Treatment on Mechanical Properties and Precipitated Phase Characteristics of High-Strength Toughened 7055 Alloy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.matchar.2023.112729,backward,Crossref publisher-deposited references fallback,Effect of pre-aging and precipitation behavior on mechanical properties of 7055 aluminum alloy processed by hot-forming quenching,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.corsci.2023.111211,backward,Crossref publisher-deposited references fallback,Simultaneously improving tensile properties and stress corrosion cracking resistance of 7075-T6 aluminum alloy by USRP treatment,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1002/adem.202400641,backward,Crossref publisher-deposited references fallback,Microstructure and Properties Evolution of 7075 Al Alloy in Hot Rolling and Short Process Heat Treatment,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1007/s11595-013-0662-0,backward,Crossref publisher-deposited references fallback,Microstructure and RRA treatment of LFEC 7075 aluminum alloy extruded bars,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/s1003-6326(20)65405-x,backward,Crossref publisher-deposited references fallback,Creep aging behavior of retrogression and re-aged 7150 aluminum alloy,2026-10-29
+10.1016/j.jallcom.2025.181859,10.1016/j.jallcom.2019.152256,backward,Crossref publisher-deposited references fallback,Effects of multi-stage aging treatments on the precipitation behavior and properties of 7136 aluminum alloy,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.intermet.2010.05.014,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.jallcom.2023.171571,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.jmst.2023.11.047,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41467-023-38000-y,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.corsci.2023.111521,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.jmst.2022.12.025,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1002/adfm.202408941,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.matdes.2023.111646,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.actamat.2024.119745,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.msea.2024.146849,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1002/adem.200700240,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.actamat.2017.10.058,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.matdes.2021.109532,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41524-023-01031-6,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.matdes.2022.110593,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.actamat.2023.119062,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41467-021-24523-9,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.mattod.2023.02.014,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.mser.2023.100746,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41524-024-01385-5,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.actamat.2019.03.012,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1002/adem.202300291,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.jmst.2023.12.006,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.actamat.2021.116800,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.jallcom.2015.07.209,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41563-020-0750-4,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/ncomms8748,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.msea.2022.144035,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1002/adma.201701678,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1002/adma.202307860,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.commatsci.2021.110723,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.msea.2020.139275,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.intermet.2013.05.002,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.ijrmhm.2022.105836,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.calphad.2016.11.002,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41598-019-50015-4,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.ijrmhm.2022.105780,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41524-017-0024-0,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.scriptamat.2018.08.045,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/s1002-0071(12)60080-x,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1007/s12598-022-02054-6,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.matlet.2021.130894,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.scriptamat.2018.05.042,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.calphad.2011.12.004,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.actamat.2015.07.030,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.jmrt.2022.12.143,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.actamat.2016.08.081,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41524-020-0308-7,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41597-020-00768-9,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41524-020-00488-z,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.matdes.2020.109260,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1038/s41524-019-0265-1,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1038/s41524-025-01597-3,10.1016/j.actamat.2021.116917,backward,Crossref publisher-deposited references fallback,,2026-10-29
+10.1016/j.triboint.2025.110907,10.1002/adem.200300567,backward,Crossref publisher-deposited references fallback,Nanostructured high-entropy alloys with multiple principal elements: novel alloy design concepts and outcomes,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.msea.2003.10.257,backward,Crossref publisher-deposited references fallback,Microstructural development in equiatomic multicomponent alloys,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.surfcoat.2023.129695,backward,Crossref publisher-deposited references fallback,Microstructure and properties analysis of FeCoNiAlCu dual-phase high-entropy alloy coating by laser cladding,2026-10-29
+10.1016/j.triboint.2025.110907,10.1038/srep06200,backward,Crossref publisher-deposited references fallback,A promising new class of high-temperature alloys: Eutectic high-entropy alloys,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.jmst.2023.10.057,backward,Crossref publisher-deposited references fallback,Eutectic high-entropy alloys and their applications in materials processing engineering: a review,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.jmapro.2022.02.006,backward,Crossref publisher-deposited references fallback,Recent progress on the microstructure and properties of high entropy alloy coatings prepared by laser processing technology: a review,2026-10-29
+10.1016/j.triboint.2025.110907,10.1002/adem.202300426,backward,Crossref publisher-deposited references fallback,Wear-resistance of high-entropy alloy coatings and high-entropy alloy-based composite coatings prepared by the laser cladding technology: a review,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.ijleo.2023.170899,backward,Crossref publisher-deposited references fallback,"Microstructure, thermostability and tribological behavior of composite CoCrFeNiTix high-entropy alloy coatings fabricated by laser cladding",2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.matpr.2018.02.297,backward,Crossref publisher-deposited references fallback,Identifying defects and problems in laser cladding and suggestions of some remedies for the same,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.jallcom.2022.163905,backward,Crossref publisher-deposited references fallback,Crack defects and formation mechanism of FeCoCrNi high entropy alloy coating on TC4 titanium alloy prepared by laser cladding,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.optlastec.2023.110302,backward,Crossref publisher-deposited references fallback,A multi-objective optimization of laser cladding processing parameters of AlCoCrFeNi2.1 eutectic high-entropy alloy coating,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.optlastec.2024.112086,backward,Crossref publisher-deposited references fallback,Rapid optimization of iron-based alloy laser cladding process based on orthogonal experiment and machine learning for Q345,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.optlastec.2019.03.048,backward,Crossref publisher-deposited references fallback,Laser cladding of nanoparticle TiC ceramic powder: effects of process parameters on the quality characteristics of the coatings and its prediction model,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.matdes.2020.109342,backward,Crossref publisher-deposited references fallback,Utilisation of artificial neural networks to rationalise processing windows in directed energy deposition applications,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.jallcom.2024.175541,backward,Crossref publisher-deposited references fallback,Machine learning assisted study of phase and properties in cobalt-free AlCrxCuFeNi2 high-entropy alloys,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.surfcoat.2022.129185,backward,Crossref publisher-deposited references fallback,Effect of linear energy density on microstructure and wear resistance of WC-Co-Cr composite coating by laser cladding,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.jallcom.2020.156300,backward,Crossref publisher-deposited references fallback,"Laser powder bed fusion of AlSi10Mg: Influence of energy intensities on spatter and porosity evolution, microstructure and mechanical properties",2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.jmatprotec.2022.117637,backward,Crossref publisher-deposited references fallback,A dimensionally augmented and physics-informed machine learning for quality prediction of additively manufactured high-entropy alloy,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.triboint.2021.107017,backward,Crossref publisher-deposited references fallback,Effects of oxidation on friction and wear properties of eutectic high-entropy alloy AlCoCrFeNi2.1,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.actamat.2021.117431,backward,Crossref publisher-deposited references fallback,A machine learning-based alloy design system to facilitate the rational design of high entropy alloys with enhanced hardness,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.optlastec.2022.108964,backward,Crossref publisher-deposited references fallback,Prediction of melt pool shape in additive manufacturing based on machine learning methods,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.jma.2023.02.005,backward,Crossref publisher-deposited references fallback,Additive manufacturing of magnesium matrix composites: comprehensive review of recent progress and research perspectives,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.triboint.2024.110021,backward,Crossref publisher-deposited references fallback,Tribo-informatics analysis of in-situ TiC reinforced ZA27 alloy:Microstructural insights and wear performance modeling by machine learning,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.triboint.2024.110291,backward,Crossref publisher-deposited references fallback,Predictive modeling of abrasive wear in in-situ TiC reinforced ZA37 alloy: a machine learning approach,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.triboint.2025.110623,backward,Crossref publisher-deposited references fallback,"Comparative study of wear behaviour of ZA37 alloy, ZA37/SiC composite, and grey cast iron under lubricated conditions: Predictive modeling by machine learning",2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.commatsci.2021.110389,backward,Crossref publisher-deposited references fallback,Improving phase prediction accuracy for high entropy alloys with machine learning,2026-10-29
+10.1016/j.triboint.2025.110907,10.3390/ma16175977,backward,Crossref publisher-deposited references fallback,Application of machine learning in material synthesis and property prediction,2026-10-29
+10.1016/j.triboint.2025.110907,10.1038/s41524-023-01000-z,backward,Crossref publisher-deposited references fallback,Small data machine learning in materials science,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.jallcom.2023.169329,backward,Crossref publisher-deposited references fallback,Interpretable hardness prediction of high-entropy alloys through ensemble learning,2026-10-29
+10.1016/j.triboint.2025.110907,10.3390/met14121419,backward,Crossref publisher-deposited references fallback,Laser cladding in situ carbide-reinforced iron-based alloy coating: a review,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.optlastec.2020.106619,backward,Crossref publisher-deposited references fallback,Recent trends in laser cladding and surface alloying,2026-10-29
+10.1016/j.triboint.2025.110907,10.1002/inf2.12028,backward,Crossref publisher-deposited references fallback,Machine learning in materials science,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.actamat.2013.09.037,backward,Crossref publisher-deposited references fallback,Effects of Al addition on structural evolution and tensile properties of the FeCoNiCrMn high-entropy alloy system,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.matchemphys.2011.11.021,backward,Crossref publisher-deposited references fallback,Prediction of high-entropy stabilized solid-solution in multicomponent alloys,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.ijrmhm.2022.105902,backward,Crossref publisher-deposited references fallback,On enhancing wear resistance of titanium alloys by laser cladded WC-Co composite coatings,2026-10-29
+10.1016/j.triboint.2025.110907,10.2320/matertrans.46.2817,backward,Crossref publisher-deposited references fallback,"Classification of bulk metallic glasses by atomic size difference, heat of mixing and period of constituent elements and its application to characterization of the main alloying element",2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.actamat.2017.07.041,backward,Crossref publisher-deposited references fallback,Microstructural origins of high strength and high ductility in an AlCoCrFeNi2.1 eutectic high-entropy alloy,2026-10-29
+10.1016/j.triboint.2025.110907,10.1007/s11837-003-0134-7,backward,Crossref publisher-deposited references fallback,Welding: solidification and microstructure,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.surfcoat.2020.126582,backward,Crossref publisher-deposited references fallback,A comparative study on microstructure and properties of traditional laser cladding and high-speed laser cladding of Ni45 alloy coatings,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.intermet.2023.107888,backward,Crossref publisher-deposited references fallback,Microstructure evolution and frictional wear behavior of laser cladding FeCrCoNiMo0.5Wx high-entropy alloy coatings,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.surfcoat.2021.128009,backward,Crossref publisher-deposited references fallback,Microstructure and tribological behaviors of FeCoCrNiMoSix high-entropy alloy coatings prepared by laser cladding,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.surfcoat.2020.126522,backward,Crossref publisher-deposited references fallback,Effect of Si addition on microstructure and wear behavior of AlCoCrFeNi high-entropy alloy coatings prepared by laser cladding,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.wear.2022.204533,backward,Crossref publisher-deposited references fallback,Effects of Cu/Si on the microstructure and tribological properties of FeCoCrNi high entropy alloy coating by laser cladding,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.surfcoat.2022.128830,backward,Crossref publisher-deposited references fallback,Effect of the boriding environment on the wear response of laser-clad AlCoCrFeNi high entropy alloy coatings,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.optlastec.2022.107845,backward,Crossref publisher-deposited references fallback,Microstructure and elevated temperature wear behavior of laser-cladded AlCrFeMnNi high-entropy alloy coating,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.surfcoat.2020.125758,backward,Crossref publisher-deposited references fallback,Effect of heat treatment on phase stability and wear behavior of laser clad AlCoCrFeNiTi0.8 high-entropy alloy coatings,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.jmrt.2023.02.098,backward,Crossref publisher-deposited references fallback,"Effect of V on microstructure, wear and corrosion properties in AlCoCrMoVx high entropy alloy coatings by laser cladding",2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.triboint.2023.108835,backward,Crossref publisher-deposited references fallback,The anisotropic wear and friction property of Inconel 718 superalloy fabricated by laser directed energy deposition,2026-10-29
+10.1016/j.triboint.2025.110907,10.1016/j.surfcoat.2025.132885,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Controlling microstructural gradients in laser-clad AlCoCrFeNi2.1 EHEAs: The role of faceted B2 and non-faceted FCC phase growth under rapid solidification,2026-10-29
+10.1016/j.triboint.2025.110907,10.1021/acs.iecr.6c03172,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations",Multiobjective Optimization of Roll Materials via Data Analytics-Mechanism Integration,2026-10-29
+10.1016/j.addma.2020.101455,10.1126/scirobotics.aah6451,backward,Crossref publisher-deposited references fallback,Additive manufacturing of hydrogel-based materials for next-generation implantable medical devices,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.promfg.2017.07.148,backward,Crossref publisher-deposited references fallback,The role of additive manufacturing in the era of industry 4.0,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.actamat.2016.07.019,backward,Crossref publisher-deposited references fallback,Additive manufacturing of metals,2026-10-29
+10.1016/j.addma.2020.101455,10.1504/ijrapidm.2020.107736,backward,Crossref publisher-deposited references fallback,A comparison framework to support the selection of the best additive manufacturing process for specific aerospace applications,2026-10-29
+10.1016/j.addma.2020.101455,10.1007/s10033-017-0121-5,backward,Crossref publisher-deposited references fallback,Defect formation mechanisms in selective laser melting: a review,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.actamat.2016.02.014,backward,Crossref publisher-deposited references fallback,"Laser powder-bed fusion additive manufacturing: physics of complex melt flow and formation mechanisms of pores, spatter, and denudation zones",2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.mtla.2019.100574,backward,Crossref publisher-deposited references fallback,An integrated computational materials engineering-anchored closed-loop method for design of aluminum alloys for additive manufacturing,2026-10-29
+10.1016/j.addma.2020.101455,10.1080/21663831.2018.1538023,backward,Crossref publisher-deposited references fallback,Hierarchical features infused heterogeneous grain structure for extraordinary strength-ductility synergy,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.scriptamat.2018.07.022,backward,Crossref publisher-deposited references fallback,Hierarchical microstructure for improved fatigue properties in a eutectic high entropy alloy,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.intermet.2011.01.004,backward,Crossref publisher-deposited references fallback,Mechanical properties of Nb25Mo25Ta 25W25 and V20Nb20Mo 20Ta20W20 refractory high entropy alloys,2026-10-29
+10.1016/j.addma.2020.101455,10.3390/met7020043,backward,Crossref publisher-deposited references fallback,Corrosion-resistant high-entropy alloys: a review,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.corsci.2019.108315,backward,Crossref publisher-deposited references fallback,Corrosion resistant nanostructured eutectic high entropy alloy,2026-10-29
+10.1016/j.addma.2020.101455,10.3390/e20120937,backward,Crossref publisher-deposited references fallback,Additive manufacturing of high-entropy alloys: a review,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.scriptamat.2014.11.037,backward,Crossref publisher-deposited references fallback,The use of high-entropy alloys in additive manufacturing,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.intermet.2018.01.002,backward,Crossref publisher-deposited references fallback,Microstructures and mechanical properties of C-containing FeCoCrNi high-entropy alloy fabricated by selective laser melting,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.jallcom.2018.02.298,backward,Crossref publisher-deposited references fallback,"Selective laser melting of an equiatomic CoCrFeMnNi high-entropy alloy: processability, non-equilibrium microstructure and mechanical property",2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.jallcom.2018.08.290,backward,Crossref publisher-deposited references fallback,"Selective laser melting of an equiatomic AlCrCuFeNi high-entropy alloy: processability, non-equilibrium microstructure and mechanical behavior",2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.scriptamat.2018.05.015,backward,Crossref publisher-deposited references fallback,Hierarchical microstructure and strengthening mechanisms of a CoCrFeNiMn high entropy alloy additively manufactured by selective laser melting,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.intermet.2018.10.018,backward,Crossref publisher-deposited references fallback,Microstructures and properties of an equimolar AlCoCrFeNi high entropy alloy printed by selective laser melting,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.scriptamat.2018.05.043,backward,Crossref publisher-deposited references fallback,Reversed strength-ductility relationship in microstructurally flexible high entropy alloy,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.scriptamat.2018.10.023,backward,Crossref publisher-deposited references fallback,Tensile yield strength of a single bulk Al 0.3 CoCrFeNi high entropy alloy can be tuned from 160 MPa to 1800 MPa,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.actamat.2017.03.069,backward,Crossref publisher-deposited references fallback,A TRIP-assisted dual-phase high-entropy alloy: grain size and phase fraction effects on deformation behavior,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.msea.2020.138918,backward,Crossref publisher-deposited references fallback,Notch-tensile behavior of Al<inf>0.1</inf>CrFeCoNi high entropy alloy,2026-10-29
+10.1016/j.addma.2020.101455,10.1080/21663831.2018.1523240,backward,Crossref publisher-deposited references fallback,Metastability-assisted fatigue behavior in a friction stir processed dual-phase high entropy alloy,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.apmt.2019.04.001,backward,Crossref publisher-deposited references fallback,Extremely high fatigue resistance in an ultrafine grained high entropy alloy,2026-10-29
+10.1016/j.addma.2020.101455,10.1038/s41598-018-28383-0,backward,Crossref publisher-deposited references fallback,Extremely high strength and work hardening ability in a metastable high entropy alloy,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.actamat.2019.11.056,backward,Crossref publisher-deposited references fallback,Deformation mechanisms and ductile fracture characteristics of a friction stir processed transformative high entropy alloy,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.proeng.2010.03.224,backward,Crossref publisher-deposited references fallback,Effect of austenite stability on the low cycle fatigue behavior and microstructure of high alloyed metastable austenitic cast TRIP-steels,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.scriptamat.2019.03.028,backward,Crossref publisher-deposited references fallback,Corrosion-resistant high entropy alloy with high strength and ductility,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.jmapro.2018.10.028,backward,Crossref publisher-deposited references fallback,Mitigation of lack of fusion defects in powder bed fusion additive manufacturing,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.apsusc.2010.02.030,backward,Crossref publisher-deposited references fallback,Densification behavior of gas and water atomized 316L stainless steel powder during selective laser melting,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.matdes.2014.09.044,backward,Crossref publisher-deposited references fallback,Selective laser melting of AlSi10Mg alloy: process optimisation and mechanical properties development,2026-10-29
+10.1016/j.addma.2020.101455,10.1007/s11837-003-0137-4,backward,Crossref publisher-deposited references fallback,Solidification and liquation cracking issues in welding,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/s0079-6425(03)00037-9,backward,Crossref publisher-deposited references fallback,Mechanical properties in the semi-solid state and hot tearing of aluminium alloys,2026-10-29
+10.1016/j.addma.2020.101455,10.1038/s41529-017-0009-y,backward,Crossref publisher-deposited references fallback,Corrosion of high entropy alloys,2026-10-29
+10.1016/j.addma.2020.101455,10.5006/1.3462912,backward,Crossref publisher-deposited references fallback,Effect of grain size on corrosion: a review,2026-10-29
+10.1016/j.addma.2020.101455,10.1111/j.1365-2044.1976.tb11804.x,backward,Crossref publisher-deposited references fallback,Poiseuille and his law,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/0022-5096(94)90068-x,backward,Crossref publisher-deposited references fallback,An energy criterion for the stress-induced martensitic transformation in a ductile system,2026-10-29
+10.1016/j.addma.2020.101455,10.1007/bf00188642,backward,Crossref publisher-deposited references fallback,Energy changes in stressed bodies due to void and crack growth,2026-10-29
+10.1016/j.addma.2020.101455,10.3390/ma12030407,backward,Crossref publisher-deposited references fallback,Corrosion of metallic biomaterials: a review,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.corsci.2019.02.029,backward,Crossref publisher-deposited references fallback,Corrosion properties of 304L stainless steel made by directed energy deposition additive manufacturing,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.msea.2016.10.038,backward,Crossref publisher-deposited references fallback,Additive manufacturing of an aluminum matrix composite reinforced with nanocrystalline high-entropy alloy particles,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.scriptamat.2016.10.023,backward,Crossref publisher-deposited references fallback,Tension/compression asymmetry in additive manufactured face centered cubic high entropy alloy,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.matchar.2018.08.019,backward,Crossref publisher-deposited references fallback,Nanosized precipitates and dislocation networks reinforced C-containing CoCrFeNi high-entropy alloy fabricated by selective laser melting,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.matlet.2016.11.026,backward,Crossref publisher-deposited references fallback,CoCrFeNiTi-based high-entropy alloy with superior tensile strength and corrosion resistance achieved by a combination of additive manufacturing using selective electron beam melting and solution treatment,2026-10-29
+10.1016/j.addma.2020.101455,10.1080/21663831.2019.1638844,backward,Crossref publisher-deposited references fallback,Superior tensile properties of 1%C-CoCrFeMnNi high-entropy alloy additively manufactured by selective laser melting,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.intermet.2019.04.005,backward,Crossref publisher-deposited references fallback,Additive manufacturing of high-strength CrMnFeCoNi-based high entropy alloys with TiC addition,2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.matlet.2019.05.108,backward,Crossref publisher-deposited references fallback,Fine-structured CoCrFeNiMn high-entropy alloy matrix composite with 12 wt% TiN particle reinforcements via selective laser melting assisted additive manufacturing,2026-10-29
+10.1016/j.addma.2020.101455,10.1007/s11661-020-05768-3,backward,Crossref publisher-deposited references fallback,"Process-Dependent Composition, Microstructure, and Printability of Al-Zn-Mg and Al-Zn-Mg-Sc-Zr Alloys Manufactured by Laser Powder Bed Fusion",2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.mser.2024.100834,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations","Recent progress in high-entropy alloys for laser powder bed fusion: Design, processing, microstructure, and performance",2026-10-29
+10.1016/j.addma.2020.101455,10.1016/j.jmapro.2022.04.014,forward,"OpenAlex cached corpus reverse-reference edge; bounded, not all citations","Laser-aided additive manufacturing of high entropy alloys: Processes, properties, and emerging applications",2026-10-29

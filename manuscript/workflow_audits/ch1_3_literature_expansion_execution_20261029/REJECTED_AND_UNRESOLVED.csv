@@ -1,0 +1,36 @@
+﻿doi,kind,reason,action
+10.1016/j.jmrt.2024.03.164.jia,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1016/j.eng,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.12442/j.issn.1002-185x.20220750,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.13140/rg.2.2.12662.75845,registry_identity,DOI_OPENALEX_ONLY,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1016/j.proeng.2010,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1016/j.intermet.2011.01,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1038/s41529-017-,registry_identity,INVALID_OR_MISSING_DOI,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1016/j.scriptamat.2014,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1016/j.scriptamat.2018,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1016/j.msea,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1007/s11661-020-,registry_identity,INVALID_OR_MISSING_DOI,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1016/j.ijmecsci.2022.107931.liu,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1016/j.mattod.2021.11.026.liebscher,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.48550/arxiv.2408,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.48550/arxiv.1705.07874,registry_identity,DOI_OPENALEX_ONLY,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.48550/arxiv.1807.02811,registry_identity,DOI_OPENALEX_ONLY,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1016/j.matchar.2026.116265.excessive,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1016/j.jmat.2025.100929,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.3389/fmats.2025.1523456,registry_identity,DOI_NOT_CONFIRMED,L0; do not adopt; raw DOI normalization cannot repair a wrong work
+10.1126/science.add7857,formal_claim_gate,Li2023_Ductile2GPaSteels: EXISTING_SPECIFIC_CLAIM_FULLTEXT_GATE_PENDING,"Author/full-text review; existing text retained, no false full-text certification"
+10.1016/j.msea.2003.10.257,formal_claim_gate,Cantor2004_Equiatomic: KEEP_EXISTING_NEEDS_FULLTEXT_OR_ABSTRACT_CHECK,"Author/full-text review; existing text retained, no false full-text certification"
+10.1016/j.msea.2022.142620,formal_claim_gate,Joseph2022_AlTiWindow: EXISTING_SPECIFIC_CLAIM_FULLTEXT_GATE_PENDING,"Author/full-text review; existing text retained, no false full-text certification"
+10.1016/j.msea.2022.142620,formal_claim_gate,Joseph2022_AlTiWindow: EXISTING_SPECIFIC_CLAIM_FULLTEXT_GATE_PENDING,"Author/full-text review; existing text retained, no false full-text certification"
+,incomplete_excel_identity,Gao2025 FeCu... lacks unique title,BLOCKED; obtain complete citation
+,captcha,"main(fcc work hardening) is a CAPTCHA, not a paper",exclude from full-text count
+,API_rate_limit,Some OpenAlex list and Semantic Scholar calls returned429,Graph is bounded and incomplete; see SEARCH_LOG; no fabricated forward edges
+,legacy_science_boundary,Old AGENTS/planning mention coherent nanoprecipitation; latest handoff excludes this mechanism for A-D,latest explicit scientific decision preserved; no mechanism rewriting
+10.1557/mrs.2017.208,bibliography_identity,Ling2017_MLMaterialsDesign; title similarity 0.418,quarantined if false DOI and unused; DOI-less ML foundations separately verified at official proceedings/JMLR; other unconfirmed entries retained pending author decision
+,bibliography_identity,Lundberg2017_SHAP; title similarity 0.0,quarantined if false DOI and unused; DOI-less ML foundations separately verified at official proceedings/JMLR; other unconfirmed entries retained pending author decision
+,bibliography_identity,Pedregosa2011_Scikit; title similarity 0.0,quarantined if false DOI and unused; DOI-less ML foundations separately verified at official proceedings/JMLR; other unconfirmed entries retained pending author decision
+10.1016/j.jallcom.2022.164957,bibliography_identity,Xu2022_CoCrFeNiAlTiPrecipitation; title similarity 0.343,quarantined if false DOI and unused; DOI-less ML foundations separately verified at official proceedings/JMLR; other unconfirmed entries retained pending author decision
+10.1016/j.actamat.2019.04.022,bibliography_identity,Zhao2019_TiAlRatioL12; title similarity 0.341,quarantined if false DOI and unused; DOI-less ML foundations separately verified at official proceedings/JMLR; other unconfirmed entries retained pending author decision
+10.1016/j.jmat.2025.100929,bibliography_identity,LLMHEALiteratureMining2026; title similarity 0.0,quarantined if false DOI and unused; DOI-less ML foundations separately verified at official proceedings/JMLR; other unconfirmed entries retained pending author decision
+10.1016/j.commatsci.2024.113091,bibliography_identity,HEAPhaseRF_DNN2024; title similarity 0.201,quarantined if false DOI and unused; DOI-less ML foundations separately verified at official proceedings/JMLR; other unconfirmed entries retained pending author decision
+10.3389/fmats.2025.1523456,bibliography_identity,CoFreeHEAPhaseML2025; title similarity 0.0,quarantined if false DOI and unused; DOI-less ML foundations separately verified at official proceedings/JMLR; other unconfirmed entries retained pending author decision

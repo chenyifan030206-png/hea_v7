@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "sha256": "7bc64fc67c92bf12afd735867c2a8397d6ec6d3c5bbcd3ad0a49dd0405b56d62",
+      "normalization": "CRLF to LF only, for cross-platform CI"
+    },
+    {
+      "path": "manuscript/latex/sections/05_conclusions.tex",
+      "sha256": "bb21f35cf9de513db63e4f881fc66c8906aba891856c6b6fb4e290dc770922d6",
+      "normalization": "CRLF to LF only, for cross-platform CI"
+    }
+  ],
+  "methods_tail_start": "\\subsection{Candidate prioritization and validation-composition selection}",
+  "methods_tail_sha256": "0991e8db143a03c0150a62560eaad913ffd082efffe4180376924dfed97e7834"
+}

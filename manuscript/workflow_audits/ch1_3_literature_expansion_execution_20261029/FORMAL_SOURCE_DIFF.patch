@@ -1,0 +1,173 @@
+--- before/sections/01_introduction.tex
++++ after/sections/01_introduction.tex
+@@ -3,12 +3,12 @@
+ 
+ 航空航天、能源装备等领域对结构合金的强度和服役可靠性提出了较高要求。提高合金强度通常需要增大位错运动阻力，然而当强化障碍过强或分布不均时，塑性变形容易局部集中，材料的延性随之下降。如何在提高强度的同时保持良好的塑性变形能力，一直是结构合金研究关注的问题。近年来，研究人员通过调控强化相与基体的相互作用，在合金的强塑性协同方面取得了进展。Jiang 等~\cite{Jiang2017_UltrastrongSteel}在马氏体钢中引入与基体晶格错配极小的高密度纳米析出物，使材料在达到约 2.2~GPa 强度的同时仍保持较好的延性；Li 等~\cite{Li2023_Ductile2GPaSteels}通过构建层级亚结构，使中锰钢的抗拉强度超过 2.2~GPa，均匀延伸率仍超过 20\%。这些研究说明，提高位错运动阻力的同时，还需维持合金在后续变形中的加工硬化能力，以延缓应变局部化。要实现这种协调，需要对固溶基体、第二相及变形组织进行共同调控，这也对合金体系的成分与组织设计自由度提出了更高要求。
+ 
+-高熵合金（high-entropy alloys, HEAs）由多种主要元素共同构成，可通过调整元素种类及配比改变固溶体性质与相组成，具有较大的成分设计空间~\cite{Yeh2004_HEA,Cantor2004_Equiatomic}。不同组元的原子尺寸和弹性性质存在差异，在固溶体中产生局部应力场，增加位错滑移阻力，从而产生固溶强化作用~\cite{Varvenne2016_StrengtheningFCC}。成分变化还会影响局部化学环境和变形过程中的应变分配，有助于改善强度和延性的匹配~\cite{MaLiu2024_ChemicalInhomogeneity,MaWu2019_HeterogeneityStrengthDuctility}。此外，适当的析出相可进一步提高强度，部分亚稳合金还可通过变形诱导相变维持塑性~\cite{He2016_PrecipitationHEA,Li2016_TRIPHEA}。多种强化与变形机制使高熵合金具有庞大的性能调控空间，但不合理的成分配比也可能促使硬脆金属间化合物形成，或造成元素偏聚与第二相分布不均，进而引起局部应力集中和延性下降~\cite{Joseph2022_AlTiWindow,Kaspar2023_LaserCladdedAlCoCrFeNiTi}。因此，合金成分设计需要兼顾强化效果，以及相结构对塑性变形的影响。
++高熵合金（high-entropy alloys, HEAs）由多种主要元素共同构成，可通过调整元素种类及配比改变固溶体性质与相组成，具有较大的成分设计空间~\cite{Yeh2004_HEA,Cantor2004_Equiatomic}。不同组元的原子尺寸和弹性性质存在差异，在固溶体中产生局部应力场，增加位错滑移阻力，从而产生固溶强化作用~\cite{Varvenne2016_StrengtheningFCC}。成分变化还会影响局部化学环境和变形过程中的应变分配，有助于改善强度和延性的匹配~\cite{Li2019_LCOStrengthening,Chen2024_ChemicalMicrostructuralHeterogeneity}。此外，适当的析出相可进一步提高强度，部分亚稳合金还可通过变形诱导相变维持塑性~\cite{He2016_PrecipitationHEA,Li2016_TRIPHEA}。多种强化与变形机制使高熵合金具有庞大的性能调控空间，但不合理的成分配比也可能促使硬脆金属间化合物形成，或造成元素偏聚与第二相分布不均，进而引起局部应力集中和延性下降~\cite{Joseph2022_AlTiWindow,Kaspar2023_LaserCladdedAlCoCrFeNiTi}。因此，合金成分设计需要兼顾强化效果，以及相结构对塑性变形的影响。
+ 
+-Fe--Co--Ni--Cr--Al--Ti 是 Al/Ti 调控的典型高熵合金体系。Fe、Co、Ni 和 Cr 参与构成主要固溶体，Al 和 Ti 的加入则会影响 FCC 基体的稳定性及有序相的形成。Joseph 等~\cite{Joseph2021_ComputationalAlCoCrFeNiTi,Joseph2022_AlTiWindow}结合热力学计算与实验研究了 Al--Co--Cr--Fe--Ni--Ti 合金中的 $\gamma^\prime$（L1$_2$）析出强化，发现改变 Al/Ti 比例能够影响 $\gamma/\gamma^\prime$ 相区及屈服强度。Kaspar 等~\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}在激光沉积的 Al--Co--Cr--Fe--Ni--Ti 合金中观察到，随着 Al 和 Ti 含量增加，凝固组织中出现富 Al、Ti 的 B2 相。Gerdt 等~\cite{Gerdt2025_AlCoCrFeNiTiLDED}进一步比较了不同相组成合金的拉伸行为，发现 B2 相的形成对其研究样品的延性产生了不利影响。由此可见，Al/Ti 配比既关系到 $\gamma^\prime$ 相的强化作用，同时也会影响 B2 等竞争相的形成。此外，相结构并不只受 Al、Ti 含量控制，其他组元的比例以及制备工艺的选择同样不可忽略。
++Fe--Co--Ni--Cr--Al--Ti 是 Al/Ti 调控的典型高熵合金体系。Fe、Co、Ni 和 Cr 参与构成主要固溶体，Al 和 Ti 的加入则会影响 FCC 基体的稳定性及有序相的形成。Joseph 等~\cite{Joseph2022_AlTiWindow}结合热力学计算与实验研究了 Al--Co--Cr--Fe--Ni--Ti 合金中的 $\gamma^\prime$（L1$_2$）析出强化，发现改变 Al/Ti 比例能够影响 $\gamma/\gamma^\prime$ 相区及屈服强度。Kaspar 等~\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}在激光沉积的 Al--Co--Cr--Fe--Ni--Ti 合金中观察到，随着 Al 和 Ti 含量增加，凝固组织中出现富 Al、Ti 的 B2 相。Gerdt 等~\cite{Gerdt2025_AlCoCrFeNiTiLDED}进一步比较了不同相组成合金的拉伸行为，发现 B2 相的形成对其研究样品的延性产生了不利影响。由此可见，Al/Ti 配比既关系到 $\gamma^\prime$ 相的强化作用，同时也会影响 B2 等竞争相的形成。此外，相结构并不只受 Al、Ti 含量控制，其他组元的比例以及制备工艺的选择同样不可忽略。
+ 
+-激光熔覆利用高能激光使送入的合金材料与基板表层局部熔化，熔池凝固后形成与基板冶金结合的沉积层，已广泛用于合金涂层制备和表面改性~\cite{Gong2023_LaserCladdingOverview,Arif2021_LaserCladdingHEAReview}。由于热输入集中、加热和冷却速度较快，激光熔覆的热影响区域相对较小，沉积层中常形成细小的胞状或枝晶组织~\cite{Lian2024_LaserCladdingHEAReview,Gong2023_LaserCladdingOverview}。Kaspar 等~\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}对激光沉积的 Al--Co--Cr--Fe--Ni--Ti 合金进行组织表征，发现多数试样在沉积态呈微枝晶组织，经过均匀化热处理后则转变为较粗大的等轴晶组织。但在多道多层熔覆过程中，熔池中的元素再分配、基板稀释和层间重熔会改变沉积层的局部成分及相形成条件；热循环与凝固过程还可能引入残余应力、气孔和裂纹等缺陷~\cite{Gong2023_LaserCladdingOverview,Xu2025_LaserCladdingHEADefects}。这些因素与合金本身的相结构和凝固组织共同影响力学性能，使熔覆合金的成分设计更加复杂。
++激光熔覆利用高能激光使送入的合金材料与基板表层局部熔化，熔池凝固后形成与基板冶金结合的沉积层，已用于合金涂层制备和表面改性~\cite{Chao2017_DirectLaserCladding}。由于热输入集中、加热和冷却速度较快，沉积层中常形成细小的胞状或枝晶组织~\cite{Liu2023_DED_PBF_Microstructure}。Chao 等~\cite{Chao2017_DirectLaserCladding}在 253MA 不锈钢上激光沉积 Al$_x$CoCrFeNi，观察到随 Al 含量提高，沉积层由 FCC 转变为 FCC+BCC 及 BCC 结构，且不同成分的胞状亚结构和热稳定性存在差异。但在多道多层熔覆过程中，熔池中的元素再分配、基板稀释和层间重熔会改变沉积层的局部成分及相形成条件；热循环与凝固过程还可能引入残余应力、气孔和裂纹等缺陷~\cite{Gong2023_LaserCladdingOverview,Xu2025_LaserCladdingHEADefects}。这些因素与合金本身的相结构和凝固组织共同影响力学性能，使熔覆合金的成分设计更加复杂。
+ 
+-对于 Fe--Co--Ni--Cr--Al--Ti 六元体系，可供选择的元素配比十分庞大，逐一进行熔覆制备和性能测试难以有效比较不同目标之间的取舍。机器学习可以利用已有材料数据建立成分与性能之间的映射，为候选成分筛选提供依据。Wen 等~\cite{Wen2019_HEAML}将机器学习代理模型与实验设计相结合，在 Al--Co--Cr--Cu--Fe--Ni 体系中仅通过 7 次实验便获得了硬度较原始训练集最高值提高约 10\% 的合金；Rao 等~\cite{Rao2022_MLHEADiscovery}结合主动学习、理论计算与实验验证，在数百万种可能成分中制备并表征了 17 种新合金，最终发现两种低热膨胀高熵 Invar 合金。针对强塑性协同问题，Sohail 等~\cite{Sohail2025_FeNiCoAlTaML}利用领域知识辅助机器学习设计 FeNiCoAlTa 合金，实现了约 1.8~GPa 的屈服强度和 25\% 的均匀延伸率。Liu 等~\cite{Liu2025_MLCladdingStrengthDuctility}建立强度和延性预测模型，并结合多目标遗传算法筛选合金成分，通过激光熔覆及力学测试考察预测与实验性能之间的关系。已有研究逐步从单一性能预测发展到多目标筛选，但综合不同来源的 HEA/MPEA 数据时，硬度、强度、延性与相结构标签对应的合金及加工状态并不完全一致。若仅依据某项性能或单一加权得分筛选成分，强化收益、塑性保持和相兼容性之间的取舍，以及模型对候选区域的适用程度，都难以得到充分体现。
++对于 Fe--Co--Ni--Cr--Al--Ti 六元体系，可供选择的元素配比十分庞大，逐一进行熔覆制备和性能测试难以有效比较不同目标之间的取舍。机器学习可以利用已有材料数据建立成分与性能之间的映射，为候选成分筛选提供依据。Wen 等~\cite{Wen2019_HEAML}将机器学习代理模型与实验设计相结合，在 Al--Co--Cr--Cu--Fe--Ni 体系中通过 7 轮实验迭代获得了硬度较原始训练集最高值提高约 10\% 的合金；Rao 等~\cite{Rao2022_MLHEADiscovery}结合主动学习、理论计算与实验验证，在数百万种可能成分中制备并表征了 17 种新合金，最终发现两种低热膨胀高熵 Invar 合金。针对强塑性协同问题，Sohail 等~\cite{Sohail2025_FeNiCoAlTaML}利用领域知识辅助机器学习设计 FeNiCoAlTa 合金，实现了约 1.8~GPa 的屈服强度和 25\% 的均匀延伸率。Liu 等~\cite{Liu2025_MLCladdingStrengthDuctility}建立强度和延性预测模型，并结合多目标遗传算法筛选合金成分，通过激光熔覆及力学测试考察预测与实验性能之间的关系。已有研究逐步从单一性能预测发展到多目标筛选，但综合不同来源的 HEA/MPEA 数据时，硬度、强度、延性与相结构标签对应的合金及加工状态并不完全一致。若仅依据某项性能或单一加权得分筛选成分，强化收益、塑性保持和相兼容性之间的取舍，以及模型对候选区域的适用程度，都难以得到充分体现。
+ 
+ 针对这些问题，本文基于文献整理的 HEA/MPEA 数据，建立硬度、强度、延性和相风险相关的六个任务模型，并将任务响应与适用域信息组织为硬度收益（$T_1$）、强度阈值（$T_2$）、延性安全（$T_3$）、相兼容性（$T_4$）和适用域边界（$T_5$）五类筛选证据。其中，$T_1$--$T_4$ 用于 Pareto 非支配排序，$T_5$ 与不同参考偏好共同用于候选评估。在此基础上获得四组 Fe--Co--Ni--Cr--Al--Ti 合金成分配比，分别记为 A、B、C 和 D，并采用相同的激光熔覆工艺在 316L 不锈钢基板上制备多道多层沉积体。通过 XRD、SEM/EDS、显微硬度、室温拉伸及断口观察，比较四组合金的相结构、凝固组织、元素分布和强度--延性表现，结合计算筛选结果分析合金配比、沉积组织与力学响应之间的关系。
+--- before/sections/02_collaborative_screening_framework.tex
++++ after/sections/02_collaborative_screening_framework.tex
+@@ -1,7 +1,7 @@
+ \section{Multi-objective collaborative screening framework}
+ \label{sec:framework}
+ 
+-Fe–Co–Ni–Cr–Al–Ti 合金的成分筛选难以依靠硬度或强度的单目标排序描述。对于含 Al/Ti 的多主元合金，较高的硬度、屈服强度或抗拉强度预测值能够反映一定的强化潜力，但并不意味着合金同时具有良好的塑性和相兼容性。Al/Ti 合金化既可能促进有序相形成并提高强度，也会改变竞争相的形成倾向，使强化收益与延性保持之间存在一定的取舍。此外，HEA/MPEA 数据来源广泛，不同研究中的合金成分、加工状态和测试条件存在差异，部分候选成分还可能处于训练数据覆盖较弱的区域，增加模型的外推风险~\cite{Alvi2025_UncertaintyAwareHEA}。以单一性能目标或单一综合分数为主要依据的机器学习筛选可以快速收缩 HEA 候选空间~\cite{Wen2019_HEAML}，但对于需要同时考虑强化、延性与相结构的 Fe–Co–Ni–Cr–Al–Ti 体系，单一性能指标或综合得分难以充分反映不同目标之间的取舍。因此，本文将不同任务的预测结果作为相互关联但具有独立作用的筛选依据，通过多目标排序与候选审查确定实验合金。这一方法保留了不同性能目标之间的折中关系，也与多目标材料设计中综合考虑多个优化方向的思路一致~\cite{Solomou2018_MultiObjectiveBayesianMaterialsDiscovery}。
++Fe–Co–Ni–Cr–Al–Ti 合金的成分筛选难以依靠硬度或强度的单目标排序描述。对于含 Al/Ti 的多主元合金，较高的硬度、屈服强度或抗拉强度预测值能够反映一定的强化潜力，但并不意味着合金同时具有良好的塑性和相兼容性。Al/Ti 合金化既可能促进有序相形成并提高强度，也会改变竞争相的形成倾向，使强化收益与延性保持之间存在一定的取舍。此外，HEA/MPEA 数据来源广泛，不同研究中的合金成分、加工状态和测试条件存在差异，部分候选成分还可能处于训练数据覆盖较弱的区域，增加模型的外推风险~\cite{Alvi2025_UncertaintyAwareHEA,Schultz2025_ApplicabilityDomain}。以单一性能目标或单一综合分数为主要依据的机器学习筛选可以快速收缩 HEA 候选空间~\cite{Giles2022_RHEA}，但对于需要同时考虑强化、延性与相结构的 Fe–Co–Ni–Cr–Al–Ti 体系，单一性能指标或综合得分难以充分反映不同目标之间的取舍。因此，本文将不同任务的预测结果作为相互关联但具有独立作用的筛选依据，通过多目标排序与候选审查确定实验合金。这一方法保留了不同性能目标之间的折中关系，也与多目标材料设计中综合考虑多个优化方向的思路一致~\cite{Gao2024_LW_RHEA}。
+ 
+ 图~\ref{fig:framework} 展示了本文多目标协同筛选与激光熔覆实验验证的整体流程。计算部分首先整理文献中的 HEA/MPEA 成分、力学性能、相结构以及加工和测试条件，形成 HV regression、HV-high、YS-high、UTS-high、EL-good 和 phase-risk 六个任务数据集。针对不同任务的标签特点，构建包含成分、元素物理性质、热力学参数、机制相关代理变量和加工测试信息的描述符体系，并分别开展特征筛选与模型训练。其中，HV regression 用于预测连续硬度响应，HV-high、YS-high、UTS-high 和 EL-good 分别提供高硬度、高屈服强度、高抗拉强度和较好延性的阈值判断，phase-risk 则利用多标签相信息表征候选成分的相形成倾向。各任务分别完成模型比较和评价，最终采用 ExtraTrees 回归模型、随机森林分类模型及多标签随机森林模型，形成后续候选筛选所需的预测响应。
+ 
+--- before/sections/03_materials_methods.tex
++++ after/sections/03_materials_methods.tex
+@@ -31,13 +31,13 @@
+ \subsection{Descriptor construction and feature subset optimization}
+ \label{subsec:descriptor_feature}
+ 
+-任务标签确定之后，还需要为不同任务构建能够反映材料物理信息的输入描述符。Fe、Co、Ni、Cr、Al 和 Ti 的原子分数确定了候选合金的成分配比，但仅凭元素含量难以同时反映相选择、晶格畸变、热力学稳定性以及加工和测试条件带来的差异。Dunn 等~\cite{Dunn2020_Matbench}在材料性能预测研究中，将成分和结构信息转化为描述符，并结合特征筛选与模型训练建立预测流程。对于 HEA/MPEA 体系，描述符设计还需要考虑多主元合金的相选择及金属间相形成问题。Qi 等~\cite{Qi2022_HEAIntermetallicML}结合相图和物理信息构建特征，对高熵合金中的固溶体及金属间相进行分类，并通过特征分析讨论相形成倾向。
++任务标签确定之后，还需要为不同任务构建能够反映材料物理信息的输入描述符。Fe、Co、Ni、Cr、Al 和 Ti 的原子分数确定了候选合金的成分配比，但仅凭元素含量难以同时反映相选择、晶格畸变、热力学稳定性以及加工和测试条件带来的差异。Dunn 等~\cite{Dunn2020_Matbench}在材料性能预测研究中，将成分和结构信息转化为描述符，并结合特征筛选与模型训练建立预测流程。对于 HEA/MPEA 体系，描述符设计还需要考虑多主元合金的相选择及金属间相形成问题。Qi 等~\cite{Qi2022_HEAIntermetallicML}结合相图和物理信息构建特征，对高熵合金中的固溶体及金属间相进行分类，并通过特征分析讨论相形成倾向。针对激光熔覆合金，Liu 等~\cite{Liu2025_LaserCladPhaseML}将稀释率和碳当量纳入相预测特征，用于描述熔覆工艺和基板对相形成的影响。
+ 
+ \input{figures/fig2/fig2_descriptor_feature}
+ 
+ 图~\ref{fig:descriptor_feature} 展示了六个预测任务、共享描述符池及任务特异特征子集优化之间的关系。六个任务采用相同的底层描述符体系，再根据各自的标签特点选择不同的特征子集。描述符池主要包括成分、物理性质、热力学、机制相关代理变量以及加工和测试条件五类信息。其中，成分描述符包含 Fe–Co–Ni–Cr–Al–Ti 的元素原子分数及成分派生变量。物理描述符通过元素性质的加权统计量引入原子半径、电负性、价电子浓度、熔点、密度、剪切模量和体积模量等信息，用于反映与固溶强化、晶格畸变和弹性响应相关的元素性质差异。热力学描述符包括构型熵、理想构型熵和 \(\Omega\) 等变量，为判断固溶体形成倾向和热力学稳定性提供参考。机制相关代理描述符围绕 Al/Ti 对相选择的影响设置，包括 Al/Ti、Ni/(Al+Ti)、BCC/B2 稳定化倾向、L1$_2$ readiness、B2 risk 和 Laves risk 等变量，用于表征不同成分配比下有序相及竞争相的形成倾向。加工和测试条件描述符则保留铸造、退火、测试温度及温度缺失标记等信息，以记录不同加工和测试状态下的性能差异。
+ 
+-六个任务共享同一描述符池，但各任务的数据规模和标签形式存在差异，因此需要分别进行特征筛选与优化。图~\ref{fig:descriptor_feature} 中的 O1--O5 对应本文采用的特征构建与筛选操作。O1 将共享描述符池整理为任务级特征表。针对采用相关性剪枝的任务，本文使用 Spearman 秩相关系数识别高度相关的描述符。当任意两个候选描述符 \(x_i\) 和 \(x_j\) 的绝对 Spearman 秩相关系数满足
++六个任务共享同一描述符池，但各任务的数据规模和标签形式存在差异，因此需要分别进行特征筛选与优化~\cite{Zhang2020_PhaseDescriptorSelection}。图~\ref{fig:descriptor_feature} 中的 O1--O5 对应本文采用的特征构建与筛选操作。O1 将共享描述符池整理为任务级特征表。针对采用相关性剪枝的任务，本文使用 Spearman 秩相关系数识别高度相关的描述符。当任意两个候选描述符 \(x_i\) 和 \(x_j\) 的绝对 Spearman 秩相关系数满足
+ \begin{equation}
+ |r_s(x_i,x_j)|>\tau ,
+ \label{eq:spearman_pruning}
+--- before/bib/references.bib
++++ after/bib/references.bib
+@@ -213,14 +213,6 @@
+   volume = {5},
+   number = {1},
+   pages = {21},
+-}
+-
+-@article{Ling2017_MLMaterialsDesign,
+-  author = {Ling, Julia and Hutchinson, Maxwell and Antono, Erin and Paradiso, Sean and Meredig, Bryce},
+-  title = {Machine learning for materials discovery and design},
+-  journal = {MRS Bulletin},
+-  year = {2017},
+-  doi = {10.1557/mrs.2017.208}
+ }
+ 
+ @inproceedings{Lundberg2017_SHAP,
+@@ -346,7 +338,7 @@
+ }
+ 
+ @article{Rao2022_MLHEADiscovery,
+-  author = {Rao, Ziyuan and Tung, Po-Yen and Xie, Ruiwen and Wei, Ye and Zhang, Hongbin and Ferrari, Alberto and Klaver, T.P.C. and K枚rmann, Fritz and Sukumar, Prithiv Thoudden and Kwiatkowski da Silva, Alisson and Chen, Yao and Li, Zhiming and Ponge, Dirk and Neugebauer, J枚rg and Gutfleisch, Oliver and Bauer, Stefan and Raabe, Dierk},
++  author = {Rao, Ziyuan and Tung, Po-Yen and Xie, Ruiwen and Wei, Ye and Zhang, Hongbin and Ferrari, Alberto and Klaver, T.P.C. and K{\"o}rmann, Fritz and Sukumar, Prithiv Thouden and Kwiatkowski da Silva, Alisson and Chen, Yao and Li, Zhiming and Ponge, Dirk and Neugebauer, J{\"o}rg and Gutfleisch, Oliver and Bauer, Stefan and Raabe, Dierk},
+   title = {Machine learning-enabled high-entropy alloy discovery},
+   journal = {Science},
+   year = {2022},
+@@ -387,26 +379,6 @@
+   doi = {10.1016/j.msea.2022.142620}
+ }
+ 
+-@article{Xu2022_CoCrFeNiAlTiPrecipitation,
+-  author = {Xu, C. and Zhang, K. and Fu, Z. and Xu, S.},
+-  title = {Strengthening {CoCrFeNi} high entropy alloys by {Al/Ti} alloying with gamma-prime and {B2} precipitates},
+-  journal = {Journal of Alloys and Compounds},
+-  year = {2022},
+-  volume = {910},
+-  pages = {164957},
+-  doi = {10.1016/j.jallcom.2022.164957}
+-}
+-
+-@article{Zhao2019_TiAlRatioL12,
+-  author = {Zhao, Y. L. and Yang, T. and Ma, Y. R. and Tong, K. and Li, Y. and Jiao, Z. B.},
+-  title = {Balancing strength and ductility in CoCrFeNi alloy with L12 precipitates and heterogeneous grain structures},
+-  journal = {Acta Materialia},
+-  year = {2019},
+-  volume = {171},
+-  pages = {281--290},
+-  doi = {10.1016/j.actamat.2019.04.022}
+-}
+-
+ @article{Fan2023_Al03CoCrFeNiTix,
+   author = {Lu, Yao and Zhang, Kai and Zhao, Bingbing and Dong, Xianping and Sun, Feng and Zhou, Baoxue and Zhen, Yunqian and Zhang, Lanting},
+   title = {Balanced mechanical properties of Al0.3CoCrFeNiTix high-entropy alloys by tailoring Ti content and heat treatment},
+@@ -764,16 +736,6 @@
+ 
+ 
+ 
+-@article{HEAPhaseRF_DNN2024,
+-  author = {Chen, Y. and Wang, X. and Zhang, H.},
+-  title = {A comparative study of predicting high entropy alloy phase stability based on random forest and deep neural network},
+-  journal = {Computational Materials Science},
+-  year = {2024},
+-  volume = {242},
+-  pages = {113091},
+-  doi = {10.1016/j.commatsci.2024.113091}
+-}
+-
+ @article{ElectronicStructureMEAHEA2025,
+   author = {Pathrudkar, Shashank and Taylor, Stephanie and Keripale, Abhishek and Gangan, Abhijeet S. and Thiagarajan, Ponkrshnan and Agarwal, Shivang and Marian, Jaime and Ghosh, Susanta and Banerjee, Amartya S.},
+   title = {Electronic structure prediction of medium and high entropy alloys across composition space},
+@@ -1062,3 +1024,54 @@
+   year = {2022},
+   doi = {10.1063/5.0109491}
+ }
++
++% Chapters 1--3 literature integration: verified registry and primary-paper sources.
++@article{Chen2024_ChemicalMicrostructuralHeterogeneity,
++  author = {Chen, Zhaoqi and Zhu, Wenqing and Wang, Hang and He, Quanfeng and Fang, Qihong and Liu, Xiaodi and Li, Jia and Yang, Yong},
++  title = {Overcoming strength-toughness trade-off in a eutectic high entropy alloy by optimizing chemical and microstructural heterogeneities},
++  journal = {Communications Materials},
++  year = {2024},
++  volume = {5},
++  pages = {12},
++  doi = {10.1038/s43246-024-00450-2}
++}
++
++@article{Chao2017_DirectLaserCladding,
++  author = {Chao, Qi and Guo, Tingting and Jarvis, Tom and Wu, Xinhua and Hodgson, Peter and Fabijanic, Daniel},
++  title = {Direct laser deposition cladding of {Al}$_x${CoCrFeNi} high entropy alloys on a high-temperature stainless steel},
++  journal = {Surface and Coatings Technology},
++  year = {2017},
++  volume = {332},
++  pages = {440--451},
++  doi = {10.1016/j.surfcoat.2017.09.072}
++}
++
++@article{Liu2023_DED_PBF_Microstructure,
++  author = {Liu, Yanfang and Ren, Jie and Guan, Shuai and Li, Chenyang and Zhang, Yin and Muskeri, Saideep and Liu, Zhiyuan and Yu, Dunji and Chen, Yan and An, Ke and Cao, Yang and Liu, Wei and Zhu, Yuntian and Chen, Wei and Mukherjee, Sundeep and Zhu, Ting and Chen, Wen},
++  title = {Microstructure and mechanical behavior of additively manufactured {CoCrFeMnNi} high-entropy alloys: Laser directed energy deposition versus powder bed fusion},
++  journal = {Acta Materialia},
++  year = {2023},
++  volume = {250},
++  pages = {118884},
++  doi = {10.1016/j.actamat.2023.118884}
++}
++
++@article{Liu2025_LaserCladPhaseML,
++  author = {Liu, Hao and Ding, Feng and Chen, Peijian and Hao, Jingbin and Geng, Ruwei and Liu, Xinhua},
++  title = {Phase prediction in laser-clad high-entropy alloy coatings through metaheuristic optimization algorithms and interpretable machine learning},
++  journal = {Materials Chemistry and Physics},
++  year = {2025},
++  volume = {332},
++  pages = {130282},
++  doi = {10.1016/j.matchemphys.2024.130282}
++}
++
++@article{Zhang2020_PhaseDescriptorSelection,
++  author = {Zhang, Yan and Wen, Cheng and Wang, Changxin and Antonov, Stoichko and Xue, Dezhen and Bai, Yang and Su, Yanjing},
++  title = {Phase prediction in high entropy alloys with a rational selection of materials descriptors and machine learning models},
++  journal = {Acta Materialia},
++  year = {2020},
++  volume = {185},
++  pages = {528--539},
++  doi = {10.1016/j.actamat.2019.11.067}
++}

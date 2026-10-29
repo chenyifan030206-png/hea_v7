@@ -1,0 +1,35 @@
+{
+  "pdf_pages": 20,
+  "pdf_sha256": "98aeb2cecbacaf51708ed870729577c006a916722b5b9f6bf8ab0acd9720052b",
+  "pdf_bytes": 72783418,
+  "baseline": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 19,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "final": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 20,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "aux_bibliography_entries": 60,
+  "pdf_citation_question_marks": 0,
+  "bibtex_warnings": 0,
+  "protected_hashed_files": 734,
+  "unauthorized_changes": 0,
+  "formal_intro_paragraphs": 6,
+  "build_command": "latexmk -g -xelatex -interaction=nonstopmode -file-line-error -halt-on-error main_elsevier.tex",
+  "build_exit_code": 0,
+  "concurrent_build_interruption": "First build collided with LaTeX Workshop auto-build; identified manuscript build processes cancelled; final standalone retry succeeded",
+  "temporary_jobname": false
+}
