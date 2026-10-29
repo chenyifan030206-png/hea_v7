@@ -1,0 +1,42 @@
+{
+  "pages": 20,
+  "pdf_sha256": "da608b49525d91e2d3d1d3ba078ba8d56335229be9a31287bf9deb464b74fd98",
+  "pdf_bytes": 72782200,
+  "actual_rebuild_mtime_confirmed": true,
+  "baseline_warnings": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 20,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "final_warnings": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 20,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "bibtex_warnings": 0,
+  "bibliography_pool_entries": 101,
+  "rendered_reference_entries": 61,
+  "ch1_3_unique": 34,
+  "ch1_3_occurrences": 34,
+  "ch1_3_repeated_keys": [],
+  "descending_groups": 0,
+  "first_use_numbering_correct": true,
+  "all_scientific_prose_byte_unchanged": true,
+  "protected_files": 734,
+  "unauthorized_changes": 0,
+  "new_entries": 0,
+  "removed_entries": 0,
+  "format_repaired_entries": [
+    "Cantor2004_Equiatomic"
+  ]
+}

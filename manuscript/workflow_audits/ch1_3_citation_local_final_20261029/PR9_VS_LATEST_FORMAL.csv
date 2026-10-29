@@ -1,0 +1,7 @@
+﻿path,pr9_commit,same_after_line_ending_normalization,decision,diff_file
+manuscript/latex/sections/01_introduction.tex,b11deb63e2c14f86e080e32b927300a7f5a302c5,False,retain latest formal source; do not restore historical wording,PR9_VS_FORMAL_01_introduction.tex.diff
+manuscript/latex/sections/02_collaborative_screening_framework.tex,b11deb63e2c14f86e080e32b927300a7f5a302c5,False,retain latest formal source; do not restore historical wording,PR9_VS_FORMAL_02_collaborative_screening_framework.tex.diff
+manuscript/latex/sections/03_materials_methods.tex,b11deb63e2c14f86e080e32b927300a7f5a302c5,False,retain latest formal source; do not restore historical wording,PR9_VS_FORMAL_03_materials_methods.tex.diff
+manuscript/latex/sections/04_results_discussion.tex,b11deb63e2c14f86e080e32b927300a7f5a302c5,True,retain latest formal source; do not restore historical wording,PR9_VS_FORMAL_04_results_discussion.tex.diff
+manuscript/latex/main_elsevier.tex,b11deb63e2c14f86e080e32b927300a7f5a302c5,True,retain latest formal source; do not restore historical wording,PR9_VS_FORMAL_main_elsevier.tex.diff
+manuscript/latex/bib/references.bib,b11deb63e2c14f86e080e32b927300a7f5a302c5,False,retain latest formal source; do not restore historical wording,PR9_VS_FORMAL_references.bib.diff

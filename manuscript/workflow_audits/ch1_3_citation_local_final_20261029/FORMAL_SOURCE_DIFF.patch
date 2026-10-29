@@ -1,0 +1,11 @@
+--- before/references.bib
++++ after/references.bib
+@@ -18,7 +18,7 @@
+   journal = {Materials Science and Engineering A},
+   year = {2004},
+   doi = {10.1016/j.msea.2003.10.257},
+-  volume = {375-377},
++  volume = {375--377},
+   pages = {213--218},
+ }
+ 

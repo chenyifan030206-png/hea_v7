@@ -1,0 +1,20 @@
+{
+  "local_branch": "master",
+  "local_master": "76187f2445cdab12f8a02c477a6f158b9fdf335f",
+  "cached_origin_master": "76187f2445cdab12f8a02c477a6f158b9fdf335f",
+  "github_master": "6a6fb47cec7831c617b3436f55c7f28ad6cbfa92",
+  "fetched_pr8": {
+    "branch": "audit/ch1-3-bibliography-20261029",
+    "sha": "3e94842e967cd1ff7db16c40cdf64fadb50e9e0e",
+    "merged": false,
+    "draft": true
+  },
+  "fetched_pr9": {
+    "branch": "review/ch1-3-citation-order-20261029",
+    "sha": "b11deb63e2c14f86e080e32b927300a7f5a302c5",
+    "merged": false,
+    "draft": true
+  },
+  "publication_parent_pr11": "e34a043dd9948c2688d03716a529a1bceed75515",
+  "original_index_used": false
+}

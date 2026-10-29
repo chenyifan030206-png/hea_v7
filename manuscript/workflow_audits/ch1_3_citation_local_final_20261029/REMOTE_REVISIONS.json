@@ -1,0 +1,20 @@
+{
+  "8": {
+    "branch": "audit/ch1-3-bibliography-20261029",
+    "sha": "3e94842e967cd1ff7db16c40cdf64fadb50e9e0e",
+    "merged": false,
+    "draft": true
+  },
+  "9": {
+    "branch": "review/ch1-3-citation-order-20261029",
+    "sha": "b11deb63e2c14f86e080e32b927300a7f5a302c5",
+    "merged": false,
+    "draft": true
+  },
+  "11": {
+    "branch": "codex/ch1-3-literature-integration-20261029",
+    "sha": "e34a043dd9948c2688d03716a529a1bceed75515",
+    "merged": false,
+    "draft": true
+  }
+}
