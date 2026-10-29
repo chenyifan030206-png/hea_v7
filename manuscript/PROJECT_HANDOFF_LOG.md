@@ -697,6 +697,15 @@ The entries below are retained as historical audit records. If their route, subs
 - `REVIEW_AND_SOURCE_QA.md`, `SOURCE_TRACE_MAP.csv` and `CODEX_INTEGRATION_INSTRUCTIONS.md` in the S3.5 draft directory document provenance, remaining metadata and required local formal synchronization and XeLaTeX/PDF QA.
 - **No new compilation or rendered PDF visual review completed for this follow-on branch state.** The PR #1 3.4 build result does not attest to the new S3.5, and the 21-page Windows formal source is distinct from the older GitHub baseline. PR #1 remains unmerged; do not silently merge or overwrite the more advanced local source.
 
+### First-three-chapter literature identity and claim audit (2026-10-29)
+
+- Based on Draft PR #7 at commit 23141552ddb8424596dc549f417fad95ca05ec5a, completed a scoped citation-to-BibTeX-to-DOI audit of **27 unique citations in Chapters 1–3** on isolated `audit/ch1-3-bibliography-20261029` branch. See `manuscript/workflow_audits/ch1_3_bibliography_global_20261029/AUDIT_REPORT.md`, `CITED_REFERENCE_IDENTITY_MATRIX.csv`, and `CODEX_BUILD_AND_RELEASE_CHECKLIST.md`.
+- Fixed DOI misattribution: `He2016_PrecipitationHEA` old DOI 10.1016/j.actamat.2016.05.037 points to Ti shock study; correct is 10.1016/j.actamat.2015.08.076. Fictional/mismatched `Xu2022_CoCrFeNiAlTiPrecipitation` old DOI 10.1016/j.jallcom.2022.164957 points to Inconel 625 study; replaced with verified Wu Qi et al. (2022) CoCrFeNi Al/Ti codoping DOI 10.1016/j.jallcom.2022.166751 and changed one Introduction cite key.
+- Corrected multiple coauthor identities in `Wen2019_HEAML`, corrected first author from Yuxuan to Na Gong in `Gong2023_LaserCladdingOverview`, filled publication volume/pages for Yeh 2004, Cantor 2004, Dunn 2020.
+- Corrected Chapter1 Li 2023 paper: 2.2+ GPa is reported tensile strength, not ~2 GPa yield; uniform elongation >20%. Removed only specific unsupported assertion that this article had observed a coherent nanoprecipitation mechanism in its own A–D coatings. Other research papers' actual nanoprecipitation findings remain valid literature background. Al/Ti cause-and-effect phrasing minimally bounded.
+- All 27 cited keys and active DOI identities now match available original publication metadata. The global pool includes 98 BibTeX entries and **uncited global references are not certified**. This bibliography-only PR is not a substitute for full literature research; bibliography compile/visual PDF check must be performed by Codex.
+- Chapter2 old seven VCs/TEM/indentation-crack text remains a separate scientific manuscript consistency blocker, not corrected as a bibliography edit. No frozen artifact, models, data, Figure/Table, Sections 2/3/4/5 altered. No PR automatically merged.
+
 ## 15. How future chats should start
 
 Future Codex/assistant should first read:
