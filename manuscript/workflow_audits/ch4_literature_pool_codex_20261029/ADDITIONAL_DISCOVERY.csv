@@ -1,0 +1,11 @@
+id,target_sections,doi,intended_argument,citation_boundary,discovery_path,priority
+A01,4.2;4.3,10.1038/s41524-022-00704-y,Phase-specific local explanations of MPEA classifiers,Class interpretation is not causal proof,Nature related article from C06,A
+A02,4.2,10.1038/s43246-024-00731-w,Leave-one-element-out failures versus random-split performance,Crystal energy data are not HEA tensile data,Targeted OOD publisher search,A
+A03,4.2,10.1038/s41467-025-58606-8,Similarity-aware data splitting to reduce leakage,Biomedical similarity split is methodological analogy only,Targeted data leakage publisher search,B
+A04,4.5;4.6,10.1038/s41467-025-56710-3,Segregation and cellular dislocation structures linked to work hardening,LPBF NiCoCrTiAl is not laser-clad FeCoNiCrAlTi,Targeted cellular segregation publisher search,A
+A05,4.5;4.6,10.1038/s41467-026-71995-8,As-built LDED dislocations and strength ductility,Refractory BCC and high temperature not FCC room temperature A-D,Targeted LDED mechanism publisher search,B
+A06,4.3;4.4,10.1038/s41524-026-02071-4,Knowledge-enhanced non-equiatomic HEA design,Separate source experiment from current fixed screening,User supplied unique original PDF,A
+A07,4.2,10.1038/s41524-026-02080-3,Post-hoc uncertainty calibration and distribution shift,Atomistic force regression not nine-label PR-AUC,Targeted calibration publisher search,B
+A08,4.3,10.1038/s41529-025-00713-4,Consensus explanations on small data with different representations,Molecular corrosion inhibition not HEA phase physics,Targeted correlated descriptor publisher search,B
+A09,4.5,10.1016/j.msea.2025.148303,Compare DED and SLM AlCoCrFeNiTi phase and grain differences,External nanoscale phases cannot prove our precipitates,Targeted same-system DED publisher search,A
+A10,4.5;4.6,10.1016/j.jmrt.2024.12.125,Ti cellular segregation and low temperature tensile behavior,PBF cryogenic response not cladding room-temperature,Targeted same-system cellular publisher search,B

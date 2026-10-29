@@ -1,0 +1,11 @@
+{
+  "unique_edges": 709,
+  "forward": 37,
+  "backward": 672,
+  "user_seed_pdfs": 12,
+  "protected_hashes": 1127,
+  "inherited_protected_recheck": 734,
+  "inherited_raw_experiments": 349,
+  "preexisting_fig2_change": 1,
+  "protected_changes": 0
+}
