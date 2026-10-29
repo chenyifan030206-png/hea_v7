@@ -1,0 +1,9 @@
+﻿id,doi,prior_evidence,current_evidence,locator,current_target,new_count,decision,boundary
+A04,10.1038/s41467-025-56710-3,L3,L3,Results Figs.1-4; Methods Materials fabrication; Fig.2 uncertainty caption,4.5.3;4.5.4,NO,REUSE_EXTERNAL_METHOD_OR_MECHANISM_CONTEXT,LPBF and Fe-free MEA differ from LDED A-D; dislocation mechanisms require comparable direct microscopy.
+A09,10.1016/j.msea.2025.148303,L2,L2,Publisher abstract,4.5.2;4.5.3,NO,FULLTEXT_STILL_PENDING,External nanoscale phases cannot prove our precipitates
+C23,10.1016/j.surfcoat.2025.131828,L2,L2,Publisher abstract,4.5.2;4.5.3,NO,FULLTEXT_STILL_PENDING,different alloy and SS316 not necessarily 316L; process-specific
+C24,10.1016/j.surfcoat.2025.132885,L1,L1,Metadata only,4.5.2;4.5.3,NO,FULLTEXT_STILL_PENDING,eutectic alloy and H13 substrate; not measured G/R in this study
+C05,10.1016/j.jmst.2024.02.058,L2,L2,Publisher abstract,4.5.1,NO,FULLTEXT_STILL_PENDING,strength results at unlike processing/temperature; do not transfer numbers
+C12,10.1038/s41524-023-01006-7,L3,L3,Results Table 1 and Figs.1-4; Methods Limitations of models,4.5.1,NO,REUSE_EXTERNAL_METHOD_OR_MECHANISM_CONTEXT,Pugh ratio and Cauchy pressure are not measured tensile elongation; their loop was not implemented here.
+C18,10.1038/s41524-025-01721-3,L3,L3,Results Data distribution imbalance; Table 1; Fig.4,4.5.1,NO,REUSE_EXTERNAL_METHOD_OR_MECHANISM_CONTEXT,Not HEA and not evidence that our static screening is active learning.
+C19,10.1038/s41524-024-01480-7,L3,L3,Introduction uncertainty distinction; Results multiobjective strategy and experimental iterations,4.5.1,NO,REUSE_EXTERNAL_METHOD_OR_MECHANISM_CONTEXT,Solder metallurgy is not laser-clad HEA; do not import sample counts or performance.

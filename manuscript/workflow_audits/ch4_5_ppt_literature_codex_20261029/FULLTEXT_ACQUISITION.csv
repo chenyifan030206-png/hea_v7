@@ -1,0 +1,17 @@
+﻿id,doi,status,source,sha256,oa_pdf_locations
+N01,10.1038/nmat5021,LEGAL_OA_PDF_ACQUIRED_NOT_REVIEWED,https://zhugroup.gatech.edu/paper/NM18.pdf,5acfb2c7af3f3e642ad3a844956d69996b481084663113cb502e6c5ae6268241,https://www.osti.gov/servlets/purl/1418906; https://www.osti.gov/servlets/purl/1418906
+N02,10.1016/j.ijplas.2024.104081,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S0749641924002080,,
+N03,10.1016/j.msea.2025.149096,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S0921509325013206,,
+N04,10.1016/j.actamat.2024.120516,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S1359645424008656,,
+N05,10.1016/j.msea.2025.149021,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S0921509325012456,,
+N06,10.1016/j.msea.2025.148420,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S0921509325006446,,
+N07,10.1038/s41467-021-23689-6,LEGAL_OA_PDF_ACQUIRED_NOT_REVIEWED,https://www.osti.gov/servlets/purl/1812024,ddfa6f79223e1918e2e7d2e7ced3ff21d01e0817997a6b720e908e754733105e,https://www.nature.com/articles/s41467-021-23689-6.pdf; https://www.nature.com/articles/s41467-021-23689-6.pdf; https://www.osti.gov/servlets/purl/1812024
+N08,10.1016/j.actamat.2024.120498,LEGAL_OA_PDF_ACQUIRED_NOT_REVIEWED,https://mdr.nims.go.jp/filesets/61598edd-c348-4c4b-a680-46202b67cfff/download,b06276d46939170ba1746f1899361c4ea7a616236ea802d7aa2bd200bc5bfe1b,https://repository.kulib.kyoto-u.ac.jp/bitstreams/7ba33b9d-0ebf-4735-aa39-4f086daee5dd/download; https://repository.kulib.kyoto-u.ac.jp/bitstreams/7ba33b9d-0ebf-4735-aa39-4f086daee5dd/download; https://mdr.nims.go.jp/filesets/61598edd-c348-4c4b-a680-46202b67cfff/download
+N09,10.1016/j.actamat.2024.120572,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S1359645424009200,,
+N10,10.1016/j.actamat.2023.119413,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S1359645423007437,,
+N11,10.1038/s41524-025-01942-6,PUBLISHER_HTML_ACQUIRED_NOT_REVIEWED,https://www.nature.com/articles/s41524-025-01942-6,fe0e4c68a4ad659d9960d6b2916cadcf2d0a0855e027ad7e7ea50e2ff267cc63,https://www.nature.com/articles/s41524-025-01942-6_reference.pdf; https://www.nature.com/articles/s41524-025-01942-6_reference.pdf
+N12,10.1016/j.jallcom.2025.180999,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S0925838825025605,,
+N13,10.1016/j.surfcoat.2025.132396,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S025789722500670X,,
+N14,10.1016/j.msea.2025.149145,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S0921509325013693,,
+N15,10.1016/j.jmrt.2025.10.074,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S2238785425026146,,
+N16,10.1016/j.msea.2025.149672,NOT_ACQUIRED,https://linkinghub.elsevier.com/retrieve/pii/S0921509325018969,,

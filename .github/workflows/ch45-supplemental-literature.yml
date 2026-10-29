@@ -1,0 +1,21 @@
+name: Section4.5 supplemental evidence integrity
+on:
+  pull_request:
+    paths:
+      - 'manuscript/workflow_audits/ch4_5_ppt_literature_codex_20261029/**'
+      - '.github/workflows/ch45-supplemental-literature.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: manuscript/workflow_audits/ch4_5_ppt_literature_codex_20261029
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Validate evidence counts and protection tables
+        run: python manuscript/workflow_audits/ch4_5_ppt_literature_codex_20261029/validate45.py

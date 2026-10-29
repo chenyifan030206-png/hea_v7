@@ -1,0 +1,19 @@
+{
+  "new_doi_candidates": 16,
+  "identity_checked": 16,
+  "current_ch1_3_exclusions": 34,
+  "pr14_exclusions": 37,
+  "overlaps": 0,
+  "official_2025_jif_pass": 3,
+  "jif_pending": 13,
+  "new_claim_specific_l3": 4,
+  "priority8_l3": 2,
+  "target8_l3_met": false,
+  "reused_l3_seed": "A04 (not new)",
+  "l4_quantitative_external_checks": 0,
+  "unapplied_bib_proposals": 3,
+  "reference_edges": 307,
+  "forward_edges": 0,
+  "formal_files_modified": 0,
+  "build_run": false
+}

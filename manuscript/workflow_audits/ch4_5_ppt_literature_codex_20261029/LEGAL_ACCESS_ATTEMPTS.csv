@@ -1,0 +1,6 @@
+﻿id,url,kind,status,bytes
+N08,https://mdr.nims.go.jp/filesets/61598edd-c348-4c4b-a680-46202b67cfff/download,INSTITUTIONAL_ACCEPTED_MANUSCRIPT,PDF_ACQUIRED,5487970
+N01,https://zhugroup.gatech.edu/paper/NM18.pdf,AUTHOR_HOSTED_PUBLISHED_PDF,PDF_ACQUIRED,7507906
+N10,https://pure.mpg.de/rest/items/item_3613973,INSTITUTIONAL_METADATA,NON_PDF_RESPONSE,3353
+N03,https://api.elsevier.com/content/article/pii/S0921509325013206?httpAccept=text/xml,OFFICIAL_OA_ARTICLE_API_NO_AUTH,METADATA_ONLY_NOT_FULLTEXT,2036
+N15,https://api.elsevier.com/content/article/pii/S2238785425026146?httpAccept=text/xml,OFFICIAL_OA_ARTICLE_API_NO_AUTH,METADATA_ONLY_NOT_FULLTEXT,2070
