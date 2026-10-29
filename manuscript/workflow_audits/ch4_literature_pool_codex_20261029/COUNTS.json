@@ -1,0 +1,16 @@
+{
+  "screened": 37,
+  "new": 10,
+  "unique_doi": 37,
+  "excluded_ch1_3_overlap": 0,
+  "original_research": 35,
+  "data_descriptor": 1,
+  "reviews_excluded": 1,
+  "jif_pass_nonreview": 21,
+  "jif_unverified": 15,
+  "new_jif_pass": 8,
+  "l3_claim_verified": 21,
+  "l3_A_priority": 12,
+  "l4_quantitative": 0,
+  "exclusion_set_actual": 34
+}

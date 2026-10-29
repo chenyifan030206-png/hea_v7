@@ -1,0 +1,7 @@
+﻿seed_doi,target_id,target_doi,pdf_page,reference_locator,verification
+10.1038/s41524-025-01597-3,C08,10.1016/j.actamat.2024.119745,10,Crossref publisher deposited reference 1597_CR9,PDF_REFERENCE_AUTHOR_TITLE_FRAGMENT_READ + publisher-deposited DOI
+10.1038/s41524-025-01597-3,C01,10.1038/s41597-020-00768-9,11,Crossref publisher deposited reference 1597_CR49,PDF_REFERENCE_AUTHOR_TITLE_FRAGMENT_READ + publisher-deposited DOI
+10.1038/s41524-025-01811-2,C11,10.1016/j.actamat.2025.120908,14,Crossref publisher deposited reference 1811_CR14,PDF_REFERENCE_AUTHOR_TITLE_FRAGMENT_READ + publisher-deposited DOI
+10.1016/j.msea.2025.148788,C01,10.1038/s41597-020-00768-9,15,Crossref publisher deposited reference 10.1016/j.msea.2025.148788_bib24,PDF_DOI_TEXT_MATCH
+10.1016/j.msea.2026.149938,C01,10.1038/s41597-020-00768-9,10,Crossref publisher deposited reference 10.1016/j.msea.2026.149938_bib32,PDF_REFERENCE_AUTHOR_TITLE_FRAGMENT_READ + publisher-deposited DOI
+10.1016/j.msea.2026.149938,C05,10.1016/j.jmst.2024.02.058,11,Crossref publisher deposited reference 10.1016/j.msea.2026.149938_bib54,PDF_REFERENCE_AUTHOR_TITLE_FRAGMENT_READ + publisher-deposited DOI

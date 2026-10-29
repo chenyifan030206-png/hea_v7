@@ -1,0 +1,25 @@
+name: Chapter 4 literature pool checks
+on:
+  push:
+    branches: ['codex/ch4-reference-pool-20261029']
+  pull_request:
+    paths:
+      - 'manuscript/workflow_audits/ch4_literature_pool_codex_20261029/**'
+      - '.github/workflows/ch4-literature-pool.yml'
+permissions:
+  contents: read
+jobs:
+  static-planning-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          sparse-checkout: |
+            manuscript/workflow_audits/ch4_literature_pool_codex_20261029
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python manuscript/workflow_audits/ch4_literature_pool_codex_20261029/validate.py
+      - name: Check task scripts syntax without data execution
+        run: python -m compileall -q manuscript/workflow_audits/ch4_literature_pool_codex_20261029
