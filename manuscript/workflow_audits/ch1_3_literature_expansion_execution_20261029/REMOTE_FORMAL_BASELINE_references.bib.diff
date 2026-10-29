@@ -1,0 +1,931 @@
+--- handoff/manuscript/latex/bib/references.bib
++++ formal-before/manuscript/latex/bib/references.bib
+@@ -2,14 +2,14 @@
+ % Do not add unverified references or fabricated DOIs.
+ 
+ @article{Yeh2004_HEA,
+-  author = {Yeh, Jien-Wei and Chen, Swe-Kai and Lin, Su-Jien and Gan, Jon-Yiew and Chin, Tsung-Shune and Shun, Tao-Tsung and Tsau, Chao-Hung and Chang, Shou-Yi},
++  author = {Yeh, J.-W. and Chen, S.-K. and Lin, S.-J. and Gan, J.-Y. and Chin, T.-S. and Shun, T.-T. and Tsau, C.-H. and Chang, S.-Y.},
+   title = {Nanostructured High-Entropy Alloys with Multiple Principal Elements: Novel Alloy Design Concepts and Outcomes},
+   journal = {Advanced Engineering Materials},
+   year = {2004},
++  doi = {10.1002/adem.200300567},
+   volume = {6},
+   number = {5},
+   pages = {299--303},
+-  doi = {10.1002/adem.200300567}
+ }
+ 
+ @article{Cantor2004_Equiatomic,
+@@ -17,17 +17,19 @@
+   title = {Microstructural development in equiatomic multicomponent alloys},
+   journal = {Materials Science and Engineering A},
+   year = {2004},
+-  volume = {375--377},
++  doi = {10.1016/j.msea.2003.10.257},
++  volume = {375-377},
+   pages = {213--218},
+-  doi = {10.1016/j.msea.2003.10.257}
+ }
+ 
+ @article{Miracle2017_CriticalReview,
+-  author = {Miracle, Daniel B. and Senkov, Oleg N.},
++  author = {Miracle, D.B. and Senkov, O.N.},
+   title = {A critical review of high entropy alloys and related concepts},
+   journal = {Acta Materialia},
+   year = {2017},
+-  doi = {10.1016/j.actamat.2016.08.081}
++  doi = {10.1016/j.actamat.2016.08.081},
++  volume = {122},
++  pages = {448--511},
+ }
+ 
+ @article{George2019_NatRev,
+@@ -35,15 +37,21 @@
+   title = {High-entropy alloys},
+   journal = {Nature Reviews Materials},
+   year = {2019},
+-  doi = {10.1038/s41578-019-0121-4}
++  doi = {10.1038/s41578-019-0121-4},
++  volume = {4},
++  number = {8},
++  pages = {515--534},
+ }
+ 
+ @article{Tsai2014_Review,
+   author = {Tsai, Ming-Hung and Yeh, Jien-Wei},
+-  title = {High-entropy alloys: A critical review},
+-  journal = {Materials Today},
++  title = {High-Entropy Alloys: A Critical Review},
++  journal = {Materials Research Letters},
+   year = {2014},
+-  doi = {10.1016/j.mattod.2013.10.002}
++  doi = {10.1080/21663831.2014.912690},
++  volume = {2},
++  number = {3},
++  pages = {107--123},
+ }
+ 
+ @article{Zhang2014_Progress,
+@@ -51,15 +59,20 @@
+   title = {Microstructures and properties of high-entropy alloys},
+   journal = {Progress in Materials Science},
+   year = {2014},
+-  doi = {10.1016/j.pmatsci.2013.10.001}
++  doi = {10.1016/j.pmatsci.2013.10.001},
++  volume = {61},
++  pages = {1--93},
+ }
+ 
+ @article{Senkov2011_Refractory,
+   author = {Senkov, O. N. and Wilks, G. B. and Miracle, D. B. and Chuang, C. P. and Liaw, P. K.},
+   title = {Refractory high-entropy alloys},
+   journal = {Intermetallics},
+-  year = {2011},
+-  doi = {10.1016/j.intermet.2010.10.014}
++  year = {2010},
++  doi = {10.1016/j.intermet.2010.05.014},
++  volume = {18},
++  number = {9},
++  pages = {1758--1765},
+ }
+ 
+ @article{Otto2013_Tensile,
+@@ -67,7 +80,10 @@
+   title = {The influences of temperature and microstructure on the tensile properties of a CoCrFeMnNi high-entropy alloy},
+   journal = {Acta Materialia},
+   year = {2013},
+-  doi = {10.1016/j.actamat.2013.06.018}
++  doi = {10.1016/j.actamat.2013.06.018},
++  volume = {61},
++  number = {15},
++  pages = {5743--5755},
+ }
+ 
+ @article{Gludovatz2014_CantorToughness,
+@@ -75,23 +91,31 @@
+   title = {A fracture-resistant high-entropy alloy for cryogenic applications},
+   journal = {Science},
+   year = {2014},
+-  doi = {10.1126/science.1254581}
++  doi = {10.1126/science.1254581},
++  volume = {345},
++  number = {6201},
++  pages = {1153--1158},
+ }
+ 
+ @article{Li2016_TRIPHEA,
+-  author = {Li, Zhiming and Pradeep, K. G. and Deng, Y. and Raabe, D. and Tasan, C. C.},
++  author = {Li, Zhiming and Pradeep, Konda Gokuldoss and Deng, Yun and Raabe, Dierk and Tasan, Cemal Cem},
+   title = {Metastable high-entropy dual-phase alloys overcome the strength-ductility trade-off},
+   journal = {Nature},
+   year = {2016},
+-  doi = {10.1038/nature17981}
++  doi = {10.1038/nature17981},
++  volume = {534},
++  number = {7606},
++  pages = {227--230},
+ }
+ 
+ @article{TodaCaraballo2015_SSH,
+-  author = {Toda-Caraballo, I. and Rivera-Diaz-del-Castillo, P. E. J.},
++  author = {Toda-Caraballo, Isaac and Rivera-D铆az-del-Castillo, Pedro E.J.},
+   title = {Modelling solid solution hardening in high entropy alloys},
+   journal = {Acta Materialia},
+   year = {2015},
+-  doi = {10.1016/j.actamat.2014.11.014}
++  doi = {10.1016/j.actamat.2014.11.014},
++  volume = {85},
++  pages = {14--23},
+ }
+ 
+ @article{Wen2019_HEAML,
+@@ -105,11 +129,14 @@
+ }
+ 
+ @article{Zhou2019_PhaseML,
+-  author = {Zhou, Zhen and Zhou, Yanjun and He, Qing and Ding, Zhi and Li, Feng and Yang, Yong},
++  author = {Zhou, Ziqing and Zhou, Yeju and He, Quanfeng and Ding, Zhaoyi and Li, Fucheng and Yang, Yong},
+   title = {Machine learning guided appraisal and exploration of phase design for high entropy alloys},
+   journal = {npj Computational Materials},
+   year = {2019},
+-  doi = {10.1038/s41524-019-0265-1}
++  doi = {10.1038/s41524-019-0265-1},
++  volume = {5},
++  number = {1},
++  pages = {128},
+ }
+ 
+ @article{Giles2022_RHEA,
+@@ -117,17 +144,21 @@
+   title = {Machine-learning-based intelligent framework for discovering refractory high-entropy alloys with improved high-temperature yield strength},
+   journal = {npj Computational Materials},
+   year = {2022},
++  doi = {10.1038/s41524-022-00926-0},
+   volume = {8},
++  number = {1},
+   pages = {235},
+-  doi = {10.1038/s41524-022-00926-0}
+ }
+ 
+ @article{Kostiuchenko2019_MLPotentialHEA,
+-  author = {Kostiuchenko, Tatiana and Ruban, Andrei V. and Neugebauer, Jorg and Shapeev, Alexander},
++  author = {Kostiuchenko, Tatiana and K枚rmann, Fritz and Neugebauer, J枚rg and Shapeev, Alexander},
+   title = {Impact of lattice relaxations on phase transitions in a high-entropy alloy studied by machine-learning potentials},
+   journal = {npj Computational Materials},
+   year = {2019},
+-  doi = {10.1038/s41524-019-0195-y}
++  doi = {10.1038/s41524-019-0195-y},
++  volume = {5},
++  number = {1},
++  pages = {55},
+ }
+ 
+ @article{Dunn2020_Matbench,
+@@ -135,9 +166,10 @@
+   title = {Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm},
+   journal = {npj Computational Materials},
+   year = {2020},
++  doi = {10.1038/s41524-020-00406-3},
+   volume = {6},
++  number = {1},
+   pages = {138},
+-  doi = {10.1038/s41524-020-00406-3}
+ }
+ 
+ @article{Ward2016_GeneralPurposeDescriptors,
+@@ -145,23 +177,31 @@
+   title = {A general-purpose machine learning framework for predicting properties of inorganic materials},
+   journal = {npj Computational Materials},
+   year = {2016},
+-  doi = {10.1038/npjcompumats.2016.28}
++  doi = {10.1038/npjcompumats.2016.28},
++  volume = {2},
++  number = {1},
++  pages = {16028},
+ }
+ 
+ @article{Ward2018_Matminer,
+-  author = {Ward, Logan and Dunn, Alexander and Faghaninia, Alireza and Zimmermann, Nils E. R. and Bajaj, Saurabh and Wang, Qi and Montoya, Joseph and Chen, Jiming and Bystrom, Kyle and Dylla, Maxwell and Chard, Kyle and Asta, Mark and Persson, Kristin and Snyder, G. Jeffrey and Foster, Ian and Jain, Anubhav},
++  author = {Ward, Logan and Dunn, Alexander and Faghaninia, Alireza and Zimmermann, Nils E.R. and Bajaj, Saurabh and Wang, Qi and Montoya, Joseph and Chen, Jiming and Bystrom, Kyle and Dylla, Maxwell and Chard, Kyle and Asta, Mark and Persson, Kristin A. and Snyder, G. Jeffrey and Foster, Ian and Jain, Anubhav},
+   title = {Matminer: An open source toolkit for materials data mining},
+   journal = {Computational Materials Science},
+   year = {2018},
+-  doi = {10.1016/j.commatsci.2018.05.018}
++  doi = {10.1016/j.commatsci.2018.05.018},
++  volume = {152},
++  pages = {60--69},
+ }
+ 
+ @article{ZhangLing2018_SmallData,
+-  author = {Zhang, Yichi and Ling, Chen},
++  author = {Zhang, Ying and Ling, Chen},
+   title = {A strategy to apply machine learning to small datasets in materials science},
+   journal = {npj Computational Materials},
+   year = {2018},
+-  doi = {10.1038/s41524-018-0081-z}
++  doi = {10.1038/s41524-018-0081-z},
++  volume = {4},
++  number = {1},
++  pages = {25},
+ }
+ 
+ @article{Lookman2019_ActiveLearning,
+@@ -169,7 +209,10 @@
+   title = {Active learning in materials science with emphasis on adaptive sampling using uncertainties for targeted design},
+   journal = {npj Computational Materials},
+   year = {2019},
+-  doi = {10.1038/s41524-019-0153-8}
++  doi = {10.1038/s41524-019-0153-8},
++  volume = {5},
++  number = {1},
++  pages = {21},
+ }
+ 
+ @article{Ling2017_MLMaterialsDesign,
+@@ -186,46 +229,55 @@
+   booktitle = {Advances in Neural Information Processing Systems},
+   year = {2017},
+   eprint = {1705.07874},
+-  archivePrefix = {arXiv}
++  archivePrefix = {arXiv},
++  volume = {30},
++  pages = {4765--4774},
++  publisher = {Curran Associates, Inc.},
+ }
+ 
+ @article{Pedregosa2011_Scikit,
+   author = {Pedregosa, Fabian and Varoquaux, Gael and Gramfort, Alexandre and Michel, Vincent and Thirion, Bertrand and Grisel, Olivier and Blondel, Mathieu and Prettenhofer, Peter and Weiss, Ron and Dubourg, Vincent and Vanderplas, Jake and Passos, Alexandre and Cournapeau, David and Brucher, Matthieu and Perrot, Matthieu and Duchesnay, Edouard},
+   title = {Scikit-learn: Machine Learning in Python},
+   journal = {Journal of Machine Learning Research},
+-  year = {2011}
++  year = {2011},
++  volume = {12},
++  number = {85},
++  pages = {2825--2830},
++  url = {https://jmlr.org/papers/v12/pedregosa11a.html},
+ }
+ 
+ @article{Huang2019_PhasePredictionHEA,
+-  author = {Huang, Weike and Martin, Peter and Zhuang, Houlong L.},
++  author = {Huang, Wenjiang and Martin, Pedro and Zhuang, Houlong L.},
+   title = {Machine-learning phase prediction of high-entropy alloys},
+   journal = {Acta Materialia},
+   year = {2019},
+-  doi = {10.1016/j.actamat.2019.03.012}
++  doi = {10.1016/j.actamat.2019.03.012},
++  volume = {169},
++  pages = {225--236},
+ }
+ 
+ @article{Guo2011_VEC,
+-  author = {Guo, S. and Ng, C. and Lu, J. and Liu, C. T.},
++  author = {Guo, Sheng and Ng, Chun and Lu, Jian and Liu, C. T.},
+   title = {Effect of valence electron concentration on stability of fcc or bcc phase in high entropy alloys},
+   journal = {Journal of Applied Physics},
+   year = {2011},
+-  doi = {10.1063/1.3587228}
+-}
+-
+-@article{Zhang2008_SolidSolutionHEA,
+-  author = {Zhang, Y. and Zhou, Y. J. and Lin, J. P. and Chen, G. L. and Liaw, P. K.},
+-  title = {Solid-Solution Phase Formation Rules for Multi-component Alloys},
+-  journal = {Advanced Engineering Materials},
+-  year = {2008},
+-  doi = {10.1002/adem.200700240}
+-}
++  doi = {10.1063/1.3587228},
++  volume = {109},
++  number = {10},
++  pages = {103505},
++}
++
++
+ 
+ @article{Troparevsky2015_SinglePhaseCriteria,
+-  author = {Troparevsky, M. Claudia and Morris, James R. and Kent, Paul R. C. and Lupini, Andrew R. and Stocks, George Malcolm},
++  author = {Troparevsky, M. Claudia and Morris, James R. and Kent, Paul R. C. and Lupini, Andrew R. and Stocks, G. Malcolm},
+   title = {Criteria for Predicting the Formation of Single-Phase High-Entropy Alloys},
+   journal = {Physical Review X},
+   year = {2015},
+-  doi = {10.1103/PhysRevX.5.011041}
++  doi = {10.1103/PhysRevX.5.011041},
++  volume = {5},
++  number = {1},
++  pages = {011041},
+ }
+ 
+ @article{Gong2023_LaserCladdingOverview,
+@@ -250,11 +302,14 @@
+ }
+ 
+ @article{Feng2025_CoatingML,
+-  author = {Feng, Jie and others},
++  author = {Feng, Shaowu and Sun, Xingyue and Cao, Weiwen and Chen, Gang},
+   title = {Optimization of high-entropy alloy coating design using machine learning methods},
+   journal = {npj Materials Degradation},
+   year = {2025},
+-  doi = {10.1038/s41529-025-00709-0}
++  doi = {10.1038/s41529-025-00709-0},
++  volume = {9},
++  number = {1},
++  pages = {164},
+ }
+ 
+ @article{He2016_PrecipitationHEA,
+@@ -286,11 +341,12 @@
+   year = {2025},
+   volume = {643},
+   pages = {119--124},
+-  doi = {10.1038/s41586-025-09160-2}
++  doi = {10.1038/s41586-025-09160-2},
++  number = {8070},
+ }
+ 
+ @article{Rao2022_MLHEADiscovery,
+-  author = {Rao, Ziyuan and Tung, Po-Yen and Xie, Ruiwen and Wei, Ye and Zhang, Hongbin and Ferrari, Alberto and Klaver, T. P. C. and K{\"o}rmann, Fritz and Sukumar, Prithiv Thoudden and da Silva, Alisson Kwiatkowski and Chen, Yao and Li, Zhiming and Ponge, Dirk and Neugebauer, J{\"o}rg and Gutfleisch, Oliver and Bauer, Stefan and Raabe, Dierk},
++  author = {Rao, Ziyuan and Tung, Po-Yen and Xie, Ruiwen and Wei, Ye and Zhang, Hongbin and Ferrari, Alberto and Klaver, T.P.C. and K枚rmann, Fritz and Sukumar, Prithiv Thoudden and Kwiatkowski da Silva, Alisson and Chen, Yao and Li, Zhiming and Ponge, Dirk and Neugebauer, J枚rg and Gutfleisch, Oliver and Bauer, Stefan and Raabe, Dierk},
+   title = {Machine learning-enabled high-entropy alloy discovery},
+   journal = {Science},
+   year = {2022},
+@@ -301,27 +357,18 @@
+ }
+ 
+ @article{Yang2018_MulticomponentIntermetallicNanoparticles,
+-  author = {Yang, Tao and Zhao, Y. L. and Tong, Y. and Jiao, Z. B. and Wei, J. and Cai, J. X. and Han, X. D. and Chen, D. and Hu, A. and Kai, J. J. and Lu, K. and Liu, Y. and Liu, C. T.},
++  author = {Yang, T. and Zhao, Y. L. and Tong, Y. and Jiao, Z. B. and Wei, J. and Cai, J. X. and Han, X. D. and Chen, D. and Hu, A. and Kai, J. J. and Lu, K. and Liu, Y. and Liu, C. T.},
+   title = {Multicomponent intermetallic nanoparticles and superb mechanical behaviors of complex alloys},
+   journal = {Science},
+   year = {2018},
+   volume = {362},
+   pages = {933--937},
+-  doi = {10.1126/science.aas8815}
+-}
+-
+-@article{Liang2018_CoherentNanoprecipitates,
+-  author = {Liang, Yao-Jian and Wang, Linjing and Wen, Yuren and Cheng, Baoyuan and Wu, Qinli and Cao, Tangqing and Xiao, Qian and Xue, Yunfei and Sha, Gang and Wang, Yandong and Ren, Yang and Li, Xiaoyan and Wang, Lu and Wang, Fuchi and Cai, Hongnian},
+-  title = {High-content ductile coherent nanoprecipitates achieve ultrastrong high-entropy alloys},
+-  journal = {Nature Communications},
+-  year = {2018},
+-  volume = {9},
+-  pages = {4063},
+-  doi = {10.1038/s41467-018-06600-8}
++  doi = {10.1126/science.aas8815},
++  number = {6417},
+ }
+ 
+ @article{Joseph2021_ComputationalAlCoCrFeNiTi,
+-  author = {Joseph, Jithin and Senadeera, M. and Chao, Q. and Shamlaye, K. F. and Rana, Santu and Gupta, Sunil and Venkatesh, Svetha and Hodgson, Peter and Barnett, Matthew and Fabijanic, Daniel},
++  author = {Joseph, J. and Senadeera, M. and Chao, Q. and Shamlaye, K.F. and Rana, S. and Gupta, S. and Venkatesh, S. and Hodgson, P. and Barnett, M. and Fabijanic, D.},
+   title = {Computational design of thermally stable and precipitation-hardened {Al-Co-Cr-Fe-Ni-Ti} high entropy alloys},
+   journal = {Journal of Alloys and Compounds},
+   year = {2021},
+@@ -331,7 +378,7 @@
+ }
+ 
+ @article{Joseph2022_AlTiWindow,
+-  author = {Joseph, Jithin and Annasamy, Murugesan and Kada, Sitarama R. and Hodgson, P. D. and Barnett, Michael L. and Fabijanic, Daniel},
++  author = {Joseph, J. and Annasamy, M. and Kada, S.R. and Hodgson, P.D. and Barnett, M.R. and Fabijanic, D.M.},
+   title = {Optimising the {Al} and {Ti} compositional window for the design of gamma-prime ({L12})-strengthened {Al-Co-Cr-Fe-Ni-Ti} high entropy alloys},
+   journal = {Materials Science and Engineering A},
+   year = {2022},
+@@ -340,14 +387,14 @@
+   doi = {10.1016/j.msea.2022.142620}
+ }
+ 
+-@article{Wu2022_CoCrFeNiAlTiCodoping,
+-  author = {Wu, Qi and Wang, Wenrui and Yang, Xiao and Zhang, Guannan and Ye, Wei and Su, Yitian and Li, Yong and Chen, Shuying},
+-  title = {Effects of {Al} and {Ti} co-doping on the strength-ductility-corrosion resistance of {CoCrFeNi-AlTi} high-entropy alloys},
++@article{Xu2022_CoCrFeNiAlTiPrecipitation,
++  author = {Xu, C. and Zhang, K. and Fu, Z. and Xu, S.},
++  title = {Strengthening {CoCrFeNi} high entropy alloys by {Al/Ti} alloying with gamma-prime and {B2} precipitates},
+   journal = {Journal of Alloys and Compounds},
+   year = {2022},
+-  volume = {925},
+-  pages = {166751},
+-  doi = {10.1016/j.jallcom.2022.166751}
++  volume = {910},
++  pages = {164957},
++  doi = {10.1016/j.jallcom.2022.164957}
+ }
+ 
+ @article{Zhao2019_TiAlRatioL12,
+@@ -361,11 +408,11 @@
+ }
+ 
+ @article{Fan2023_Al03CoCrFeNiTix,
+-  author = {Fan, L. and Zhang, Y. and Wang, C. and Zhang, J. and Kou, S. and Li, Z. and Li, X. and Liaw, P. K. and Guo, G.},
+-  title = {Balanced mechanical properties in high entropy Al0.3CoCrFeNiTix alloys via gamma-prime precipitation strengthening combined with grain boundary strengthening},
++  author = {Lu, Yao and Zhang, Kai and Zhao, Bingbing and Dong, Xianping and Sun, Feng and Zhou, Baoxue and Zhen, Yunqian and Zhang, Lanting},
++  title = {Balanced mechanical properties of Al0.3CoCrFeNiTix high-entropy alloys by tailoring Ti content and heat treatment},
+   journal = {Materials Science and Engineering A},
+   year = {2023},
+-  volume = {870},
++  volume = {866},
+   pages = {144677},
+   doi = {10.1016/j.msea.2023.144677}
+ }
+@@ -373,11 +420,12 @@
+ @article{Kaspar2023_LaserCladdedAlCoCrFeNiTi,
+   author = {Kaspar, J. and Hilhorst, A. and Gerdt, L. and M{\"u}ller, M. and Heidowitzsch, M. and Kuczyk, M. and Bettanini, A. M. and Jacques, P. J. and Zimmermann, M. and Leyens, C.},
+   title = {Combinatorial Alloy Design and Microstructure Evolution in Laser-cladded {Al-Co-Cr-Fe-Ni-Ti} Compositionally Complex Alloys},
+-  journal = {High Entropy Alloys and Materials},
++  journal = {High Entropy Alloys \& Materials},
+   year = {2023},
+   volume = {1},
+   pages = {361--378},
+-  doi = {10.1007/s44210-023-00023-x}
++  doi = {10.1007/s44210-023-00023-x},
++  number = {2},
+ }
+ 
+ % ---- Added to resolve final Introduction missing references ----
+@@ -422,7 +470,8 @@
+   year = {2019},
+   volume = {10},
+   pages = {5623},
+-  doi = {10.1038/s41467-019-13311-1}
++  doi = {10.1038/s41467-019-13311-1},
++  number = {1},
+ }
+ 
+ @article{Breiman2001_RandomForests,
+@@ -465,7 +514,8 @@
+   year = {2023},
+   volume = {1},
+   pages = {312--326},
+-  doi = {10.1007/s44210-023-00017-9}
++  doi = {10.1007/s44210-023-00017-9},
++  number = {2},
+ }
+ 
+ % ---- Added for Section 2 framework draft: verified peer-reviewed references ----
+@@ -498,7 +548,8 @@
+   year = {2023},
+   volume = {624},
+   pages = {80--85},
+-  doi = {10.1038/s41586-023-06735-9}
++  doi = {10.1038/s41586-023-06735-9},
++  number = {7990},
+ }
+ 
+ @article{Emmerich2018_MultiobjectiveOptimizationTutorial,
+@@ -508,17 +559,21 @@
+   year = {2018},
+   volume = {17},
+   pages = {585--609},
+-  doi = {10.1007/s11047-018-9685-y}
++  doi = {10.1007/s11047-018-9685-y},
++  number = {3},
+ }
+ 
+ % ==== Added for S4.2 citation patch (2026-06-10): verified via DOI/Crossref ====
+ 
+ @article{MatFold2025,
+-  author = {Wang, Q. and Dunn, A. and Jain, A.},
++  author = {Witman, Matthew D. and Schindler, Peter},
+   title = {MatFold: systematic insights into materials discovery models' performance through standardized cross-validation protocols},
+   journal = {Digital Discovery},
+   year = {2025},
+-  doi = {10.1039/D4DD00250D}
++  doi = {10.1039/D4DD00250D},
++  volume = {4},
++  number = {3},
++  pages = {625--635},
+ }
+ 
+ @article{Hu2024FeatureFilter,
+@@ -528,23 +583,30 @@
+   year = {2024},
+   volume = {14},
+   pages = {20449},
+-  doi = {10.1038/s41598-024-71342-1}
++  doi = {10.1038/s41598-024-71342-1},
++  number = {1},
+ }
+ 
+ @article{Zhang2024SmallSampleML,
+-  author = {Zhang, Y. and Liu, X. and Wang, H.},
++  author = {Tao, Qiuling and Yu, JinXin and Mu, Xiangyu and Jia, Xue and Shi, Rongpei and Yao, Zhifu and Wang, Cuiping and Zhang, Haijun and Liu, Xingjun},
+   title = {Machine learning strategies for small sample size in materials science},
+   journal = {Science China Materials},
+-  year = {2024},
+-  doi = {10.1007/s40843-024-3204-5}
++  year = {2025},
++  doi = {10.1007/s40843-024-3204-5},
++  volume = {68},
++  number = {2},
++  pages = {387--405},
+ }
+ 
+ @article{Wang2025TwoStepHEAPhase,
+-  author = {Wang, J. and Li, S. and Zhang, M.},
++  author = {Wang, Jiayu and Liu, Ke and Lei, Zhao and Li, Xing and Liu, Li and Wu, Sujun},
+   title = {Machine-learning-assisted phase prediction in high-entropy alloys using two-step feature selection strategy},
+   journal = {Acta Metallurgica Sinica (English Letters)},
+   year = {2025},
+-  doi = {10.1007/s40195-025-01876-4}
++  doi = {10.1007/s40195-025-01876-4},
++  volume = {38},
++  number = {8},
++  pages = {1261--1274},
+ }
+ 
+ @article{Zhao2024DescriptorPhaseMap,
+@@ -552,7 +614,10 @@
+   title = {Descriptors for phase prediction of high entropy alloys using interpretable machine learning},
+   journal = {Journal of Materials Chemistry A},
+   year = {2024},
+-  doi = {10.1039/D3TA06402F}
++  doi = {10.1039/D3TA06402F},
++  volume = {12},
++  number = {5},
++  pages = {2807--2819},
+ }
+ 
+ @article{Guo2025MLPhaseFramework,
+@@ -567,21 +632,25 @@
+ }
+ 
+ @article{Liu2024HEAPhaseFraction,
+-  author = {Liu, X. and Zhang, J. and Pei, Z.},
++  author = {Liu, Shusen and Bocklund, Brandon and Diffenderfer, James and Chaganti, Shreya and Kailkhura, Bhavya and McCall, Scott K. and Gallagher, Brian and Perron, Aur茅lien and McKeown, Joseph T.},
+   title = {A comparative study of predicting high entropy alloy phase fractions with traditional machine learning and deep neural networks},
+   journal = {npj Computational Materials},
+   year = {2024},
+   volume = {10},
+-  pages = {135},
+-  doi = {10.1038/s41524-024-01335-1}
++  pages = {172},
++  doi = {10.1038/s41524-024-01335-1},
++  number = {1},
+ }
+ 
+ @article{Umoru2026HEAPhaseML,
+-  author = {Umoru, G. J. and Taufek, M. and others},
++  author = {Umoru, Omokhuwele},
+   title = {Predicting high-entropy alloy phases with machine learning},
+   journal = {Nature Reviews Physics},
+-  year = {2025},
+-  doi = {10.1038/s42254-025-00903-8}
++  year = {2026},
++  doi = {10.1038/s42254-025-00903-8},
++  volume = {8},
++  number = {2},
++  pages = {68},
+ }
+ 
+ @article{Wu2025GANPhasePrediction,
+@@ -610,31 +679,35 @@
+ }
+ 
+ @article{SmallSampleMaterialsML2024,
+-  author = {Zong, B. and Li, J. and Yuan, T. and Wang, J. and Yuan, R.},
++  author = {Zong, Bangtan and Li, Jinshan and Yuan, Tinghuan and Wang, Jun and Yuan, Ruihao},
+   title = {Recent progress on machine learning with limited materials data: Using tools from data science and domain knowledge},
+   journal = {Journal of Materiomics},
++  year = {2025},
++  doi = {10.1016/j.jmat.2024.07.002},
++  volume = {11},
++  number = {3},
++  pages = {100916},
++}
++
++@article{HighThroughputHEAML2024,
++  author = {{Lu Zhichao} and {Ma Dong} and {Liu Xiongjun} and {Zhaoping Lu}},
++  title = {High-throughput and data-driven machine learning techniques for discovering high-entropy alloys},
++  journal = {Communications Materials},
+   year = {2024},
+-  doi = {10.1016/j.jmat.2024.07.002}
+-}
+-
+-@article{HighThroughputHEAML2024,
+-  author = {Dai, Dongbo and Zhang, Yichi and Yang, Sen and Wang, Hui},
+-  title = {High-throughput and data-driven machine learning techniques for high-entropy alloys},
+-  journal = {MRS Communications},
+-  year = {2024},
+-  volume = {14},
+-  pages = {1--15},
+-  doi = {10.1557/s43579-024-00607-7}
++  volume = {5},
++  pages = {76},
++  doi = {10.1038/s43246-024-00487-3},
++  number = {1},
+ }
+ 
+ @article{HEAMLDesignReview2024,
+-  author = {Yu, H. and Yang, J. and Liu, X. and Chen, L.},
++  author = {Yu, Feibiao and Yang, Baozhen and Liu, Aoming and Zhu, En and Zhang, Wei},
+   title = {Machine learning-driven design of high-entropy alloys: Phase prediction, performance optimization, and challenges},
+   journal = {Journal of Alloys and Compounds},
+   year = {2025},
+-  volume = {1010},
+-  pages = {177590},
+-  doi = {10.1016/j.jallcom.2025.177590}
++  volume = {1036},
++  pages = {181898},
++  doi = {10.1016/j.jallcom.2025.181898}
+ }
+ 
+ @article{LLMHEALiteratureMining2026,
+@@ -653,8 +726,9 @@
+   journal = {Scientific Reports},
+   year = {2025},
+   volume = {15},
+-  pages = {8824},
+-  doi = {10.1038/s41598-025-93003-9}
++  pages = {11861},
++  doi = {10.1038/s41598-025-95170-z},
++  number = {1},
+ }
+ 
+ @article{CompositionHardnessHEA2023,
+@@ -672,30 +746,23 @@
+   title = {Prediction and design of high hardness high entropy alloy through machine learning},
+   journal = {Materials \& Design},
+   year = {2023},
+-  volume = {225},
++  volume = {235},
+   pages = {112454},
+   doi = {10.1016/j.matdes.2023.112454}
+ }
+ 
+ @article{StablePhaseHEASciRep2023,
+-  author = {Lee, Eunjin and Park, Heesoo and Lee, Byeong-Joo},
+-  title = {Data-driven analysis and prediction of stable phases for high-entropy alloys},
++  author = {Peivaste, Iman and Jossou, Ericmoore and Tiamiyu, Ahmed A.},
++  title = {Data-driven analysis and prediction of stable phases for high-entropy alloy design},
+   journal = {Scientific Reports},
+   year = {2023},
+   volume = {13},
+-  pages = {17974},
+-  doi = {10.1038/s41598-023-45010-9}
+-}
+-
+-@article{DescriptorPhaseHEAJMCA2024,
+-  author = {Li, S. and Yang, J. and Liu, D.},
+-  title = {Descriptors for phase prediction of high entropy alloys using interpretable machine learning},
+-  journal = {Journal of Materials Chemistry A},
+-  year = {2024},
+-  volume = {12},
+-  pages = {19987--20001},
+-  doi = {10.1039/D4TA02581H}
+-}
++  pages = {22556},
++  doi = {10.1038/s41598-023-50044-0},
++  number = {1},
++}
++
++
+ 
+ @article{HEAPhaseRF_DNN2024,
+   author = {Chen, Y. and Wang, X. and Zhang, H.},
+@@ -708,33 +775,36 @@
+ }
+ 
+ @article{ElectronicStructureMEAHEA2025,
+-  author = {Kostiuchenko, Tatiana and Ruban, Andrei V. and Neugebauer, J\"{o}rg and Shapeev, Alexander},
++  author = {Pathrudkar, Shashank and Taylor, Stephanie and Keripale, Abhishek and Gangan, Abhijeet S. and Thiagarajan, Ponkrshnan and Agarwal, Shivang and Marian, Jaime and Ghosh, Susanta and Banerjee, Amartya S.},
+   title = {Electronic structure prediction of medium and high entropy alloys across composition space},
+   journal = {npj Computational Materials},
+   year = {2025},
+   volume = {11},
+-  pages = {45},
+-  doi = {10.1038/s41524-025-01560-2}
++  pages = {378},
++  doi = {10.1038/s41524-025-01856-3},
++  number = {1},
+ }
+ 
+ @article{ThermoElectronicDescriptorHEA2025,
+-  author = {Khoa, Nguyen Duy and Khanh, Nguyen and Quyen, Pham and Dąbrowa, Juliusz},
++  author = {{Nguyen Lam Khoa} and {Nguyen Duy Khanh} and {Hoang Thi Ngoc Quyen} and {Nguyen Thi Hoang Oanh} and {Le Hong Thang} and {Nguyen Hoa Khiem} and {Nguyen Hoang Viet}},
+   title = {Thermodynamic and electronic descriptor-driven machine learning for phase prediction in high-entropy alloys: Experimental validation},
+   journal = {Journal of Powder Materials},
+   year = {2025},
+   volume = {32},
+-  pages = {143--158},
+-  doi = {10.4150/jpm.2025.00143}
++  pages = {191--201},
++  doi = {10.4150/jpm.2025.00143},
++  number = {3},
+ }
+ 
+ @article{HighHardnessHEASciRep2024,
+-  author = {Hu, Yang and Li, Qiang and Wang, Jun},
+-  title = {Designing of high entropy alloys with high hardness: A machine learning approach},
++  author = {Poonia, Ansh and Kishor, Modalavalasa and Ayyagari, Kameswari Prasada Rao},
++  title = {Designing of high entropy alloys with high hardness: a metaheuristic approach},
+   journal = {Scientific Reports},
+   year = {2024},
+   volume = {14},
+-  pages = {15723},
+-  doi = {10.1038/s41598-024-66041-0}
++  pages = {7692},
++  doi = {10.1038/s41598-024-57094-y},
++  number = {1},
+ }
+ 
+ @article{HEAHardnessPrediction2024,
+@@ -749,45 +819,30 @@
+ }
+ 
+ @article{StrengthDuctilityHEA2024,
+-  author = {Zhang, Y. and Wang, L. and Chen, M.},
+-  title = {Comparing machine learning models for strength and ductility in high-entropy alloys},
+-  journal = {Materials Today Communications},
++  author = {Ibarra-Hoyos, Diego and Simmons, Quentin and Poon, S. Joseph},
++  title = {Comparing Machine Learning Models for Strength and Ductility in High-Entropy Alloys},
++  journal = {High Entropy Alloys \& Materials},
++  year = {2025},
++  volume = {3},
++  pages = {101--114},
++  doi = {10.1007/s44210-024-00049-9},
++  number = {1},
++}
++
++@article{OptimalStrengthDuctilityHEA2024,
++  author = {Singh, Shailesh Kumar and Mahanta, Bashista Kumar and Rawat, Pankaj and Kumar, Sanjeev},
++  title = {Machine learning-assisted design of high-entropy alloys for optimal strength and ductility},
++  journal = {Journal of Alloys and Compounds},
+   year = {2024},
+-  volume = {41},
+-  pages = {110412},
+-  doi = {10.1016/j.mtcomm.2024.110412}
+-}
+-
+-@article{OptimalStrengthDuctilityHEA2024,
+-  author = {Qian, Jiahao and Li, Yang and Hou, Jialiang and Wu, Shaojie and Zou, Yun},
+-  title = {Machine learning-assisted design of high-entropy alloys for optimal strength and ductility},
+-  journal = {Journal of Materials Research},
+-  year = {2024},
+-  volume = {39},
++  volume = {1007},
+   number = {15},
+-  pages = {2115--2130},
+-  doi = {10.1557/s43578-024-01436-1}
+-}
+-
+-@article{MLDrivenHEAPhase2025,
+-  author = {Mahanta, B. and Das, A. and Sarma, R.},
+-  title = {A machine learning-driven framework for phase prediction in high-entropy alloys},
+-  journal = {Materials Chemistry and Physics},
+-  year = {2025},
+-  volume = {332},
+-  pages = {130491},
+-  doi = {10.1016/j.matchemphys.2025.130491}
+-}
+-
+-@article{EnhancedHEAPhasePrediction2025,
+-  author = {Liu, Y. and Ding, W. and Chen, X.},
+-  title = {Enhanced phase prediction of high-entropy alloys through machine learning and data augmentation},
+-  journal = {Materials Chemistry and Physics},
+-  year = {2025},
+-  volume = {330},
+-  pages = {129937},
+-  doi = {10.1016/j.matchemphys.2025.129937}
+-}
++  pages = {176282},
++  doi = {10.1016/j.jallcom.2024.176282}
++}
++
++
++
++
+ 
+ @article{CoFreeHEAPhaseML2025,
+   author = {Zhao, J. and Li, Y. and Yin, R.},
+@@ -860,7 +915,8 @@
+   year = {2025},
+   volume = {11},
+   pages = {105},
+-  doi = {10.1038/s41524-025-01597-3}
++  doi = {10.1038/s41524-025-01597-3},
++  number = {1},
+ }
+ 
+ @article{Gao2024_LW_RHEA,
+@@ -870,7 +926,8 @@
+   year = {2024},
+   volume = {10},
+   pages = {256},
+-  doi = {10.1038/s41524-024-01457-6}
++  doi = {10.1038/s41524-024-01457-6},
++  number = {1},
+ }
+ 
+ @article{Li2019_LCOStrengthening,
+@@ -880,17 +937,19 @@
+   year = {2019},
+   volume = {10},
+   pages = {3563},
+-  doi = {10.1038/s41467-019-11464-7}
++  doi = {10.1038/s41467-019-11464-7},
++  number = {1},
+ }
+ 
+ @article{Lee2021_EdgeDislocationRHEA,
+-  author = {Lee, Chanho and Maresca, Francesco and Feng, Rui and Chou, Yi and Ungar, T. and Widom, Michael and An, Ke and Poplawsky, Jonathan D. and Chou, Yi-Chia and Liaw, Peter K. and Curtin, William A.},
++  author = {Lee, Chanho and Maresca, Francesco and Feng, Rui and Chou, Yi and Ungar, T. and Widom, Michael and An, Ke and Poplawsky, Jonathan D. and Chou, Yi-Chia and Liaw, Peter K. and Curtin, W. A.},
+   title = {Strength can be controlled by edge dislocations in refractory high-entropy alloys},
+   journal = {Nature Communications},
+   year = {2021},
+   volume = {12},
+   pages = {5474},
+-  doi = {10.1038/s41467-021-25807-w}
++  doi = {10.1038/s41467-021-25807-w},
++  number = {1},
+ }
+ 
+ % ---- Added for S4.4 candidate prioritization (2026-06-11): verified via DOI/Crossref ----
+@@ -902,7 +961,8 @@
+   year = {2023},
+   volume = {9},
+   pages = {49},
+-  doi = {10.1038/s41524-023-01006-7}
++  doi = {10.1038/s41524-023-01006-7},
++  number = {1},
+ }
+ 
+ @article{Aitchison1982_CompositionalData,
+@@ -923,7 +983,8 @@
+   year = {2021},
+   volume = {8},
+   pages = {271--299},
+-  doi = {10.1146/annurev-statistics-042720-124436}
++  doi = {10.1146/annurev-statistics-042720-124436},
++  number = {1},
+ }
+ 
+ @article{Schultz2025_ApplicabilityDomain,
+@@ -933,9 +994,53 @@
+   year = {2025},
+   volume = {11},
+   pages = {95},
+-  doi = {10.1038/s41524-025-01573-x}
+-}
+-
++  doi = {10.1038/s41524-025-01573-x},
++  number = {1},
++}
++
++
++% ---- P04 author-approved Introduction: publisher/Crossref verified metadata ----
++
++@article{Gerdt2025_AlCoCrFeNiTiLDED,
++  author = {Gerdt, L. and Hilhorst, A. and M{\"u}ller, M. and Heidowitzsch, M. and Kaspar, J. and Lopez, E. and Zimmermann, M. and Jacques, P. J.},
++  title = {Tuning the Microstructure and Mechanical Properties of {Al-Co-Cr-Fe-Ni-Ti} Compositionally Complex Alloys Manufactured by Means of {L-DED}},
++  journal = {Journal of Thermal Spray Technology},
++  volume = {34},
++  number = {2-3},
++  pages = {920--927},
++  year = {2025},
++  doi = {10.1007/s11666-024-01902-4}
++}
++
++@article{Arif2021_LaserCladdingHEAReview,
++  author = {Arif, Zia Ullah and Khalid, Muhammad Yasir and ur Rehman, Ehtsham and Ullah, Sibghat and Atif, Muhammad and Tariq, Ali},
++  title = {A review on laser cladding of high-entropy alloys, their recent trends and potential applications},
++  journal = {Journal of Manufacturing Processes},
++  volume = {68},
++  pages = {225--273},
++  year = {2021},
++  doi = {10.1016/j.jmapro.2021.06.041}
++}
++
++@article{Lian2024_LaserCladdingHEAReview,
++  author = {Lian, Guofu and Gao, Weibo and Chen, Changrong and Huang, Xu and Feng, Meiyan},
++  title = {Review on hard particle reinforced laser cladding high-entropy alloy coatings},
++  journal = {Journal of Materials Research and Technology},
++  volume = {33},
++  pages = {1366--1405},
++  year = {2024},
++  doi = {10.1016/j.jmrt.2024.09.143}
++}
++
++@article{Xu2025_LaserCladdingHEADefects,
++  author = {Xu, Yahong and Wang, Dazhong and Wu, Shujing and Lu, Haoxiang and Yao, Rao and Yang, Jin and Jiang, Feng and {Akiyama Takao}},
++  title = {Research progress on defect formation mechanism and process optimization of laser cladding high entropy alloy coatings},
++  journal = {Optics \& Laser Technology},
++  volume = {187},
++  pages = {112819},
++  year = {2025},
++  doi = {10.1016/j.optlastec.2025.112819}
++}
+ 
+ @article{Li2022_DomainConstrainedHEA,
+   author = {Li, Hongchao and Yuan, Ruihao and Liang, Hang and Wang, William Yi and Li, Jinshan and Wang, Jun},
+@@ -957,13 +1062,3 @@
+   year = {2022},
+   doi = {10.1063/5.0109491}
+ }
+-
+-@article{Zhao2025_HEAMachineLearningReview,
+-  author = {Zhao, Y. M. and Zhang, J. Y. and Liaw, P. K. and Yang, T.},
+-  title = {Machine Learning-Based Computational Design Methods for High-Entropy Alloys},
+-  journal = {High Entropy Alloys and Materials},
+-  year = {2025},
+-  volume = {3},
+-  pages = {41--100},
+-  doi = {10.1007/s44210-025-00055-5}
+-}

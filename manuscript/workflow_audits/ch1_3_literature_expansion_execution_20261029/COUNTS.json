@@ -1,0 +1,19 @@
+{
+  "registry_candidates_initial": 319,
+  "identity_cleared_library": 303,
+  "evidence_levels": {
+    "L4": 4,
+    "L2": 25,
+    "L1": 261,
+    "L3": 13
+  },
+  "formal_claim_occurrences": 37,
+  "unique_formal_ch1_3_keys": 33,
+  "legacy_anchors": 21,
+  "legacy_anchors_exact_in_local": 2,
+  "supplied_unique_papers_found": 17,
+  "supplied_captcha_files": 1,
+  "additional_fulltext_papers_obtained": 10,
+  "new_bib_entries": 5,
+  "unused_false_doi_entries_quarantined": 4
+}

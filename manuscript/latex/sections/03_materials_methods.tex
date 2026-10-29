@@ -31,13 +31,13 @@ phase-risk & 4,957 & Nine phase labels & Multilabel phase evidence & Phase-compa
 \subsection{Descriptor construction and feature subset optimization}
 \label{subsec:descriptor_feature}
 
-任务标签确定之后，还需要为不同任务构建能够反映材料物理信息的输入描述符。Fe、Co、Ni、Cr、Al 和 Ti 的原子分数确定了候选合金的成分配比，但仅凭元素含量难以同时反映相选择、晶格畸变、热力学稳定性以及加工和测试条件带来的差异。Dunn 等~\cite{Dunn2020_Matbench}在材料性能预测研究中，将成分和结构信息转化为描述符，并结合特征筛选与模型训练建立预测流程。对于 HEA/MPEA 体系，描述符设计还需要考虑多主元合金的相选择及金属间相形成问题。Qi 等~\cite{Qi2022_HEAIntermetallicML}结合相图和物理信息构建特征，对高熵合金中的固溶体及金属间相进行分类，并通过特征分析讨论相形成倾向。
+任务标签确定之后，还需要为不同任务构建能够反映材料物理信息的输入描述符。Fe、Co、Ni、Cr、Al 和 Ti 的原子分数确定了候选合金的成分配比，但仅凭元素含量难以同时反映相选择、晶格畸变、热力学稳定性以及加工和测试条件带来的差异。Dunn 等~\cite{Dunn2020_Matbench}在材料性能预测研究中，将成分和结构信息转化为描述符，并结合特征筛选与模型训练建立预测流程。对于 HEA/MPEA 体系，描述符设计还需要考虑多主元合金的相选择及金属间相形成问题。Qi 等~\cite{Qi2022_HEAIntermetallicML}结合相图和物理信息构建特征，对高熵合金中的固溶体及金属间相进行分类，并通过特征分析讨论相形成倾向。针对激光熔覆合金，Liu 等~\cite{Liu2025_LaserCladPhaseML}将稀释率和碳当量纳入相预测特征，用于描述熔覆工艺和基板对相形成的影响。
 
 \input{figures/fig2/fig2_descriptor_feature}
 
 图~\ref{fig:descriptor_feature} 展示了六个预测任务、共享描述符池及任务特异特征子集优化之间的关系。六个任务采用相同的底层描述符体系，再根据各自的标签特点选择不同的特征子集。描述符池主要包括成分、物理性质、热力学、机制相关代理变量以及加工和测试条件五类信息。其中，成分描述符包含 Fe–Co–Ni–Cr–Al–Ti 的元素原子分数及成分派生变量。物理描述符通过元素性质的加权统计量引入原子半径、电负性、价电子浓度、熔点、密度、剪切模量和体积模量等信息，用于反映与固溶强化、晶格畸变和弹性响应相关的元素性质差异。热力学描述符包括构型熵、理想构型熵和 \(\Omega\) 等变量，为判断固溶体形成倾向和热力学稳定性提供参考。机制相关代理描述符围绕 Al/Ti 对相选择的影响设置，包括 Al/Ti、Ni/(Al+Ti)、BCC/B2 稳定化倾向、L1$_2$ readiness、B2 risk 和 Laves risk 等变量，用于表征不同成分配比下有序相及竞争相的形成倾向。加工和测试条件描述符则保留铸造、退火、测试温度及温度缺失标记等信息，以记录不同加工和测试状态下的性能差异。
 
-六个任务共享同一描述符池，但各任务的数据规模和标签形式存在差异，因此需要分别进行特征筛选与优化。图~\ref{fig:descriptor_feature} 中的 O1--O5 对应本文采用的特征构建与筛选操作。O1 将共享描述符池整理为任务级特征表。针对采用相关性剪枝的任务，本文使用 Spearman 秩相关系数识别高度相关的描述符。当任意两个候选描述符 \(x_i\) 和 \(x_j\) 的绝对 Spearman 秩相关系数满足
+六个任务共享同一描述符池，但各任务的数据规模和标签形式存在差异，因此需要分别进行特征筛选与优化~\cite{Zhang2020_PhaseDescriptorSelection}。图~\ref{fig:descriptor_feature} 中的 O1--O5 对应本文采用的特征构建与筛选操作。O1 将共享描述符池整理为任务级特征表。针对采用相关性剪枝的任务，本文使用 Spearman 秩相关系数识别高度相关的描述符。当任意两个候选描述符 \(x_i\) 和 \(x_j\) 的绝对 Spearman 秩相关系数满足
 \begin{equation}
 |r_s(x_i,x_j)|>\tau ,
 \label{eq:spearman_pruning}
