@@ -1,0 +1,14 @@
+  backup-detached-frozen-83d9bce                                83d9bce frozen version
+  backup-detached-head-27b7e02                                  27b7e02 chore: backfill manuscript files and workflow audits
+  backup-local-master-before-github-sync-audit                  04f769c version 2
+  backup-origin-master-before-github-sync-audit                 5076f48 [origin/master: behind 4] Refine introduction and methods sections for clarity and detail; enhance model benchmarking and candidate prioritization processes. Update validation composition selection criteria to ensure comprehensive coverage of design roles and experimental needs.
++ fix/feedback-aware-closed-loop-v2-20260730                    162c149 (C:/Users/user/Desktop/科研小论文/hea_v7_worktrees/feedback-closed-loop-v2-20260730) audit: propose feedback-aware closed-loop v2
+* master                                                        76187f2 [origin/master] docs: finalize GitHub sync audit
++ proposal/cross-process-transfer-active-learning-v3-1-20260801 e5d35d8 (C:/Users/user/Desktop/科研小论文/hea_v7_worktrees/cross-process-transfer-active-learning-v3-1-20260801) audit: repair transfer-learning v3 candidate and uncertainty semantics
++ proposal/cross-process-transfer-active-learning-v3-20260731   93d52f1 (C:/Users/user/Desktop/科研小论文/hea_v7_worktrees/cross-process-transfer-active-learning-v3-20260731) audit: propose cross-process transfer active learning v3
+  sync/current-workspace-20260914                               15d1f6b sync: prepare current workspace snapshot
+  sync/frozen-version-publish                                   9812eb4 frozen version
+  sync/publish-current-20260914                                 76187f2 docs: finalize GitHub sync audit
+  sync/publish-local-master                                     7dfffe0 sync: publish local master state
++ test/ab-feedback-shadow-20260730                              5ab4e71 (C:/Users/user/.codex/visualizations/2026/06/11/019eb6f8-8e9c-79c1-a88d-927c84b28a95/ab-feedback-shadow-worktree) audit: preserve AB feedback shadow test
++ test/full-loop-synthetic-oracle-v1-20260730                   8a14516 (C:/Users/user/Desktop/科研小论文/hea_v7_worktrees/full-loop-synthetic-oracle-v1-20260730) test: run full-loop synthetic oracle v1

@@ -1,0 +1,34 @@
+{
+  "verified_implementation_commit": "f46290e5f8978a6c09cc1aacb9cbd9e92109c64b",
+  "draft": true,
+  "merged": false,
+  "private": true,
+  "remote_sources": [
+    {
+      "path": "manuscript/latex/bib/references.bib",
+      "sha256": "f9d7d489fb9f475b55603179b857a8186c45b3bf59bdc0ff69cf3bc9fe58c28a",
+      "remote_matches": true
+    },
+    {
+      "path": "manuscript/PROJECT_HANDOFF_LOG.md",
+      "sha256": "c0e6e1bb22c16faa8a915a8bd63e2a946206d63d18ceec7b329e81abc2af331f",
+      "remote_matches": true
+    }
+  ],
+  "pdf_sha256": "da608b49525d91e2d3d1d3ba078ba8d56335229be9a31287bf9deb464b74fd98",
+  "ci": [
+    {
+      "url": "https://github.com/chenyifan030206-png/hea_v7/actions/runs/40852080828",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "local_branch": {
+    "branch": "codex/ch1-3-citation-local-final-20261029",
+    "commit": "f46290e5f8978a6c09cc1aacb9cbd9e92109c64b",
+    "registered_in_original_local_repo": true,
+    "head_unchanged": true,
+    "logical_index_unchanged": true,
+    "checkout_performed": false
+  }
+}

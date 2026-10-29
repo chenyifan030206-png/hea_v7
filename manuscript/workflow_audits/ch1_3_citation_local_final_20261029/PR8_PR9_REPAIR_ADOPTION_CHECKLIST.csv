@@ -1,0 +1,13 @@
+﻿repair,status,verified,key,action_this_round
+He DOI,ALREADY_APPLIED_AND_PRESERVED,True,He2016_PrecipitationHEA,no redundant source edit; retain newer PR11 refinement
+False Xu removed; real Wu retained,ALREADY_APPLIED_AND_PRESERVED,True,Wu2022_CoCrFeNiAlTiCodoping,no redundant source edit; retain newer PR11 refinement
+Wen actual authors,ALREADY_APPLIED_AND_PRESERVED,True,Wen2019_HEAML,no redundant source edit; retain newer PR11 refinement
+Wen seven loops not seven specimens,ALREADY_APPLIED_AND_PRESERVED,True,Wen2019_HEAML,no redundant source edit; retain newer PR11 refinement
+Gong Na author,ALREADY_APPLIED_AND_PRESERVED,True,Gong2023_LaserCladdingOverview,no redundant source edit; retain newer PR11 refinement
+Yeh volume/pages,ALREADY_APPLIED_AND_PRESERVED,True,Yeh2004_HEA,no redundant source edit; retain newer PR11 refinement
+Cantor volumes/pages,FORMAT_ALIGNED_THIS_ROUND,True,Cantor2004_Equiatomic,"375-377 ->375--377; canonical TeX range, values unchanged"
+Dunn volume/article,ALREADY_APPLIED_AND_PRESERVED,True,Dunn2020_Matbench,no redundant source edit; retain newer PR11 refinement
+Li tensile not yield,ALREADY_APPLIED_AND_PRESERVED,True,Li2023_Ductile2GPaSteels,no redundant source edit; retain newer PR11 refinement
+No own-study coherent nanoprecipitation claim,ALREADY_APPLIED_AND_PRESERVED,True,Introduction final paragraph,no redundant source edit; retain newer PR11 refinement
+S2 Giles and real authors,ALREADY_APPLIED_AND_PRESERVED,True,Giles2022_RHEA,no redundant source edit; retain newer PR11 refinement
+S31 Zhao; Alvi retained in S2,ALREADY_APPLIED_AND_PRESERVED,True,Zhao2025_HEAMachineLearningReview,no redundant source edit; retain newer PR11 refinement

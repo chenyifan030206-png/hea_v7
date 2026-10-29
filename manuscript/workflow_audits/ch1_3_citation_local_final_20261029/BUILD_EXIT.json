@@ -1,0 +1,24 @@
+{
+  "command": [
+    "latexmk",
+    "-g",
+    "-xelatex",
+    "-interaction=nonstopmode",
+    "-file-line-error",
+    "-halt-on-error",
+    "main_elsevier.tex"
+  ],
+  "exit_code": 0,
+  "seconds": 77.6,
+  "pdf_before": {
+    "sha256": "af4479943c8ab84b99ba25ac65b43dfea6637e3f7a66de615c719dae7e9785fd",
+    "mtime_ns": 1793266430360597900,
+    "size": 72782200
+  },
+  "pdf_after": {
+    "sha256": "da608b49525d91e2d3d1d3ba078ba8d56335229be9a31287bf9deb464b74fd98",
+    "mtime_ns": 1793266603765784500,
+    "size": 72782200
+  },
+  "pdf_written_this_run": true
+}
