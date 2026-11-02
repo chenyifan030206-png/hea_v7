@@ -1,0 +1,41 @@
+{
+  "commit": "73cad700f8ef4ef07105d68c0c0a8e15437f4299",
+  "pr": "https://github.com/chenyifan030206-png/hea_v7/pull/28",
+  "draft": true,
+  "merged": false,
+  "pdf_downloaded_sha256": "924c3b530c330131aa8ef82efbf04c7bd63a7069d3a70845ecdc913454d67575",
+  "bytes": 56981087,
+  "pages": 20,
+  "new_s42_matches_latest_local": true,
+  "published_protected_results_prefix_suffix_equal_parent": true,
+  "whole_results_local_remote_identical": false,
+  "bib_parent_blob_unchanged": true,
+  "original_checkout_head_index_unchanged": true,
+  "protected_hashes_pass": true,
+  "prior_prs": [
+    {
+      "number": 25,
+      "merged": false,
+      "draft": true
+    },
+    {
+      "number": 26,
+      "merged": false,
+      "draft": true
+    },
+    {
+      "number": 27,
+      "merged": false,
+      "draft": true
+    }
+  ],
+  "ci": [
+    {
+      "name": "Literature integration checks",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/chenyifan030206-png/hea_v7/actions/runs/41458260753",
+      "id": 41458260753
+    }
+  ]
+}
