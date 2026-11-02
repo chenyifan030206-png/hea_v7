@@ -1,0 +1,9 @@
+﻿key,url,status,characters,sha256,error
+SmallDataMaterialsML2023,https://www.nature.com/articles/s41524-023-01000-z?error=cookies_not_supported,HTTP_OK,112699,c369661bea2e30b8c7e15ffb8112372ea6778d1e9e1801323d798a1dd9666066,
+Borg2020_MPEAPropertiesPhases,https://www.nature.com/articles/s41597-020-00768-9?error=cookies_not_supported,HTTP_OK,27303,28cfae98ee02a67217a6343845713eca1c0212d403b13fef137fada027c33463,
+Rickman2018_ParallelCoordinates,https://www.nature.com/articles/s41524-017-0061-8?error=cookies_not_supported,HTTP_OK,40148,d413e7536fa721fe329343b7bdd58c400477c48e4048fe5cc6fbf5b87ded73c2,
+Rickman2019_MaterialsInformaticsHEA,https://www.nature.com/articles/s41467-019-10533-1?error=cookies_not_supported,HTTP_OK,54018,ec948f171e79981111de9b35a68a05f7c27bdeaa11c5c580e90fb6854f95dd50,
+CompositionHardnessHEA2023,https://linkinghub.elsevier.com/retrieve/pii/S0925838823030384,STUB_NOT_ARTICLE; official abstract checked with web reader,11,a293856ec2bcf4675e44ef36171eebf6568a7fe70abda361b2d5b3b635f93ab4,
+Zhang2025_ElementalNumericHEA,https://www.nature.com/articles/s41524-025-01560-2?error=cookies_not_supported,HTTP_OK,53579,25aaa2559ced110d9875ba5eb7bc0e1e31b2cbbae7f8b5e00a655d46702dbadc,
+He2025_BCCFCC_RHEA,https://www.nature.com/articles/s41524-025-01597-3?error=cookies_not_supported,HTTP_OK,56154,1267fc6d54e24b650c8fad7f4aa18edc1d2bb0b3ea6e2a67711bbd23b42fa08e,
+Zhao2024DescriptorPhaseMap,https://pubs.rsc.org/en/content/articlelanding/2024/ta/d3ta06402f/unauth,FAILED; see web-reader evidence,,,403 Client Error: Forbidden for url: https://pubs.rsc.org/en/content/articlelanding/2024/ta/d3ta06402f/unauth

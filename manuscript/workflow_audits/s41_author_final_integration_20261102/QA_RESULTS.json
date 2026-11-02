@@ -1,0 +1,47 @@
+{
+  "exit_code": 0,
+  "pages": 23,
+  "printed_references": 64,
+  "bib_entries": 105,
+  "eight_numbers": {
+    "SmallDataMaterialsML2023": 35,
+    "Borg2020_MPEAPropertiesPhases": 36,
+    "Rickman2018_ParallelCoordinates": 37,
+    "Rickman2019_MaterialsInformaticsHEA": 38,
+    "CompositionHardnessHEA2023": 39,
+    "Zhang2025_ElementalNumericHEA": 40,
+    "He2025_BCCFCC_RHEA": 41,
+    "Zhao2024DescriptorPhaseMap": 42
+  },
+  "warnings": {
+    "BEFORE": {
+      "float_only_page": 2,
+      "other_warning": 3,
+      "overfull_vbox": 2,
+      "underfull_hbox": 18
+    },
+    "AFTER": {
+      "float_too_large": 1,
+      "other_warning": 4,
+      "underfull_hbox": 20,
+      "float_only_page": 2,
+      "overfull_vbox": 2
+    }
+  },
+  "bibtex_warnings": 0,
+  "protected_files": 1491,
+  "protected_unchanged": 1488,
+  "authorized_changed": [
+    "manuscript/latex/bib/references.bib",
+    "manuscript/latex/main_elsevier.pdf",
+    "manuscript/latex/sections/04_results_discussion.tex"
+  ],
+  "suffix_42_47_byte_identical": true,
+  "author_prepared_copy_exact": true,
+  "first_use_order_verified": true,
+  "pdf_sha256": "4331d919894936450068415eb0d8e288702686870f9b54b95de90e771d93901d",
+  "pdf_bytes": 56988921,
+  "pdf_mtime": 1793619688.275722,
+  "original_head_unchanged": true,
+  "original_index_unchanged": true
+}

@@ -1,0 +1,3 @@
+.local_backup/
+__pycache__/
+PUBLICATION_*.json

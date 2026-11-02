@@ -1,0 +1,40 @@
+{
+  "pages": 21,
+  "pdf_sha256": "1735be7baf869b6022f1c73477053aa67f8d08a365d53cc5013d331cb0c445a2",
+  "pdf_bytes": 56988119,
+  "image_sha256": "ae7c8a3c7b6148e145357673687bb0a80a7df2bd30cbd3f7c5417898137e1792",
+  "positions": {
+    "S4.1": [
+      10
+    ],
+    "Fig4": [
+      11
+    ],
+    "Fig5": [
+      12
+    ],
+    "Fig6": [
+      13
+    ],
+    "Table3": [
+      9
+    ],
+    "Table4": [
+      9
+    ]
+  },
+  "warnings": {
+    "float_only_page": 4,
+    "other_warning": 5,
+    "overfull_vbox": 2,
+    "underfull_hbox": 20
+  },
+  "printed_references": 64,
+  "protected_files": 1491,
+  "protected_unchanged": 1489,
+  "authorized_changed": [
+    "manuscript/latex/figures/fig4/fig4_data_task_role.tex",
+    "manuscript/latex/main_elsevier.pdf"
+  ],
+  "text_and_reference_numbers_unchanged": true
+}

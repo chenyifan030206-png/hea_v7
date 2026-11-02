@@ -1,0 +1,6 @@
+source_path,role,modified,notes
+manuscript/latex/figures/fig4/fig4.png,User-supplied formal scientific image,NO_LOCAL_PIXEL_CHANGE,Same image bytes uploaded to authorized remote path
+manuscript/latex/figures/fig4/fig4_data_task_role.tex,Active Figure4 wrapper,YES,Only bounding image height and keepaspectratio option
+manuscript/latex/sections/04_results_discussion.tex,Author-approved Section4.1 and single figure input,NO,All prose preserved
+manuscript/latex/main_elsevier.pdf,Actual rebuilt formal PDF,YES,Figure4 physical11 next to first reference physical10
+manuscript/workflow_audits/s41_author_final_integration_20261102/,Previous integration audit,NO,Before positions and scientific unresolved gates retained as historical record

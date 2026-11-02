@@ -1,0 +1,61 @@
+{
+  "verified_commit": "bf70087f98b4a2f96abad0b67beb86099870c308",
+  "pr": "https://github.com/chenyifan030206-png/hea_v7/pull/25",
+  "draft": true,
+  "merged": false,
+  "remote_lfs_pdf_download_sha256": "4331d919894936450068415eb0d8e288702686870f9b54b95de90e771d93901d",
+  "pdf_bytes": 56988921,
+  "pdf_pages": 23,
+  "pdf_pointer_verified": true,
+  "source_and_bib_byte_matches": true,
+  "ci": [
+    {
+      "name": "Literature integration checks",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/chenyifan030206-png/hea_v7/actions/runs/41439902742",
+      "id": 41439902742
+    }
+  ],
+  "protected_prs": [
+    {
+      "number": 18,
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "number": 22,
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "number": 23,
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "number": 24,
+      "state": "open",
+      "draft": true,
+      "merged": false
+    },
+    {
+      "number": 25,
+      "state": "open",
+      "draft": true,
+      "merged": false
+    }
+  ],
+  "original_head_and_index_unchanged": true,
+  "protected_dependency_byte_differences": 13,
+  "protected_substantive_dependency_differences": [
+    "manuscript/latex/figures/fig1/fig1.png",
+    "manuscript/latex/figures/fig1/fig1_framework.tex",
+    "manuscript/latex/figures/fig2/fig2.png",
+    "manuscript/latex/figures/fig4/fig4.png",
+    "manuscript/latex/figures/fig7/fig7.png"
+  ]
+}

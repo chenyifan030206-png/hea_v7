@@ -1,0 +1,46 @@
+﻿paragraph,change,author_fragment,tex_fragment,scope,status
+1,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+1,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+1,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+1,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+1,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+1,delete,。\,,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+1,delete,\,,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+1,insert,,:data_task_role,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+2,delete,\,,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+2,insert,,:data_task_role,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+2,delete,\,,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+2,replace,代表,区分,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+2,replace,性能指标,预测任务,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+2,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+2,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+2,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+3,delete,\,,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+3,insert,,:data_task_role,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+3,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+3,insert,,\,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+3,insert,,\,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+3,insert,,\,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+3,insert,,\,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+3,insert,,\,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+3,delete,"\~\cite{CompositionHardnessHEA2023,Zhang2025_ElementalNumericHEA}",,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+3,insert,,"~\cite{CompositionHardnessHEA2023,Zhang2025_ElementalNumericHEA}",PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,delete,\,,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,insert,,:data_task_role,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,insert,,\,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,delete,\,,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,insert,,\,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,insert,,\,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,insert,,\,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,insert,,\,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,delete,，并,,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,insert,,，也,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,replace,–,--,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,delete,。\,,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+4,replace,，,",",PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+5,delete,\,,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+5,insert,,:data_task_role,PR24 prepared-copy normalization; no additional prose edits,APPLIED_EXACT_PREPARED_COPY
+0,heading_and_label,### 4.1 Data adequacy and task-role support,\subsection{Data adequacy and task-role support}; \label{subsec:data_task_role},Active subsection heading/label retained,ALREADY_APPLIED
+1,figure_input,,\input{figures/fig4/fig4_data_task_role},Existing single input retained,ALREADY_APPLIED
