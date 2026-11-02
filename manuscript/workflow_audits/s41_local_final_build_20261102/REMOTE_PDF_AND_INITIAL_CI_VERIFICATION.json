@@ -1,0 +1,30 @@
+{
+  "commit": "6eca0ed2949c8d8f7b20c5a639924616e0ff7b3b",
+  "pr": "https://github.com/chenyifan030206-png/hea_v7/pull/19",
+  "draft": true,
+  "merged": false,
+  "pointer_verified": true,
+  "fresh_remote_download_verified": true,
+  "pdf_sha256": "8f42b92e345c3dd04d1c01b2432b574c943b68fb1e3fe865db7b5a33df24aeef",
+  "pdf_bytes": 54890384,
+  "pdf_pages": 20,
+  "ci": [
+    {
+      "name": "S41 local formal build audit",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/chenyifan030206-png/hea_v7/actions/runs/41372616037",
+      "id": 41372616037
+    },
+    {
+      "name": "Literature integration checks",
+      "status": "completed",
+      "conclusion": "failure",
+      "url": "https://github.com/chenyifan030206-png/hea_v7/actions/runs/41372615997",
+      "id": 41372615997
+    }
+  ],
+  "original_head_unchanged": true,
+  "original_index_unchanged": true,
+  "source_scope_limit": "Pre-existing four-path figure/caption divergence explicitly registered; no figure synchronization performed"
+}
