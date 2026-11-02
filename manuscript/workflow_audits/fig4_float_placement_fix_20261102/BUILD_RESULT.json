@@ -1,0 +1,9 @@
+{
+  "command": "latexmk -g -xelatex -interaction=nonstopmode -file-line-error -halt-on-error main_elsevier.tex",
+  "exit_code": 0,
+  "start_unix": 1793621476.6580186,
+  "finish_unix": 1793621533.8082988,
+  "pdf_sha256": "1735be7baf869b6022f1c73477053aa67f8d08a365d53cc5013d331cb0c445a2",
+  "pdf_bytes": 56988119,
+  "fresh": true
+}
