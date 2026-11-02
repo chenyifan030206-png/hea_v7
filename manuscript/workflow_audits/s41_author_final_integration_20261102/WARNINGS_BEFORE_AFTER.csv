@@ -1,0 +1,55 @@
+﻿stage,kind,log_line,message,context
+BEFORE,float_only_page,1011,LaTeX Warning: Text page 11 contains only floats., |  | Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+BEFORE,other_warning,1011,LaTeX Warning: Text page 11 contains only floats., |  | Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+BEFORE,overfull_vbox,1014,Overfull \vbox (5.6866pt too high) has occurred while \output is active [], |  | 
+BEFORE,float_only_page,1018,LaTeX Warning: Text page 11 contains only floats., |  | Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+BEFORE,other_warning,1018,LaTeX Warning: Text page 11 contains only floats., |  | Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+BEFORE,overfull_vbox,1021,Overfull \vbox (5.6866pt too high) has occurred while \output is active [], |  | [11] [12]
+BEFORE,underfull_hbox,1025,Underfull \hbox (badness 1681) in paragraph at lines 63--64,\TU/lmr/m/n/10 trast\TU/SimSun(0)/m/n/10 、| \TU/lmr/m/n/10 metallic-radius rang | e \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/n/10 size mismatch\TU/SimSun(0)/m/n/10 ，|  符 |  合
+BEFORE,underfull_hbox,1032,Underfull \hbox (badness 1082) in paragraph at lines 65--66,\TU/lmr/m/n/10 FCC/BCC stabilizer descriptors \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/ | n/10 refractory-element |  []
+BEFORE,underfull_hbox,1038,Underfull \hbox (badness 7925) in paragraph at lines 67--67,[]\TU/lmr/m/it/10 Applicability-aware candidate prioritization and |  [] | 
+BEFORE,underfull_hbox,1046,Underfull \hbox (badness 1389) in paragraph at lines 74--75,"[]\TU/lmr/m/n/10 Fig. []8[] \TU/SimSun(0)/m/n/10 将 \TU/lmr/m/n/10 75,885 \TU/Si | mSun(0)/m/n/10 个 \TU/lmr/m/n/10 nominal candidates \TU/SimSun(0)/m/n/10 映 射 到 |  []"
+BEFORE,underfull_hbox,1052,Underfull \hbox (badness 3954) in paragraph at lines 80--81,[]\TU/lmr/m/n/10 Applicability-boundary evidence \TU/SimSun(0)/m/n/10 为 \TU/lmr | /m/n/10 Pareto-ranked |  []
+BEFORE,underfull_hbox,1061,Underfull \hbox (badness 2126) in paragraph at lines 115--116,\TU/lmr/m/n/10 ture\TU/SimSun(0)/m/n/10 ，| \TU/lmr/m/n/10 Fig. []8[](c) \TU/Sim | Sun(0)/m/n/10 引 入 \TU/lmr/m/n/10 applicability-boundary support\TU/SimSun(0)/m/ | n/10 ，|
+BEFORE,underfull_hbox,1068,Underfull \hbox (badness 1430) in paragraph at lines 115--116,\TU/SimSun(0)/m/n/10 比 较 \TU/lmr/m/n/10 high-strength\TU/SimSun(0)/m/n/10 、| \T | U/lmr/m/n/10 phase-safe \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/n/10 ductility-preserv | ing
+BEFORE,other_warning,1076,Package xeCJK Warning: Unknown CJK family `\CJKttdefault' is being ignored.,(xeCJK)                 | (xeCJK)                Try to use `\setCJKmonofont[<...>]{<...>}' to define | (xeCJK)                it.
+BEFORE,underfull_hbox,1082,Underfull \hbox (badness 2818) in paragraph at lines 45--50,"[]\TU/lmr/m/n/10 Q.-J. Li, H. Sheng, E. Ma, Strengthening in |  [] | "
+BEFORE,underfull_hbox,1087,Underfull \hbox (badness 1348) in paragraph at lines 117--123,\TU/lmr/m/n/10 of Al$[]$CoCrFeNi high entropy alloys on a high- |  [] | 
+BEFORE,underfull_hbox,1092,Underfull \hbox (badness 1342) in paragraph at lines 148--153,"\TU/lmr/m/n/10 S. Gao, Y. Yang, X. Fan, H. Zhang, G. Liu, |  [] | "
+BEFORE,underfull_hbox,1097,Underfull \hbox (badness 1484) in paragraph at lines 148--153,"\TU/lmr/m/n/10 tile FeNiCoAlTa alloys with high strength, Na- |  [] | "
+BEFORE,underfull_hbox,1102,Underfull \hbox (badness 2772) in paragraph at lines 163--169,"[]\TU/lmr/m/n/10 S. M. A. A. Alvi, M. Mulukutla, N. Flores, |  [] | "
+BEFORE,underfull_hbox,1107,Underfull \hbox (badness 1092) in paragraph at lines 290--296,"\TU/lmr/m/n/10 high-entropy alloys through CALPHAD, machine |  [] | "
+BEFORE,underfull_hbox,1112,Underfull \hbox (badness 1838) in paragraph at lines 333--337,\TU/lmr/m/n/10 Science 13 (4) (2026) 963–985.  []$[][][] [] [][] [] [][][][] [] |  |  []
+BEFORE,underfull_hbox,1118,Underfull \hbox (badness 1783) in paragraph at lines 365--370,"\TU/lmr/m/n/10 chine learning and data augmentation, Physical |  [] | "
+BEFORE,underfull_hbox,1123,Underfull \hbox (badness 10000) in paragraph at lines 442--446,"[]\TU/lmr/m/n/10 M. Greenacre, Compositional data analy- |  [] | "
+BEFORE,underfull_hbox,1128,Underfull \hbox (badness 10000) in paragraph at lines 442--446,"\TU/lmr/m/n/10 sis, Annual Review of Statistics and Its |  [] | "
+BEFORE,underfull_hbox,1133,Underfull \hbox (badness 10000) in paragraph at lines 442--446,\TU/lmr/m/n/10 Application 8 (1) (2021) 271–299.  []$[][][] [] |  [] | 
+AFTER,float_too_large,1001,LaTeX Warning: Float too large for page by 3.68805pt on input line 6., | ) (./figures/fig5/fig5.tex | File: figures/fig5/fig5.png Graphic file (type bmp)
+AFTER,other_warning,1001,LaTeX Warning: Float too large for page by 3.68805pt on input line 6., | ) (./figures/fig5/fig5.tex | File: figures/fig5/fig5.png Graphic file (type bmp)
+AFTER,underfull_hbox,1014,Underfull \hbox (badness 1681) in paragraph at lines 63--64,\TU/lmr/m/n/10 trast\TU/SimSun(0)/m/n/10 、| \TU/lmr/m/n/10 metallic-radius rang | e \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/n/10 size mismatch\TU/SimSun(0)/m/n/10 ，|  符 |  合
+AFTER,underfull_hbox,1021,Underfull \hbox (badness 1082) in paragraph at lines 65--66,\TU/lmr/m/n/10 FCC/BCC stabilizer descriptors \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/ | n/10 refractory-element |  []
+AFTER,underfull_hbox,1027,Underfull \hbox (badness 7925) in paragraph at lines 67--67,[]\TU/lmr/m/it/10 Applicability-aware candidate prioritization and |  [] | 
+AFTER,underfull_hbox,1035,Underfull \hbox (badness 1389) in paragraph at lines 74--75,"[]\TU/lmr/m/n/10 Fig. []8[] \TU/SimSun(0)/m/n/10 将 \TU/lmr/m/n/10 75,885 \TU/Si | mSun(0)/m/n/10 个 \TU/lmr/m/n/10 nominal candidates \TU/SimSun(0)/m/n/10 映 射 到 |  []"
+AFTER,underfull_hbox,1041,Underfull \hbox (badness 3954) in paragraph at lines 80--81,[]\TU/lmr/m/n/10 Applicability-boundary evidence \TU/SimSun(0)/m/n/10 为 \TU/lmr | /m/n/10 Pareto-ranked |  []
+AFTER,underfull_hbox,1050,Underfull \hbox (badness 2126) in paragraph at lines 115--116,\TU/lmr/m/n/10 ture\TU/SimSun(0)/m/n/10 ，| \TU/lmr/m/n/10 Fig. []8[](c) \TU/Sim | Sun(0)/m/n/10 引 入 \TU/lmr/m/n/10 applicability-boundary support\TU/SimSun(0)/m/ | n/10 ，|
+AFTER,underfull_hbox,1057,Underfull \hbox (badness 1430) in paragraph at lines 115--116,\TU/SimSun(0)/m/n/10 比 较 \TU/lmr/m/n/10 high-strength\TU/SimSun(0)/m/n/10 、| \T | U/lmr/m/n/10 phase-safe \TU/SimSun(0)/m/n/10 和 \TU/lmr/m/n/10 ductility-preserv | ing
+AFTER,other_warning,1065,Package xeCJK Warning: Unknown CJK family `\CJKttdefault' is being ignored.,(xeCJK)                 | (xeCJK)                Try to use `\setCJKmonofont[<...>]{<...>}' to define | (xeCJK)                it.
+AFTER,underfull_hbox,1071,Underfull \hbox (badness 2818) in paragraph at lines 45--50,"[]\TU/lmr/m/n/10 Q.-J. Li, H. Sheng, E. Ma, Strengthening in |  [] | "
+AFTER,underfull_hbox,1076,Underfull \hbox (badness 1348) in paragraph at lines 117--123,\TU/lmr/m/n/10 of Al$[]$CoCrFeNi high entropy alloys on a high- |  [] | 
+AFTER,underfull_hbox,1081,Underfull \hbox (badness 1342) in paragraph at lines 148--153,"\TU/lmr/m/n/10 S. Gao, Y. Yang, X. Fan, H. Zhang, G. Liu, |  [] | "
+AFTER,underfull_hbox,1086,Underfull \hbox (badness 1484) in paragraph at lines 148--153,"\TU/lmr/m/n/10 tile FeNiCoAlTa alloys with high strength, Na- |  [] | "
+AFTER,underfull_hbox,1091,Underfull \hbox (badness 2772) in paragraph at lines 163--169,"[]\TU/lmr/m/n/10 S. M. A. A. Alvi, M. Mulukutla, N. Flores, |  [] | "
+AFTER,underfull_hbox,1096,Underfull \hbox (badness 5022) in paragraph at lines 275--279,"[]\TU/lmr/m/n/10 J. M. Rickman, Data analytics and parallel- |  [] | "
+AFTER,underfull_hbox,1101,Underfull \hbox (badness 1983) in paragraph at lines 275--279,"\TU/lmr/m/n/10 coordinate materials property charts, npj Com- |  [] | "
+AFTER,underfull_hbox,1106,Underfull \hbox (badness 1092) in paragraph at lines 304--310,"\TU/lmr/m/n/10 high-entropy alloys through CALPHAD, machine |  [] | "
+AFTER,underfull_hbox,1111,Underfull \hbox (badness 1838) in paragraph at lines 347--351,\TU/lmr/m/n/10 Science 13 (4) (2026) 963–985.  []$[][][] [] [][] [] [][][][] [] |  |  []
+AFTER,underfull_hbox,1117,Underfull \hbox (badness 1783) in paragraph at lines 379--384,"\TU/lmr/m/n/10 chine learning and data augmentation, Physical |  [] | "
+AFTER,underfull_hbox,1122,Underfull \hbox (badness 10000) in paragraph at lines 456--460,"[]\TU/lmr/m/n/10 M. Greenacre, Compositional data analy- |  [] | "
+AFTER,underfull_hbox,1127,Underfull \hbox (badness 10000) in paragraph at lines 456--460,"\TU/lmr/m/n/10 sis, Annual Review of Statistics and Its |  [] | "
+AFTER,underfull_hbox,1132,Underfull \hbox (badness 10000) in paragraph at lines 456--460,\TU/lmr/m/n/10 Application 8 (1) (2021) 271–299.  []$[][][] [] |  [] | 
+AFTER,float_only_page,1141,LaTeX Warning: Text page 18 contains only floats., |  | Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+AFTER,other_warning,1141,LaTeX Warning: Text page 18 contains only floats., |  | Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+AFTER,overfull_vbox,1144,Overfull \vbox (5.6866pt too high) has occurred while \output is active [], |  | 
+AFTER,float_only_page,1148,LaTeX Warning: Text page 18 contains only floats., |  | Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+AFTER,other_warning,1148,LaTeX Warning: Text page 18 contains only floats., |  | Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+AFTER,overfull_vbox,1151,Overfull \vbox (5.6866pt too high) has occurred while \output is active [], |  | [18] [19] [20] [21

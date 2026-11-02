@@ -1,0 +1,32 @@
+git-lfs/3.7.1 (GitHub; windows amd64; go 1.25.1; git b84b3384)
+git version 2.54.0.windows.1
+
+Endpoint=https://github.com/chenyifan030206-png/hea_v7.git/info/lfs (auth=basic)
+LocalWorkingDir=C:\Users\user\Desktop\科研小论文\hea_v7
+LocalGitDir=C:\Users\user\Desktop\科研小论文\hea_v7\.git
+LocalGitStorageDir=C:\Users\user\Desktop\科研小论文\hea_v7\.git
+LocalMediaDir=C:\Users\user\Desktop\科研小论文\hea_v7\.git\lfs\objects
+LocalReferenceDirs=
+TempDir=C:\Users\user\Desktop\科研小论文\hea_v7\.git\lfs\tmp
+ConcurrentTransfers=8
+TusTransfers=false
+BasicTransfersOnly=false
+SkipDownloadErrors=false
+FetchRecentAlways=false
+FetchRecentRefsDays=7
+FetchRecentCommitsDays=0
+FetchRecentRefsIncludeRemotes=true
+PruneOffsetDays=3
+PruneVerifyRemoteAlways=false
+PruneVerifyUnreachableAlways=false
+PruneRemoteName=origin
+LfsStorageDir=C:\Users\user\Desktop\科研小论文\hea_v7\.git\lfs
+AccessDownload=basic
+AccessUpload=basic
+DownloadTransfers=basic,lfs-standalone-file,ssh
+UploadTransfers=basic,lfs-standalone-file,ssh
+GIT_EXEC_PATH=D:/Program Files/Git/mingw64/libexec/git-core
+GIT_PAGER=cat
+git config filter.lfs.process = "git-lfs filter-process"
+git config filter.lfs.smudge = "git-lfs smudge -- %f"
+git config filter.lfs.clean = "git-lfs clean -- %f"

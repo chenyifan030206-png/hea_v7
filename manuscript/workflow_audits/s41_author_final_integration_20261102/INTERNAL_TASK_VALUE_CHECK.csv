@@ -1,0 +1,7 @@
+﻿source,sha256,records,exact_full_atomic_vector_distinct,canonical_formula_distinct,threshold,positive_count,positive_percent,median,minimum,maximum
+data/releases/performance_hv_regression.csv,bf911dca597d846cf6a524fdd76c9c1e8e95cf4676d907ddc3843a424d89c200,530,377,377,,,,479.15,94.7,1183.0
+data/releases/performance_hv_high_cls.csv,6af3f7e69ef1407e1c3788d1bfb1d26538cbfa29a6baafaec747a80a7b986076,530,377,377,586,159,30.0,479.15,94.7,1183.0
+data/releases/performance_ys_high_cls.csv,76e4cef461ea52f0dd27e7fa78c114183febb8c1f7a6d37d41fe3b7f0b58f5b4,1067,395,395,1170,322,30.178069353327086,822.0,24.0,3416.0
+data/releases/performance_uts_high_cls.csv,c17e6c06fc00f3b235f28b2ca229f18f1a35ab3b122107a5d9784d0372b2bc9d,538,238,238,1344,162,30.111524163568777,1004.0,80.0,3929.0
+data/releases/performance_elong_good_cls.csv,f49a2049557b92800f8b2d592b274746cf712dd670c4e495edacc628f0babb7b,617,253,253,27.5,309,50.08103727714749,27.5,0.0,98.0
+data/releases/phase_risk_internal.csv,2df4b80606f440869d849af4cbe637934f5e3a87916ad6d58e431bc39b29d784,4957,2563,1670,,,,,,

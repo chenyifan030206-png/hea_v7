@@ -1,0 +1,9 @@
+﻿key,old_printed,new_printed,title,doi,basis
+SmallDataMaterialsML2023,35,35,Small data machine learning in materials science,10.1038/s41524-023-01000-z,Actual final AUX/BBL with rendered PDF verification
+Borg2020_MPEAPropertiesPhases,36,36,Expanded dataset of mechanical properties and observed phases of multi-principal element alloys,10.1038/s41597-020-00768-9,Actual final AUX/BBL with rendered PDF verification
+Rickman2018_ParallelCoordinates,NEW,37,Data analytics and parallel-coordinate materials property charts,10.1038/s41524-017-0061-8,Actual final AUX/BBL with rendered PDF verification
+Rickman2019_MaterialsInformaticsHEA,NEW,38,Materials informatics for the screening of multi-principal elements and high-entropy alloys,10.1038/s41467-019-10533-1,Actual final AUX/BBL with rendered PDF verification
+CompositionHardnessHEA2023,37,39,"Hardness prediction of high entropy alloys with periodic table representation of composition, processing, structure and physical parameters",10.1016/j.jallcom.2023.171735,Actual final AUX/BBL with rendered PDF verification
+Zhang2025_ElementalNumericHEA,38,40,Elemental numerical descriptions to enhance classification and regression model performance for high-entropy alloys,10.1038/s41524-025-01560-2,Actual final AUX/BBL with rendered PDF verification
+He2025_BCCFCC_RHEA,39,41,"Design of {BCC}/{FCC} dual-solid solution refractory high-entropy alloys through {CALPHAD}, machine learning and experimental methods",10.1038/s41524-025-01597-3,Actual final AUX/BBL with rendered PDF verification
+Zhao2024DescriptorPhaseMap,40,42,Descriptors for phase prediction of high entropy alloys using interpretable machine learning,10.1039/D3TA06402F,Actual final AUX/BBL with rendered PDF verification
