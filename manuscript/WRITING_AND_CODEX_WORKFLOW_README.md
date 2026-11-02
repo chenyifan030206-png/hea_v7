@@ -104,6 +104,16 @@
 
 ## 6. ChatGPT/作者与 Codex 的两阶段工作流
 
+### 强制分步执行 / 作者审批闸门（2026-11-02 新增）
+
+**论文润色优化与 Codex 正式回填是两个相互独立、不得自动连做的任务。作者先审阅并反复修改中文润色全文；作者明确表示“4.1文字定稿/润色通过，并授权回填”后，才进入下一阶段。**
+
+- **本阶段只允许**：查验当前原文与 source/audit，阅读 writing/figure Skills 和种子论文，分析图表科学逻辑，核实参考文献，提交完整中文候选正文、最小修改对照、论据/图件疑点、阶段性 README 或写作审查资料（单独 Draft PR/草稿目录）。这些准备工作**不视为授权回填**。
+- **本阶段禁止**：修改活动 manuscript/latex/sections/*.tex 或正式 BibTeX/图件，生成或宣称新的正式 PDF，要求 Codex 将候选稿回填正式正文，推送正式 PDF，或提前生成一份可直接执行的 Codex 回填指令。对写作审阅稿的 GitHub 上传只属于草稿归档。
+- **审批条件**：作者明确确认“本节润色最终通过”，并另行提出“请给 Codex 回填指令”或同等明确指示。单独的“继续润色”“更新 README”“再核查图表”均**不构成回填授权**；Codex 不得由完成润色自动推断有执行许可。
+- **授权后新任务**：先核对作者批准稿的版本、完整正文、citation keys、图表与科学待核项，再单独生成针对已批准文本的 Codex 执行指令。随后才可按本 README 正式比对本地最新稿、修改源码、编译、逐页检查 PDF、上传 Draft PR。作者未授权科学图修复时仍不得修改图源。
+- **状态锁**：WRITING_IN_REVIEW → AUTHOR_TEXT_APPROVED → CODEX_HANDOFF_INSTRUCTED → SOURCE_INTEGRATED → PDF_COMPILED_AND_REVIEWED。必须依次推进，不能跳步；中途发现新证据导致正文实质改变，退回 WRITING_IN_REVIEW 再请作者审核。
+
 ### 阶段 A：科学论证、润色和作者确认
 
 1. ChatGPT 读取前述 Skills、全文和各图真实数据，写 section paragraph map 与 claim-evidence map。
@@ -111,7 +121,7 @@
 3. 在**中文**完成可复制的全节候选正文，保留原文 \cite、\ref、单位、数值与已批准内容；同时提供最小 diff、引文决策和未闭合证据。
 4. 在作者明确批准前，候选写入 manuscript/latex/drafts/ 或 workflow_audits，状态 DRAFT_READY；不直接覆盖活动 manuscript/latex/sections/*.tex。
 
-### 阶段 B：Codex 按已批准正文集成、编译和上传
+### 阶段 B：获得作者单独授权后，才制作 Codex 指令并集成、编译和上传
 
 1. 读 AGENTS、最新 handoff、全部相关 writing/citation/figure/LaTeX Skills 和已经锁定的作者正文；先检查**本地最新正式稿** Git status、branch、commit、源文件和 PDF，创建恢复备份及 SHA-256 保护表。
 2. 逐篇审查新引文身份、JIF 与准确论点，与现有 refs.bib 和前三章 DOI 去重；复用已有键，任何有疑问的文献入 PENDING 而非自动替换。
@@ -123,7 +133,7 @@
 8. 生成运行目录 manuscript/workflow_audits/<section>_final_integration_<date>/，含 README、SOURCE_TRACE_MAP.csv、CLAIM_TO_SOURCE.csv、CITATION_OLD_NEW_CROSSWALK.csv、BUILD_QA.md、PDF_PAGE_QA.md、PROTECTED_HASHES.csv、待核项目和日志；将确实从该次构建生成的 PDF 按既有 Git LFS 规则上传 GitHub。
 9. 自动 push 新分支并创建 **Draft PR（不自动合并）**，最终报告实际 commit、PR、PDF 下载链接、参考文献编号与总数、页数、图表位置、warnings、保护核验结果。CI 尚未执行完毕不声称 SUCCESS。
 
-**状态术语**：DRAFT_READY=文字待审；SOURCE_INTEGRATED=已回填；PDF_COMPILED_AND_REVIEWED=已实编且逐页核查；CITATION_SCIENCE_PENDING=存在具体文献/科学待核；MERGE_APPROVED=作者明确批准合并。不可将一个状态冒充另一个。
+**状态术语**：DRAFT_READY=文字待审（禁止回填）；SOURCE_INTEGRATED=已回填；PDF_COMPILED_AND_REVIEWED=已实编且逐页核查；CITATION_SCIENCE_PENDING=存在具体文献/科学待核；MERGE_APPROVED=作者明确批准合并。不可将一个状态冒充另一个。
 
 ## 7. 4.1 的五段写作范例与当前科学关口
 
@@ -135,7 +145,7 @@
 | P4 | 相标签共存及长尾类别 → 保留多标签风险信息、低频相需逐类核验 | Fig4c：SS=4090、B2=448、Laves=207、L1₂=176、Sigma=64 |
 | P5 | 由数据输入支持过渡到 4.2 模型质量检验 | 不在 4.1 提前声称性能优越或预测稳定 |
 
-本次**重新润色的候选 4.1**位于 manuscript/latex/drafts/s41_style_review_20261102/SECTION_4_1_POLISHED_CANDIDATE.tex；该文件不是活动正式稿，配有 AUTHOR_MINIMAL_DIFF_AND_EVIDENCE.md。Figure4a 旧 task-membership 绘图问题不属于润色任务的已修复事项。
+目前**作者审阅中的候选 4.1**位于 manuscript/latex/drafts/s41_style_review_20261102/SECTION_4_1_POLISHED_CANDIDATE.tex；该文件不是活动正式稿，配有 AUTHOR_MINIMAL_DIFF_AND_EVIDENCE.md。Figure4a 旧 task-membership 绘图问题不属于润色任务的已修复事项。
 
 ## 8. 官方写作资源
 
