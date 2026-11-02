@@ -5,6 +5,10 @@ description: HEA_v7 manuscript literature verification, claim-boundary audit, se
 
 # HEA_v7 Literature & Writing Audit Skill
 
+## Mandatory author-approved polishing protocol (2026-11-02)
+
+Before **any** prose polishing, read `references/seven_dimension_scientific_polishing_protocol.md`. Its seven checks are: paragraph roles, meaningful punctuation and stock phrases, genuine logical transitions, citation-to-original-source fit, sentence rhythm, evidence-anchored analysis, and non-repetitive claim-boundary language. **Only change problems that actually exist.** Read the full available manuscript for problem–method–evidence–citation–conclusion continuity before touching a subsection. Respect latest author-approved wording and the minimum necessary diff; a single paragraph need not follow one rigid rhetorical template. Return the complete edited target section, followed by 2–5 context-bearing before/after examples, an unchanged-dimensions note, and an explicit list of genuinely missing evidence. Do not label writing style as proof of author identity.
+
 ## Core workflow
 
 1. **Verify material pool before writing** — no prose before facts are confirmed.
@@ -16,7 +20,7 @@ description: HEA_v7 manuscript literature verification, claim-boundary audit, se
 ## No-go rules
 
 - Before drafting a section, output GO / NO-GO for writing based on material-pool completeness.
-- If any method formula, metric, profile weight, VC composition, or citation support is missing, request the missing material pool before writing.
+- If a critical method formula, metric, profile weight, VC composition, or citation source is missing, identify the exact unsupported claim and mark it pending. Proceed with independently verified portions when safe; do not invent details or silently upgrade evidence.
 - Do not write prose before material pool verification.
 - Do not cite based on title similarity.
 - Do not invent BibTeX metadata.
@@ -48,6 +52,7 @@ description: HEA_v7 manuscript literature verification, claim-boundary audit, se
 - `references/literature_verification_protocol.md` — citation evidence grading
 - `references/claim_to_reference_mapping.md` — claim-to-source mapping
 - `references/low_ai_academic_style.md` — academic prose standards
+- `references/seven_dimension_scientific_polishing_protocol.md` — mandatory seven-check polish, complete-text output and evidence-preserving comparison
 - `references/section_logic_chain.md` — paragraph-level argument construction
 - `references/hea_v7_claim_boundaries.md` — project-specific claim rules
 - `references/benchmark_literature_mining.md` — benchmark paper analysis
