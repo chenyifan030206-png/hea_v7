@@ -1,0 +1,21 @@
+﻿physical_page,render,actual_visual_check,result
+1,pdf_pages/page-01.png,Inherited graphical-abstract/title placeholder; largely blank by existing design.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+2,pdf_pages/page-02.png,Inherited highlights placeholders; largely blank by existing design.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+3,pdf_pages/page-03.png,Introduction begins after front matter; Chinese and citations visible.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+4,pdf_pages/page-04.png,Introduction tail -> Section2 -> Section3.1/3.2; continuous columns.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+5,pdf_pages/page-05.png,Figure1 and Table1 full width with complete captions; Methods continues below.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+6,pdf_pages/page-06.png,Figure2 single column; Spearman and Methods equations visible.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+7,pdf_pages/page-07.png,Section3.3 micro formulas9–11 and start3.4 retained.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+8,pdf_pages/page-08.png,Figure3/Table2 and3.4 formulas; no image/caption cropping.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+9,pdf_pages/page-09.png,Tables3/4 and3.5 preserved; Table4 single-column adjacent to text.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+10,pdf_pages/page-10.png,Section4.1 both columns ->4.2 in right column. Approved paragraph1/2/HV/strength text clear.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+11,pdf_pages/page-11.png,"Figure4 full-width float page, same page as intake; intrinsic image top white margin retained, caption complete.",INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+12,pdf_pages/page-12.png,"Figure5 single-column top-left;4.2 EL/phase/conclusion continues left;4.3 begins top-right on SAME PAGE, not a new page.",INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+13,pdf_pages/page-13.png,"Figure6 full-width float-only page; a1/a2,b1UTS/b2YS,cEL,dphase and caption complete; small labels require zoom.",INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+14,pdf_pages/page-14.png,Figure7 and4.3 strength continuation preserved; dense multipanel labels inherited.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+15,pdf_pages/page-15.png,4.3 concludes ->4.4 in right column; protected legacy scientific wording not revised.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+16,pdf_pages/page-16.png,Figure8 top and Figure9 right; captions visible;4.4 text retained.,INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+17,pdf_pages/page-17.png,"Table5 top;4.4 tail, inherited4.5–4.7/Conclusion placeholders; References begins in right column.",INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+18,pdf_pages/page-18.png,"Reference list continuous, DOI line wrapping visible without clipping.",INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+19,pdf_pages/page-19.png,"Reference list across both columns, including unchanged S4.1 references35–42.",INSPECTED_WITH_INHERITED_ISSUES_RECORDED
+20,pdf_pages/page-20.png,"Reference list ends at58; normal terminal whitespace, no missing reference tail.",INSPECTED_WITH_INHERITED_ISSUES_RECORDED
