@@ -1,0 +1,257 @@
+﻿2026-11-02T01:27:56.1562992Z Current runner version: '2.338.2'
+2026-11-02T01:27:56.1602125Z ##[group]Runner Image Provisioner
+2026-11-02T01:27:56.1603635Z Hosted Compute Agent
+2026-11-02T01:27:56.1604913Z Version: 20261021.618
+2026-11-02T01:27:56.1606180Z Commit: 21505ad2541d5be6135ed84fc33697146cf75b8e
+2026-11-02T01:27:56.1607788Z Build Date: 2026-10-21T00:45:21Z
+2026-11-02T01:27:56.1609040Z Worker ID: {7edc7061-2916-4e0d-b510-63a6bb5fa3e7}
+2026-11-02T01:27:56.1610363Z Region: eastus2
+2026-11-02T01:27:56.1611525Z Cloud: Azure
+2026-11-02T01:27:56.1612632Z ##[endgroup]
+2026-11-02T01:27:56.1615136Z ##[group]Operating System
+2026-11-02T01:27:56.1616316Z Ubuntu
+2026-11-02T01:27:56.1617609Z 26.04.1
+2026-11-02T01:27:56.1618743Z LTS
+2026-11-02T01:27:56.1619710Z ##[endgroup]
+2026-11-02T01:27:56.1620741Z ##[group]Runner Image
+2026-11-02T01:27:56.1621923Z Image: ubuntu-26.04
+2026-11-02T01:27:56.1622945Z Version: 20261025.179.1
+2026-11-02T01:27:56.1625283Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261025.179/images/ubuntu/Ubuntu2604-Readme.md
+2026-11-02T01:27:56.1628560Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261025.179
+2026-11-02T01:27:56.1630382Z ##[endgroup]
+2026-11-02T01:27:56.1632488Z ##[group]GITHUB_TOKEN Permissions
+2026-11-02T01:27:56.1635273Z Contents: read
+2026-11-02T01:27:56.1636386Z Metadata: read
+2026-11-02T01:27:56.1637642Z ##[endgroup]
+2026-11-02T01:27:56.1640942Z Secret source: Actions
+2026-11-02T01:27:56.1642566Z Cache mode: write
+2026-11-02T01:27:56.1643870Z Prepare workflow directory
+2026-11-02T01:27:56.2150863Z Prepare all required actions
+2026-11-02T01:27:56.2224277Z Getting action download info
+2026-11-02T01:27:56.3975537Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-11-02T01:27:56.4893381Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-11-02T01:27:56.6714647Z Complete job name: provenance-and-citations
+2026-11-02T01:27:56.7761813Z ##[group]Run actions/checkout@v4
+2026-11-02T01:27:56.7762762Z with:
+2026-11-02T01:27:56.7763247Z   repository: chenyifan030206-png/hea_v7
+2026-11-02T01:27:56.7766927Z   token: ***
+2026-11-02T01:27:56.7767610Z   ssh-strict: true
+2026-11-02T01:27:56.7768072Z   ssh-user: git
+2026-11-02T01:27:56.7768535Z   persist-credentials: true
+2026-11-02T01:27:56.7769048Z   clean: true
+2026-11-02T01:27:56.7769515Z   sparse-checkout-cone-mode: true
+2026-11-02T01:27:56.7770047Z   fetch-depth: 1
+2026-11-02T01:27:56.7770509Z   fetch-tags: false
+2026-11-02T01:27:56.7770979Z   show-progress: true
+2026-11-02T01:27:56.7771447Z   lfs: false
+2026-11-02T01:27:56.7771874Z   submodules: false
+2026-11-02T01:27:56.7772334Z   set-safe-directory: true
+2026-11-02T01:27:56.7772858Z   allow-unsafe-pr-checkout: false
+2026-11-02T01:27:56.7773659Z ##[endgroup]
+2026-11-02T01:27:57.0908248Z Syncing repository: chenyifan030206-png/hea_v7
+2026-11-02T01:27:57.0911831Z ##[group]Getting Git version info
+2026-11-02T01:27:57.0913612Z Working directory is '/home/runner/work/hea_v7/hea_v7'
+2026-11-02T01:27:57.0938881Z [command]/usr/bin/git version
+2026-11-02T01:27:57.0989119Z git version 2.56.0
+2026-11-02T01:27:57.1051044Z ##[endgroup]
+2026-11-02T01:27:57.1059809Z Temporarily overriding HOME='/home/runner/work/_temp/eca64749-5716-4954-8f2e-5ab526fa175d' before making global git config changes
+2026-11-02T01:27:57.1063189Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-02T01:27:57.1065633Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/hea_v7/hea_v7
+2026-11-02T01:27:57.1095218Z Deleting the contents of '/home/runner/work/hea_v7/hea_v7'
+2026-11-02T01:27:57.1131813Z ##[group]Initializing the repository
+2026-11-02T01:27:57.1261732Z [command]/usr/bin/git init /home/runner/work/hea_v7/hea_v7
+2026-11-02T01:27:57.1328830Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-02T01:27:57.1344286Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-02T01:27:57.1346657Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-02T01:27:57.1364582Z hint: call:
+2026-11-02T01:27:57.1365594Z hint:
+2026-11-02T01:27:57.1366676Z hint: 	git config --global init.defaultBranch <name>
+2026-11-02T01:27:57.1368199Z hint:
+2026-11-02T01:27:57.1369457Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-02T01:27:57.1371272Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-02T01:27:57.1372711Z hint:
+2026-11-02T01:27:57.1373561Z hint: 	git branch -m <name>
+2026-11-02T01:27:57.1374621Z hint:
+2026-11-02T01:27:57.1375831Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-02T01:27:57.1377967Z Initialized empty Git repository in /home/runner/work/hea_v7/hea_v7/.git/
+2026-11-02T01:27:57.1382120Z [command]/usr/bin/git remote add origin https://github.com/chenyifan030206-png/hea_v7
+2026-11-02T01:27:57.2511758Z ##[endgroup]
+2026-11-02T01:27:57.2513096Z ##[group]Disabling automatic garbage collection
+2026-11-02T01:27:57.2514260Z [command]/usr/bin/git config --local gc.auto 0
+2026-11-02T01:27:57.2533500Z ##[endgroup]
+2026-11-02T01:27:57.2535083Z ##[group]Setting up auth
+2026-11-02T01:27:57.2536827Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-02T01:27:57.2541934Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-02T01:27:57.2660621Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-02T01:27:57.2749929Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-02T01:27:57.3092842Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-02T01:27:57.3131350Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-02T01:27:57.3422149Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-11-02T01:27:57.3465352Z ##[endgroup]
+2026-11-02T01:27:57.3467726Z ##[group]Fetching the repository
+2026-11-02T01:27:57.3478177Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b7c0d1ef2c87b78761f0f03b33c082c82464c284:refs/remotes/pull/19/merge
+2026-11-02T01:28:25.4472831Z From https://github.com/chenyifan030206-png/hea_v7
+2026-11-02T01:28:25.4474036Z  * [new ref]         b7c0d1ef2c87b78761f0f03b33c082c82464c284 -> pull/19/merge
+2026-11-02T01:28:25.4492687Z ##[endgroup]
+2026-11-02T01:28:25.4493829Z ##[group]Determining the checkout info
+2026-11-02T01:28:25.4494801Z ##[endgroup]
+2026-11-02T01:28:25.4495638Z [command]/usr/bin/git sparse-checkout disable
+2026-11-02T01:28:25.4748607Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-11-02T01:28:25.4790106Z ##[group]Checking out the ref
+2026-11-02T01:28:25.4793791Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/19/merge
+2026-11-02T01:28:26.5035977Z Updating files:  21% (864/3931)
+2026-11-02T01:28:26.8092709Z Updating files:  22% (865/3931)
+2026-11-02T01:28:26.8135620Z Updating files:  23% (905/3931)
+2026-11-02T01:28:26.8157636Z Updating files:  24% (944/3931)
+2026-11-02T01:28:26.8188876Z Updating files:  25% (983/3931)
+2026-11-02T01:28:26.8670472Z Updating files:  26% (1023/3931)
+2026-11-02T01:28:27.0704869Z Updating files:  27% (1062/3931)
+2026-11-02T01:28:27.2014644Z Updating files:  28% (1101/3931)
+2026-11-02T01:28:27.3759810Z Updating files:  29% (1140/3931)
+2026-11-02T01:28:27.5831173Z Updating files:  30% (1180/3931)
+2026-11-02T01:28:27.7652848Z Updating files:  30% (1200/3931)
+2026-11-02T01:28:27.9010137Z Updating files:  31% (1219/3931)
+2026-11-02T01:28:28.5018515Z Updating files:  32% (1258/3931)
+2026-11-02T01:28:28.5713682Z Updating files:  32% (1292/3931)
+2026-11-02T01:28:28.8470749Z Updating files:  33% (1298/3931)
+2026-11-02T01:28:28.9171273Z Updating files:  34% (1337/3931)
+2026-11-02T01:28:28.9833642Z Updating files:  35% (1376/3931)
+2026-11-02T01:28:29.1953017Z Updating files:  36% (1416/3931)
+2026-11-02T01:28:29.3131882Z Updating files:  37% (1455/3931)
+2026-11-02T01:28:29.3937869Z Updating files:  38% (1494/3931)
+2026-11-02T01:28:29.5599431Z Updating files:  39% (1534/3931)
+2026-11-02T01:28:29.7917920Z Updating files:  39% (1547/3931)
+2026-11-02T01:28:30.0696880Z Updating files:  40% (1573/3931)
+2026-11-02T01:28:30.0738272Z Updating files:  41% (1612/3931)
+2026-11-02T01:28:30.0744428Z Updating files:  42% (1652/3931)
+2026-11-02T01:28:30.0769253Z Updating files:  43% (1691/3931)
+2026-11-02T01:28:30.0799495Z Updating files:  44% (1730/3931)
+2026-11-02T01:28:30.0919905Z Updating files:  45% (1769/3931)
+2026-11-02T01:28:30.0946711Z Updating files:  46% (1809/3931)
+2026-11-02T01:28:30.0975940Z Updating files:  47% (1848/3931)
+2026-11-02T01:28:30.1008357Z Updating files:  48% (1887/3931)
+2026-11-02T01:28:30.3580593Z Updating files:  49% (1927/3931)
+2026-11-02T01:28:30.3619108Z Updating files:  50% (1966/3931)
+2026-11-02T01:28:30.3658195Z Updating files:  51% (2005/3931)
+2026-11-02T01:28:30.4147015Z Updating files:  52% (2045/3931)
+2026-11-02T01:28:30.4634391Z Updating files:  53% (2084/3931)
+2026-11-02T01:28:30.4682111Z Updating files:  54% (2123/3931)
+2026-11-02T01:28:30.4998132Z Updating files:  55% (2163/3931)
+2026-11-02T01:28:30.5613814Z Updating files:  56% (2202/3931)
+2026-11-02T01:28:30.5642306Z Updating files:  57% (2241/3931)
+2026-11-02T01:28:30.5691832Z Updating files:  58% (2280/3931)
+2026-11-02T01:28:30.5710738Z Updating files:  59% (2320/3931)
+2026-11-02T01:28:30.5883394Z Updating files:  60% (2359/3931)
+2026-11-02T01:28:30.6117987Z Updating files:  61% (2398/3931)
+2026-11-02T01:28:30.6284535Z Updating files:  62% (2438/3931)
+2026-11-02T01:28:30.7187788Z Updating files:  63% (2477/3931)
+2026-11-02T01:28:30.7884089Z Updating files:  64% (2516/3931)
+2026-11-02T01:28:30.8640901Z Updating files:  65% (2556/3931)
+2026-11-02T01:28:30.9036536Z Updating files:  66% (2595/3931)
+2026-11-02T01:28:30.9495072Z Updating files:  67% (2634/3931)
+2026-11-02T01:28:30.9875584Z Updating files:  68% (2674/3931)
+2026-11-02T01:28:31.0435955Z Updating files:  69% (2713/3931)
+2026-11-02T01:28:31.0904970Z Updating files:  70% (2752/3931)
+2026-11-02T01:28:31.1414220Z Updating files:  71% (2792/3931)
+2026-11-02T01:28:31.2004922Z Updating files:  72% (2831/3931)
+2026-11-02T01:28:31.3093875Z Updating files:  73% (2870/3931)
+2026-11-02T01:28:31.3419200Z Updating files:  74% (2909/3931)
+2026-11-02T01:28:31.3942719Z Updating files:  75% (2949/3931)
+2026-11-02T01:28:31.4056888Z Updating files:  76% (2988/3931)
+2026-11-02T01:28:31.4231162Z Updating files:  77% (3027/3931)
+2026-11-02T01:28:31.4670006Z Updating files:  78% (3067/3931)
+2026-11-02T01:28:31.4894001Z Updating files:  79% (3106/3931)
+2026-11-02T01:28:31.4925635Z Updating files:  80% (3145/3931)
+2026-11-02T01:28:31.4996722Z Updating files:  80% (3160/3931)
+2026-11-02T01:28:31.6313588Z Updating files:  81% (3185/3931)
+2026-11-02T01:28:31.6739894Z Updating files:  82% (3224/3931)
+2026-11-02T01:28:31.6785390Z Updating files:  83% (3263/3931)
+2026-11-02T01:28:31.7349697Z Updating files:  84% (3303/3931)
+2026-11-02T01:28:31.7443592Z Updating files:  85% (3342/3931)
+2026-11-02T01:28:31.7729623Z Updating files:  86% (3381/3931)
+2026-11-02T01:28:31.8123033Z Updating files:  87% (3420/3931)
+2026-11-02T01:28:31.8304548Z Updating files:  88% (3460/3931)
+2026-11-02T01:28:31.9627801Z Updating files:  89% (3499/3931)
+2026-11-02T01:28:31.9649727Z Updating files:  90% (3538/3931)
+2026-11-02T01:28:31.9917811Z Updating files:  91% (3578/3931)
+2026-11-02T01:28:31.9936748Z Updating files:  92% (3617/3931)
+2026-11-02T01:28:31.9959024Z Updating files:  93% (3656/3931)
+2026-11-02T01:28:31.9996058Z Updating files:  94% (3696/3931)
+2026-11-02T01:28:32.0026444Z Updating files:  95% (3735/3931)
+2026-11-02T01:28:32.0063708Z Updating files:  96% (3774/3931)
+2026-11-02T01:28:32.0091612Z Updating files:  97% (3814/3931)
+2026-11-02T01:28:32.0110704Z Updating files:  98% (3853/3931)
+2026-11-02T01:28:32.0147192Z Updating files:  99% (3892/3931)
+2026-11-02T01:28:32.0151344Z Updating files: 100% (3931/3931)
+2026-11-02T01:28:32.0152203Z Updating files: 100% (3931/3931), done.
+2026-11-02T01:28:32.1252192Z Note: switching to 'refs/remotes/pull/19/merge'.
+2026-11-02T01:28:32.1254065Z 
+2026-11-02T01:28:32.1254629Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-11-02T01:28:32.1255646Z changes and commit them, and you can discard any commits you make in this
+2026-11-02T01:28:32.1256620Z state without impacting any branches by switching back to a branch.
+2026-11-02T01:28:32.1257488Z 
+2026-11-02T01:28:32.1257938Z If you want to create a new branch to retain commits you create, you may
+2026-11-02T01:28:32.1258820Z do so (now or later) by using -c with the switch command. Example:
+2026-11-02T01:28:32.1259393Z 
+2026-11-02T01:28:32.1259693Z   git switch -c <new-branch-name>
+2026-11-02T01:28:32.1260132Z 
+2026-11-02T01:28:32.1260442Z Or undo this operation with:
+2026-11-02T01:28:32.1260849Z 
+2026-11-02T01:28:32.1261133Z   git switch -
+2026-11-02T01:28:32.1261474Z 
+2026-11-02T01:28:32.1261981Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-11-02T01:28:32.1268023Z 
+2026-11-02T01:28:32.1268999Z HEAD is now at b7c0d1e Merge 6eca0ed2949c8d8f7b20c5a639924616e0ff7b3b into ab061e31e47816c5bbf992d04e02a557b05ebea3
+2026-11-02T01:28:32.2492854Z ##[endgroup]
+2026-11-02T01:28:32.2549095Z [command]/usr/bin/git log -1 --format=%H
+2026-11-02T01:28:32.2583629Z b7c0d1ef2c87b78761f0f03b33c082c82464c284
+2026-11-02T01:28:32.3438997Z ##[group]Run actions/setup-python@v5
+2026-11-02T01:28:32.3439312Z with:
+2026-11-02T01:28:32.3439525Z   python-version: 3.12
+2026-11-02T01:28:32.3439772Z   check-latest: false
+2026-11-02T01:28:32.3442132Z   token: ***
+2026-11-02T01:28:32.3442360Z   update-environment: true
+2026-11-02T01:28:32.3442624Z   allow-prereleases: false
+2026-11-02T01:28:32.3442875Z   freethreaded: false
+2026-11-02T01:28:32.3443098Z ##[endgroup]
+2026-11-02T01:28:32.8747183Z ##[group]Installed versions
+2026-11-02T01:28:33.3782092Z (node:2202) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-11-02T01:28:33.3783594Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-11-02T01:28:33.3784413Z Successfully set up CPython (3.12.15)
+2026-11-02T01:28:33.3801452Z ##[endgroup]
+2026-11-02T01:28:33.4048516Z ##[group]Run python manuscript/workflow_audits/ch1_3_literature_expansion_execution_20261029/validate_integration.py
+2026-11-02T01:28:33.4050037Z [36;1mpython manuscript/workflow_audits/ch1_3_literature_expansion_execution_20261029/validate_integration.py[0m
+2026-11-02T01:28:33.4152455Z shell: /usr/bin/bash -e {0}
+2026-11-02T01:28:33.4152804Z env:
+2026-11-02T01:28:33.4153111Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-11-02T01:28:33.4153583Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib/pkgconfig
+2026-11-02T01:28:33.4154036Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-11-02T01:28:33.4154446Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-11-02T01:28:33.4154842Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.15/x64
+2026-11-02T01:28:33.4155240Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.15/x64/lib
+2026-11-02T01:28:33.4155572Z ##[endgroup]
+2026-11-02T01:28:33.4970467Z Traceback (most recent call last):
+2026-11-02T01:28:33.4981623Z   File "/home/runner/work/hea_v7/hea_v7/manuscript/workflow_audits/ch1_3_literature_expansion_execution_20261029/validate_integration.py", line 39, in <module>
+2026-11-02T01:28:33.4982949Z     if __name__=='__main__':check()
+2026-11-02T01:28:33.4983470Z                             ^^^^^^^
+2026-11-02T01:28:33.4999051Z   File "/home/runner/work/hea_v7/hea_v7/manuscript/workflow_audits/ch1_3_literature_expansion_execution_20261029/validate_integration.py", line 9, in check
+2026-11-02T01:28:33.5008454Z     assert hashlib.sha256(data).hexdigest()==r['sha256'],r['path']
+2026-11-02T01:28:33.5009269Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-11-02T01:28:33.5010153Z AssertionError: manuscript/latex/sections/04_results_discussion.tex
+2026-11-02T01:28:33.5038655Z ##[error]Process completed with exit code 1.
+2026-11-02T01:28:33.5192853Z Post job cleanup.
+2026-11-02T01:28:33.6193382Z [command]/usr/bin/git version
+2026-11-02T01:28:33.6278167Z git version 2.56.0
+2026-11-02T01:28:33.6346769Z Temporarily overriding HOME='/home/runner/work/_temp/c31cbc9b-c1c2-4a8e-bdaf-131df8e95624' before making global git config changes
+2026-11-02T01:28:33.6348615Z Adding repository directory to the temporary git global config as a safe directory
+2026-11-02T01:28:33.6349898Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/hea_v7/hea_v7
+2026-11-02T01:28:33.6422760Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-11-02T01:28:33.6476218Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-11-02T01:28:33.6940535Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-11-02T01:28:33.6987955Z http.https://github.com/.extraheader
+2026-11-02T01:28:33.7046413Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-11-02T01:28:33.7110369Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-11-02T01:28:33.7620770Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-11-02T01:28:33.7685529Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-11-02T01:28:33.8242505Z Cleaning up orphan processes
+2026-11-02T01:28:33.8682041Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

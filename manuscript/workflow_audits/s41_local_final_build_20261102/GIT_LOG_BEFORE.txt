@@ -1,0 +1,8 @@
+* cfe8ef97 (origin/codex/ch1-3-citation-local-final-20261029, codex/ch1-3-citation-local-final-20261029) audit: record source trace and verified local integration branch
+* f46290e5 audit: reconcile PR8-9 citations with latest formal source and rebuild PDF
+* e34a043d fix: address PR11 final citation evidence and duplicate-reference review
+* 773c0065 audit: integrate evidence-graded Chapters 1-3 references and compiled PDF
+* f402c502 sync: preserve latest approved formal source before literature integration
+* 3276de4f docs(lit): record quantitative extraction limitations, whole-Bib collisions and evidence gates
+* ad4d62a0 docs(lit): index input Excel, 17 scholarly PDFs, 215 raw DOI leads, 21 manuscript matches and Codex instructions
+* 7f624a9e docs(lit): end-to-end Codex instructions for evidence-ranked discovery and minimal source-citation integration

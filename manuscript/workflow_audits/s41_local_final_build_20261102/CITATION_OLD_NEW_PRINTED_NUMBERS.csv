@@ -1,0 +1,12 @@
+﻿key,doi,old_actual_pdf_number,new_actual_pdf_number,in_old_41,in_new_41,basis
+SmallDataMaterialsML2023,10.1038/s41524-023-01000-z,35,35,YES,YES,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately
+Borg2020_MPEAPropertiesPhases,10.1038/s41597-020-00768-9,NOT_IN_OLD_BBL,36,NO,YES,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately
+CompositionHardnessHEA2023,10.1016/j.jallcom.2023.171735,36,37,YES,YES,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately
+Zhang2025_ElementalNumericHEA,10.1038/s41524-025-01560-2,NOT_IN_OLD_BBL,38,NO,YES,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately
+He2025_BCCFCC_RHEA,10.1038/s41524-025-01597-3,54,39,NO,YES,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately
+Zhao2024DescriptorPhaseMap,10.1039/D3TA06402F,44,40,NO,YES,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately
+Alvi2025_UncertaintyAwareHEA,10.1038/s41524-025-01811-2,21,21,YES,NO,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately
+Liu2025_MLCladdingStrengthDuctility,10.1016/j.msea.2025.148788,20,20,YES,NO,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately
+Guo2025MLPhaseFramework,10.1007/s40745-025-00657-1,37,45,YES,NO,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately
+Wu2025GANPhasePrediction,10.1039/D4CP04496G,38,50,YES,NO,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately
+B2AnalyticalParameterHEA2025,10.1016/j.jallcom.2025.179950,39,NOT_CITED_AFTER,YES,NO,Actual saved local-before AUX/BBL and final formal AUX/BBL; rendered PDF checked separately

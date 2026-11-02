@@ -1,0 +1,10 @@
+﻿key,url,status,bytes,sha256,error
+SmallDataMaterialsML2023,https://www.nature.com/articles/s41524-023-01000-z?error=cookies_not_supported,RETRIEVED,580572,c6b6c67424156490fb9d9d799185c3fe9bd8a66567b5389a7dd8f180505a7d1d,
+Borg2020_MPEAPropertiesPhases,https://www.nature.com/articles/s41597-020-00768-9?error=cookies_not_supported,RETRIEVED,321583,9e3d5471d963ecb57db3f09bb1f9ed01e3e603a3f4937caa5670eff4e008f1cf,
+CompositionHardnessHEA2023,https://linkinghub.elsevier.com/retrieve/pii/S0925838823030384,RETRIEVED,2754,a293856ec2bcf4675e44ef36171eebf6568a7fe70abda361b2d5b3b635f93ab4,
+Zhang2025_ElementalNumericHEA,https://www.nature.com/articles/s41524-025-01560-2?error=cookies_not_supported,RETRIEVED,446508,8a46000c1d5a6739680395a46234097976ac1bd47c34601d985ed7ffc22266dd,
+He2025_BCCFCC_RHEA,https://www.nature.com/articles/s41524-025-01597-3?error=cookies_not_supported,RETRIEVED,420755,e0d6068761a7ab07e318ab9afdc511d4a6d8860cc1fa7a57be080cb9bc00bdf4,
+Zhao2024DescriptorPhaseMap,https://pubs.rsc.org/en/content/articlelanding/2024/ta/d3ta06402f,ACCESS_FAILED,,,403 Client Error: Forbidden for url: https://pubs.rsc.org/en/content/articlelanding/2024/ta/d3ta06402f
+nature_metrics,https://www.nature.com/nature-portfolio/about-journals/journal-metrics,RETRIEVED,,,
+rsc_metrics,https://www.rsc.org/publishing/journals/journal-of-materials-chemistry-a,ACCESS_FAILED 403 Client Error: Forbidden for url: https://www.rsc.org/publishing/journals/journal-of-materials-chemistry-a,,,
+jac_metrics,https://www.sciencedirect.com/journal/journal-of-alloys-and-compounds/about/insights,ACCESS_FAILED 403 Client Error: Forbidden for url: https://www.sciencedirect.com/journal/journal-of-alloys-and-compounds/about/insights,,,

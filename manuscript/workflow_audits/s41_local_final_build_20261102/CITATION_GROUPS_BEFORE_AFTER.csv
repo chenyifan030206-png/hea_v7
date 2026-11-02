@@ -1,0 +1,4 @@
+﻿paragraph,old_keys,old_printed,new_keys,new_printed,new_ascending
+1,"SmallDataMaterialsML2023,Alvi2025_UncertaintyAwareHEA","35,21","SmallDataMaterialsML2023,Borg2020_MPEAPropertiesPhases","35,36",YES
+3,"CompositionHardnessHEA2023,Liu2025_MLCladdingStrengthDuctility","36,20","CompositionHardnessHEA2023,Zhang2025_ElementalNumericHEA","37,38",YES
+4,"Guo2025MLPhaseFramework,Wu2025GANPhasePrediction,B2AnalyticalParameterHEA2025","37,38,39","He2025_BCCFCC_RHEA,Zhao2024DescriptorPhaseMap","39,40",YES

@@ -1,0 +1,9 @@
+# Parent versus actual local formal dependencies
+
+The actual new PDF was compiled from the protected local formal source, not from an old GitHub snapshot. The reviewed parent already contains the same normalized section text/main/BibTeX, including the completed three citation swaps/two short phrases and two BibTeX additions. These are not applied twice on GitHub. Local line endings are preserved; no unrelated newline-only source churn is introduced in the child PR.
+
+Read-only dependency comparison found **pre-existing local/parent differences in Fig1, Fig2 and Fig7 PNG files and the Fig1 wrapper**, as registered in LOCAL_REMOTE_DEPENDENCY_ALIGNMENT.csv (exact hash, dimensions and parent commit). These files were present with their current local hashes at intake and remain unchanged. This task neither redraws nor replaces them, and it does not upload replacements over protected remote figure paths.
+
+Consequently the uploaded PDF is the genuinely built local formal artifact, but the parent GitHub checkout's three images and Fig1 caption do not exactly reproduce that PDF. Do not claim a byte-identical remote-source build. This is an explicit pre-existing synchronization limitation, outside the allowed4.1/BibTeX scope. Figure4/5/6 data and images match the parent exactly; all local figure and wrapper hashes are unchanged. A separate author-authorized figure synchronization would be required to close the four-path gap. No older GitHub image was copied into the manuscript.
+
+The pre-existing local Fig1 caption uses A-D and completed XRD/SEM/EDS/HV/tensile/fracture methods; the older parent caption retains TEM/EPMA/indentation-crack wording. PRE_EXISTING_DEPENDENCY_DIFF_UNAPPLIED.patch records this difference only; neither local nor remote Fig1 wrapper was modified in this task.
