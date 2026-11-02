@@ -1,0 +1,13 @@
+﻿key,still_cited_elsewhere,old_number,new_number,action
+MatFold2025,True,43,58,Citation removed only from replaced subsection; BibTeX entry retained
+Hu2024FeatureFilter,False,44,,Citation removed only from replaced subsection; BibTeX entry retained
+Zhang2024SmallSampleML,False,45,,Citation removed only from replaced subsection; BibTeX entry retained
+Wang2025TwoStepHEAPhase,True,46,51,Citation removed only from replaced subsection; BibTeX entry retained
+Zhao2024DescriptorPhaseMap,True,42,42,Citation removed only from replaced subsection; BibTeX entry retained
+Guo2025MLPhaseFramework,False,47,,Citation removed only from replaced subsection; BibTeX entry retained
+Li2016_TRIPHEA,True,9,9,Citation removed only from replaced subsection; BibTeX entry retained
+MaWu2019_HeterogeneityStrengthDuctility,True,48,50,Citation removed only from replaced subsection; BibTeX entry retained
+George2019_NatRev,True,49,47,Citation removed only from replaced subsection; BibTeX entry retained
+Liu2024HEAPhaseFraction,False,50,,Citation removed only from replaced subsection; BibTeX entry retained
+Umoru2026HEAPhaseML,False,51,,Citation removed only from replaced subsection; BibTeX entry retained
+Wu2025GANPhasePrediction,False,52,,Citation removed only from replaced subsection; BibTeX entry retained

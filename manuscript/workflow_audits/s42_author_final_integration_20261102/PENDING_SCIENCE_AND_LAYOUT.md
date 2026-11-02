@@ -1,0 +1,11 @@
+# Pending author decisions; no silent correction
+
+1. HIGH: Fig6(d) displayed macro .752 omits unknown phase through a label-string mismatch. Existing all-nine score-averaged macro .71349; author-approved .180 gap would need revision together with the image annotation. Proposed action for separate approval: normalize the unknown label in derived diagnostics and regenerate ONLY affected panel/correct approved sentence after review; do not retrain/refreeze.
+2. HIGH: Fig6(d) eight label prevalences conflict with4957-record source and Fig4; source/version of the prevalence column unresolved. Separately authorize correction using verified counts if desired. No source CSV or figure edited here.
+3. HIGH: Fig5 baseline benchmark vs final score-averaged endpoints, and phase same-protocol optimized .92482 vs plotted .93160 are not one matched evaluation experiment. Featurecount148 in rerun FS0 vs179 in plotting source is unresolved. Do not claim strictly controlled feature-optimization gain without protocol reconciliation. Author text remains locked.
+4. MEDIUM: UTS gain .033 uses rounded-baseline plotting arithmetic; full-precision endpoint delta rounds .034. Report precision convention rather than alter values.
+5. MEDIUM:11 protected citation groups in4.3/4.4 are descending; no authority to modify those paragraphs. First-use numbering itself is valid; DOI aliases among cited works absent.
+6. Layout: inherited Figure5 small single-column labels, float-only pages11/13, two5.6866pt vbox warnings,18 underfull hboxes, xeCJK monofont warning and converter duplicate page destinations. No missing content/cropped captions found. Global placeholders and historical sevenVC/coherent wording outside4.2 remain protected rather than asserted scientifically approved.
+7. Publication parent may differ from local in protected image/caption dependencies. LOCAL_REMOTE_DEPENDENCY_ALIGNMENT.csv records it; don't claim a remote rebuild reproduces this actual local PDF unless dependencies are explicitly aligned in another authorized task. CI results must be read, not assumed.
+
+No new experiments, ML training, scoring, SHAP or candidate sorting were performed. This task is text/compile integration, not scientific clearance of the inherited numeric issues.

@@ -1,0 +1,59 @@
+﻿number,key,title,doi
+1,Jiang2017_UltrastrongSteel,Ultrastrong steel via minimal lattice misfit and high-density nanoprecipitation,10.1038/nature22032
+2,Li2023_Ductile2GPaSteels,Ductile {2-GPa} steels with hierarchical substructure,10.1126/science.add7857
+3,Yeh2004_HEA,Nanostructured High-Entropy Alloys with Multiple Principal Elements: Novel Alloy Design Concepts and Outcomes,10.1002/adem.200300567
+4,Cantor2004_Equiatomic,Microstructural development in equiatomic multicomponent alloys,10.1016/j.msea.2003.10.257
+5,Varvenne2016_StrengtheningFCC,Theory of strengthening in fcc high entropy alloys,10.1016/j.actamat.2016.07.040
+6,Li2019_LCOStrengthening,Strengthening in multi-principal element alloys with local-chemical-order roughened dislocation pathways,10.1038/s41467-019-11464-7
+7,Chen2024_ChemicalMicrostructuralHeterogeneity,Overcoming strength-toughness trade-off in a eutectic high entropy alloy by optimizing chemical and microstructural heterogeneities,10.1038/s43246-024-00450-2
+8,He2016_PrecipitationHEA,A precipitation-hardened high-entropy alloy with outstanding tensile properties,10.1016/j.actamat.2015.08.076
+9,Li2016_TRIPHEA,Metastable high-entropy dual-phase alloys overcome the strength-ductility trade-off,10.1038/nature17981
+10,Wu2022_CoCrFeNiAlTiCodoping,Effects of {Al} and {Ti} co-doping on the strength-ductility-corrosion resistance of {CoCrFeNi-AlTi} high-entropy alloys,10.1016/j.jallcom.2022.166751
+11,Joseph2022_AlTiWindow,Optimising the {Al} and {Ti} compositional window for the design of gamma-prime ({L12})-strengthened {Al-Co-Cr-Fe-Ni-Ti} high entropy alloys,10.1016/j.msea.2022.142620
+12,Kaspar2023_LaserCladdedAlCoCrFeNiTi,Combinatorial Alloy Design and Microstructure Evolution in Laser-cladded {Al-Co-Cr-Fe-Ni-Ti} Compositionally Complex Alloys,10.1007/s44210-023-00023-x
+13,Gerdt2025_AlCoCrFeNiTiLDED,Tuning the Microstructure and Mechanical Properties of {Al-Co-Cr-Fe-Ni-Ti} Compositionally Complex Alloys Manufactured by Means of {L-DED},10.1007/s11666-024-01902-4
+14,Liu2023_DED_PBF_Microstructure,Microstructure and mechanical behavior of additively manufactured {CoCrFeMnNi} high-entropy alloys: Laser directed energy deposition versus powder bed fusion,10.1016/j.actamat.2023.118884
+15,Chao2017_DirectLaserCladding,Direct laser deposition cladding of {Al}$_x${CoCrFeNi} high entropy alloys on a high-temperature stainless steel,10.1016/j.surfcoat.2017.09.072
+16,Du2021_LaserCladdingCracking,Cracking mechanism of brittle {FeCoNiCrAl} {HEA} coating using extreme high-speed laser cladding,10.1016/j.surfcoat.2021.127617
+17,Wen2019_HEAML,Machine learning assisted design of high entropy alloys with desired property,10.1016/j.actamat.2019.03.010
+18,Rao2022_MLHEADiscovery,Machine learning-enabled high-entropy alloy discovery,10.1126/science.abo4940
+19,Sohail2025_FeNiCoAlTaML,Machine-learning design of ductile {FeNiCoAlTa} alloys with high strength,10.1038/s41586-025-09160-2
+20,Liu2025_MLCladdingStrengthDuctility,Machine learning-enhanced laser cladding process for high-entropy alloy coatings with concurrent strength and ductility optimization,10.1016/j.msea.2025.148788
+21,Alvi2025_UncertaintyAwareHEA,Accurate and Uncertainty-Aware Multi-Task Prediction of {HEA} Properties Using Prior-Guided Deep Gaussian Processes,10.1038/s41524-025-01811-2
+22,Schultz2025_ApplicabilityDomain,A general approach for determining applicability domain of machine learning models,10.1038/s41524-025-01573-x
+23,Giles2022_RHEA,Machine-learning-based intelligent framework for discovering refractory high-entropy alloys with improved high-temperature yield strength,10.1038/s41524-022-00926-0
+24,Gao2024_LW_RHEA,Data-driven design of novel lightweight refractory high-entropy alloys with superb hardness and corrosion resistance,10.1038/s41524-024-01457-6
+25,Zhao2025_HEAMachineLearningReview,Machine Learning-Based Computational Design Methods for High-Entropy Alloys,10.1007/s44210-025-00055-5
+26,Dunn2020_Matbench,Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm,10.1038/s41524-020-00406-3
+27,Qi2022_HEAIntermetallicML,"Machine Learning-Based Classification, Interpretation, and Prediction of High-Entropy-Alloy Intermetallic Phases",10.1007/s44210-023-00017-9
+28,Liu2025_LaserCladPhaseML,Phase prediction in laser-clad high-entropy alloy coatings through metaheuristic optimization algorithms and interpretable machine learning,10.1016/j.matchemphys.2024.130282
+29,Zhang2020_PhaseDescriptorSelection,Phase prediction in high entropy alloys with a rational selection of materials descriptors and machine learning models,10.1016/j.actamat.2019.11.067
+30,Saito2015_PrecisionRecall,The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets,10.1371/journal.pone.0118432
+31,Breiman2001_RandomForests,Random Forests,10.1023/A:1010933404324
+32,Geurts2006_ExtraTrees,Extremely Randomized Trees,10.1007/s10994-006-6226-1
+33,Li2022_DomainConstrainedHEA,Towards high entropy alloy with enhanced strength and ductility using domain knowledge constrained active learning,10.1016/j.matdes.2022.111186
+34,Zeng2022_ConstrainedHEAInverseDesign,Machine learning-based inverse design for single-phase high entropy alloys,10.1063/5.0109491
+35,SmallDataMaterialsML2023,Small data machine learning in materials science,10.1038/s41524-023-01000-z
+36,Borg2020_MPEAPropertiesPhases,Expanded dataset of mechanical properties and observed phases of multi-principal element alloys,10.1038/s41597-020-00768-9
+37,Rickman2018_ParallelCoordinates,Data analytics and parallel-coordinate materials property charts,10.1038/s41524-017-0061-8
+38,Rickman2019_MaterialsInformaticsHEA,Materials informatics for the screening of multi-principal elements and high-entropy alloys,10.1038/s41467-019-10533-1
+39,CompositionHardnessHEA2023,"Hardness prediction of high entropy alloys with periodic table representation of composition, processing, structure and physical parameters",10.1016/j.jallcom.2023.171735
+40,Zhang2025_ElementalNumericHEA,Elemental numerical descriptions to enhance classification and regression model performance for high-entropy alloys,10.1038/s41524-025-01560-2
+41,He2025_BCCFCC_RHEA,"Design of {BCC}/{FCC} dual-solid solution refractory high-entropy alloys through {CALPHAD}, machine learning and experimental methods",10.1038/s41524-025-01597-3
+42,Zhao2024DescriptorPhaseMap,Descriptors for phase prediction of high entropy alloys using interpretable machine learning,10.1039/D3TA06402F
+43,Lundberg2017_SHAP,A unified approach to interpreting model predictions,
+44,Chen2023_ShapleyAttribution,Algorithms to estimate {Shapley} value feature attributions,10.1038/s42256-023-00657-x
+45,Maresca2020_EdgeStrengtheningRHEA,Mechanistic origin of high strength in refractory {BCC} high entropy alloys up to 1900 {K},10.1016/j.actamat.2019.10.015
+46,Lee2021_EdgeDislocationRHEA,Strength can be controlled by edge dislocations in refractory high-entropy alloys,10.1038/s41467-021-25807-w
+47,George2019_NatRev,High-entropy alloys,10.1038/s41578-019-0121-4
+48,Zhang2008_SolidSolutionRules,Solid-solution phase formation rules for multi-component alloys,10.1002/adem.200700240
+49,Guo2011_VEC,Effect of valence electron concentration on stability of fcc or bcc phase in high entropy alloys,10.1063/1.3587228
+50,MaWu2019_HeterogeneityStrengthDuctility,Tailoring heterogeneities in high-entropy alloys to promote strength--ductility synergy,10.1038/s41467-019-13311-1
+51,Wang2025TwoStepHEAPhase,Machine-learning-assisted phase prediction in high-entropy alloys using two-step feature selection strategy,10.1007/s40195-025-01876-4
+52,Yang2021_BifunctionalNanoprecipitates,Bifunctional nanoprecipitates strengthen and ductilize a medium-entropy alloy,10.1038/s41586-021-03607-y
+53,Merchant2023_ScalingDeepLearningMaterialsDiscovery,Scaling deep learning for materials discovery,10.1038/s41586-023-06735-9
+54,Khatamsaz2023_ConstrainedMOBO,Bayesian optimization with active learning of design constraints using an entropy-based approach,10.1038/s41524-023-01006-7
+55,Aitchison1982_CompositionalData,The statistical analysis of compositional data,10.1111/j.2517-6161.1982.tb01195.x
+56,Greenacre2021_CompositionalData,Compositional data analysis,10.1146/annurev-statistics-042720-124436
+57,Emmerich2018_MultiobjectiveOptimizationTutorial,A tutorial on multiobjective optimization: fundamentals and evolutionary methods,10.1007/s11047-018-9685-y
+58,MatFold2025,MatFold: systematic insights into materials discovery models' performance through standardized cross-validation protocols,10.1039/D4DD00250D

@@ -1,0 +1,112 @@
+{
+  "pages": 20,
+  "old_pages": 21,
+  "pdf_sha256": "924c3b530c330131aa8ef82efbf04c7bd63a7069d3a70845ecdc913454d67575",
+  "pdf_bytes": 56981087,
+  "old_references": 64,
+  "references": 58,
+  "bib_entries": 105,
+  "removed_printed": [
+    "Hu2024FeatureFilter",
+    "Zhang2024SmallSampleML",
+    "Guo2025MLPhaseFramework",
+    "Liu2024HEAPhaseFraction",
+    "Umoru2026HEAPhaseML",
+    "Wu2025GANPhasePrediction"
+  ],
+  "new_printed": [],
+  "warnings": {
+    "BEFORE": {
+      "float_only_page": 4,
+      "other_warning": 5,
+      "overfull_vbox": 2,
+      "underfull_hbox": 20
+    },
+    "AFTER": {
+      "float_only_page": 4,
+      "other_warning": 5,
+      "overfull_vbox": 2,
+      "underfull_hbox": 18
+    }
+  },
+  "descending_groups": 11,
+  "doi_duplicates": {},
+  "positions": {
+    "S4.1": {
+      "before": [
+        10
+      ],
+      "after": [
+        10
+      ]
+    },
+    "S4.2": {
+      "before": [
+        10
+      ],
+      "after": [
+        10
+      ]
+    },
+    "S4.3": {
+      "before": [
+        12
+      ],
+      "after": [
+        12
+      ]
+    },
+    "Figure4": {
+      "before": [
+        11
+      ],
+      "after": [
+        11
+      ]
+    },
+    "Figure5": {
+      "before": [
+        12
+      ],
+      "after": [
+        12
+      ]
+    },
+    "Figure6": {
+      "before": [
+        13
+      ],
+      "after": [
+        13
+      ]
+    },
+    "Table3": {
+      "before": [
+        9
+      ],
+      "after": [
+        9
+      ]
+    },
+    "Table4": {
+      "before": [
+        9
+      ],
+      "after": [
+        9
+      ]
+    },
+    "References": {
+      "before": [
+        17
+      ],
+      "after": [
+        17
+      ]
+    }
+  },
+  "protected_files": 1491,
+  "protected_unchanged": 1489,
+  "results_outside_s42_raw_bytes_unchanged": true,
+  "bib_unchanged": true
+}
