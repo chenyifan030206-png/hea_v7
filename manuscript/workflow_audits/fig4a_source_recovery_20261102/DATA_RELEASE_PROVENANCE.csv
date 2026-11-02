@@ -1,0 +1,7 @@
+﻿task,path,records,fields,bytes,sha256,matches_20261028_frozen_audit,six_element_values_valid,ti_zero_records,al_over_ti_defined,ni_over_al_plus_ti_defined
+HV regression,data/releases/performance_hv_regression.csv,530,51,293928,bf911dca597d846cf6a524fdd76c9c1e8e95cf4676d907ddc3843a424d89c200,YES,530,349,181,401
+HV-high,data/releases/performance_hv_high_cls.csv,530,53,301365,6af3f7e69ef1407e1c3788d1bfb1d26538cbfa29a6baafaec747a80a7b986076,YES,530,349,181,401
+YS-high,data/releases/performance_ys_high_cls.csv,1067,53,575192,76e4cef461ea52f0dd27e7fa78c114183febb8c1f7a6d37d41fe3b7f0b58f5b4,YES,1067,511,556,786
+UTS-high,data/releases/performance_uts_high_cls.csv,538,53,297678,c17e6c06fc00f3b235f28b2ca229f18f1a35ab3b122107a5d9784d0372b2bc9d,YES,538,297,241,344
+EL-good,data/releases/performance_elong_good_cls.csv,617,54,344408,f49a2049557b92800f8b2d592b274746cf712dd670c4e495edacc628f0babb7b,YES,617,393,224,370
+phase-risk,data/releases/phase_risk_internal.csv,4957,84,2175930,2df4b80606f440869d849af4cbe637934f5e3a87916ad6d58e431bc39b29d784,YES,4957,2963,1994,3490

@@ -1,0 +1,10 @@
+source_path,role,modified,notes
+data/releases/performance_hv_regression.csv,HV regression task release,NO,Byte-identical hash to 2026-10-28 protected audit
+data/releases/performance_hv_high_cls.csv,HV-high task release,NO,Byte-identical hash to 2026-10-28 protected audit
+data/releases/performance_ys_high_cls.csv,YS-high task release,NO,Byte-identical hash to 2026-10-28 protected audit
+data/releases/performance_uts_high_cls.csv,UTS-high task release,NO,Byte-identical hash to 2026-10-28 protected audit
+data/releases/performance_elong_good_cls.csv,EL-good task release,NO,Byte-identical hash to 2026-10-28 protected audit
+data/releases/phase_risk_internal.csv,phase-risk task release,NO,Byte-identical hash to 2026-10-28 protected audit
+manuscript/workflow_audits/s41_final_integration_20261028/PROTECTED_BEFORE.csv,independent earlier SHA256 baseline,NO,Reference audit from previous source task
+manuscript/workflow_audits/s41_final_integration_20261028/FIG4A_REPAIR_PROPOSAL.md,plot-method and unresolved error source,NO,No repair or plot generation performed
+scripts/plot_fig4_coverage_v4.py,legacy figure generator inspected only,NO,Contains global first-assigned membership and complete-case issues
