@@ -7,12 +7,16 @@ Writing style:
 - Chinese first unless instructed otherwise.
 - Nature-style logic.
 - Materials mechanism first.
-- Short, clear sentences.
+- Natural Chinese scholarly cadence: combine short and detailed sentences as demanded by the science; never cut important evidence merely to make sentences shorter.
 - No audit-note tone.
 - No planning-note tone.
 - Citations must support specific claims.
 - Do not overclaim ML as discovery.
 - Use validation compositions, not old CAND.
+
+## Mandatory seven-dimension polishing rule (2026-11-02)
+
+Follow `local_skills/hea-v7-literature-writing-audit/references/seven_dimension_scientific_polishing_protocol.md` for **every** drafting or polishing request. Read the entire available manuscript to establish problem → method → evidence → interpretation → conclusion first. Only repair real issues in paragraph function, punctuation/filler, logical transitions, claim-to-reference mapping, sentence rhythm, evidence-specific interpretation and repeated defensive language. Do not impose a mechanical one-paragraph rhetorical pattern or rewrite already author-approved claims. If polishing a subsection, deliver the **full revised subsection** first, followed by a few representative contextual before/after comparisons and precisely named remaining evidence gaps. Report dimensions requiring no change honestly. Keep citations/data/units and author-approved scientific judgments; do not alter formal mainline without authorization.
 
 Every section plan must include:
 
