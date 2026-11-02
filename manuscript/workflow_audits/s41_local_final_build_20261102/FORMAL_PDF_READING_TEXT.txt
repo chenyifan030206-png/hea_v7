@@ -1,0 +1,2159 @@
+Graphical Abstract
+Title placeholder
+Author placeholder
+
+Highlights
+Title placeholder
+Author placeholder
+• [Placeholder: Highlight 1]
+• [Placeholder: Highlight 2]
+
+Title placeholder
+Author placeholdera
+a Institution placeholder, Address placeholder, City placeholder, Postcode placeholder, State placeholder, Country placeholder
+
+Abstract
+[Placeholder: Abstract will be drafted after all core sections are complete.]
+Keywords: high-entropy alloy, machine learning, laser cladding, multi-objective screening, 316L stainless steel
+相的形成。此外，相结构并不只受 Al、Ti 含量控制，其他
+组元的比例以及制备工艺的选择同样不可忽略。
+航空航天、能源装备等领域对结构合金的强度和服役
+激光熔覆利用高能激光使送入的合金材料与基板表层
+可靠性提出了较高要求。提高合金强度通常需要增大位错
+局部熔化，熔池凝固后形成与基板冶金结合的沉积层，已用
+运动阻力，然而当强化障碍过强或分布不均时，塑性变形
+于合金涂层制备和表面改性。由于热输入集中、加热和冷
+容易局部集中，材料的延性随之下降。如何在提高强度的
+却速度较快，沉积层中常形成细小的胞状或枝晶组织 [14]。
+同时保持良好的塑性变形能力，一直是结构合金研究关注
+Chao 等 [15] 在 253MA 不锈钢上激光沉积 Al x CoCrFeNi，
+的问题。近年来，研究人员通过调控强化相与基体的相互
+观察到随 Al 含量提高，沉积层由 FCC 转变为 FCC+BCC
+作用，在合金的强塑性协同方面取得了进展。Jiang 等 [1]
+及 BCC 结构，且不同成分的胞状亚结构和热稳定性存在
+在马氏体钢中引入与基体晶格错配极小的高密度纳米析出
+差异。该研究还观察到基板稀释使沉积层 Fe 含量升高、Al
+物，使材料在达到约 2.2 GPa 强度的同时仍保持较好的延
+和 Ni 含量降低，表明名义配比到沉积成分的转移需要核
+性；Li 等 [2] 通过构建层级亚结构，使中锰钢的抗拉强度
+查。此外，高熵合金熔覆层的开裂风险还受合金与基板组
+超过 2.2 GPa，均匀延伸率仍超过 20%。这些研究说明，提
+合影响 [16]。这些因素与合金本身的相结构和凝固组织共
+高位错运动阻力的同时，还需维持合金在后续变形中的加
+同影响力学性能，使熔覆合金的成分设计更加复杂。
+工硬化能力，以延缓应变局部化。要实现这种协调，需要
+对于 Fe–Co–Ni–Cr–Al–Ti 六元体系，可供选择的元素
+对固溶基体、第二相及变形组织进行共同调控，这也对合
+配比十分庞大，逐一进行熔覆制备和性能测试难以有效比
+金体系的成分与组织设计自由度提出了更高要求。
+较不同目标之间的取舍。机器学习可以利用已有材料数据
+高熵合金（high-entropy alloys, HEAs）由多种主要元
+建立成分与性能之间的映射，为候选成分筛选提供依据。
+素共同构成，可通过调整元素种类及配比改变固溶体性质
+Wen 等 [17] 将机器学习代理模型与实验设计相结合，在
+与相组成，具有较大的成分设计空间 [3, 4]。不同组元的原
+Al–Co–Cr–Cu–Fe–Ni 体系中通过 7 轮实验迭代获得了硬
+子尺寸和弹性性质存在差异，在固溶体中产生局部应力场， 度较原始训练集最高值提高约 10% 的合金；Rao 等 [18] 结
+增加位错滑移阻力，从而产生固溶强化作用 [5]。局部化学
+合主动学习、理论计算与实验验证，在数百万种可能成分
+有序及化学与微观组织的异质性能够改变位错运动和变形
+中制备并表征了 17 种新合金，最终发现两种低热膨胀高
+过程中的应变分配，从而影响强度与延性的匹配 [6, 7]。此
+熵 Invar 合金。针对强塑性协同问题，Sohail 等 [19] 利用
+外，适当的析出相可进一步提高强度，部分亚稳合金还可
+领域知识辅助机器学习设计 FeNiCoAlTa 合金，实现了约
+通过变形诱导相变维持塑性 [8, 9]。多种强化与变形机制
+1.8 GPa 的屈服强度和 25% 的均匀延伸率。Liu 等 [20] 建
+使高熵合金具有庞大的性能调控空间，Al/Ti 合金化程度
+立强度和延性预测模型，并结合多目标遗传算法筛选合金
+的变化也会改变相关合金的相组成和力学响应 [10]。因此， 成分，通过激光熔覆及力学测试考察预测与实验性能之间
+合金成分设计需要兼顾强化效果，以及相结构对塑性变形
+的关系。已有研究逐步从单一性能预测发展到多目标筛选，
+的影响。
+但综合不同来源的 HEA/MPEA 数据时，硬度、强度、延
+Fe–Co–Ni–Cr–Al–Ti 是 Al/Ti 调控的典型高熵合金体
+性与相结构标签对应的合金及加工状态并不完全一致。若
+系。Fe、Co、Ni 和 Cr 参与构成主要固溶体，Al 和 Ti 的加
+仅依据某项性能或单一加权得分筛选成分，强化收益、塑
+入则会影响 FCC 基体的稳定性及有序相的形成。Joseph
+性保持和相兼容性之间的取舍，以及模型对候选区域的适
+等 [11] 结合热力学计算与实验研究了 Al–Co–Cr–Fe–Ni–Ti
+用程度，都难以得到充分体现。
+合金中的 γ′ （L12 ）析出强化，发现改变 Al/Ti 比例能够
+针对这些问题，本文基于文献整理的 HEA/MPEA 数
+影响 γ/γ′ 相区及屈服强度。Kaspar 等 [12] 在激光沉积的
+据，建立硬度、强度、延性和相风险相关的六个任务模型，
+Al–Co–Cr–Fe–Ni–Ti 合金中观察到，随着 Al 和 Ti 含量增
+并将任务响应与适用域信息组织为硬度收益（T 1 ）
+、强度阈
+加，凝固组织中出现富 Al、Ti 的 B2 相。Gerdt 等 [13] 进
+值（T 2 ）、延性安全（T 3 ）、相兼容性（T 4 ）和适用域边界
+一步比较了不同相组成合金的拉伸行为，发现 B2 相的形 （T 5 ）五类筛选证据。其中，T 1 –T 4 用于 Pareto 非支配排
+成对其研究样品的延性产生了不利影响。由此可见，Al/Ti
+序，T 5 与不同参考偏好共同用于候选评估。在此基础上获
+配比既关系到 γ′ 相的强化作用，同时也会影响 B2 等竞争
+得四组 Fe–Co–Ni–Cr–Al–Ti 合金成分配比，分别记为 A、
+1. Introduction
+
+B、C 和 D，并采用相同的激光熔覆工艺在 316L 不锈钢基
+板上制备多道多层沉积体。通过 XRD、SEM/EDS、显微
+硬度、室温拉伸及断口观察，比较四组合金的相结构、凝
+固组织、元素分布和强度–延性表现，结合计算筛选结果分
+析合金配比、沉积组织与力学响应之间的关系。
+
+实验验证部分采用四组合金的名义成分配比，在 316L
+不锈钢基板上以相同工艺参数制备多道多层沉积体。通过
+XRD 分析合金的相结构，结合 SEM 观察胞状、枝晶及
+层间凝固组织，并利用 EDS 线扫描和面扫描比较元素的
+宏观分布与局部偏聚特征。显微硬度测试用于评价熔覆层
+的局部抗塑性变形能力，室温拉伸获得屈服强度、抗拉强
+度及断裂工程应变，进一步通过断口 SEM 分析不同合金
+的断裂行为。将四组合金的实验结果与 T 1 –T 5 筛选信息进
+行对照，考察模型预测趋势与实际力学响应之间的一致性，
+并结合相结构、凝固组织和元素分布分析不同合金的强度–
+延性差异。
+
+2. Multi-objective collaborative screening framework
+
+Fe–Co–Ni–Cr–Al–Ti 合金的成分筛选难以依靠硬度或
+强度的单目标排序描述。对于含 Al/Ti 的多主元合金，较
+高的硬度、屈服强度或抗拉强度预测值能够反映一定的强
+化潜力，但并不意味着合金同时具有良好的塑性和相兼容
+3. Materials and Methods
+性。Al/Ti 合金化既可能促进有序相形成并提高强度，也
+会改变竞争相的形成倾向，使强化收益与延性保持之间存
+3.1. Data curation and task definition
+在一定的取舍。此外，HEA/MPEA 数据来源广泛，不同
+数据层决定了模型能够回答什么问题，也限定了模型
+研究中的合金成分、加工状态和测试条件存在差异，部分
+结果的解释边界。本文的机器学习筛选建立在文献来源的
+候选成分还可能处于训练数据覆盖较弱的区域，增加模型
+HEA/MPEA 性能与相信息记录之上。这类材料数据通常
+的外推风险 [21, 22]。以单一性能目标或单一综合分数为主
+存在来源异质、性能缺失和覆盖不均等问题 [25]。不同研
+要依据的机器学习筛选可以快速收缩 HEA 候选空间 [23]， 究中的合金体系、加工状态、测试条件、性能单位和相标
+但对于需要同时考虑强化、延性与相结构的 Fe–Co–Ni– 注方式并不完全一致，原始记录难以直接用于同一预测任
+Cr–Al–Ti 体系，单一性能指标或综合得分难以充分反映
+务。为减少异源数据对模型训练的影响，本文分别整理合
+不同目标之间的取舍。因此，本文将不同任务的预测结果
+金成分、力学性能、相信息及加工和测试条件，将成分统
+作为相互关联但具有独立作用的筛选依据，通过多目标排
+一表示为元素原子分数，并保留原始文献来源、性能标签、
+序与候选审查确定实验合金。这一方法保留了不同性能目
+相标注和加工测试信息。依据不同任务的目标，提取出硬
+标之间的折中关系，也与多目标材料设计中综合考虑多个
+度、屈服强度、抗拉强度和延伸率记录分别用于构建相应
+优化方向的思路一致 [24]。
+性能任务，相信息则以多标签形式保留，用于后续相兼容
+图 1 展示了本文多目标协同筛选与激光熔覆实验验证
+性风险判断。
+的整体流程。计算部分首先整理文献中的 HEA/MPEA 成
+整理后的数据按照筛选目标划分为六个任务数据集，以
+分、
+力学性能、
+相结构以及加工和测试条件，
+形成 HV regres保留各类性能和相信息的独立性。表 1 给出了各任务的样
+sion、HV-high、YS-high、UTS-high、EL-good 和 phase-risk
+本量、标签定义及筛选作用。HV regression 保留硬度的连
+六个任务数据集。针对不同任务的标签特点，构建包含成
+续响应，用于描述候选成分的硬度变化趋势；HV-high 基
+分、元素物理性质、热力学参数、机制相关代理变量和加工
+于同一组硬度记录构建高硬度阈值标签，用于辅助判断强
+测试信息的描述符体系，并分别开展特征筛选与模型训练。 化潜力。YS-high 和 UTS-high 分别对应屈服强度和抗拉
+其中，HV regression 用于预测连续硬度响应，HV-high、 强度的高强度标签，共同支撑强度阈值判断。EL-good 由
+YS-high、UTS-high 和 EL-good 分别提供高硬度、高屈服
+延伸率记录构建，为延性安全筛选提供依据。phase-risk 则
+强度、高抗拉强度和较好延性的阈值判断，phase-risk 则
+保留九类相标签，以多标签形式表征相形成倾向，用于后
+利用多标签相信息表征候选成分的相形成倾向。各任务分
+续相兼容性判断。
+别完成模型比较和评价，最终采用 ExtraTrees 回归模型、
+六个任务分别为后续筛选提供不同的模型响应。HV
+随机森林分类模型及多标签随机森林模型，形成后续候选
+regression 和 HV-high 共同构成硬度收益（T 1 ），YS-high
+筛选所需的预测响应。
+和 UTS-high 对应强度阈值（T 2 ）
+，EL-good 提供延性安全
+六个任务模型的输出进一步归并为五条筛选证据线，分 （T 3 ）信息，phase-risk 对应相兼容性（T 4 ）。适用域边界
+别记为 T 1 –T 5 。其中，HV regression 与 HV-high 共同构成 （T 5 ）不属于上述六个训练任务，而是在候选筛选阶段根据
+，YS-high 和 UTS-high 对应强度阈值（T 2 ）
+， 训练数据的覆盖情况单独评价。
+硬度收益（T 1 ）
+EL-good 提供延性安全（T 3 ）信号，phase-risk 用于评价
+相兼容性（T 4 ）
+。考虑到模型对不同成分区域的预测支持程
+3.2. Descriptor construction and feature subset optimiza度存在差异，本文另外引入适用域边界（T 5 ）
+，用于判断候
+tion
+选成分相对于训练数据覆盖范围的位置。完成任务响应归
+任务标签确定之后，还需要为不同任务构建能够反映
+一化后，对满足成分范围及化学比例约束的 75,885 组 Fe–
+材料物理信息的输入描述符。Fe、Co、Ni、Cr、Al 和 Ti
+Co–Ni–Cr–Al–Ti 名义候选进行多目标比较。T 1 –T 4 作为
+的原子分数确定了候选合金的成分配比，但仅凭元素含量
+四个独立目标参与 Pareto 非支配排序，以保留不同候选
+难以同时反映相选择、晶格畸变、热力学稳定性以及加工
+在强化收益、强度阈值、延性安全和相兼容性方面的优势
+和测试条件带来的差异。Dunn 等 [26] 在材料性能预测研
+与不足。T 5 不参与 Pareto 排序，而是结合不同参考偏好
+究中，将成分和结构信息转化为描述符，并结合特征筛选
+用于后续候选审查。在此基础上，确定四组具有不同筛选
+与模型训练建立预测流程。对于 HEA/MPEA 体系，描述
+特征的合金配比，分别记为 A、B、C 和 D，开展激光熔
+符设计还需要考虑多主元合金的相选择及金属间相形成问
+覆实验验证。
+题。Qi 等 [27] 结合相图和物理信息构建特征，对高熵合金
+2
+
+Fig. 1. Multi-objective collaborative screening and experimental validation framework for Fe–Co–Ni–Cr–Al–Ti alloys. Literature-derived
+HEA/MPEA data are organized into six task-wise datasets and corresponding descriptors. Task-specific surrogate models provide hardness,
+strength, elongation and multilabel phase responses, which are organized into four Pareto objectives (T 1 –T 4 ) and an independent applicabilityboundary evidence line (T 5 ). Pareto non-dominated sorting and reference-profile review guide the selection of four experimental alloys (A–D)
+from 75,885 nominal candidates. The alloys are deposited on 316L stainless steel by laser cladding and evaluated using XRD, SEM/EDS,
+HV0.2, room-temperature tensile testing and fracture-surface SEM. Diagrammatic XRD, EDS and tensile panels illustrate measurement
+types rather than measured data. HEA, high-entropy alloy; MPEA, multi-principal-element alloy; HV, Vickers hardness; YS, yield strength;
+UTS, ultimate tensile strength; EL, elongation; XRD, X-ray diffraction; SEM, scanning electron microscopy; EDS, energy-dispersive X-ray
+spectroscopy.
+Table 1. Task-wise data releases and screening roles used for surrogate modelling.
+
+Task / stream
+
+Records
+
+Target definition
+
+Data type
+
+Screening role
+
+HV regression
+HV-high
+YS-high
+UTS-high
+EL-good
+phase-risk
+
+530
+530
+1,067
+538
+617
+4,957
+
+HV = 94.7–1183.0
+HV ≥ 586
+YS ≥ 1170 MPa
+UTS ≥ 1344 MPa
+EL ≥ 27.5%
+Nine phase labels
+
+Hardness regression
+High-hardness label
+High-yield-strength label
+High-tensile-strength label
+Elongation label
+Multilabel phase evidence
+
+Continuous strengthening signal
+Hardness-threshold evidence
+Strength-threshold evidence
+Strength-threshold evidence
+Ductility-safety evidence
+Phase-compatibility evidence
+
+和 Ω 等变量，为判断固溶体形成倾向和热力学稳定性提供
+参考。机制相关代理描述符围绕 Al/Ti 对相选择的影响设
+置，包括 Al/Ti、Ni/(Al+Ti)、BCC/B2 稳定化倾向、L12
+readiness、B2 risk 和 Laves risk 等变量，用于表征不同成
+分配比下有序相及竞争相的形成倾向。加工和测试条件描
+述符则保留铸造、退火、测试温度及温度缺失标记等信息，
+以记录不同加工和测试状态下的性能差异。
+六个任务共享同一描述符池，但各任务的数据规模和标
+签形式存在差异，因此需要分别进行特征筛选与优化 [29]。
+图 2 中的 O1–O5 对应本文采用的特征构建与筛选操作。
+O1 将共享描述符池整理为任务级特征表。针对采用相关
+性剪枝的任务，本文使用 Spearman 秩相关系数识别高度
+相关的描述符。当任意两个候选描述符 xi 和 x j 的绝对
+
+中的固溶体及金属间相进行分类，并通过特征分析讨论相
+形成倾向。针对激光熔覆合金，Liu 等 [28] 将稀释率和碳
+当量纳入相预测特征，用于描述熔覆工艺和基板对相形成
+的影响。
+图 2 展示了六个预测任务、共享描述符池及任务特异
+特征子集优化之间的关系。六个任务采用相同的底层描述
+符体系，再根据各自的标签特点选择不同的特征子集。描
+述符池主要包括成分、物理性质、热力学、机制相关代理
+变量以及加工和测试条件五类信息。其中，成分描述符包
+含 Fe–Co–Ni–Cr–Al–Ti 的元素原子分数及成分派生变
+量。物理描述符通过元素性质的加权统计量引入原子半径、
+电负性、价电子浓度、熔点、密度、剪切模量和体积模量
+等信息，用于反映与固溶强化、晶格畸变和弹性响应相关
+的元素性质差异。热力学描述符包括构型熵、理想构型熵
+3
+
+high、YS-high、UTS-high 和 EL-good 对应四个二分类任
+务，phase-risk 则用于多标签相风险识别。由于各任务的
+标签形式和评价指标不同，模型比较与选择均在任务内部
+进行，以保留不同性能与相信息的预测特点。
+为兼顾模型预测表现、不同数据划分下的稳定性和特
+征数量，本文采用综合选择分数对各任务的候选特征子集
+与模型组合进行排序。候选组合在三折交叉验证下进行评
+价，综合选择分数定义为
+S selection = M primary − 0.15 σseeds + 0.02 Bparsimony
+
+其中，M primary 为任务主评价指标在不同随机种子下的平均
+值，σseeds 表示该指标随随机种子变化的波动程度，Bparsimony
+为特征简洁性奖励。综合选择分数以模型的主评价指标为
+主要依据，同时对划分稳定性和输入特征数量进行小权重
+修正，减少有限样本条件下由随机划分或过多冗余特征造
+成的模型选择偏差。
+对于每组候选模型与特征子集，本文分别在两个固定
+随机种子下进行三折交叉验证，并汇总各折的折外预测
+(k)
+（out-of-fold，OOF），计算对应的主评价指标 Mprimary
+。跨
+随机种子的主指标均值为
+
+Fig. 2. Task-adapted descriptor construction and feature subset optimization for surrogate modelling. Six modelling tasks are mapped to
+a shared hierarchical descriptor pool and then to task-specific frozen
+feature subsets. The descriptor hierarchy encodes composition descriptors, physical-property descriptors, thermodynamic descriptors,
+mechanism-proxy descriptors and processing/testing context descriptors. O1, task-wise descriptor table assembly from the common
+descriptor pool; O2, Spearman correlation pruning with τ = 0.95;
+O3, Spearman correlation pruning with τ = 0.975; O4, ExtraTrees
+importance ranking; O5, GA-style multi-objective pilot search considering importance rank, descriptor-group coverage and parsimony.
+The final boxes indicate the retained feature numbers used for each
+surrogate-modelling task.
+
+1 X (k)
+M
+,
+K k=1 primary
+K
+
+M primary =
+
+(3)
+
+其中 K = 2。不同随机种子之间的指标波动由标准差表示：
+v
+u
+t
+K
+2
+1 X  (k)
+σseeds =
+Mprimary − M primary .
+(4)
+K − 1 k=1
+特征简洁性奖励根据候选特征子集包含的特征数量计算：
+
+Spearman 秩相关系数满足
+|r s (xi , x j )| > τ,
+
+(2)
+
+Bparsimony =
+
+(1)
+
+则将其视为高度相关的特征对，并在筛选过程中保留更
+适合当前任务的特征。其中，r s (xi , x j ) 为两个描述符在对
+应任务数据集上的 Spearman 秩相关系数，τ 为相关性剪
+枝阈值。O2 和 O3 分别采用 τ = 0.95 和 τ = 0.975 的剪
+枝设置，用于减少同源统计量及高度相关描述符的重复输
+入。O4 根据 ExtraTrees 的特征重要性排序选择特征。O5
+用于 EL-good 任务，采用 GA-style multi-objective pilot
+search，综合考虑特征重要性排名、描述符组覆盖和特征
+数量，对候选特征组合进行多目标筛选。
+六个任务最终保留的特征数量及筛选方法有所不同。
+HV regression 和 HV-high 根据 ExtraTrees 特征重要性
+排序，分别保留 50 和 120 个特征，用于预测连续硬度响
+应和高硬度阈值。YS-high 和 UTS-high 采用 τ = 0.95 的
+Spearman 相关性剪枝，分别保留 135 和 137 个特征。ELgood 经过 GA-style multi-objective pilot search，最终保留
+62 个特征，以控制延性分类任务的输入维度。phase-risk
+采用 τ = 0.975 的 Spearman 相关性剪枝，保留 148 个特
+征，用于多标签相风险预测。各任务的特征子集确定后，
+在后续代理模型训练和候选成分预测中保持不变。
+3.3. Surrogate-model development and evaluation
+完成各任务的特征子集选择后，本文分别训练并比较
+相应的代理模型。HV regression 用于连续硬度预测，HV-
+
+(5)
+
+其中 Nfeat 为候选特征数量。当不同模型组合的主评价指标
+接近时，较小的特征子集能够获得更高的简洁性奖励。
+不同任务采用与标签类型相对应的主评价指标。HV
+regression 使用决定系数 R2 评价连续硬度的预测效果：
+Pn
+2
+j=1 (y j − ŷ j )
+2
+R = 1 − Pn
+,
+(6)
+2
+j=1 (y j − ȳ)
+其中 y j 、ŷ j 和 ȳ 分别为观测硬度、折外预测硬度和观测硬
+度均值。
+HV-high、YS-high、UTS-high 和 EL-good 均为阈值型
+分类任务，采用 PR-AUC 作为主评价指标。本文按照平均
+精度（average precision）的形式计算 PR-AUC：
+PR-AUC =
+
+T
+X
+
+(Rm − Rm−1 ) Pm ,
+
+(7)
+
+m=1
+
+其中 T 为 precision–recall 曲线上的有效操作点数量，Pm
+和 Rm 分别为第 m 个阈值操作点的精确率和召回率，其计
+算方式为
+Pm =
+
+4
+
+1
+,
+Nfeat
+
+TPm
+,
+TPm + FPm
+
+Rm =
+
+TPm
+.
+TPm + FNm
+
+(8)
+
+相较于总体准确率，PR-AUC 能够更直接地反映不同概率
+阈值下的正类识别表现，适合评价高硬度、高强度及较好
+延性等正类比例不均衡的分类任务 [30]。
+phase-risk 包含多个可以同时出现的相标签，因此采用
+micro-averaged PR-AUC 作为主评价指标。计算时，将全部
+样本在各相标签上的分类结果汇总，得到整体的 precision–
+recall 响应：
+
+3.4. Candidate prioritization and validation-composition
+selection
+
+(k)
+Mprimary
+= micro-PR-AUC(k)
+
+=
+
+T 
+X
+
+micro
+.
+− Rmicro
+Rmicro
+m
+m−1 Pm
+
+(9)
+
+m=1
+
+其中 T 为 micro-averaged precision–recall 曲线上的有效
+操作点数量。第 m 个操作点的精确率和召回率分别为
+PL
+ℓ=1 TPℓ,m
+=
+Pmicro
+(10)
+PL
+.
+m
+TP
+ℓ,m + FPℓ,m
+ℓ=1
+PL
+ℓ=1 TPℓ,m
+micro
+Rm = PL
+(11)
+.
+ℓ=1 TPℓ,m + FNℓ,m
+其中 L 为相风险标签数量，TPℓ,m 、FPℓ,m 和 FNℓ,m 分别为
+第 ℓ 个相标签在第 m 个阈值操作点下的真正例、假正例和
+假负例。
+候选模型的设置考虑了不同任务的标签特点和预测形
+式。对于连续硬度预测，
+本文比较了 Ridge、ElasticNet、random forest、ExtraTrees、HistGradientBoosting、K-nearest
+neighbors 和 support vector regression 七种模型。四个阈
+值型分类任务采用相同的候选模型池，包括 random forest、ExtraTrees、GradientBoosting、SVC、L2-regularized
+logistic regression、linear SVC、K-nearest neighbors 和
+Gaussian naive Bayes。phase-risk 涉及九类可以同时出现
+的相标签，因此采用 one-vs-rest 多标签分类策略，分别
+比较以 ExtraTrees、random forest、K-nearest neighbors、
+logistic regression、linear SVC 和 Gaussian naive Bayes 为
+基础分类器的模型表现。
+图 3 展示了六个任务的模型比较结果及最终入选模
+型。其中，HV regression 选择 ExtraTrees regressor，HVhigh、YS-high、UTS-high 和 EL-good 均采用 randomforest classifier。对于 phase-risk，one-vs-rest random forest
+（ovr-RF）最终胜出。从模型比较结果来看，树集成模型在
+处理描述符与预测目标之间的非线性关系及特征交互时表
+现出一定优势 [31, 32]。
+完成模型比较后，本文进一步开展模型族敏感性检查，
+以入选模型为基准，引入树数量更高的 ExtraTrees 变体作
+为对照，考察模型选择结果对候选模型族变化的敏感性。
+所有冻结模型均先采用中位数填补缺失值，再输入相
+应的估计器。由于入选的树集成模型对特征尺度不敏感，
+建模过程中未增加额外的标准化步骤。HV regression 采用
+三折 K-fold 交叉验证生成折外预测，评价连续硬度响应的
+拟合效果；四个二分类任务则采用三折分层交叉验证，以
+保持不同数据划分中的类别比例相对稳定。phase-risk 使
+用 one-vs-rest random forest 多标签分类器，分别输出九
+类非互斥相标签的预测概率。四个阈值型分类任务同样保
+留模型的概率输出，用于评价候选成分满足相应性能阈值
+的可能性。表 2 列出了六个任务最终入选的代理模型及其
+关键参数。
+5
+
+在多主元合金的机器学习辅助设计中，将材料物理判据
+和成分先验知识引入虚拟空间构建，可以有效缩小高维成
+分搜索范围，提高后续预测与候选筛选的计算效率 [33, 34]。
+针对 Fe–Co–Ni–Cr–Al–Ti 体系，本文以 Fe、Co、Ni 和 Cr
+的主元素配比为基础，结合 Al、Ti 对有序相形成及竞争
+相稳定性的影响，设置各元素的含量范围，并通过 Al+Ti、
+Al/Ti 和 Ni/(Al+Ti) 三项组合约束控制合金化程度与元
+素比例。
+采用 1 at.% 的离散步长枚举六元合金成分，Fe、Co、
+Ni、Cr、Al 和 Ti 的初始范围分别为 18–30、15–28、20–38、
+10–24、3–10 和 1–8 at.%。所有成分均满足原子分数之和为
+100 at.%，同时限定 Al+Ti 为 4–14 at.%、Al/Ti 为 0.5–4.0、
+Ni/(Al+Ti) 为 2.0–7.0，且 Fe+Co+Ni+Cr 总量不低于 82
+at.%。依据上述条件，共获得 75,884 组满足约束的六元
+合金成分，额外纳入等原子比 Fe25Co25Ni25Cr25 四元参
+照成分后，初始候选库包含 75,885 条唯一成分记录。针
+对实验设计，进一步考察 Fe 18–28 at.%、Co 15–25 at.%、
+Ni 23–36 at.%、Cr 14–24 at.%、Al 4–10 at.% 和 Ti 2–8
+at.% 的较窄化学窗口，其中 Al+Ti 为 6–14 at.%、Al/Ti 为
+0.5–4.0、Ni/(Al+Ti) 为 2.0–5.0，对应的 Fe+Co+Ni+Cr
+总量为 86–94 at.%。按照这些边界统计，初始候选库中共
+有 30,271 组六元成分满足较窄窗口条件。该窗口用于成
+分范围审查，四组验证成分从完整候选库中按验证角色选
+取。其中，D 组的 Ni/(Al+Ti) 为 34/6 ≈ 5.67，位于较窄
+窗口之外，保留为延性保持验证成分。
+对初始候选库中的每组名义成分，按照前述特征构建
+方法计算六个机器学习任务所需的描述符，并提取冻结模
+d
+型在零稀释条件下的预测响应，包括连续硬度预测值 HV、
+高硬度阈值概率 pHV 、屈服强度与抗拉强度阈值概率 pYS
+和 pUTS 、延性安全概率 pEL ，以及由多标签相预测汇总的
+相风险惩罚 qphase 。各项预测响应分别采用经验百分位秩
+进行归一化：
+rankavg (xi )
+R(xi ) =
+,
+(12)
+N
+其中，xi 为候选 i 的某项预测响应，N = 75 885 为候选库
+中的记录数，rankavg 表示对相同数值赋予平均秩的排序运
+算。根据各任务在候选评价中的作用，将式 (12) 的归一化
+结果组合为四项目标指标：
+d i ) + R(pHV,i )
+R(HV
+,
+2
+R(pYS,i ) + R(pUTS,i )
+T 2,i =
+,
+2
+T 3,i = R(pEL,i ),
+T 1,i =
+
+(13)
+
+T 4,i = 1 − R(qphase,i ).
+式 (13) 中，T 1 综合连续硬度预测与高硬度阈值概率，T 2
+汇合屈服强度和抗拉强度的阈值响应，T 3 采用 EL-good
+分类概率表征延性安全倾向，T 4 通过相风险惩罚的反向
+百分位秩计算相兼容性得分。四项目标均采用得分越高
+越有利的评价方向。模型适用域支持程度定义为第五项指
+标 T 5 ，根据 in-domain、near-domain、out-of-domain 和
+extreme-OOD 四类状态，分别赋值为 1.00、0.75、0.35 和
+0.05，其他未分类状态赋值为 0.40。
+
+ + 9  U H J U H V V L R Q
+     
+
+     
+
+    
+
+     
+
+     
+
+     
+
+     
+
+     
+
+     
+     
+
+ 6 H O H F W L R Q  V F R U H
+
+ 6 H O H F W L R Q  V F R U H
+
+     
+
+    
+     
+
+    
+
+     
+
+    
+
+     
+     
+
+     
+
+    
+     
+
+    
+
+     
+
+     
+
+    
+     
+
+    
+
+    
+
+    
+
+     
+
+     
+
+    
+
+    
+
+    
+
+ < 6  K L J K
+
+ 6 H O H F W L R Q  V F R U H
+
+    
+
+ + 9  K L J K
+
+     
+
+     
+
+    
+ ( 7
+
+ + *
+
+ 5 )
+
+ %
+
+ 1
+ H W
+ . 1  D V W L F 1
+ ( O
+
+ H
+
+ J
+ 5 L G
+
+ 5 )
+
+ 5
+ 6 9
+
+ 0
+
+ * %
+
+ ( 7
+
+ 8 7 6  K L J K
+
+ 
+ &
+ &
+ 6 9  5 H J  /  L Q 6 9
+ /
+ / R J
+
+ 1
+
+ . 1
+
+ 5 )
+
+ %
+
+ * 1
+
+ ( 7  J  /   6 9 &
+ 5 H
+ / L Q
+ / R J
+
+ &
+
+ 0
+
+ 6 9
+
+ * %
+
+ ( /  J R R G
+
+ 1
+
+ . 1
+
+ %
+ * 1
+
+ S K D V H  U L V N
+
+    
+     
+
+     
+
+     
+     
+
+    
+
+     
+
+     
+
+     
+
+   
+
+     
+
+    
+     
+
+    
+
+ 6 H O H F W L R Q  V F R U H
+
+ 6 H O H F W L R Q  V F R U H
+
+    
+     
+
+     
+     
+
+    
+    
+
+     
+
+    
+
+ 6 H O H F W L R Q  V F R U H
+
+    
+
+     
+
+    
+
+     
+
+     
+
+    
+
+     
+
+   
+
+     
+
+     
+
+   
+
+    
+
+    
+ 5 )
+
+ * %
+
+ 0
+
+ ( 7
+
+ 
+ &
+ &
+ 6 9  5 H J  /  L Q 6 9
+ /
+ / R J
+
+ 1
+ . 1
+
+     
+
+    
+
+     
+
+ 5 )
+
+ %
+ * 1
+
+ 0
+
+ * %
+
+ ( 7
+
+ 
+ &
+ 6 9  5 H J  /
+ / R J
+
+ 1
+
+ . 1
+
+ 6 9
+ / L Q
+
+ &
+
+ %
+
+ * 1
+
+   
+     
+
+ 5 )
+
+ 
+ R Y U
+
+ ( 7
+
+ 
+ R Y U
+
+ . 1
+
+ 
+ R Y U
+
+ %
+ &
+ 5 H J
+  * 1
+ Q 6 9
+ / R J
+  / L
+ R Y U
+ R Y U
+
+ 1
+ 
+ R Y U
+
+Fig. 3. Task-wise benchmark comparison for surrogate-model selection. Bars show the selection scores computed under the same benchmark
+protocol on task-specific feature subsets. Red bars indicate the selected surrogate models used for downstream evidence-line construction,
+whereas grey bars indicate comparator models in the task-specific model pools. The phase-risk panel reports micro-averaged PR-AUC-based
+selection scores for one-vs-rest multilabel classifiers. RF, random forest; ET, ExtraTrees; HGB, HistGradientBoosting; GBM, GradientBoosting; LogReg-L2, L2-regularized logistic regression; SVC, support-vector classifier; KNN, k-nearest neighbors; GNB, Gaussian naive Bayes;
+ovr, one-vs-rest.
+Table 2. Selected task-wise surrogate models used for downstream evidence-line construction.
+
+Task
+
+Output
+
+Records
+
+Features
+
+HV regression
+HV-high
+YS-high
+UTS-high
+EL-good
+phase-risk
+
+Reg.
+Binary
+Binary
+Binary
+Binary
+Multilabel
+
+530
+530
+1,067
+538
+617
+4,957
+
+50
+120
+135
+137
+62
+148
+
+Selected model and key parameters
+ET regressor, n = 140, min leaf 1, no bootstrap
+RF classifier, n = 120, balanced
+RF classifier, n = 120, balanced
+RF classifier, n = 120, balanced
+RF classifier, n = 120, balanced
+ovr-RF classifier, n = 100, balanced
+
+Full comparator sets used for benchmark selection are shown in Fig. 3. RF, random forest; ET, ExtraTrees; ovr, one-vs-rest.
+
+以 T 1 –T 4 为目标，对全部候选成分进行 Pareto 非支配
+排序。对于任意两个候选 a 和 b，若 T k (a) ≥ T k (b) 对所有
+k = 1, . . . , 4 均成立，且至少一项目标满足 T k (a) > T k (b)，
+则认为候选 a 支配候选 b。按照这一判据，依次提取前三
+层非支配前沿，分别赋予 Pareto rank 0、1 和 2，其余候
+选统一标记为 rank 3。该排序方式根据硬度收益、强度阈
+值、延性安全与相兼容性的综合响应建立候选优先级，T 5
+则在后续评分中提供模型适用域信息。
+在 Pareto 排序基础上，进一步设置五组参考剖面（reference profiles）
+，以比较不同设计偏好下的候选响应。Bal6
+
+anced strong-tough 侧重各项性能和相兼容性的均衡表现；
+high-strength 提高硬度及强度指标的权重；ductility-safe
+和 phase-safe 分别强调延性安全与相兼容性；boundaryexploration 则提高适用域指标的权重。五组参考剖面在
+T 1 –T 5 上的权重分配如表 3 所示。
+对于候选 i，其在参考剖面 p 下的综合评分定义为：
+!
+5
+X
+T k,i
+S i,p =
+− Pi ,
+(14)
+w p,k T k,i + 0.03 min
+k
+w p,k
+k=1
+式 (14) 中，w p,k 为参考剖面 p 对指标 T k 的权重，Pi 为综
+
+Table 3. Weight coeﬀicients of the five screening indicators for different reference profiles.
+
+Reference profile
+
+T1
+
+T2
+
+T3
+
+T4
+
+T5
+
+Balanced strong-tough
+High-strength
+Ductility-safe
+Phase-safe
+Boundary-exploration
+
+0.28
+0.38
+0.22
+0.22
+0.26
+
+0.24
+0.26
+0.18
+0.18
+0.20
+
+0.22
+0.12
+0.32
+0.18
+0.18
+
+0.18
+0.16
+0.18
+0.32
+0.16
+
+0.08
+0.08
+0.10
+0.10
+0.20
+
+合惩罚项。评分由加权响应、最小相对得分修正和综合惩
+罚构成，分别反映参考剖面的目标侧重、各评价维度的共
+同表现以及化学成分和适用域条件对候选优先级的影响。
+化学成分惩罚 Ci 根据元素比例相对于参考窗口的偏离
+幅度计算。Al+Ti、Ni/(Al+Ti) 和 Al/Ti 的参考窗口分别
+设为 10–14 at.%、2.0–3.2 和 0.6–1.5，对应的基础惩罚系
+数为 0.25、0.25 和 0.20；当 Fe+Co+Ni+Cr 低于 82 at.%
+时，将不足量除以 82，再乘以 0.20 计入惩罚。对于取值 x
+和参考窗口 [l, h]，归一化偏离量定义为
+(
+max(l − x, 0)
+d(x; l, h) = min 1,
+max(|l|, 1)
+(15)
+)
+max(x − h, 0)
++
+.
+max(|h|, 1)
+
+3.5. Laser-cladding validation and characterization
+选取 A、B、C 和 D 四组 Fe–Co–Ni–Cr–Al–Ti 名义成
+分开展激光熔覆实验，各元素的原子百分含量如表 4 所示。
+四组合金的元素原子分数之和均为 100 at.%。
+Table 4. Nominal chemical compositions of the four validation alloys
+(at.%).
+
+Alloy
+
+Fe
+
+Co
+
+Ni
+
+Cr
+
+Al
+
+Ti
+
+A
+B
+C
+D
+
+22
+25
+24
+20
+
+21
+19
+20
+16
+
+32
+23
+23
+34
+
+16
+23
+23
+24
+
+4
+4
+4
+4
+
+5
+6
+6
+2
+
+采用尺寸为 200 × 200 × 5 mm 的 316L 不锈钢板作为
+基板，通过激光熔覆制备多道多层合金沉积体。四组合金
+采用相同的设定工艺参数，激光功率为 1800 W，扫描速
+度为 5 mm/s，熔覆 3 层，熔覆层厚度 ≥ 6 mm。熔覆完
+Pi = 0.12Ci + pAD,i + 0.10Igate,i + 0.05mi ,
+(16)
+成后，分别从沉积体截取用于相结构分析、截面组织观察、
+pAD,i 为适用域惩罚，
+对 in-domain、
+near-domain、 显微硬度测量及室温拉伸测试的试样；组织与硬度测试位
+式 (16) 中，
+置以沉积体中间区域为主。
+out-of-domain 和 extreme-OOD 分别赋值 0、0.03、0.08 和
+采用 X 射线衍射（XRD）分析沉积态合金的相结构。
+0.18，其他未分类状态赋值为 0.08；Igate,i 为竞争相风险预
+测试使用
+Cu Kα 辐射，管电压和管电流分别设为 40 kV 和
+警指示量，出现预警时取 1；mi 为缺失评价指标的数量。
+40
+mA，2θ
+扫描范围为 10◦ –90◦ ，扫描步长约为 0.01945◦ 。
+根据综合评分对每个参考剖面内的候选进行降序排列，确
+依据衍射峰的位置及峰形比较四组合金的相组成和衍射特
+定相应的 profile rank。75,885 条候选记录分别对应五组剖
+征。
+面评分，共形成 379,425 条 candidate–profile 记录。
+截面组织采用光学显微镜（OM）和扫描电子显微镜
+采用随机权重扰动评价参考剖面排序的稳定性。以表 3
+（SEM）观察。试样经机械研磨、抛光后，使用盐酸与硝酸
+中的初始权重为基准，对五个指标分别施加 0.8–1.2 倍的
+按体积比 3:1 配制的腐蚀液处理，每次腐蚀 30 s，共进行
+随机扰动，再将权重归一化至总和为 1。每次扰动后，按
+两次。观察位置包括熔池边界、层间重熔区域及中间层代
+照新的加权响应与式 (16) 的固定惩罚项计算扰动评分：
+表区域，重点记录胞状、柱状和枝晶组织的形貌及空间分
+5
+布。
+X
+(b)
+e(b)
+S i,p
+=
+w
+T
+−
+P
+,
+(17)
+采用配备能量色散 X 射线谱仪（EDS）的 SEM 分析
+k,i
+i
+p,k
+k=1
+Fe、Co、Ni、Cr、Al 和 Ti 的元素分布，并结合面扫描与
+线扫描比较沉积体不同位置的成分变化。B、C 和 D 合金
+其中，e
+w(b)
+p,k 为第 b 次扰动后归一化的权重。按式 (17) 对
+在中间层约 50 倍视野下进行横向线扫描，用于观察熔覆
+候选降序排序。每组参考剖面重复 200 次，随机种子设为
+区沿截面方向的元素分布；A 合金采用涂层至过渡区的纵
+20260514。统计各候选进入前 20、前 50 和前 100 名的频
+向线扫描表征成分转移。在胞状和枝晶组织清晰的代表区
+率，并计算排名中位数和四分位距。进一步计算权重扰动
+域，进一步开展局部面扫描及短距离线扫描，比较胞内与
+下的共识得分：
+胞间区域的元素富集特征。
+采用维氏显微硬度试验测量沉积体中间区域的局部硬
+cons
+Ci,p
+= f20 + 0.5 f50 + 0.25 f100 ,
+(18)
+度，试验载荷为 0.2 kgf（1.961 N），记为 HV0.2。以经质
+量检查的有效压痕为统计单位，按合金分别计算算术平均
+其中，fn 表示候选进入前 n 名的频率。最终结合式 (14) 的
+硬度和样本标准差，并记录各组有效压痕数量。
+参考剖面评分、式 (18) 的共识得分、Pareto rank 及成分
+室温拉伸试样采用线切割加工为狗骨状，试样厚度为
+差异，确定 A–D 四组承担不同验证角色的名义合金成分。 1.5 mm、截面宽度为 2 mm，拉伸速度为 0.8 mm/min。记
+按照式 (15) 计算三项比例偏离后，将各项加权求和，并将
+化学惩罚截断至 [0, 1]。综合惩罚进一步表示为：
+
+7
+
+、
+录工程应力–应变曲线，以 0.2% 规定塑性延伸强度（Rp0.2 ）
+抗拉强度（UTS）和断裂工程应变评价合金的拉伸响应。
+试验后采用 SEM 观察断口整体形貌和局部断裂特征，并
+结合应力–应变曲线比较各合金的变形与失效行为。
+
+Al/Ti 派生参数，性能记录覆盖硬度、强度和延性任务的
+主要响应区间，相标签数据保留固溶体、有序相及金属间
+相的共现信息。鉴于此，本文采用分任务建模的方法，更
+充分地利用具有不同实测标签的合金记录，使后续筛选能
+够在共同的化学成分空间中分别评价强化潜力、延性表现
+和相兼容性。
+
+4. Results and Discussion
+4.1. Data adequacy and task-role support
+Fe–Co–Ni–Cr–Al–Ti 合金设计需要同时考虑力学性能、
+相兼容性及 Al/Ti 合金化的影响。文献中合金的成分、加
+工状态和测试条件往往存在差异，硬度、强度、延性与相
+结构数据缺乏完整的对应关系。相关材料信息学研究指出，
+样本规模有限、数据来源异质及性能标签缺失是影响材料
+机器学习建模的重要因素 [35, 36]。因此，本文将文献记录
+整理为面向不同预测目标的任务数据集，在统一成分描述
+的基础上分别保留各类性能与相结构信息。图 4 从成分覆
+盖、力学性能分布和相标签组成三个方面展示数据集的主
+要特征及其对后续多目标筛选的支持情况。
+图 4a 将六个预测任务的成分记录投影到平行坐标成分
+描述符空间中，涵盖 Fe、Co、Ni、Cr、Al 和 Ti 的元素含
+量，以及 Al+Ti、Al/Ti 和 Ni/(Al+Ti) 等与合金化程度有
+关的组合参数。各任务记录在 Fe–Co–Ni–Cr 主元素空间
+内形成较宽覆盖，同时在 Al、Ti 和 Al+Ti 方向上保留明
+显的变化范围，说明数据集能够支撑从基体成分到 Al/Ti
+调控路径的联合分析。不同任务的中位轨迹和分位覆盖区
+间显示，硬度、强度、延性和相风险任务成分截面不完全
+相同。
+如图 4b 所示，力学性能数据呈现出典型的宽分布和
+高值尾部特征。硬度数据集包含 530 条记录，覆盖 94.7–
+1183.0 HV，从低硬度区延伸至高硬度尾部，其中 159 条
+达到 586 HV 的高硬度阈值，占总数的 30.0%。屈服强度
+和抗拉强度数据集分别包含 1067 和 538 条记录，其响应
+同样从低强度区延伸至高强度尾部，在 1170 MPa 和 1344
+MPa 的工作阈值附近仍有样本分布，两项高强度任务的正
+例比例均约为 30%。延性数据集包含 617 条记录，延伸率
+覆盖低、中、高不同塑性水平，在 27.5% 的工作阈值附近
+仍有样本分布。这些结果表明，现有数据保留了较大的力
+学性能变化范围，同时为高硬度与高强度区间提供了一定
+数量的观测样本。不同性能的分布特点使各任务具有相应
+的筛选作用：连续硬度预测用于描述强化水平的变化，高
+硬度与高强度分类关注性能分布中的高值区间，而延性分
+类则用于判断候选成分的塑性表现，为后续多目标筛选提
+供依据 [37, 38]。
+相标签数据进一步反映出多主元合金相组成信息的多
+样性与不均衡性。图 4c 显示，SS、BCC、FCC 和 IM 是相
+风险数据集中出现频次较高的标签，分别包含 4090、2465、
+2106 和 1616 条记录；相比之下，B2、Laves、L12 和 Sigma
+等有序相或金属间相标签的正例较少，分别为 448、207、
+176 和 64 条。圆环外侧反映各相标签的出现规模，内部
+连线展示同一记录中不同相标签的共现关系。该结构说
+明相风险数据具有明显的多标签特征，对于含 Al/Ti 的
+Fe–Co–Ni–Cr 体系，这种标签结构有助于在筛选阶段同时
+追踪固溶体相兼容性、有序相形成潜力和金属间相形成风
+险 [39, 40]。
+综合图 4 可以看出，本研究的数据集满足后续多目标
+筛选的输入需求：成分描述符覆盖 Fe–Co–Ni–Cr 基体和
+8
+
+4.2. Feature-optimized surrogate performance and final
+out-of-fold diagnostics
+从数据覆盖进入候选优先级排序，关键在于把异质文献
+记录转化为稳定的 task-wise model responses。Fe–Co–Ni–
+Cr–Al–Ti 候选筛选同时依赖 hardness-benefit、strengththreshold、ductility-safety 和 phase-compatibility 四类响
+应，单一模型分数难以表达这些筛选角色之间的差异。近
+期 materials ML 研究强调，literature-derived datasets 中
+的样本规模、划分方式、响应尾部和特征冗余会共同影响
+模型在材料筛选中的可迁移性，交叉验证诊断和特征选择
+因而成为小样本材料建模的重要环节 [41, 42, 43]。本文将
+六条 surrogate task lines 组织为面向 T 1 –T 4 的 response
+layer：HV regression 和 HV-high 承担 hardness-benefit
+response，YS-high 和 UTS-high 承担 strength-threshold
+response，EL-good 承担 ductility-safety response，phaserisk 承担 phase-compatibility response。
+Fig. 5 显示，feature engineering 在六条 task line 中均
+提高了 OOF primary metric，并形成了与任务角色相对应
+的增益结构。HV regression 在保留 50/180 个 descriptors
+后，R2 由 0.787 提升至 0.811，说明连续硬度响应的主要变
+化可以由较紧凑的描述符子集表达；HV-high 的 PR-AUC
+从 0.931 提升至 0.943，表明高硬度阈值在原始表征中已有
+较强可分性，特征优化进一步稳定了该阈值响应。YS-high
+和 UTS-high 的 PR-AUC 分别由 0.833 和 0.827 提升至
+0.866 和 0.860，是最显著的两组增益，说明强度阈值标签对
+描述符冗余、共线结构和上下文变量更敏感，经过筛选后的
+135 和 137 个 descriptors 更集中地保留了高强响应所需
+的信息。EL-good 以 62/180 个 descriptors 获得 PR-AUC
+从 0.834 到 0.852 的提升，显示延性安全信号可以在压
+缩后的 task-specific representation 中保持可用分类边界。
+phase-risk 的 micro PR-AUC 从 0.924 提升至 0.932，同时
+保留 148/179 个 descriptors；较高保留比例与 multilabel
+phase response 的信息需求一致，因为该任务需要同时
+追踪 solid-solution labels、ordered-phase opportunity 和
+intermetallic-risk signals。类似的 HEA phase prediction
+和 descriptor-based phase mapping 研究也显示，面向相
+结构或相稳定性任务的特征筛选能够降低输入复杂度，并
+提高模型精度和物理可读性 [44, 40, 45]。
+Fig. 6(a1) 进一步给出了 HV regression 的最终 OOF
+诊断。拟合点在主体区间内沿 y = x 附近分布，残差主要
+集中在零附近，说明模型捕捉了硬度响应的主要连续变化。
+该任务达到 R2 = 0.811、MAE = 59.5 HV、RMSE = 92.4
+HV 和 Spearman ρ = 0.907，其中较高的 rank correlation
+对候选排序尤其重要。图中高 HV 区域的样本密度较低，少
+量高硬度样本出现较大的负 residual，显示硬度尾部仍然
+是连续回归的敏感区域。Fig. 6(a2) 中的 HV-high 对这一
+尾部区域形成互补。该任务取得 PR-AUC = 0.943、ROCAUC = 0.967 和 F1-score = 0.858；在 threshold = 0.5 下，
+precision = 0.903、recall = 0.818，confusion matrix 显示
+高硬度正类中的 82% 被识别。连续硬度排序和高硬度阈
+
+Fig. 4. Dataset coverage and task-role support for Fe–Co–Ni–Cr–Al–Ti alloy screening. (a) Parallel-coordinate representation of task records
+across elemental concentrations and Al/Ti-derived composition descriptors. Thin trajectories denote individual records, shaded regions
+indicate task-level coverage, and bold curves summarize task-wise central trends. (b) Violin and strip distributions of the mechanical responses
+used to define hardness, strength, and ductility task lines; dashed lines mark the working thresholds for HV-high, YS-high, UTS-high, and
+EL-good. (c) Phase-label coverage in the phase-risk dataset. The outer ring reports the size of each phase label, internal links indicate label
+co-occurrence within multilabel records, and the inset summarizes positive-record counts for the phase labels.
+
+0.778；YS-high 的对应指标分别为 0.866、0.935 和 0.792，
+precision 为 0.811，recall 为 0.773。两条 strength-related
+task lines 在 ROC space 中具有清晰分离度，PR curves
+在高 recall 区域逐渐下降，说明扩大高强候选召回时会引
+入更多低置信 positive predictions。这样的响应结构适合
+
+值判别共同构成 T 1 hardness-benefit evidence，使后续候
+选筛选能够同时利用硬度趋势和高硬度概率。
+Fig. 6(b1,b2) 展 示 了 strength-threshold responses。
+UTS-high 的 PR-AUC、ROC-AUC 和 F1-score 分别为
+0.860、0.923 和 0.805，precision 和 recall 分别为 0.834 和
+9
+
+和抗拉强度的 paired strength-threshold evidence，T 3 引
+入 ductility-safety response，T 4 组织 phase-compatibility
+response。高硬度尾部残差、EL-good 的校准过渡区和低
+频 phase-label response 勾勒出后续候选审查中的敏感区
+域。这一 response profile 为 candidate-space analysis 提
+供模型基础，使多目标候选筛选能够围绕强化收益、延性
+安全、相兼容性和适用域边界展开。
+
+Fig. 5. Feature-optimization gain in the task-wise surrogate response
+layer. Each horizontal bar is decomposed into the FS0 primary metric and the OOF gain obtained after feature engineering. Numbers
+inside the bars indicate the descriptor reduction from the FS0 feature
+pool to the task-specific feature subset. HV regression is evaluated
+by R2 , the binary threshold tasks by PR-AUC, and the multilabel
+phase-risk task by micro PR-AUC.
+
+进入候选优先级排序和候选集收敛。UTS-high 与 YS-high
+分别从抗拉强度和屈服强度两个方向刻画高强标签，共同
+形成 T 2 paired strength-threshold evidence。
+Fig. 6(c) 给出了 EL-good 的 ductility-safety response。
+该任务达到 PR-AUC = 0.852、ROC-AUC = 0.865、F1score = 0.787 和 positive-label recall = 0.816，说明模型对
+潜在 ductility-safe samples 具有较好的识别敏感性。Confusion matrix 中 negative class 有 26% 被判为 positive，
+Brier score = 0.149，表明 EL-good 在负类排除和概率校
+准方面仍存在更宽的过渡区。该结果与 HEA 中 strength–
+ductility response 的材料本质一致：合金成分调控相稳定
+性和变形机制，多尺度异质组织进一步改变加工硬化与
+局部塑性分配，在 literature-derived records 中，processing/testing context 会把这些材料差异投射为更分散的延
+性标签边界 [9, 46, 47]。由此，EL-good 在本文中作为 T 3
+ductility-safety evidence，用于为高强候选引入安全侧约
+束。
+Fig. 6(d) 展示了 phase-risk 的 multilabel OOF 诊断。
+Micro-average PR-AUC 和 ROC-AUC 分别达到 0.932 和
+0.975，
+说明模型能够在整体层面区分主要 phase-label combinations。Label-wise PR-AUC 呈现出与 label prevalence
+和相类型复杂度相关的层级结构：SS、FCC 和 BCC 分别
+达到 0.977、0.969 和 0.963，IM 达到 0.818，表明 broad
+phase labels 和主要 intermetallic response 得到稳定捕捉。
+与 Al/Ti 调控路径相关的 L12 和 B2 分别为 0.720 和 0.666，
+构成可用于筛选监测的 ordered-phase signal。Laves、unknown phase 和 Sigma 分别为 0.578、0.406 和 0.269，对样
+本稀疏性和标注复杂度更敏感。近期 HEA phase-fraction
+和 phase-structure prediction 研究同样指出，相稳定性预
+测是高维合金筛选中的关键环节，低频相标签和外推区域
+需要结合适用域进行审查 [48, 49, 50]。因此，phase-risk
+在本文中承担 T 4 phase-compatibility response，同时为
+rare-label 和 boundary-sensitive regions 提供后续审查线
+索。
+综合 Fig. 5 和 Fig. 6，feature engineering 将高维描述符
+池压缩为 task-specific representations，并使六条 surrogate
+responses 达到候选筛选所需的 OOF performance level。
+T 1 连接硬度排序与高硬度阈值响应，T 2 汇集屈服强度
+10
+
+4.3. SHAP-based descriptor attribution of task-wise surrogate responses
+在完成六条 feature-optimized task lines 的性能诊断
+之后，进一步的关键问题是这些 surrogate responses 是
+否能够被追溯到具有材料意义的描述符坐标。Fig. 5 和
+Fig. 6 建立了 hardness、strength、ductility-safety 和 phasecompatibility responses 的模型基础；Fig. 7 进一步通过
+SHAP attribution 解 析 这 些 frozen surrogate responses
+的 descriptor origin。SHAP values 表 征 各 描 述 符 对 模
+型输出的局部贡献方向和贡献强度，用于解释模型响应
+如何由 composition、physical-property、thermodynamic、
+mechanism-proxy 和 processing/testing descriptors 共同
+组织 [51, 52]。
+Fig. 7(a) 显示，HV regression 的连续硬度响应主要
+落在 phase tendency、electronic structure、size mismatch
+和 elastic mismatch 共同构成的 descriptor space 中。FCC
+stabilizer sum 和 BCC B2 stabilizer sum 位于 mean SHAP
+ranking 前列，说明硬度变化首先与 FCC/BCC/B2 相倾
+向相关；随后出现的 shear modulus std.、compositionweighted VEC、atomic radius mean/std.、atomic-size mismatch δ 和 metallic radius descriptors，则对应固溶强化和
+局域弹性错配的典型材料坐标。在 compositionally complex alloys 中，不同元素尺寸和模量之间的差异会引入空
+间起伏的弹性应力场，增加位错滑移过程中的局域阻力，
+从而提高 lattice friction 和 solid-solution strengthening
+contribution [5, 53, 54, 47]。
+右侧 dependence plots 给出了这一强化坐标的区间特
+征。Atomic radius mean 和 metallic radius mean 对 HV
+的正 SHAP contribution 主要集中在中等半径区间，进入
+高半径端后贡献下降，说明模型将最强的连续硬度增益
+分配给适度尺寸错配区域。δ 和 shear modulus std. 也表
+现出先升高、后趋于饱和或减弱的趋势。材料学上，适度
+尺寸差异和弹性模量差异能够增强局域晶格阻力；当尺
+寸错配、混合焓差异或元素相互作用继续增大时，solidsolution stability、
+ordered-phase formation 和 intermetallic
+competition 会同步进入响应窗口，硬度响应随之受到强
+化机制与相兼容性的共同调制 [55, 5, 53, 39]。因此，HV
+regression 在 T 1 中提供连续 hardness ranking，并保留了
+硬度随 descriptor window 变化的非线性趋势。
+Fig. 7(b) 中，HV-high 进 一 步 刻 画 high-hardness
+threshold response。Atomic radius mean、metallic radius
+mean/std.、VEC mean、composition-weighted VEC、shear
+modulus std. 和 δ 对该 threshold response 的贡献最突出，
+表明高硬度正类主要由尺寸错配、电子结构和弹性错配
+共同识别。与 HV regression 的连续排序相比，HV-high
+的 dependence plots 在 intermediate radius、moderate
+modulus spread 和 moderate size mismatch 区间形成更
+清晰的正 SHAP window。该趋势说明，高硬度标签倾
+向于出现在具有足够局域错配、同时仍保持相兼容性的
+
+Fig. 6. Final out-of-fold diagnostics of the feature-optimized task-wise surrogate models. (a1) HV regression parity and residual analysis
+based on out-of-fold predictions for literature-derived HV records. (a2) HV-high precision–recall, ROC, calibration and confusion-matrix
+diagnostics. (b1,b2) UTS-high and YS-high diagnostics for strength-threshold responses. (c) EL-good diagnostics for the ductility-safety
+response. (d) Multilabel phase-risk diagnostics, including label-wise PR-AUC, label prevalence, prevalence-dependent response behaviour and
+micro-average PR/ROC performance. The panels establish the task-response layer used for downstream evidence-line construction.
+
+11
+
+Fig. 7. SHAP-based descriptor attribution of the feature-optimized task-wise surrogate responses. (a) HV regression, (b) HV-high, (c)
+YS-high, (d) UTS-high, (e) EL-good, and (f) phase-risk. Each panel combines the ranked SHAP contribution summary with representative
+dependence plots, linking the model responses to composition, physical-property, thermodynamic, mechanism-proxy and processing/testing
+descriptors. The SHAP values provide post-hoc attributions of the frozen surrogate responses and offer descriptor-level interpretation for T 1
+hardness-benefit, T 2 strength-threshold, T 3 ductility-safety and T 4 phase-compatibility evidence.
+
+descriptor state 中。较低错配难以提供强 lattice friction；
+过高错配通常伴随更强的相分离、ordered/intermetallic
+competition 或文献数据稀疏性，使高硬度判别同时受
+到强化潜力和 phase compatibility 的约束 [55, 56, 39]。
+由此，T 1 hardness-benefit evidence 具有两个互补层次：
+HV regression 保留连续 hardness trend，HV-high 捕捉
+high-hardness retrieval boundary，使后续筛选能够同时
+利用硬度排序和高硬度阈值信息。
+Fig. 7(c,d) 给出了 T 2 strength-threshold responses 的
+descriptor attribution。UTS-high 和 YS-high 都 对 test
+temperature、high-temperature test 和 room-temperature
+12
+
+test 等 processing/testing descriptors 敏感，
+说明 literaturederived strength labels 需要首先经过测试背景校正。强度
+数据跨越不同测试温度和加工状态时，context descriptors
+帮助模型区分 room-temperature strengthening 和 hightemperature softening 的基线差异；composition、phasetendency、electronic-structure、size-mismatch 和 elasticmismatch descriptors 则进一步决定候选在相应背景下是
+否接近高强标签。换言之，T 2 描述的是由 testing context、
+composition、
+phase tendency 和 mismatch descriptors 共同
+限定的 context-conditioned strength-threshold response。
+除 testing context 外，
+两条 strength task lines 共同依赖
+
+BCC/B2 stabilizer sum、FCC stabilizer sum、VEC mean、
+atomic/metallic radius variation、δ 和 shear modulus std.。
+这些 descriptors 分别对应相倾向、电子结构、尺寸错配和
+弹性错配，为高强阈值响应提供材料学基础。YS-high 与
+UTS-high 的 feature families 相近，但 dependence patterns
+并不完全相同：YS-high 更强调屈服起始阶段的局域错配
+和相稳定性边界，UTS-high 则更接近持续变形阶段的强
+化容量和组织承载能力。由此，T 2 使用 paired strengththreshold evidence，而不是把 YS-high 和 UTS-high 压缩
+为单一 strength score。
+Fig. 7(e) 表明，EL-good 的 ductility-safety response
+具有更分散的 descriptor origin。Test temperature、shear
+modulus std.、atomic/metallic radius mean、bulk modulus
+std.、melting point descriptors 和 atomic radius std. 位于
+high-ranking descriptors 中。与 hardness 和 strength tasks
+中较清晰的强化窗口相比，EL-good 的 dependence plots
+呈现更强的区间交替：atomic radius std. 在低错配区间对
+EL-good 有正贡献，进入中等错配后贡献下降，高端区域
+仅在少量 ductility-safe records 中出现局部恢复；melting
+point std. 和 metallic radius std. 从低到中等区间表现出
+明显减弱趋势。
+这种响应结构与 HEA/MPEA 中 strength–ductility response 的材料本质一致。适度的成分和弹性异质性可以
+促进位错储存、加工硬化和局部塑性协调；当尺寸/模量
+差异继续增大时，局部应力集中、脆性相竞争、界面塑
+性不匹配和应变局域的风险同步升高，延性安全窗口随
+之收窄 [9, 46, 47, 6]。EL-good 的 SHAP pattern 因而与
+Fig. 6(c) 中较宽的 calibration transition zone 相呼应，体
+现出 ductility-safety signal 对 testing context、elastic mismatch、size distribution 和 phase compatibility 的共同敏
+感性。T 3 在本文中承担 ductility-safety evidence，为高硬
+度和高强度候选引入安全侧筛选信号。
+Fig. 7(f) 将 phase-risk 的 multilabel response 聚 合
+为 global SHAP attribution。VEC mean、compositionweighted VEC、cohesive energy mean、refractory-element
+fraction、atomic radius mean、δ、boiling point mean 和
+metallic radius descriptors 构成 phase-compatibility response 的主要 descriptor backbone。VEC mean 的 dependence plot 在低 VEC 与高 VEC 相区过渡附近出现窄的高
+贡献窗口，与 HEA phase maps 中 VEC 对 FCC/BCC tendency 的分区作用一致 [56, 40, 44]。Shear modulus mean
+在高刚度区间提高 phase-risk SHAP contribution，说明
+refractory-rich 和 BCC/intermetallic-prone chemistry 在
+模型中与高模量描述符相联系 [53, 54, 39]。Atomic radius mean 和 electronegativity mean 均呈现峰形响应，表
+明 phase-compatibility signal 在 solid-solution stability、
+ordered-phase tendency 和 intermetallic competition 交叠
+的 descriptor window 中最敏感 [55, 56, 40]。
+Label-wise SHAP 进 一 步 把 phase-risk 分 解 为 更
+具 体 的 相 标 签 响 应。FCC、BCC 和 SS labels 主 要 受
+VEC、valence-electron descriptors、radius statistics 和
+composition-balance descriptors 控制，反映 solid-solution
+phase tendency 的电子结构和尺寸基础 [56, 40, 44]。B2
+label 对 Ni×Al、Al 和 Ni/(Al+Ti) 更敏感，L12 label 则
+与 Ni/(Al+Ti)、Ni、electronegativity 和 ordered-phase
+readiness 共同相关，说明 Al/Ti design axis 通过 Ni–Al–
+Ti 化学比例进入 ordered-phase monitoring [57, 19, 39]。
+13
+
+Laves-related attribution 更集中于 cohesive-energy contrast、metallic-radius range 和 size mismatch， 符 合
+Laves/intermetallic formation 对原子尺寸差异和强负混合
+相互作用的敏感性 [55, 24, 39]。T 4 phase-compatibility response 因而同时记录 solid-solution compatibility、B2/L12
+opportunity 和 Laves/intermetallic risk 的 descriptor-level
+signal。
+综 合 Fig. 7，Fe–Co–Ni–Cr–Al–Ti 的 task-wise surrogate responses 可以归纳到几条相互交织的材料坐标
+上。Size mismatch 和 modulus mismatch 为 HV、YS 和
+UTS 提供共同的 solid-solution strengthening axis；VEC、
+FCC/BCC stabilizer descriptors 和 refractory-element
+fraction 把 mechanical response 与 phase tendency 联系
+起 来；Ni/(Al+Ti)、Ni×Al、ordered-phase readiness 和
+cohesive-energy descriptors 则把 Al/Ti 调控路径连接到
+L12 opportunity、B2 competition 和 Laves risk。近期高
+强高延性 MPEA 设计也表明，atomic-size misfit、高体
+积分数 L12 nanoprecipitates 以及可变形 B2 precipitates
+可以共同提高强度并维持加工硬化能力 [19, 47, 57]。在
+本 文 的 筛 选 框 架 中，SHAP attribution 将 六 条 surrogate outputs 转化为 descriptor-resolved evidence：T 1 表
+征 hardness ranking 与 high-hardness retrieval，T 2 表
+征 paired strength thresholds，T 3 引 入 ductility-safety
+filtering，T 4 追踪 phase-compatibility response。Fig. 7 因
+而为后续候选空间分析提供了材料坐标层，使多目标筛选
+能够围绕强化收益、强度阈值、延性安全和相兼容性四类
+可解释响应展开。
+4.4. Applicability-aware candidate prioritization
+validation-composition selection
+
+and
+
+机器学习辅助合金设计的核心任务之一，是将高维成分
+空间中的大量候选压缩为少量具有实验可执行性的验证成
+分。已有材料发现和 HEA/MPEA 设计研究表明，候选生
+成之后通常还需要结合 surrogate response、多目标排序、
+applicability-domain 审查和实验角色分配，才能把计算筛
+选结果转化为可追踪的 validation queue [58, 18, 59]。基
+于这一方法学经验，Fig. 7 已先将六条 feature-optimized
+surrogate task lines 解析为 descriptor-resolved evidence，
+本节进一步将这些 evidence lines 投影到受限 Fe–Co–Ni–
+Cr–Al–Ti nominal candidate space 中。本文将 T 1 –T 4 分别
+用于表征 hardness benefit、strength threshold、ductility
+safety 和 phase compatibility，并将 T 5 作为 applicabilityboundary evidence 参与 candidate review，从而形成面向
+实验验证的 role-defined validation compositions。
+Fig. 8 将 75,885 个 nominal candidates 映 射 到
+composition-map coordinates 中。 这 里 的 C1∗ 和 C2∗ 由
+Fe、Co、Ni、Cr、Al 和 Ti 六元 nominal compositions 经
+过 clr transformation、standardization 和 robust display
+scaling 得到，用于展示受限候选空间内部的相对成分
+邻 近 关 系。 采 用 clr-transformed coordinates 的 依 据 来
+自 compositional-data analysis：合金成分属于 fixed-sum
+data， 更 适 合 通 过 log-ratio-based representations 进 行
+相对成分比较，而不宜直接视作无约束 Euclidean vectors [60, 61]。在本文中，该 composition map 用于组织
+candidate-space landscape 和 screening response distribution； 实 验 相 组 成、actual coating composition 以 及
+
+Fig. 8. Candidate-prioritization landscape for Fe–Co–Ni–Cr–Al–Ti nominal candidates. (a) S 1−4 response landscape derived from hardnessbenefit, strength-threshold, ductility-safety and phase-compatibility evidence. (b) Pareto rank overlay showing rank-0, rank-1 and rank-2
+candidates, together with the selected validation compositions. (c) T 5 applicability-boundary support landscape used as an additional review
+layer for literature-domain support. C1∗ and C2∗ are robust display coordinates derived from clr-transformed nominal compositions; filled and
+open markers indicate validation compositions with different applicability-domain status.
+
+coating-scale microstructure 仍需由后续实验验证提供证
+据。
+Fig. 8(a) 以 S 1−4 = mean(T 1 , T 2 , T 3 , T 4 ) 标记四个 Pareto
+objectives 的综合 response strength。较高 S 1−4 的 candidates 在 composition map 中表现出局部富集，并沿多个
+连续区域展开，说明 hardness benefit、strength threshold、
+ductility safety 和 phase compatibility 的联合响应集中在
+若干 nominal-composition neighborhoods 中。七个 validation compositions 分布在这些 response regions 的不同
+位置，使 validation set 同时覆盖 high-response boundary、near-domain phase-compatible region 和 ductilitypreserving alternatives。
+Pareto sorting 进一步将这一 response landscape 转
+化为 front-structured priorities。以 T 1 –T 4 为 objectives 的
+non-dominated sorting 在 75,885 个 candidates 中得到 978
+个 rank-0 candidates、1,217 个 rank-1 candidates 和 1,401
+个 rank-2 candidates，其余 72,289 个 candidates 归入更低
+优先级区域。Fig. 8(b) 显示，
+rank-0/1/2 candidates 沿 composition map 的多个区域分布，反映出 hardness benefit、
+strength threshold、ductility safety 和 phase compatibility
+之间存在多种 non-dominated trade-off。Pareto front 在这
+里保留可比较的响应组合，使 candidate selection 能够围
+绕多类可实验检验的 materials roles 展开，而不提前压缩
+为单一 scalar optimum [62, 59]。
+Applicability-boundary evidence 为 Pareto-ranked
+candidates 提 供 进 一 步 的 review layer。Fig. 8(c) 在 同
+一 composition map 中展示 T 5 support landscape；该分
+布与 Fig. 8(a) 中的 S 1−4 response landscape 呈现不同
+空间结构。定量上，candidate registry 和 Table 5 给出
+了 applicability-domain breakdown：全候选空间中 neardomain candidates 为 12,927 个，占 17.0%；out-of-domain
+和 extreme-OOD candidates 分别为 50,388 个和 12,570
+个。Rank-0 candidates 中 near-domain entries 为 124
+个，占 rank-0 set 的 12.7%。这一分布表明，高 response
+priority 与 literature-supported descriptor domain 之间
+存在分离，因此 T 5 在本节中提供 applicability-boundary
+evidence：near-domain entries 具 有 更 强 的 literaturederived descriptor support，out-of-domain entries 则 作
+14
+
+为 boundary-validation positions 保留，用于评估高优先
+级计算信号在外推区域中的实验转移表现。Applicabilitydomain assessment 和 chemically motivated validation 对
+材料机器学习尤为关键，因为实验制备、组织表征和力学
+测试的成本通常显著高于计算筛选本身 [22, 41]。
+Reference profiles 进一步将 front membership 和 domain support 转化为 validation roles。五类 profiles 在候选
+空间中的规模依次为：高强 profile 27,687、延性安全 profile
+25,023、相兼容 profile 14,462、均衡强韧 profile 1,060 和边
+界探索 profile 7,653。不同 profiles 对 response strength、
+phase compatibility、ductility safety 和 applicability support 的偏重不同，使 candidate prioritization 从 Pareto
+front ranking 延伸到 role coverage。最终 validation set
+采用 VC-1 至 VC-6 以及 VC-S1 七个 nominal compositions，其中五个来自 Pareto rank 0，两个来自 Pareto rank
+1，覆盖相兼容、高强和延性安全三类 manuscript-facing
+roles。Table 5 consolidates the numerical context behind
+this prioritization step, including the Pareto-front distribution, applicability-domain counts, profile-pool sizes, and
+the T 1 –T 5 evidence scores of the seven role-defined validation compositions.
+Fig. 9 以 evidence matrix 的形式展示同一组 validation
+compositions 的 T 1 –T 5 组合。VC-1 和 VC-5 构成 neardomain phase-safe pair。二者均具有较高 T 4 和 T 5 ，同时
+保持较高 T 2 ，为 phase-compatible route 提供两个相邻
+但成分上存在局部扰动的 nominal entries。VC-2 和 VCS1 定位于 high-strength boundary route。二者的 T 1 和
+T 2 接近 1.0，而 T 3 、T 4 和 T 5 相对较低，反映出高 hardness/strength response 与 phase compatibility、ductility
+safety 以及 applicability support 之间的边界型组合。VC3、VC-4 和 VC-6 则覆盖 ductility-safe route 中的不同折
+中：VC-3 保留中等 strength、ductility-safety 和 phasecompatibility evidence，VC-4 兼具较高 T 3 与 T 4 ，VC-6 提
+供最高 T 3 response 并保持较高 T 4 。这一 evidence structure 使 validation set 具备明确的实验角色分布，而不只
+是高分候选的简单集合。
+本节完成了从 descriptor综合 Fig. 8、Fig. 9 和 Table 5，
+interpretable surrogate responses 到 role-defined valida-
+
+Table 5. Validation-composition summary and candidate-space context for applicability-aware prioritization.
+VC
+
+Nominal composition (at.%) Rank Profile
+
+AD
+
+VC-1
+
+Fe25Co19Ni23Cr23Al4Ti6
+
+0
+
+PS
+
+ND
+
+VC-2
+
+Fe18Co15Ni29Cr24Al7Ti7
+
+1
+
+HS
+
+OOD
+
+VC-3
+
+Fe22Co15Ni35Cr18Al5Ti5
+
+0
+
+DS
+
+OOD
+
+VC-4
+
+Fe22Co21Ni32Cr16Al4Ti5
+
+0
+
+DS
+
+OOD
+
+VC-5
+
+Fe24Co20Ni23Cr23Al4Ti6
+
+0
+
+PS
+
+ND
+
+VC-6 Fe20Co16Ni34Cr24Al4Ti2
+VC-S1 Fe19Co16Ni28Cr23Al6Ti8
+
+0
+1
+
+DS
+HS
+
+OOD
+OOD
+
+T1
+
+T2
+
+T3
+
+T4
+
+T5
+
+Validation role and rationale
+
+0.844 0.945 0.349 0.979 0.750 Near-domain phase-safe validation entry with high
+T 4 /T 5 and strong T 2 .
+1.000 0.999 0.215 0.223 0.350 High-strength boundary entry with maximal T 1 /T 2
+and low phase/ductility support.
+0.748 0.539 0.646 0.619 0.350 Ductility-safe balanced entry with intermediate
+T 2 /T 3 /T 4 balance.
+0.541 0.457 0.751 0.979 0.350 Ductility-safe and phase-compatible entry with high
+T 3 /T 4 .
+0.712 0.956 0.396 0.979 0.750 Local perturbation of VC-1 within the near-domain
+phase-safe route.
+0.434 0.292 0.971 0.933 0.350 Ductility-preserving entry with highest T 3 and high T 4 .
+1.000 0.999 0.289 0.485 0.350 High-strength composition-space reference and
+boundary entry.
+
+T 1 –T 5 denote hardness-benefit, strength-threshold, ductility-safety, phase-compatibility and applicability-boundary evidence, respectively. AD
+denotes applicability-domain status; ND, near-domain; OOD, out-of-domain; PS, phase-safe; HS, high-strength; DS, ductility-safe. Candidatespace context: 75,885 constrained nominal candidates; Pareto rank 0/1/2/lower-priority counts = 978/1,217/1,401/72,289; near-domain/outof-domain/extreme-OOD counts = 12,927/50,388/12,570; rank-0 near-domain entries = 124 (12.7%). Profile pool sizes: high-strength 27,687;
+ductility-safe 25,023; phase-safe 14,462; balanced strong-tough 1,060; boundary-exploration 7,653.
+
+1.0
+0.84
+
+0.95
+
+0.35
+
+0.98
+
+4.7. Mechanistic interpretation and transferability criteria
+
+0.75
+
+VC-2
+
+1.00
+
+1.00
+
+0.22
+
+0.22
+
+0.35
+
+VC-3
+
+0.75
+
+0.54
+
+0.65
+
+0.62
+
+0.35
+
+VC-4
+
+0.54
+
+0.46
+
+0.75
+
+0.98
+
+0.35
+
+VC-5
+
+0.71
+
+0.96
+
+0.40
+
+0.98
+
+0.75
+
+VC-6
+
+0.43
+
+0.29
+
+0.97
+
+0.93
+
+0.35
+
+VC-S1
+
+1.00
+
+1.00
+
+0.29
+
+0.49
+
+0.35
+
+T1
+
+T2
+
+T3
+
+T4
+
+T5
+
+[Placeholder: Discussion placeholder.]
+0.8
+
+5. Conclusions
+0.6
+
+[Placeholder: Draft after all evidence-bearing
+sections are complete.]
+
+Score
+
+VC-1
+
+0.4
+
+References
+0.2
+
+[1] S. Jiang, H. Wang, Y. Wu, X. Liu, H. Chen, M. Yao,
+B. Gault, D. Ponge, D. Raabe, A. Hirata, M. Chen,
+Y. Wang, Z. Lu, Ultrastrong steel via minimal lattice misfit and high-density nanoprecipitation, Nature 544 (7651) (2017) 460–464. doi:10.1038/
+nature22032.
+
+0.0
+
+Fig. 9. Evidence matrix for the seven validation compositions. Rows
+correspond to VC-1 to VC-6 and VC-S1, and columns correspond
+to T 1 –T 5 . Colors and numerical annotations give screening-level evidence scores.
+
+tion compositions 的转换。Fig. 8(a) 建立 candidate-space
+response landscape，Fig. 8(b) 展示 Pareto-priority structure，Fig. 8(c) 引 入 applicability-boundary support，
+Fig. 9 则并列呈现七个 validation entries 的 T 1 –T 5 evidence balance。由此得到的七个 nominal compositions
+为后续实验提供了可追踪的 validation queue，可用于
+比 较 high-strength、phase-safe 和 ductility-preserving
+routes 在 powder-to-coating composition transfer、phase
+constitution 和 mechanical response 中的表现。
+4.5. Composition transfer and phase constitution
+[Placeholder: Experimental validation results
+placeholder.]
+4.6. Mechanical response and crack resistance
+
+[2] Y. Li, G. Yuan, L. Li, J. Kang, F. Yan, P. Du,
+D. Raabe, G. Wang, Ductile 2-GPa steels with hierarchical substructure, Science 379 (6628) (2023) 168–
+173. doi:10.1126/science.add7857.
+[3] J.-W. Yeh, S.-K. Chen, S.-J. Lin, J.-Y. Gan, T.-S.
+Chin, T.-T. Shun, C.-H. Tsau, S.-Y. Chang, Nanostructured high-entropy alloys with multiple principal
+elements: Novel alloy design concepts and outcomes,
+Advanced Engineering Materials 6 (5) (2004) 299–
+303. doi:10.1002/adem.200300567.
+[4] B. Cantor, I. T. H. Chang, P. Knight, A. J. B.
+Vincent, Microstructural development in equiatomic
+multicomponent alloys, Materials Science and Engineering A 375–377 (2004) 213–218. doi:10.1016/j.
+msea.2003.10.257.
+[5] C. Varvenne, A. Luque, W. A. Curtin, Theory of
+strengthening in fcc high entropy alloys, Acta Materialia 118 (2016) 164–176. doi:10.1016/j.actamat.
+2016.07.040.
+
+[Placeholder: Experimental validation results
+placeholder.]
+15
+
+[6] Q.-J. Li, H. Sheng, E. Ma, Strengthening in
+multi-principal element alloys with local-chemicalorder roughened dislocation pathways, Nature Communications 10 (1) (2019) 3563.
+doi:10.1038/
+s41467-019-11464-7.
+
+Microstructure and mechanical behavior of additively manufactured CoCrFeMnNi high-entropy alloys: Laser directed energy deposition versus powder bed fusion, Acta Materialia 250 (2023) 118884.
+doi:10.1016/j.actamat.2023.118884.
+
+[7] Z. Chen, W. Zhu, H. Wang, Q. He, Q. Fang, X. Liu,
+J. Li, Y. Yang, Overcoming strength-toughness tradeoff in a eutectic high entropy alloy by optimizing
+chemical and microstructural heterogeneities, Communications Materials 5 (2024) 12. doi:10.1038/
+s43246-024-00450-2.
+
+[15] Q. Chao, T. Guo, T. Jarvis, X. Wu, P. Hodgson, D. Fabijanic, Direct laser deposition cladding
+of Al x CoCrFeNi high entropy alloys on a hightemperature stainless steel, Surface and Coatings
+Technology 332 (2017) 440–451. doi:10.1016/j.
+surfcoat.2017.09.072.
+
+[8] J. Y. He, H. Wang, H. L. Huang, X. D. Xu, M. W.
+Chen, Y. Wu, X. J. Liu, T. G. Nieh, K. An, Z. P.
+Lu, A precipitation-hardened high-entropy alloy with
+outstanding tensile properties, Acta Materialia 102
+(2016) 187–196. doi:10.1016/j.actamat.2015.08.
+076.
+
+[16] C. Du, L. Hu, X. Ren, Y. Li, F. Zhang, P. Liu,
+Y. Li, Cracking mechanism of brittle FeCoNiCrAl
+HEA coating using extreme high-speed laser cladding,
+Surface and Coatings Technology 424 (2021) 127617.
+doi:10.1016/j.surfcoat.2021.127617.
+[17] C. Wen, Y. Zhang, C. Wang, D. Xue, Y. Bai,
+S. Antonov, L. Dai, T. Lookman, Y. Su, Machine
+learning assisted design of high entropy alloys with
+desired property, Acta Materialia 170 (2019) 109–117.
+doi:10.1016/j.actamat.2019.03.010.
+
+[9] Z. Li, K. G. Pradeep, Y. Deng, D. Raabe, C. C. Tasan,
+Metastable high-entropy dual-phase alloys overcome
+the strength-ductility trade-off, Nature 534 (7606)
+(2016) 227–230. doi:10.1038/nature17981.
+
+[18] Z. Rao, P.-Y. Tung, R. Xie, Y. Wei, H. Zhang,
+A. Ferrari, T. Klaver, F. Körmann, P. T. Sukumar,
+A. Kwiatkowski da Silva, Y. Chen, Z. Li, D. Ponge,
+J. Neugebauer, O. Gutfleisch, S. Bauer, D. Raabe,
+Machine learning-enabled high-entropy alloy discovery, Science 378 (6615) (2022) 78–85. doi:10.1126/
+science.abo4940.
+
+[10] W. Qi, W. Wang, X. Yang, G. Zhang, W. Ye,
+Y. Su, Y. Li, S. Chen, Effects of Al and Ti codoping on the strength-ductility-corrosion resistance
+of CoCrFeNi-AlTi high-entropy alloys, Journal of Alloys and Compounds 925 (2022) 166751. doi:10.
+1016/j.jallcom.2022.166751.
+[11] J. Joseph, M. Annasamy, S. Kada, P. Hodgson,
+M. Barnett, D. Fabijanic, Optimising the Al and
+Ti compositional window for the design of gammaprime (L12)-strengthened Al-Co-Cr-Fe-Ni-Ti high entropy alloys, Materials Science and Engineering A 835
+(2022) 142620. doi:10.1016/j.msea.2022.142620.
+
+[19] Y. Sohail, C. Zhang, D. Xue, J. Zhang, D. Zhang,
+S. Gao, Y. Yang, X. Fan, H. Zhang, G. Liu,
+J. Sun, E. Ma, Machine-learning design of ductile FeNiCoAlTa alloys with high strength, Nature 643 (8070) (2025) 119–124. doi:10.1038/
+s41586-025-09160-2.
+
+[12] J. Kaspar, A. Hilhorst, L. Gerdt, M. Müller, M. Heidowitzsch, M. Kuczyk, A. M. Bettanini, P. J. Jacques,
+M. Zimmermann, C. Leyens, Combinatorial alloy design and microstructure evolution in laser-cladded AlCo-Cr-Fe-Ni-Ti compositionally complex alloys, High
+Entropy Alloys & Materials 1 (2) (2023) 361–378.
+doi:10.1007/s44210-023-00023-x.
+
+[20] H. Liu, D. Wu, F. Ding, W. Wang, S. Pan, P. Chen,
+H. Liu, Machine learning-enhanced laser cladding process for high-entropy alloy coatings with concurrent
+strength and ductility optimization, Materials Science and Engineering: A 943 (2025) 148788. doi:
+10.1016/j.msea.2025.148788.
+
+[13] L. Gerdt, A. Hilhorst, M. Müller, M. Heidowitzsch,
+J. Kaspar, E. Lopez, M. Zimmermann, P. J. Jacques,
+Tuning the microstructure and mechanical properties of Al-Co-Cr-Fe-Ni-Ti compositionally complex alloys manufactured by means of L-DED, Journal of
+Thermal Spray Technology 34 (2-3) (2025) 920–927.
+doi:10.1007/s11666-024-01902-4.
+
+[21] S. M. A. A. Alvi, M. Mulukutla, N. Flores,
+D. Khatamsaz, J. Janssen, D. Perez, D. Allaire,
+V. Attari, R. Arróyave, Accurate and uncertaintyaware multi-task prediction of HEA properties using
+prior-guided deep gaussian processes, npj Computational Materials 11 (1) (2025) 306. doi:10.1038/
+s41524-025-01811-2.
+
+[14] Y. Liu, J. Ren, S. Guan, C. Li, Y. Zhang, S. Muskeri,
+Z. Liu, D. Yu, Y. Chen, K. An, Y. Cao, W. Liu,
+Y. Zhu, W. Chen, S. Mukherjee, T. Zhu, W. Chen,
+
+[22] L. E. Schultz, Y. Wang, R. Jacobs, D. Morgan, A
+general approach for determining applicability domain of machine learning models, npj Computational Materials 11 (1) (2025) 95. doi:10.1038/
+s41524-025-01573-x.
+16
+
+[23] S. A. Giles, D. Sengupta, S. R. Broderick, K. Rajan, Machine-learning-based intelligent framework for
+discovering refractory high-entropy alloys with improved high-temperature yield strength, npj Computational Materials 8 (1) (2022) 235. doi:10.1038/
+s41524-022-00926-0.
+
+and ductility using domain knowledge constrained active learning, Materials & Design 223 (2022) 111186.
+doi:10.1016/j.matdes.2022.111186.
+[34] Y. Zeng, M. Man, C. K. Ng, D. Wuu, J. J. Lee, F. Wei,
+P. Wang, K. Bai, D. C. Cheh Tan, Y.-W. Zhang, Machine learning-based inverse design for single-phase
+high entropy alloys, APL Materials 10 (10) (2022)
+101104. doi:10.1063/5.0109491.
+
+[24] T. Gao, J. Gao, S. Yang, L. Zhang, Data-driven design of novel lightweight refractory high-entropy alloys with superb hardness and corrosion resistance,
+npj Computational Materials 10 (1) (2024) 256. doi:
+10.1038/s41524-024-01457-6.
+
+[35] P. Xu, X. Ji, M. Li, W. Lu, Small data machine learning in materials science, npj Computational Materials
+9 (1) (2023) 42. doi:10.1038/s41524-023-01000-z.
+
+[25] Y. M. Zhao, J. Y. Zhang, P. K. Liaw, T. Yang,
+Machine learning-based computational design methods for high-entropy alloys, High Entropy Alloys
+& Materials 3 (1) (2025) 41–100. doi:10.1007/
+s44210-025-00055-5.
+
+[36] C. K. H. Borg, C. Frey, J. Moh, T. M. Pollock,
+S. Gorsse, D. B. Miracle, O. N. Senkov, B. Meredig,
+J. E. Saal, Expanded dataset of mechanical properties and observed phases of multi-principal element
+alloys, Scientific Data 7 (2020) 430. doi:10.1038/
+s41597-020-00768-9.
+
+[26] A. Dunn, Q. Wang, A. Ganose, D. Dopp, A. Jain,
+Benchmarking materials property prediction methods: the matbench test set and automatminer reference algorithm, npj Computational Materials 6 (1)
+(2020) 138. doi:10.1038/s41524-020-00406-3.
+
+[37] S. Li, S. Li, D. Liu, J. Yang, M. Zhang, Hardness
+prediction of high entropy alloys with periodic table representation of composition, processing, structure and physical parameters, Journal of Alloys and
+Compounds 967 (2023) 171735. doi:10.1016/j.
+jallcom.2023.171735.
+
+[27] J. Qi, D. Ibarra Hoyos, S. J. Poon, Machine learningbased classification, interpretation, and prediction of
+high-entropy-alloy intermetallic phases, High Entropy
+Alloys & Materials 1 (2) (2023) 312–326. doi:10.
+1007/s44210-023-00017-9.
+
+[38] Y. Zhang, C. Wen, P. Dang, X. Jiang, D. Xue,
+Y. Su, Elemental numerical descriptions to enhance
+classification and regression model performance for
+high-entropy alloys, npj Computational Materials 11
+(2025) 75. doi:10.1038/s41524-025-01560-2.
+
+[28] H. Liu, F. Ding, P. Chen, J. Hao, R. Geng, X. Liu,
+Phase prediction in laser-clad high-entropy alloy coatings through metaheuristic optimization algorithms
+and interpretable machine learning, Materials Chemistry and Physics 332 (2025) 130282. doi:10.1016/
+j.matchemphys.2024.130282.
+
+[39] L. He, C. Wang, M. Zhang, J. Li, T. Chen, X. Zhou,
+Design of BCC/FCC dual-solid solution refractory
+high-entropy alloys through CALPHAD, machine
+learning and experimental methods, npj Computational Materials 11 (1) (2025) 105. doi:10.1038/
+s41524-025-01597-3.
+
+[29] Y. Zhang, C. Wen, C. Wang, S. Antonov, D. Xue,
+Y. Bai, Y. Su, Phase prediction in high entropy alloys
+with a rational selection of materials descriptors and
+machine learning models, Acta Materialia 185 (2020)
+528–539. doi:10.1016/j.actamat.2019.11.067.
+
+[40] S. Zhao, R. Yuan, W. Liao, Y. Zhao, J. Wang, J. Li,
+T. Lookman, Descriptors for phase prediction of high
+entropy alloys using interpretable machine learning,
+Journal of Materials Chemistry A 12 (5) (2024) 2807–
+2819. doi:10.1039/D3TA06402F.
+
+[30] T. Saito, M. Rehmsmeier, The precision-recall plot
+is more informative than the roc plot when evaluating binary classifiers on imbalanced datasets, PLoS
+ONE 10 (3) (2015) e0118432. doi:10.1371/journal.
+pone.0118432.
+
+[41] M. D. Witman, P. Schindler, Matfold: systematic insights into materials discovery models’ performance
+through standardized cross-validation protocols, Digital Discovery 4 (3) (2025) 625–635. doi:10.1039/
+D4DD00250D.
+
+[31] L. Breiman, Random forests, Machine Learning 45 (1)
+(2001) 5–32. doi:10.1023/A:1010933404324.
+[32] P. Geurts, D. Ernst, L. Wehenkel, Extremely randomized trees, Machine Learning 63 (1) (2006) 3–42.
+doi:10.1007/s10994-006-6226-1.
+
+[42] Y. Hu, R. Sandt, R. Spatschek, Practical feature filter strategy to machine learning for small datasets
+in chemistry, Scientific Reports 14 (1) (2024) 20449.
+doi:10.1038/s41598-024-71342-1.
+
+[33] H. Li, R. Yuan, H. Liang, W. Y. Wang, J. Li, J. Wang,
+Towards high entropy alloy with enhanced strength
+17
+
+[43] Q. Tao, J. Yu, X. Mu, X. Jia, R. Shi, Z. Yao,
+C. Wang, H. Zhang, X. Liu, Machine learning strategies for small sample size in materials science, Science China Materials 68 (2) (2025) 387–405. doi:
+10.1007/s40843-024-3204-5.
+
+[54] C. Lee, F. Maresca, R. Feng, Y. Chou, T. Ungar,
+M. Widom, K. An, J. D. Poplawsky, Y.-C. Chou,
+P. K. Liaw, W. A. Curtin, Strength can be controlled by edge dislocations in refractory high-entropy
+alloys, Nature Communications 12 (1) (2021) 5474.
+doi:10.1038/s41467-021-25807-w.
+
+[44] J. Wang, K. Liu, Z. Lei, X. Li, L. Liu, S. Wu, Machinelearning-assisted phase prediction in high-entropy alloys using two-step feature selection strategy, Acta
+Metallurgica Sinica (English Letters) 38 (8) (2025)
+1261–1274. doi:10.1007/s40195-025-01876-4.
+
+[55] Y. Zhang, Y. J. Zhou, J. P. Lin, G. L. Chen,
+P. K. Liaw, Solid-solution phase formation rules for
+multi-component alloys, Advanced Engineering Materials 10 (6) (2008) 534–538. doi:10.1002/adem.
+200700240.
+
+[45] Y. Guo, Y. Xu, A ML-driven framework for phase
+prediction in high-entropy alloys, Annals of Data
+Science 13 (4) (2026) 963–985.
+doi:10.1007/
+s40745-025-00657-1.
+
+[56] S. Guo, C. Ng, J. Lu, C. T. Liu, Effect of valence
+electron concentration on stability of fcc or bcc phase
+in high entropy alloys, Journal of Applied Physics
+109 (10) (2011) 103505. doi:10.1063/1.3587228.
+
+[46] E. Ma, X. Wu, Tailoring heterogeneities in highentropy alloys to promote strength–ductility synergy,
+Nature Communications 10 (1) (2019) 5623. doi:
+10.1038/s41467-019-13311-1.
+
+[57] Y. Yang, T. Chen, L. Tan, J. D. Poplawsky, K. An,
+Y. Wang, G. D. Samolyuk, K. Littrell, A. R. Lupini,
+A. Borisevich, E. P. George, Bifunctional nanoprecipitates strengthen and ductilize a medium-entropy
+alloy, Nature 595 (7866) (2021) 245–249. doi:10.
+1038/s41586-021-03607-y.
+
+[47] E. P. George, D. Raabe, R. O. Ritchie, High-entropy
+alloys, Nature Reviews Materials 4 (8) (2019) 515–
+534. doi:10.1038/s41578-019-0121-4.
+
+[58] A. Merchant, S. Batzner, S. S. Schoenholz, M. Aykol,
+G. Cheon, E. D. Cubuk, Scaling deep learning for
+materials discovery, Nature 624 (7990) (2023) 80–85.
+doi:10.1038/s41586-023-06735-9.
+
+[48] S. Liu, B. Bocklund, J. Diffenderfer, S. Chaganti,
+B. Kailkhura, S. K. McCall, B. Gallagher, A. Perron, J. T. McKeown, A comparative study of predicting high entropy alloy phase fractions with traditional machine learning and deep neural networks,
+npj Computational Materials 10 (1) (2024) 172. doi:
+10.1038/s41524-024-01335-1.
+
+[59] D. Khatamsaz, B. Vela, P. Singh, D. D. Johnson,
+D. Allaire, R. Arróyave, Bayesian optimization with
+active learning of design constraints using an entropybased approach, npj Computational Materials 9 (1)
+(2023) 49. doi:10.1038/s41524-023-01006-7.
+
+[49] O. Umoru, Predicting high-entropy alloy phases with
+machine learning, Nature Reviews Physics 8 (2)
+(2026) 68. doi:10.1038/s42254-025-00903-8.
+
+[60] J. Aitchison, The statistical analysis of compositional
+data, Journal of the Royal Statistical Society: Series
+B (Methodological) 44 (2) (1982) 139–177. doi:10.
+1111/j.2517-6161.1982.tb01195.x.
+
+[50] S. Wu, Z. Song, J. Wang, X. Niu, H. Chen, Enhanced
+phase prediction of high-entropy alloys through machine learning and data augmentation, Physical
+Chemistry Chemical Physics 27 (2) (2025) 717–729.
+doi:10.1039/D4CP04496G.
+
+[61] M.
+Greenacre,
+Compositional
+data
+analysis,
+Annual Review of Statistics and Its
+Application 8 (1) (2021) 271–299.
+doi:
+10.1146/annurev-statistics-042720-124436.
+
+[51] S. M. Lundberg, S.-I. Lee, A unified approach to interpreting model predictions, in: Advances in Neural Information Processing Systems, Vol. 30, Curran Associates, Inc., 2017, pp. 4765–4774. arXiv:1705.07874.
+
+[62] M. T. M. Emmerich, A. H. Deutz, A tutorial on multiobjective optimization: fundamentals and evolutionary methods, Natural Computing 17 (3) (2018) 585–
+609. doi:10.1007/s11047-018-9685-y.
+
+[52] H. Chen, I. C. Covert, S. M. Lundberg, S.-I. Lee, Algorithms to estimate Shapley value feature attributions, Nature Machine Intelligence 5 (6) (2023) 590–
+601. doi:10.1038/s42256-023-00657-x.
+[53] F. Maresca, W. A. Curtin, Mechanistic origin of high
+strength in refractory BCC high entropy alloys up to
+1900 K, Acta Materialia 182 (2020) 235–249. doi:
+10.1016/j.actamat.2019.10.015.
+
+18
+
+

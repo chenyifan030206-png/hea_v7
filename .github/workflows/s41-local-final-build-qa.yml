@@ -1,0 +1,22 @@
+name: S41 local formal build audit
+on:
+  pull_request:
+    paths:
+      - 'manuscript/workflow_audits/s41_local_final_build_20261102/**'
+      - '.github/workflows/s41-local-final-build-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate-local-delivery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: manuscript/workflow_audits/s41_local_final_build_20261102
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Check actual local build and citation audit records
+        run: python manuscript/workflow_audits/s41_local_final_build_20261102/validate_static41.py

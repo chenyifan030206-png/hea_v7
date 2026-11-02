@@ -1,0 +1,37 @@
+{
+  "pdf_pages": 20,
+  "printed_references": 62,
+  "bib_pool_entries": 103,
+  "six_actual_numbers": {
+    "SmallDataMaterialsML2023": 35,
+    "Borg2020_MPEAPropertiesPhases": 36,
+    "CompositionHardnessHEA2023": 37,
+    "Zhang2025_ElementalNumericHEA": 38,
+    "He2025_BCCFCC_RHEA": 39,
+    "Zhao2024DescriptorPhaseMap": 40
+  },
+  "warning_counts": {
+    "BEFORE": {
+      "other_warning": 3,
+      "overfull_vbox": 2,
+      "underfull_hbox": 20
+    },
+    "AFTER": {
+      "other_warning": 3,
+      "overfull_vbox": 2,
+      "underfull_hbox": 18
+    }
+  },
+  "all_first_use_order_correct": true,
+  "protected_files": 1485,
+  "unchanged_protected": 1482,
+  "authorized_changed": [
+    "manuscript\\latex\\bib\\references.bib",
+    "manuscript\\latex\\main_elsevier.pdf",
+    "manuscript\\latex\\sections\\04_results_discussion.tex"
+  ],
+  "other_results_suffix_byte_identical": true,
+  "pdf_sha256": "8f42b92e345c3dd04d1c01b2432b574c943b68fb1e3fe865db7b5a33df24aeef",
+  "pdf_bytes": 54890384,
+  "bibtex_warnings": 0
+}

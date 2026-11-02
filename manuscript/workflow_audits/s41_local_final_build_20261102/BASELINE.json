@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-02",
+  "reviewed_commit": "ab061e31e47816c5bbf992d04e02a557b05ebea3",
+  "local_head": "76187f2445cdab12f8a02c477a6f158b9fdf335f",
+  "index_sha256": "c1668ddbfa9bb4633a43212915102904208f0af5a7903b8f21e10405a13a4f1c",
+  "pdf_sha256": "da608b49525d91e2d3d1d3ba078ba8d56335229be9a31287bf9deb464b74fd98",
+  "pdf_info": "Title:           Title placeholder\r\nAuthor:          Author placeholder\r\nCreator:         LaTeX with hyperref\r\nProducer:        xdvipdfmx (20260317)\r\nCreationDate:    Thu Oct 29 17:36:43 2026 �й���׼ʱ��\r\nCustom Metadata: no\r\nMetadata Stream: no\r\nTagged:          no\r\nUserProperties:  no\r\nSuspects:        no\r\nForm:            none\r\nJavaScript:      no\r\nPages:           20\r\nEncrypted:       no\r\nPage size:       595.28 x 841.89 pts (A4)\r\nPage rot:        0\r\nFile size:       0 bytes\r\nOptimized:       no\r\nPDF version:     1.7\r\n",
+  "processes": "Check separately before build",
+  "dependencies": 27,
+  "protected_files": 1485
+}

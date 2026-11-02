@@ -1,0 +1,22 @@
+{
+  "command": "latexmk -g -xelatex -interaction=nonstopmode -file-line-error -halt-on-error main_elsevier.tex",
+  "cwd": "C:\\Users\\user\\Desktop\\科研小论文\\hea_v7\\manuscript\\latex",
+  "exit_code": 0,
+  "start_unix": 1793582022.2092626,
+  "finish_unix": 1793582109.0173616,
+  "waited_for_editor_seconds": 34.26624631881714,
+  "before": {
+    "sha256": "e1c673ba4ab079a511c1320c34a896558beaafda6fe9c52aeeeb12661e1e52a1",
+    "mtime": 1793582019.4057448,
+    "size": 54890391
+  },
+  "after": {
+    "sha256": "8f42b92e345c3dd04d1c01b2432b574c943b68fb1e3fe865db7b5a33df24aeef",
+    "mtime": 1793582108.913352,
+    "size": 54890384
+  },
+  "alternate_jobname": false,
+  "pdf_path": "C:\\Users\\user\\Desktop\\科研小论文\\hea_v7\\manuscript\\latex\\main_elsevier.pdf",
+  "fresh_output": true,
+  "pdfinfo": "Title:           Title placeholder\r\nAuthor:          Author placeholder\r\nCreator:         LaTeX with hyperref\r\nProducer:        xdvipdfmx (20260317)\r\nCreationDate:    Mon Nov  2 09:15:08 2026 �й���׼ʱ��\r\nCustom Metadata: no\r\nMetadata Stream: no\r\nTagged:          no\r\nUserProperties:  no\r\nSuspects:        no\r\nForm:            none\r\nJavaScript:      no\r\nPages:           20\r\nEncrypted:       no\r\nPage size:       595.28 x 841.89 pts (A4)\r\nPage rot:        0\r\nFile size:       0 bytes\r\nOptimized:       no\r\nPDF version:     1.7\r\n"
+}
