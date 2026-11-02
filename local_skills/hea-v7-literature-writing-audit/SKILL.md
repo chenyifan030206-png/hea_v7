@@ -9,6 +9,10 @@ description: HEA_v7 manuscript literature verification, claim-boundary audit, se
 
 Before **any** prose polishing, read `references/seven_dimension_scientific_polishing_protocol.md`. Its seven checks are: paragraph roles, meaningful punctuation and stock phrases, genuine logical transitions, citation-to-original-source fit, sentence rhythm, evidence-anchored analysis, and non-repetitive claim-boundary language. **Only change problems that actually exist.** Read the full available manuscript for problem–method–evidence–citation–conclusion continuity before touching a subsection. Respect latest author-approved wording and the minimum necessary diff; a single paragraph need not follow one rigid rhetorical template. Return the complete edited target section, followed by 2–5 context-bearing before/after examples, an unchanged-dimensions note, and an explicit list of genuinely missing evidence. Do not label writing style as proof of author identity.
 
+## Figure-first quantitative reasoning (2026-11-02)
+
+For every figure-based Results/Discussion passage, first read `references/figure_evidence_quantification_protocol.md`. Its six-layer evidence chain covers object, plot/data definitions, direct observations, **measured comparisons and units**, source-verified mechanisms, and study-specific implications/limitations. The protocol analyzes actual cited PCP (Liu MCP 2025 Fig7; original Rickman 2018/2019), ML diagnostics, SHAP, XRD/SEM/EDS, Pareto, tensile and fracture examples. Each figure requires source-checked n, axis ranges and relevant contrasts; if no raw values exist, flag the missing numbers rather than create them from visualization. Figure 4a task ownership and Al/Ti missing ratio must be audited before any per-task quantitative claims.
+
 ## Core workflow
 
 1. **Verify material pool before writing** — no prose before facts are confirmed.
@@ -53,6 +57,7 @@ Before **any** prose polishing, read `references/seven_dimension_scientific_poli
 - `references/claim_to_reference_mapping.md` — claim-to-source mapping
 - `references/low_ai_academic_style.md` — academic prose standards
 - `references/seven_dimension_scientific_polishing_protocol.md` — mandatory seven-check polish, complete-text output and evidence-preserving comparison
+- `references/figure_evidence_quantification_protocol.md` — six-level, quantified figure interpretation, adjacent source examples, citation placement and Fig4a QA
 - `references/section_logic_chain.md` — paragraph-level argument construction
 - `references/hea_v7_claim_boundaries.md` — project-specific claim rules
 - `references/benchmark_literature_mining.md` — benchmark paper analysis
