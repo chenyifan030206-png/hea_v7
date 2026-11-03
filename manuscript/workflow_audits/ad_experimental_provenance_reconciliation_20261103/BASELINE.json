@@ -1,0 +1,9 @@
+{
+  "pin": "bf368c4349c05ac426566841220d8dc249baa5f6",
+  "base": "codex/s43-s45-unified-evidence-20261103",
+  "head": "76187f2445cdab12f8a02c477a6f158b9fdf335f",
+  "index_sha256": "c1668ddbfa9bb4633a43212915102904208f0af5a7903b8f21e10405a13a4f1c",
+  "date": "2026-11-03",
+  "protected_paths": 1494,
+  "scope": "New audit and additive original-evidence sync only; never overwrite protected local originals/formal manuscript"
+}

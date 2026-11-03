@@ -1,0 +1,5 @@
+# Existing A/B full stitched-source decode recovered
+
+The prior PR31 filename-based nativeTIFF decoder terminated before scientific inspection. This task tested a different read-only path: bytes from the unchanged TIFF are opened through an in-memory BytesIO container. Both original A/B full stitched rasters decode successfully. PNG review-container copies retain exact dimensions, grayscale mode and complete decoded pixel-array bytes; no resizing/cropping/filtering/annotation. Source TIFF SHA256 stays unchanged. No original repaired or resaved.
+
+Native full-stitch images may help author locate middle/transition regions, but a stitched image without shared coupon/indent IDs does not close the actual physical registration. A/B grayscaleSEM stitches cannot be treated as a same-scale four-alloy comparison with C/D optical or differently composed derived images. Original scale calibration and segment provenance remain distinct from apparent total image height. No numerical dilution/porosity/cell size or hardness-point values extracted.

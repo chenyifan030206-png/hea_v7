@@ -1,0 +1,139 @@
+## master...origin/master
+ M .vscode/settings.json
+ M manuscript/PROJECT_HANDOFF_LOG.md
+ M manuscript/REPOSITORY_MANAGEMENT.md
+ M manuscript/latex/LATEX_WORKSHOP_BUILD_README.md
+ M manuscript/latex/bib/references.bib
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/A2-0.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/A2-1.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/A2-2.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/B2-0.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/B2-1.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/C1-0.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/C1-1.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/C1-2.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/C1-3.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/C1-4.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/C1-6.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/C1-7.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-0.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-1.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-10.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-2.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-3.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-4.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-5.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-6.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-7.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-8.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1-9.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/D1.docx
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/G1-0.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/G1-1.tif
+ D manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/G1-2.tif
+ D "manuscript/latex/exp/tensile/A/\345\276\256\344\277\241\345\233\276\347\211\207_20260731121642_338_228.jpg"
+ D "manuscript/latex/exp/tensile/A/\345\276\256\344\277\241\345\233\276\347\211\207_20260731121643_339_228.jpg"
+ D "manuscript/latex/exp/tensile/A/\345\276\256\344\277\241\345\233\276\347\211\207_20260731121644_340_228.jpg"
+ D manuscript/latex/exp/tensile/AB.csv
+ D manuscript/latex/exp/tensile/AB.doc
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_TENSILE_ANALYSIS_REPORT.md
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_load_crosshead_comparison.pdf
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_load_crosshead_comparison.png
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_load_crosshead_comparison.svg
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_raw_video_stress_strain_QC.pdf
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_raw_video_stress_strain_QC.png
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_raw_video_stress_strain_QC.svg
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_strength_comparison.pdf
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_strength_comparison.png
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_strength_comparison.svg
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_tensile_analysis.xlsx
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/AB_tensile_summary.csv
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/A_Rp02_offset_fit_QC.pdf
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/A_Rp02_offset_fit_QC.png
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/A_Rp02_offset_fit_QC.svg
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/A_VC4_processed.csv
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/B_VC1_processed.csv
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/B_fracture_zoom_QC.pdf
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/B_fracture_zoom_QC.png
+ D manuscript/latex/exp/tensile/AB_tensile_analysis_package/B_fracture_zoom_QC.svg
+ D "manuscript/latex/exp/tensile/B/\345\276\256\344\277\241\345\233\276\347\211\207_20260731121646_341_228.jpg"
+ D "manuscript/latex/exp/tensile/B/\345\276\256\344\277\241\345\233\276\347\211\207_20260731121647_342_228.jpg"
+ D "manuscript/latex/exp/\345\244\232\351\201\223/C1/stitched_sem_ab_style_scalebar.png"
+ D "manuscript/latex/exp/\345\244\232\351\201\223/D1/D1_vertical_SEM_stitched_AB_style_final.png"
+ M manuscript/latex/figures/fig1/fig1.png
+ M manuscript/latex/figures/fig1/fig1_framework.tex
+ M manuscript/latex/figures/fig2/fig2.png
+ M manuscript/latex/figures/fig4/fig4.png
+ M manuscript/latex/figures/fig4/fig4_data_task_role.tex
+ M manuscript/latex/figures/fig7/fig7.png
+ M manuscript/latex/main_elsevier.pdf
+ M manuscript/latex/sections/01_introduction.tex
+ M manuscript/latex/sections/02_collaborative_screening_framework.tex
+ M manuscript/latex/sections/03_materials_methods.tex
+ M manuscript/latex/sections/04_results_discussion.tex
+?? .agents/skills/hea-v7-literature-discovery/
+?? .github/
+?? manuscript/figures_demo/tensile_jiangxi_abcd/
+?? manuscript/latex/exp/20261014-DUAN/
+?? "manuscript/latex/exp/XRD CD/"
+?? manuscript/latex/exp/XRD_ABCD_final_dashed_onlygray_coloredmain_1200dpi.png
+?? "manuscript/latex/exp/raw data/20260911-DUAN(1)/"
+?? "manuscript/latex/exp/~$\350\257\225\351\252\214\346\226\271\346\241\210.doc"
+?? "manuscript/latex/exp/\345\244\232\351\201\223/C1/stitched_sem_ab_style_scalebar-C.png"
+?? "manuscript/latex/exp/\345\244\232\351\201\223/D1/D1-10.tif"
+?? "manuscript/latex/exp/\345\244\232\351\201\223/D1/D1-8.tif"
+?? "manuscript/latex/exp/\345\244\232\351\201\223/D1/D1-9.tif"
+?? "manuscript/latex/exp/\345\244\232\351\201\223/D1/D1_vertical_SEM_stitched_AB_style_final-D.png"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/A/A2-0.tif"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/A/A2-1.tif"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/A/A2-2.tif"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/A/comboA@2x.png"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/A/comboA@2x@2x.png"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/B/B2-0.tif"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/B/B2-1.tif"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/B/combob@2x.png"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/c/"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/combo.png"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/d/"
+?? "manuscript/latex/exp/\346\213\211\344\274\270/tensileAB/"
+?? "manuscript/latex/exp/\346\213\211\344\274\270\346\265\213\350\257\225\357\274\210\346\261\237\350\245\277\357\274\211/"
+?? "manuscript/latex/exp/\346\230\276\345\276\256\347\241\254\345\272\246/"
+?? "manuscript/latex/figures/fig1.0 old/"
+?? manuscript/latex/figures/fig1/HEA_v7_Fig1_editable.svg
+?? manuscript/latex/figures/fig1/draw_hea_fig1.py
+?? manuscript/latex/figures/fig1/fig1.pdf
+?? manuscript/latex/figures/fig2/recreate_hierarchical_framework.py
+?? manuscript/latex/figures/fig4/fig4a_six_tasks_unified_colors_600dpi.png
+?? manuscript/latex/figures/fig7/shap_descending_order_v1/
+?? "manuscript/latex/figures/\346\213\211\344\274\270/"
+?? manuscript/workflow_audits/ad_experimental_provenance_reconciliation_20261103/
+?? manuscript/workflow_audits/bibliography_vscode_triage_20261027/
+?? manuscript/workflow_audits/ch01_ch03_reference_dedup_v2_20261029/
+?? manuscript/workflow_audits/ch01_ch03_reference_review_20261029/
+?? manuscript/workflow_audits/ch1_3_citation_local_final_20261029/
+?? manuscript/workflow_audits/ch1_3_literature_expansion_20261029/
+?? manuscript/workflow_audits/ch1_3_literature_expansion_execution_20261029/
+?? manuscript/workflow_audits/ch4_5_ppt_literature_codex_20261029/
+?? manuscript/workflow_audits/ch4_literature_pool_codex_20261029/
+?? manuscript/workflow_audits/fig4_float_placement_fix_20261102/
+?? manuscript/workflow_audits/fig4a_source_recovery_20261102/
+?? manuscript/workflow_audits/fig7_shap_descending_order_redraw_20260917/
+?? manuscript/workflow_audits/github_pdf_currency_check_20261026/
+?? manuscript/workflow_audits/mainpdf_reference_resolution_repair_20260918/
+?? manuscript/workflow_audits/p03_source_sync_issue4_20261023/
+?? manuscript/workflow_audits/p04_approved_introduction_20261026/
+?? manuscript/workflow_audits/p05_section2_integration_20261027/
+?? manuscript/workflow_audits/p06_section31_integration_20261027/
+?? manuscript/workflow_audits/p07_section32_integration_20261027/
+?? manuscript/workflow_audits/p08_section33_float_layout_20261027/
+?? manuscript/workflow_audits/pr11_final_reference_revision_20261029/
+?? manuscript/workflow_audits/s34_final_integration_20261028/
+?? manuscript/workflow_audits/s35_final_sync_20261028/
+?? manuscript/workflow_audits/s35_table4_single_column_20261028/
+?? manuscript/workflow_audits/s41_author_final_integration_20261102/
+?? manuscript/workflow_audits/s41_final_integration_20261028/
+?? manuscript/workflow_audits/s41_local_final_build_20261102/
+?? manuscript/workflow_audits/s42_author_final_integration_20261102/
+?? manuscript/workflow_audits/s43_s45_unified_mechanism_codex_20261103/
+?? manuscript/workflow_audits/tensile_jiangxi_ab_validation_20260926/
+?? review/

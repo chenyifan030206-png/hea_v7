@@ -1,0 +1,16 @@
+{
+  "parent": "bf368c4349c05ac426566841220d8dc249baa5f6",
+  "verified_original_delivery_commit": "9a69f423dd3020ec08ba0e90dd8fcb994b16beea",
+  "originals_added": 98,
+  "priority_originals_added": 51,
+  "parent_experimental_paths": 258,
+  "result_experimental_paths": 356,
+  "all258_parent_experimental_blobs_unchanged": true,
+  "all_parent_files_unchanged": true,
+  "all_uploaded_blobs_match_expected_Git_object_bytes": true,
+  "original_payload_SHA256": "FILES_PUBLISHED.csv and ORIGINAL_SYNC_DECISION_MANIFEST.csv",
+  "new_LFS_required": false,
+  "protected_local_files": 1494,
+  "formal_TeX_BibTeX_PDF_changed": false,
+  "checkout_HEAD_index_unchanged": true
+}

@@ -1,0 +1,3 @@
+# Sole byte-distinct remote-only TIFF resolved
+
+The only remote-only item without a raw or newline-equivalent local content match isG1-0.tif. Raw GitHub blob and local canonical TIFF SHA256 differ, as recorded; this was not a CRLF case. Both native containers were independently decoded without rewriting:1024x768 palette images have identical mode, full pixel-array bytes and palette. The difference is container/encoding, not a newly observed scientific field. Both versions retained; no recompression or overwrite. G1 remains outsideA-D. Raw-hash reconciliation classifications are deliberately not rewritten to pretend binary-byte identity; scientific duplicate classification is supplied here at the decoded-image layer.

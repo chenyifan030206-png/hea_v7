@@ -1,0 +1,25 @@
+{
+  "remote_path": "manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/G1-0.tif",
+  "remote_sha256": "3040f83a4f2dc729b2900ce20bb4dc7ce069a86d6709af24f2ddf74922fa98be",
+  "local_path": "manuscript/latex/exp/raw data/20260911-DUAN(1)/20260911-DUAN/G1-0.tif",
+  "local_sha256": "011b3253bf9fe29bc0f5f99891c87e2fd0f001ba0fe9cc2a1cba666740c2a171",
+  "local_bytes": 607516,
+  "remote_bytes": 894318,
+  "local_dimensions": [
+    1024,
+    768
+  ],
+  "remote_dimensions": [
+    1024,
+    768
+  ],
+  "local_mode": "P",
+  "remote_mode": "P",
+  "pixel_bytes_equal": true,
+  "palette_equal": true,
+  "local_pixel_sha256": "b64240fd3a2be75a788f5193081f681a43fc63a1e119cd450caba3dd11890a32",
+  "remote_pixel_sha256": "b64240fd3a2be75a788f5193081f681a43fc63a1e119cd450caba3dd11890a32",
+  "classification": "Different TIFF container bytes; identical decoded full raster and palette; not independent image evidence",
+  "AD_scope": "G1 is outside A-D; never relabelled",
+  "action": "Keep both path/container versions unchanged; no recompression or resave"
+}
