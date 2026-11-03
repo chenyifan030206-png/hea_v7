@@ -1,0 +1,17 @@
+# EDS/XRD original-source review
+
+## EDS units and view scope
+All16 native DOCX reports were read by extracting their original XML; hashes and numerical text are in DOCX_NATIVE_TEXT.csv. Actual maps/scan images in several reports are at package-root `/media`, referenced by absolute DOCX relationships. `word/media` alone contains mostly logos/blank placeholders. The corrected extraction preserves both paths and real overview sheets were visually checked; no original file changed.
+
+July A1-M1/X/X2 and B1-D1/X1/X2 contain carbon-inclusive **Wt%** tables; B1-D1 additionally reports a distinct At% column. A1-X: Fe28.09/Ni29.52Wt%; A1-X2: Fe40.44/Ni21.66Wt%. This is a real between-scan integrated chemistry contrast, not a quantitative transition-width measurement or proof of the layer boundary without the source scan registration. The four native line CSV channels are intensity counts versus distance inum, not concentration at.%. The scan1local/2interface/3interface/4local mapping in the handoff is a provenance proposal that needs image/coupon registration, not a fact derived from filenames alone.
+
+October14 B2-M1/M2/X/X2, C2-M1/X1/X2 and D2-M1/X1/X2 reports exist. This corrects the assumption that C/D have no original EDS. Native rows are Wt%, not nominal atomic compositions. Examples: C2-M1 Fe28.14,Co22.68,Ni20.61,Cr22.64,Al1.49,Ti4.44Wt%; D2-M1 Fe22.65,Co15.84,Ni34.84,Cr23.00,Al1.89,Ti1.78Wt%. No carbon field in those selected normalized six-element tables does not prove zero carbon. Map overlays and local relief do not establish B2/Laves phase identity. High carbon in July EDS also does not identify carbides without independent evidence.
+
+C2-X1 and D2-X1 show broad feature-poor cross-section scan overviews and long profiles; C2-X2/D2-X2 are localized fields. This supports a macro/local distinction. The original overview crops do not retain specimen-wide orientation and depth labels, so middle-layer/transition directions remain tied to the completed experiment's registry rather than inferred from plot orientation.
+
+## XRD source correction
+All four nativeUXD files were found and read: A/B inXRD(1)/XRD datedJuly23; C/D inXRD CD/20260923-DUAN datedSeptember23. C/D must NOT continue to be called missing raw scans. All use CuWL1=1.5406Å,40kV40mA,step0.019448deg,10–90deg. Sample headers are generic COMMANDER SampleID. Their filename-to-current-coupon correspondence remains an explicit traceability qualification.
+
+XRD_NATIVE_SCAN_CHECK.csv reports fixed-window maxima and native array ranges, not fitted Bragg phases. C is low contrast (intensity200–997,median323); its strongest raw point near51deg cannot justify an FCC/BCC fraction or absence statement. A/B/D have much higher peaks around43.6–43.8deg but this audit does not identify every overlapping reflection. Existing A/B FCC-dominant interpretation is inherited, not newly refined. The historical~1.97 B/A width ratio was traced to xrd_vc4_vc1_analysis_20260723/XRD_SAMPLE_SUMMARY.csv and six Cu-doublet fit rows; XRD_WIDTH_SOURCE_RECONCILIATION.md provides exact values/hashes. The original report explicitly lacks instrumental-standard correction; no dislocation-density inference or refitting is performed here.
+
+No instrumental broadening standard or quantitative phase refinement is established by this review. Uncorrected FWHM, texture, overlapping peaks, residual strain and size broadening prevent a unique rho interpretation. EDS enrichment plus a dark SEM network is not independent phase identification. No L12 mechanism is reinstated.
