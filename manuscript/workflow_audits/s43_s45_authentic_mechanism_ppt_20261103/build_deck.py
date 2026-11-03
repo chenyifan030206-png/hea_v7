@@ -216,7 +216,9 @@ def make_hardness():
     ax.grid(axis="y",alpha=.15)
     return saveplot(fig,newplot())
 def tensile_csv(path):
-    with path.open(encoding="utf-8-sig",newline="") as f:
+    # The native CSV export contains intermittent non-UTF8 bytes outside usable numeric rows.
+    # Preserve its numeric records; replace undecodable characters without changing raw source.
+    with path.open(encoding="utf-8-sig",errors="replace",newline="") as f:
         rows=list(csv.reader(f))
     arr=[]
     for row in rows[2:]:
