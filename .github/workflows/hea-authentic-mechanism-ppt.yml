@@ -1,0 +1,70 @@
+name: HEA_v7 authentic experimental mechanism PPT
+on:
+  push:
+    branches: [research/s43-s45-authentic-mechanism-ppt-20261103]
+    paths:
+      - 'manuscript/workflow_audits/s43_s45_authentic_mechanism_ppt_20261103/build_deck.py'
+      - '.github/workflows/hea-authentic-mechanism-ppt.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  make-authentic-pptx:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout exact private raw experiment provenance
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          lfs: true
+          sparse-checkout: |
+            manuscript/latex/exp
+            manuscript/latex/figures/fig7
+            manuscript/workflow_audits/s43_s45_unified_mechanism_codex_20261103
+            manuscript/workflow_audits/s43_s45_authentic_mechanism_ppt_20261103
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install plotting and slide generation libraries
+        run: python -m pip install --disable-pip-version-check numpy matplotlib Pillow python-pptx
+      - name: Build actual-data-only slide deck
+        run: python manuscript/workflow_audits/s43_s45_authentic_mechanism_ppt_20261103/build_deck.py
+      - name: Confirm PowerPoint source and picture counts
+        run: |
+          python - <<'PY'
+          import pathlib, csv
+          from pptx import Presentation
+          d=pathlib.Path('manuscript/workflow_audits/s43_s45_authentic_mechanism_ppt_20261103/output')
+          p=next(d.glob('*.pptx'))
+          prs=Presentation(str(p))
+          image_count=sum(sh.shape_type==13 for sl in prs.slides for sh in sl.shapes)
+          with (d/'SOURCE_MANIFEST.csv').open(encoding='utf-8-sig',newline='') as f:
+              sources=list(csv.DictReader(f))
+          print('Slides:', len(prs.slides), 'Embedded scientific images/charts:', image_count, 'File-level source uses:',len(sources))
+          assert len(prs.slides)>=12
+          assert image_count>=14
+          assert len(sources)>=18
+          assert p.stat().st_size>500000
+          PY
+      - name: Upload PPTX + source manifest + checks as workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HEA_v7_Authentic_SHAP_XRD_SEM_EDS_Tensile_PPTX
+          path: |
+            manuscript/workflow_audits/s43_s45_authentic_mechanism_ppt_20261103/output/*.pptx
+            manuscript/workflow_audits/s43_s45_authentic_mechanism_ppt_20261103/output/SOURCE_MANIFEST.csv
+            manuscript/workflow_audits/s43_s45_authentic_mechanism_ppt_20261103/output/REFERENCE_NOTES.json
+            manuscript/workflow_audits/s43_s45_authentic_mechanism_ppt_20261103/output/tensile_trace_checks.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Commit only the generated research PPTX and evidence manifest to this Draft branch
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manuscript/workflow_audits/s43_s45_authentic_mechanism_ppt_20261103/output
+          if ! git diff --cached --quiet; then
+            git commit -m "research(ppt): generated faithful 14-slide mechanism review [skip ci]"
+            git push origin HEAD:research/s43-s45-authentic-mechanism-ppt-20261103
+          fi

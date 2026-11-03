@@ -1,0 +1,20 @@
+﻿slide,source_relpath,sha256,source_bytes,use
+S03,manuscript/workflow_audits/s43_s45_unified_mechanism_codex_20261103/FIG7_TASKWISE_RANK_DIRECTION.csv,0243a5ab706b5b32114fecbcb1a8a0b104a6b94a98ab6e253ef0c20f5bc955e4,41353,"Existing frozen global SHAP 60 displayed ranks, not recomputed"
+S05,manuscript/latex/exp/XRD(1)/XRD/A.uxd,353939c52931ffe262d2e018a1e8089c6570c8d19dd8cdb0923d44d994b9690e,91770,Bruker native .uxd; displayed traces normalized independently
+S05,manuscript/latex/exp/XRD(1)/XRD/B.uxd,7f2fa034362c72a65e2fe1e60d41bbdfe1662632cd57d5e57730415f71c8ffe7,91804,Bruker native .uxd; displayed traces normalized independently
+S05,manuscript/latex/exp/XRD CD/20260923-DUAN/C.uxd,5b10993c849d7e4c4b8330f5cfd00c7cd3da1ddabe065cbe52a069ae1f548ec3,95922,Bruker native .uxd; displayed traces normalized independently
+S05,manuscript/latex/exp/XRD CD/20260923-DUAN/D.uxd,91d8bab72e8fceb3eb22f08e0f83edf4f99051c8d97a726733be38367db97607,95945,Bruker native .uxd; displayed traces normalized independently
+SEM,manuscript/latex/exp/20260715-DUAN(1)/20260715-DUAN/A1-09中间层.tif,0985dddd84e247e992441a6c1821b49c91c5fc09ff7e092c1eefca8de649307c,894221,Native experimental TIFF; 1% linear autocontrast for display; no image synthesis
+SEM,manuscript/latex/exp/20260715-DUAN(1)/20260715-DUAN/B1-10中间层.tif,95b37f0cd6849d0c5ef38c0a27ba0e75d0321dda89d702ac07bd8b8842ce73cf,894240,Native experimental TIFF; 1% linear autocontrast for display; no image synthesis
+SEM,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/C2-0.tif,a16bd7bc2b84f4c12d7a2af64e0198c9db889b2d8774bd6b1074b0a44492ef06,894240,Native experimental TIFF; 1% linear autocontrast for display; no image synthesis
+SEM,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/D2-0.tif,d1923b0006cd45222f05fc369a1a2dd00e2182e6f365afa64d362047e632aef6,894221,Native experimental TIFF; 1% linear autocontrast for display; no image synthesis
+S07,manuscript/latex/exp/20260722-DUAN1/EDS/线数据 1.csv,5802b6d96c56826bf39a4c2c4a564c479791bcb9a57b18df04c8bb47f7ec3ae5,19334,"Original EDS native line-scan raw X-ray counts, not at.%"
+S07,manuscript/latex/exp/20260722-DUAN1/EDS/线数据 4.csv,4c6da5e804ec755388dcb6bd5c444eae3c6c183e916c318a700d2d89eb2db86a,19170,"Original EDS native line-scan raw X-ray counts, not at.%"
+S09,manuscript/latex/exp/拉伸测试（江西）/拉伸/A.is_metal_Exports/A_1.csv,8b08f37dfa00a72e7d9ad60787e032ed4bcd3a25388d9f8e438ded9bdbadb43e,630770,Original Jiangxi instrument export: digital strain (%) vs engineering stress (MPa)
+S09,manuscript/latex/exp/拉伸测试（江西）/拉伸/B.is_metal_Exports/B_1.csv,43e95eafe4ff210dd4b5349adf7934e9e0685fa964249a0ce130f33a0725b88b,74534,Original Jiangxi instrument export: digital strain (%) vs engineering stress (MPa)
+S09,manuscript/latex/exp/拉伸测试（江西）/拉伸/C.is_metal_Exports/C_1.csv,1af18757f66a9c455d1a6d9b20f1b11e3210a751c2e053734ef80035cd688018,283960,Original Jiangxi instrument export: digital strain (%) vs engineering stress (MPa)
+S09,manuscript/latex/exp/拉伸测试（江西）/拉伸/D.is_metal_Exports/D_1.csv,66b1b256ffa6c2a5abaa5b9a17ea4126da69dd7c0357564bafb5ee1877ea5f1d,988893,Original Jiangxi instrument export: digital strain (%) vs engineering stress (MPa)
+FRACTURE,manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/A2-1.tif,930b311a4db97701ae9348c2e478c19a3c04d27dabe54a53a3457a0edb536b39,894287,Native experimental TIFF; 1% linear autocontrast for display; no image synthesis
+FRACTURE,manuscript/latex/exp/20260911-DUAN(1)/20260911-DUAN/B2-1.tif,c9d3f3bf3399ea868cb3c9a840b6c58cdc29a5040e31af861545694c2592b4bd,894305,Native experimental TIFF; 1% linear autocontrast for display; no image synthesis
+FRACTURE,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/CT-1.tif,688f586ccc07ed4f5584050ec6bf12d2365887add10507245ab893d244600901,894221,Native experimental TIFF; 1% linear autocontrast for display; no image synthesis
+FRACTURE,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/DT-1.tif,39be99b50bf5956f26507218f8cbb2f122505b1e4bd2e9981c1554c7d62583a9,894216,Native experimental TIFF; 1% linear autocontrast for display; no image synthesis

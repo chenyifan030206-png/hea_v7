@@ -1,0 +1,51 @@
+[
+  {
+    "marker": "R1",
+    "title": "Yin & Curtin (2019), FCC solid-solution misfit theory",
+    "doi": "10.1038/s41524-019-0151-x",
+    "level": "L4",
+    "scope": "Supports mismatch-to-slip-resistance theory, not A–D strengthening magnitude."
+  },
+  {
+    "marker": "R2",
+    "title": "Lee et al. (2022), phase-specific model explanations",
+    "doi": "10.1038/s41524-022-00704-y",
+    "level": "L3",
+    "scope": "Global importance cannot establish an individual B2/other phase."
+  },
+  {
+    "marker": "R3",
+    "title": "Ren et al. (2023), rapid-solidification solute trapping",
+    "doi": "10.1038/s41467-023-43563-x",
+    "level": "L3",
+    "scope": "Links melt-pool evolution and solute redistribution; no cladding dilution measured here."
+  },
+  {
+    "marker": "R4",
+    "title": "Guo et al. (2025), cell/dislocation co-evolution",
+    "doi": "10.1038/s41467-025-56710-3",
+    "level": "L4",
+    "scope": "LPBF Ni-Co-Cr-Ti-Al analog; no A–D TEM dislocation-density measurement."
+  },
+  {
+    "marker": "R5",
+    "title": "Feng et al. (2021), deformable B2 conditions",
+    "doi": "10.1038/s41467-021-23689-6",
+    "level": "L4",
+    "scope": "B2 not always brittle; A–D B2 presence unconfirmed."
+  },
+  {
+    "marker": "R6",
+    "title": "Gao et al. (2025), heterogeneous strain accommodation",
+    "doi": "10.1038/s41467-025-64871-4",
+    "level": "L4",
+    "scope": "Direct HDI quantification in different alloy; A–D lack loading–unloading data."
+  },
+  {
+    "marker": "R7",
+    "title": "Wang et al. (2018), hierarchical AM cell architecture",
+    "doi": "10.1038/nmat5021",
+    "level": "L4",
+    "scope": "LPBF stainless steel analog; not a direct laser-cladding HEA mechanism."
+  }
+]
