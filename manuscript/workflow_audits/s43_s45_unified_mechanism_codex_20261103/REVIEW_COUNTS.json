@@ -10,7 +10,7 @@
   "reference_edges": 1813,
   "raw_experimental_files": 349,
   "native_DOCX_reports": 16,
-  "visually_reviewed_native_frames": 51,
+  "visually_reviewed_native_frames": 87,
   "displayed_shap_ranks": 60,
   "labelwise_existing_rows": 90
 }

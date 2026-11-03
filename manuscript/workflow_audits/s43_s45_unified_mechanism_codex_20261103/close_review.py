@@ -96,7 +96,7 @@ B/C名义上是1at.%Fe→Co扰动。两者At0.60→8.69%、UTS740.93→896.69MPa
 - {stats['doi_identities']}个独立已发表DOI身份；L3或L4特定结果全文审查{stats['targeted_fulltext_L3_or_L4']}篇，其中L4 {stats['quantitative_L4']}篇；其余L2 {stats['L2']}篇、L1 {stats['L1']}篇。合法全文缓存/复用{stats['fulltext_cached']}份，未读部分不升级证据。
 - 官方明确2025JIF达标{stats['official_2025_JIF_pass']}篇，其中证据已审且JIF达标{stats['evidence_reviewed_and_JIF_pass']}篇。其他期刊年份待核；未达到16L3/8L4目标已明示。
 - 执行E1–E9检索及Crossref/OpenAlex单跳追溯，{stats['reference_edges']}条引文关系。检索失败、无关结果、预印本排除均留痕。
-- 登记{stats['raw_experimental_files']}个实验文件及SHA；读取{stats['native_DOCX_reports']}份DOCX原始数值；逐张审查{stats['visually_reviewed_native_frames']}个原生图像视场（包括SEM/OM）。245个预览项目不等于245幅完成科学判读的显微图。
+- 登记{stats['raw_experimental_files']}个实验文件及SHA；读取{stats['native_DOCX_reports']}份DOCX原始数值；逐张审查{stats['visually_reviewed_native_frames']}个原生图像视场（包括SEM/OM）。{len(vs)}个预览项目不等于同等数量完成科学判读的显微图；附加截面审查见ADDITIONAL_NATIVE_SECTION_SURVEY.csv。
 - 核对六任务60条显示排名及9相标签90条既有排名；HV回归保存数组与显示值一致。未加载模型，未运行SHAP。
 
 ## 最重要的源事实纠正
@@ -105,6 +105,7 @@ B/C名义上是1at.%Fe→Co扰动。两者At0.60→8.69%、UTS740.93→896.69MPa
 3. A、B高倍图均有韧窝状起伏；B低At不证明纯解理或B2致脆。
 4. Fig7图面(c)UTS-high/(d)YS-high与现有caption相反。这里只报告，不改正式图。
 5. A前10登记值均值可复现376.770，20值均值378.935；中间层点位来源仍未闭合。C/D不编造SD。
+6. July15/22同名视场按日期区分并逐张复核；原始A拼接TIFF导致解码库退出，A/B拼接文件只登记头信息与SHA，不修复/重存，不将派生拼图冒充已解码原图。
 
 ## 阅读入口
 - `MECHANISM_ALTERNATIVE_TESTS.md`：分环节判断与竞争解释。
