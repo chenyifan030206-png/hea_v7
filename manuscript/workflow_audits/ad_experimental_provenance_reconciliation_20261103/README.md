@@ -31,3 +31,7 @@ All new results and handoff/status records stay here; original manuscript/handof
 ## Supplemental native-container review
 
 The sole byte-distinct remote-onlyG1TIFF has identical decoded full raster and palette to the local canonical copy; retain both containers and do not count it as an independent scientific field. Read-only BytesIO decoding also recovered both previously unviewable A/B original stitches. Lossless review PNGs retain complete native grayscale arrays; no original repair/resave. SeeG1_REMOTE_ONLY_VERSION_REVIEW.md andSTITCHED_NATIVE_DECODE_RECOVERY.md. The17th uniqueEDSreport, SeptemberD1 point spectrum, is registered in ALL_NATIVE_DOCX_TEXT_RECHECK/EDS_ALL_NATIVE_REPORT_REGISTRATION with bothWt%/At%; it is not a C/Dhardness record. Prior16report assumption is not treated as complete.
+
+## Actual inherited CI warning
+
+The existing literature-integrationCI failed at its historical expected hash for04_results_discussion.tex. CI_INHERITED_PROTECTED_HASH_COMPARISON.csv proves pinnedPR31 already differs from that old expectation, while current remote blob equals pinnedPR31 exactly. No manuscript/workflow/hash policy modified to suppress the failure. Actual joblog, status and first-error triage supplied. Local task-specific provenance/pixel/hash checks pass; inheritedCI must not be reported as green.
