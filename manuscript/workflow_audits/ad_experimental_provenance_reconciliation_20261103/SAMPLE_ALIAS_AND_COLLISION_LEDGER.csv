@@ -1,0 +1,7 @@
+﻿alias,batch,type,risk
+A1/B1,20260715 and20260722,Section/EDS,Same family across dates does not establish identical physical coupon
+A2/B2,20260911,Fracture candidates,Do not bind automatically to current Jiangxi tensile result
+B2,20261014,Etched section/EDS,B2-0 versus September B2-0 are different experiments; preserve full path/hash
+C1/D1,20260911,Mostly side/edge,Not a representative fracture series
+C2/D2,20261014,Etched section/EDS,Precise middle depth/coupon unresolved
+CT/DT,20261014,Fracture candidates,C/D family plausible; current Jiangxi fractured coupon not documented

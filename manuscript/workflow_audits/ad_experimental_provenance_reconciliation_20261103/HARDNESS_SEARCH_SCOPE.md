@@ -1,0 +1,5 @@
+# Existing-source hardness search
+
+Read all 29 original DOCX XML bodies, 35 archive members with SHA256 reconciliation, all nine available10.08PPT slide XMLs and all existing experimental XLSX cells. PPT has no embedded workbook or native chart supplying point values. Archive-only members are explicitly retained, not silently discarded. Local experiment manifest lists all349 files. Remote-onlydistinct originals were fetched/hashed, not substituted into local source files.
+
+Names alone are not a completeness guarantee: original images may contain a point-location overlay, but no numeric point values or SD are estimated from image/bar height. The existing A/B route registration is a secondary user-data register, not a rediscovered instrument hardness worksheet. No C/D original ten-value hardness record has been identified in the searched structured/native text sources. This is an unresolved provenance gate, not a claim that the experiments were not done. No new or repeated experiment is requested.

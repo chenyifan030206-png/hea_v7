@@ -1,0 +1,3 @@
+# Protected boundaries
+
+No datasets or original experimental files modified. No frozen model, feature subset, candidate prediction, T1-T5 score, Pareto rank, reference profile or validation composition modified. No SHAP source or result changed/recomputed. No model retraining or screening. No formalTeX/BibTeX/PDF or formal figure modified; no compilation. No new/simulated/selected indentation values. Original local checkoutHEAD/index not used for a commit or switched/reset. Remote original additions are byte-for-byte copies only; inherited remote paths preserved. All decisions and uncertainty explicit; no mechanism conclusion promoted into formal prose.

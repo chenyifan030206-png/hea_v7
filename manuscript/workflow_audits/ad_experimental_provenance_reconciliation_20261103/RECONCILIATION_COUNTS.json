@@ -1,0 +1,18 @@
+{
+  "local_files": 349,
+  "remote_files": 258,
+  "local_only_paths": 147,
+  "remote_only_paths": 56,
+  "both_paths": 202,
+  "same_path_byte_count_difference": 18,
+  "status": {
+    "SAME_BYTES": 184,
+    "CRLF_ONLY": 18,
+    "LOCAL_ONLY_DISTINCT_CONTENT": 84,
+    "LOCAL_PATH_ONLY_ALREADY_REMOTE_CONTENT": 58,
+    "LOCAL_PATH_ONLY_NEWLINE_EQUIVALENT_REMOTE_CONTENT": 5,
+    "REMOTE_PATH_ONLY_DUPLICATE_LOCAL_CONTENT": 50,
+    "REMOTE_ONLY_DISTINCT_CONTENT": 1,
+    "REMOTE_PATH_ONLY_NEWLINE_EQUIVALENT_LOCAL_CONTENT": 5
+  }
+}

@@ -1,0 +1,7 @@
+# B/C1at.%Fe-to-Co perturbation: unit and specimen gates
+
+Frozen nominal B Fe25Co19Ni23Cr23Al4Ti6 and C Fe24Co20Ni23Cr23Al4Ti6 (at.%) differ by Fe-1,Co+1 only. T3B=.3486064439612572,C=.3959544046913092 and reportedAtB=.60%,C=8.69% are rank-consistent; T2B=.945031956249588,C=.9556137576596164 andUTSB740.93,C896.69MPa are locally rank-consistent. Four alloys are not a validation of quantitative prediction or a causal perturbation experiment.
+
+Same-date October M1 reports contain B2-M1 Fe27.77,Co18.88,Ni22.76,Cr19.98,Al2.66,Ti7.95 **Wt%** and C2-M1 Fe28.14,Co22.68,Ni20.61,Cr22.64,Al1.49,Ti4.44 **Wt%**. These are actual ROI report values, not nominalat.%. Both units and sampled ROI differ from nominal composition. They do not demonstrate a pure measured1at.%Fe-to-Co change. Ti/Ni/Cr and apparent distribution differences are potential composition-transfer/ROI confounders; neither substrate dilution fraction nor partition coefficient is calculated.
+
+Compare October B2-5 and C2-3 at3kx/3um scale using full unchanged raster. They display cellular/intercellular etched contrast, not identified B2 or measured dislocation walls. Both exact depth and tensile-coupon pairing remain unresolved. Same nominalbase is not sufficient to ascribe elongation change solely to Fe/Co solid-solution strengthening, stacking-fault energy, B2 risk or damage localization. No new fitting or simulation is used.
