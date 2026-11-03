@@ -16,7 +16,7 @@ from pptx.dml.color import RGBColor
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from pptx.enum.shapes import MSO_SHAPE
 
-REPO = Path(__file__).resolve().parents[4]
+REPO = Path(__file__).resolve().parents[3]
 BASE = Path(__file__).resolve().parent
 EXP = REPO / "manuscript/latex/exp"
 PR31 = REPO / "manuscript/workflow_audits/s43_s45_unified_mechanism_codex_20261103"
