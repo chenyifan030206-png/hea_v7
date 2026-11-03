@@ -1,0 +1,16 @@
+{
+  "doi_identities": 40,
+  "fulltext_cached": 15,
+  "targeted_fulltext_L3_or_L4": 12,
+  "quantitative_L4": 6,
+  "L2": 11,
+  "L1": 17,
+  "official_2025_JIF_pass": 13,
+  "evidence_reviewed_and_JIF_pass": 11,
+  "reference_edges": 1813,
+  "raw_experimental_files": 349,
+  "native_DOCX_reports": 16,
+  "visually_reviewed_native_frames": 87,
+  "displayed_shap_ranks": 60,
+  "labelwise_existing_rows": 90
+}

@@ -1,0 +1,21 @@
+﻿doi,url,status,detail
+10.1016/j.actamat.2016.07.040,https://api.openalex.org/works/https://doi.org/10.1016/j.actamat.2016.07.040,OPENALEX_LOCATION_QUERY,https://infoscience.epfl.ch/bitstreams/53767cac-7d6d-43aa-95d2-818d350deb9b/download;http://infoscience.epfl.ch/record/222039
+10.1016/j.actamat.2016.07.040,https://infoscience.epfl.ch/bitstreams/53767cac-7d6d-43aa-95d2-818d350deb9b/download,ACCESS_FAILED,429 Client Error: Too Many Requests for url: https://infoscience.epfl.ch/bitstreams/53767cac-7d6d-43aa-95d2-818d350deb9b/download
+10.1016/j.actamat.2016.07.040,http://infoscience.epfl.ch/record/222039,LANDING_NOT_FULLTEXT,200
+10.1016/j.surfcoat.2025.131828,https://api.openalex.org/works/https://doi.org/10.1016/j.surfcoat.2025.131828,OPENALEX_LOCATION_QUERY,
+10.1016/j.jmrt.2025.10.074,https://api.openalex.org/works/https://doi.org/10.1016/j.jmrt.2025.10.074,OPENALEX_LOCATION_QUERY,https://doi.org/10.1016/j.jmrt.2025.10.074
+10.1016/j.jmrt.2025.10.074,https://doi.org/10.1016/j.jmrt.2025.10.074,LANDING_NOT_FULLTEXT,200
+10.1038/nmat5021,https://zhugroup.gatech.edu/paper/NM18.pdf,REUSED_LAWFUL_LOCAL_FULLTEXT,C:\Users\user\Desktop\科研小论文\hea_v7\manuscript\workflow_audits\ch4_5_ppt_literature_codex_20261029\.local_sources\N01_recovery.pdf
+10.1016/j.ijplas.2024.104081,https://api.openalex.org/works/https://doi.org/10.1016/j.ijplas.2024.104081,OPENALEX_LOCATION_QUERY,
+10.1016/j.msea.2025.149342,https://api.openalex.org/works/https://doi.org/10.1016/j.msea.2025.149342,OPENALEX_LOCATION_QUERY,
+10.1016/j.jallcom.2025.178461,https://api.openalex.org/works/https://doi.org/10.1016/j.jallcom.2025.178461,OPENALEX_LOCATION_QUERY,
+10.1016/j.jallcom.2025.181630,https://api.openalex.org/works/https://doi.org/10.1016/j.jallcom.2025.181630,OPENALEX_LOCATION_QUERY,
+10.1038/s41467-021-23689-6,https://www.osti.gov/servlets/purl/1812024,REUSED_LAWFUL_LOCAL_FULLTEXT,C:\Users\user\Desktop\科研小论文\hea_v7\manuscript\workflow_audits\ch4_5_ppt_literature_codex_20261029\.local_sources\N07.pdf
+10.1016/j.jallcom.2025.180999,https://api.openalex.org/works/https://doi.org/10.1016/j.jallcom.2025.180999,OPENALEX_LOCATION_QUERY,http://dx.doi.org/10.2139/ssrn.4941718
+10.1016/j.jallcom.2025.180999,http://dx.doi.org/10.2139/ssrn.4941718,ACCESS_FAILED,403 Client Error: Forbidden for url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4941718
+10.1016/j.actamat.2024.120516,https://api.openalex.org/works/https://doi.org/10.1016/j.actamat.2024.120516,OPENALEX_LOCATION_QUERY,
+10.1016/j.actamat.2024.120498,https://mdr.nims.go.jp/filesets/61598edd-c348-4c4b-a680-46202b67cfff/download,REUSED_LAWFUL_LOCAL_FULLTEXT,C:\Users\user\Desktop\科研小论文\hea_v7\manuscript\workflow_audits\ch4_5_ppt_literature_codex_20261029\.local_sources\N08_recovery.pdf
+10.1038/s41598-020-59513-2,https://www.nature.com/articles/s41598-020-59513-2,HTML_FULLTEXT_ACQUIRED,ad5cfb12954b1bb184fad6f1fa9183d98cff1a7319389ae9f8d2af1811658a90
+10.1038/s41467-024-48619-0,https://www.nature.com/articles/s41467-024-48619-0,HTML_FULLTEXT_ACQUIRED,2cbf7ff9a552c269f3d2c12bb2fccf6f0564b6d879644e82d9b7f18e05918ef4
+10.1038/s41467-025-61494-7,https://www.nature.com/articles/s41467-025-61494-7,HTML_FULLTEXT_ACQUIRED,206f9057b4f120e812458a3303a2f2598d89a394ce9b73c887bf7eb6a0751812
+10.1038/s41524-019-0151-x,https://www.nature.com/articles/s41524-019-0151-x,HTML_FULLTEXT_ACQUIRED,c71a5bb08e9810c3bb872abc1b7ae15a2916dcdfcabadf11a254232c40537149

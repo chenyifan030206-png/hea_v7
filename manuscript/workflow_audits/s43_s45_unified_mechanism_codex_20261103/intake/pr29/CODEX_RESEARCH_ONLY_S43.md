@@ -1,0 +1,33 @@
+# CODEX RESEARCH ONLY — Section 4.3 Figure 7 source + literature evidence review
+
+**Scope:** The author requested first a literature pool and citation-position review. This stage does NOT approve rewriting the full 4.3, formal TeX writeback, BibTeX edits, figure changes, model runs or PDF generation.
+**Source baseline:** PR28 commit f75c3797c13e77a641d80229b9dbd6be39e7d930 (4.2 author-locked integration). PR28 is a Draft PR; do not automatically merge. Use latest verified local formal manuscript as read-only reference and reconcile with PR28.
+
+## Start by reading
+- AGENTS.md; latest manuscript/PROJECT_HANDOFF_LOG.md; current formal Sections 1–4 and BibTeX; Fig7 wrapper and six subplot assets.
+- .agents/skills/hea_manuscript_writer/SKILL.md, hea_citation_evidence_gate/SKILL.md, hea-v7-literature-discovery/SKILL.md, hea_citation_auditor/SKILL.md; Results/Discussion writing skill with Chinese rhetoric and claim-to-evidence references; Figure Style skill. Read writing approval gate from PR22 README read-only.
+- This audit directory: S43_DOI_CLAIM_EVIDENCE_POOL.csv, FIG7_ARGUMENT_AND_CITATION_PLACEMENT.md. Also read PR14 ch4_literature_pool_codex_20261029/VERIFIED_LIBRARY.csv, FULLTEXT_EVIDENCE_REVIEW.csv, CH1_3_EXCLUSION_34.csv, CLAIM_TO_SOURCE.csv; PR16 literature only if needed for later experimental evidence, not automatic addition to 4.3.
+
+## A. Validate actual Figure 7 and frozen SHAP sources (top priority)
+- Figure wrapper says a=HV regression; b=HV-high; c=YS-high; d=UTS-high; e=EL-good; f=phase-risk. Verify exact order in the composite image and individual source SVG/PDF, since old prose mentions UTS before YS in c,d.
+- Read unmodified SHAP summary matrices and feature-value tables, source paths, SHA and model metadata. Read reports/derived_shap_for_manuscript_v1 and existing _ml_manuscript_data_package_v1/12_SHAP_DESCRIPTOR_INTERPRETATION_DATA_SUMMARY.csv plus 13_SHAP_PHYSICS_AND_LEAKAGE_SANITY_SUMMARY.md; audit all six tasks, not just HV.
+- For every panel record rank, mean(abs(SHAP)), sign, dependency x ranges, apparent density, feature units, model output type (regression HV vs classifier score or margin), sample n and source model version. Check collinearity of mean/std radius, VEC/valence, Al/Ti derived ratios. Do not claim causal physical thresholds from sparse dependence plots.
+- For phase-risk distinguish label-aggregated global attribution from B2, L1_2, Laves, Sigma individual label SHAP and class prevalence. Verify label-wise SHAP is actually available before claiming a specific top feature, probability direction or risk window.
+- Check the encoding and meaning of test-temperature and processing-context descriptors; candidate prediction may freeze the context. Treat SHAP as model-behavior evidence, not direct correction of experiments.
+- Source crosscheck initial HV list from prior audit: FCC_stabilizer_sum #1; BCC_B2_stabilizer_sum #2; shear_modulus_weighted_std #3; VEC #4; atomic_radius_mean #5; atomic_radius_std #6; delta #7. Verify again against final plot. Never assume rank names for other 5 tasks from old manuscript prose.
+Required outputs: FIG7_PANEL_SOURCE_AUDIT.csv; SHAP_RANK_AND_DIRECTION_BY_TASK.csv; PHASE_GLOBAL_LABELWISE_RECONCILIATION.md; CORRELATED_DESCRIPTOR_BOUNDARIES.md; FIG7_PLOT_CAPTION_QA.md.
+
+## B. Acquire and grade literature by exact scientific claims
+- Audit initial 13 entries in S43_DOI_CLAIM_EVIDENCE_POOL.csv; use publisher, DOI, Crossref, fulltext and figure numbers, and normalized DOI dedup against Chapters 1–3, 4.1, 4.2 and existing reference keys.
+- Evidence tiers L0 discovery, L1 identity, L2 abstract, L3 fulltext, L4 quantitative detail; 2025 JIF>=6 must come from an official, dated source. If not verified, status OFFICIAL_2025_JIF_PENDING, not invented. Paper title/abstract alone cannot support detailed mechanism claims.
+- Focus on four targeted clusters: (1) size + elastic misfit and real solid-solution strengthening; (2) test temperature and strength SHAP as in Giles et al. 2022 RHEA compressive YS study; (3) context-specific strength/ductility experiments and why EL is not a simple monotonic function of mismatch; (4) class-specific phase SHAP and Ni-Al-Ti/B2/L1_2/Laves actual external experiments.
+- Candidates with direct results: Lee et al. 2022 npj Comput Mater DOI 10.1038/s41524-022-00704-y (class-specific model explanations); Tao et al. 2025 npj Comput Mater DOI 10.1038/s41524-025-01578-6 (L1_2/other-phase classifiers, SHAP rules and 12-characterized candidates); AlCoCrFeNiTi_x laser-cladding JMRT 2025 DOI 10.1016/j.jmrt.2024.12.123; Ni-22Al-7Ti Mat Des 2025 DOI 10.1016/j.matdes.2024.113532 (non-HEA compression, reserve). Avoid importing source-specific VEC thresholds into our Fig7.
+- Existing physics: Lundberg & Lee original SHAP; Varvenne FCC strengthening; Guo VEC phase selection (not hardness causation); Giles RHEA test-temperature case already cited in Chapter 1–3 and may be reused only for a distinct precise statement. Do not repeat Zhang2025 / Zhao2024 already used in 4.1 for the same generic descriptor-helps-model claim.
+- Use reference functions explicitly: original method; general physical conclusion; author+material+method+specific finding for comparisons; phase-specific attribution methodology; experimental external check. Main result labels/SHAP rankings themselves cite Fig7, not unrelated prior literature. Any proposed additional citation must answer: Which exact sentence loses scientific support if this reference is removed?
+Required outputs: SEARCH_LOG.csv, VERIFIED_LIBRARY.csv, CLAIM_TO_SOURCE.csv, DOI_CROSSWALK_1_TO_4.csv, REFERENCE_POSITION_REVIEW.md, PENDING_FULLTEXT_JIF.csv, BIB_PROPOSALS_UNAPPLIED.bib only for verified new entries.
+
+## C. Protect formal files and stop at the research gate
+- Create only a new isolated audit directory manuscript/workflow_audits/s43_figure7_literature_codex_20261103/ containing analysis. Record local git status, HEAD, SHA256 before/after for protected formal TeX, BibTeX, images, PDF, CSV, SHAP artifacts, model and A–D experimental files.
+- Do not edit 4.3 or any active manuscript, reference database, figure files, frozen results; do not retrain SHAP or compile a new official PDF.
+- Push a new branch and Draft PR; do not merge. Report ranked literature candidates with DOI, exact evidence, article sections, citation location and open verification gates; list each panel's verified top features and unclear aspects.
+- Stop. Author must first review figure logic and literature pool before a separate task can create a new complete Chinese 4.3 draft, and another independent authorization would be required for Codex formal writeback.

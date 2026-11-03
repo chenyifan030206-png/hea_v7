@@ -1,0 +1,5 @@
+﻿Group,Composition_role,Rp0.2_MPa,UTS_MPa,Total_elongation_pct,Strain_at_UTS_pct,Strain_hardening_increment_MPa,UTS_to_YS_ratio,Reported_auto_E_GPa,source_path,source_sha256
+A,A / VC-4,665.19,1040.35,26.61,24.07316811937347,375.1599999999999,1.5639892361580898,247.45755,manuscript/latex/exp/拉伸测试（江西）/拉伸/fig/ABCD_new_tensile_summary.csv,b01d59426b61d05448b607db1e4a05d6f03c64405f32e747c59c52b28b893cf2
+B,B / VC-1,646.16,740.93,0.6,0.5898851323216319,94.76999999999998,1.1466664603194254,158.31467,manuscript/latex/exp/拉伸测试（江西）/拉伸/fig/ABCD_new_tensile_summary.csv,b01d59426b61d05448b607db1e4a05d6f03c64405f32e747c59c52b28b893cf2
+C,C / VC-5,578.1,896.69,8.69,8.623845626370487,318.59000000000003,1.551098425877876,341.86459,manuscript/latex/exp/拉伸测试（江西）/拉伸/fig/ABCD_new_tensile_summary.csv,b01d59426b61d05448b607db1e4a05d6f03c64405f32e747c59c52b28b893cf2
+D,D / VC-6,384.23,717.86,42.83,35.433562060035015,333.63,1.86830804466075,478.83875,manuscript/latex/exp/拉伸测试（江西）/拉伸/fig/ABCD_new_tensile_summary.csv,b01d59426b61d05448b607db1e4a05d6f03c64405f32e747c59c52b28b893cf2
