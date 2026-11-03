@@ -39,3 +39,11 @@ A1-X | B1-X2
 C2-X2 | D2-X2
 --- | ---
 ![C2-X2](review_candidates/C2-X2_image3.png) | ![D2-X2](review_candidates/D2-X2_image3.png)
+
+## A/B full native stitched fields — calibration and coupon links pending
+
+A full grayscale stitch | B full grayscale stitch
+--- | ---
+![A native full raster](review_candidates/A_stitched_native_full.png) | ![B native full raster](review_candidates/B_stitched_native_full.png)
+
+Both recovered by read-only byte-stream decoding; no crop or resampling. Their total image heights are not matched physical lengths or layer thicknesses. Do not compare to C/D optical images as if a same-scale SEM quartet.

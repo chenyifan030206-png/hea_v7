@@ -27,3 +27,7 @@ Do not claim full A-D physical coupon registration, verified C/D SD or a uniquel
 ## Work logging
 
 All new results and handoff/status records stay here; original manuscript/handoff/registry remain hash-protected. `TASK_HANDOFF.md` is the scoped audit-local work log. No formalTeX/BibTeX/PDF writes or compilation.
+
+## Supplemental native-container review
+
+The sole byte-distinct remote-onlyG1TIFF has identical decoded full raster and palette to the local canonical copy; retain both containers and do not count it as an independent scientific field. Read-only BytesIO decoding also recovered both previously unviewable A/B original stitches. Lossless review PNGs retain complete native grayscale arrays; no original repair/resave. SeeG1_REMOTE_ONLY_VERSION_REVIEW.md andSTITCHED_NATIVE_DECODE_RECOVERY.md. The17th uniqueEDSreport, SeptemberD1 point spectrum, is registered in ALL_NATIVE_DOCX_TEXT_RECHECK/EDS_ALL_NATIVE_REPORT_REGISTRATION with bothWt%/At%; it is not a C/Dhardness record. Prior16report assumption is not treated as complete.
