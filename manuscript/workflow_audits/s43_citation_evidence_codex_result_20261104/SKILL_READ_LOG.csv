@@ -1,0 +1,25 @@
+﻿path,status,sha256,scope
+AGENTS.md,READ,6a45ebe68bb05a87b8cd249774be68f68e173a82924777522687e63a4fc1679d,Skill/rule text read; evidence rules applied
+manuscript/AGENTS.md,READ,3c516ca1532df235529469fe0e2c5d20bc99a49c7344acd8ace1dc25c230a447,Skill/rule text read; evidence rules applied
+manuscript/PROJECT_HANDOFF_LOG.md,READ,d3854dc2370f105579a705a4452ba7f5ed1bd0779cf8cc41666cf503e572874e,Current beginning/relevant sections read; historical assumptions subordinated to latest A-D policy
+manuscript/REPOSITORY_MANAGEMENT.md,READ,4503c0dd2a2cfc6ad9e9cf4b1c80bc48be260216b4e97127d5f4d38565d1c142,Current beginning/relevant sections read; historical assumptions subordinated to latest A-D policy
+.agents/skills/hea-v7-literature-discovery/SKILL.md,READ,196b107f54ea775dd8b95ed7f36d0e692a2ee25d6558266ad17025f06c113238,Skill/rule text read; evidence rules applied
+.agents/skills/hea_citation_evidence_gate/SKILL.md,READ,66de00989381e56e64418d2a7d26913fc45a0d4535320bac6b76f06e9edbc562,Skill/rule text read; evidence rules applied
+.agents/skills/hea_citation_auditor/SKILL.md,READ,d2e2a143b03723ef01be730babe56a15b67eb1b2f1c8f3c8fb31aa41ef7ce123,Skill/rule text read; evidence rules applied
+.agents/skills/hea_reference_metadata_reconciler/SKILL.md,READ,c74e1185187f325cf185b6bea0f17b621962e37d491b9585d1faf1ed50cef54f,Skill/rule text read; evidence rules applied
+.agents/skills/hea_claim_boundary_reviewer/SKILL.md,READ,abefc91f2b0773bd345ef95b6ce8a3f496d0ace696f000bd42930d0f10313995,Skill/rule text read; evidence rules applied
+.agents/skills/hea_data_lookup/SKILL.md,READ,2e19d4085ededebcf442f963f057c493b128adbce3dcd0a2c021cbc83188c161,Skill/rule text read; evidence rules applied
+.agents/skills/hea_manuscript_writer/SKILL.md,READ,5358687257096af3991b380772a7b06b65593aea94682f4e1d7ad3226f8640fb,Skill/rule text read; evidence rules applied
+local_skills/hea-v7-literature-writing-audit/SKILL.md,READ,41185bfe03c63073bf6787d26aa7c83531cca3eef15238a1d740381b2dcbbeb6,Skill/rule text read; evidence rules applied
+local_skills/hea-v7-literature-writing-audit/references/literature_verification_protocol.md,READ,4a32fa6c9911267a14bc8570c404d55fdec867b8964e71f1633d5192552bb637,Skill/rule text read; evidence rules applied
+local_skills/hea-v7-literature-writing-audit/references/claim_to_reference_mapping.md,READ,b2a149feb6d1e8e95d636dcf9864bb3598e8c4bdeabf55608e9c46f3a01fae90,Skill/rule text read; evidence rules applied
+local_skills/hea-v7-literature-writing-audit/references/low_ai_academic_style.md,READ,1ceea7ac3fc0923d8a17ef7cee630565e50c41db2e4b6fe623b8309a75f13e75,Skill/rule text read; evidence rules applied
+local_skills/hea-v7-literature-writing-audit/references/hea_v7_claim_boundaries.md,READ,960cd4989bf391a19f01b0a606cf38665b5eee0fe291ee8bee137ba2e03658b3,Skill/rule text read; evidence rules applied
+manuscript/workflow_audits/s41_final_integration_20261028/handoff_package/local_skills/hea-v7-results-discussion-writing/SKILL.md,READ,557168128f2704d221feee3932669cd697ba9678d7d3fed7233d6300b39794e8,Skill/rule text read; evidence rules applied
+manuscript/workflow_audits/s41_final_integration_20261028/handoff_package/local_skills/hea-v7-results-discussion-writing/references/section_4_logic_and_evidence_gates.md,READ,177841f551304bef2cd8633cfd0ec517caf99a698989fe3c46e9e082a2bec05d,Skill/rule text read; evidence rules applied
+manuscript/workflow_audits/s41_final_integration_20261028/handoff_package/local_skills/hea-v7-results-discussion-writing/references/chinese_rhetoric_and_paragraph_protocol.md,READ,70fb419f791e2913d16df60f5d40b7d4be8ab3a49d17f0ed4debd25fba51baa0,Skill/rule text read; evidence rules applied
+manuscript/latex/drafts/_writing_training/HEA_V7_TOP_JOURNAL_WRITING_RULEBOOK.md,READ,a175ae035c30b4357189f6c0e519a3972edd737383696b25533538b406515d72,Current beginning/relevant sections read; historical assumptions subordinated to latest A-D policy
+manuscript/latex/planning/final_manuscript_framework_vc_mainline.md,READ,44985f2536b24e7e164ed1638a5421bcd47fb5f4c85a34ef69d9c05cb46d5e7e,Current beginning/relevant sections read; historical assumptions subordinated to latest A-D policy
+manuscript/latex/planning/final_section_title_map_vc_mainline.md,READ,5c174a24f1c229bcc5ee440965d65d7c90c2d54e1f3079d846a3ac634f99e2c3,Current beginning/relevant sections read; historical assumptions subordinated to latest A-D policy
+manuscript/latex/planning/final_figure_table_plan_vc_mainline.md,READ,58553d95bdd314a23d97f7f96746524c826429d535d716e6612cfc3a1087f27d,Current beginning/relevant sections read; historical assumptions subordinated to latest A-D policy
+manuscript/WRITING_AND_CODEX_WORKFLOW_README.md,NOT_FOUND_LOCAL; READ_REMOTE_KNOWN_BRANCH,11d0bdb19ebd60f0b35d6937546381217b70bdd718b027cf78eb3a02b86d1781,docs/writing-workflow-s41-polish-20261102; complete remote file read; not claimed present in root

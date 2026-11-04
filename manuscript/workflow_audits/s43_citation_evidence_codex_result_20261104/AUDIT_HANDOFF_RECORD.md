@@ -1,0 +1,3 @@
+# Research-only handoff 2026-11-04
+
+Issue36 / PR37 pinned 51b2efbc6a5f6e52ea30e6543a1591924c359dab. Full author 4.3 and all29 citation appearances reviewed. Fifteen original identities confirmed; ten original sources reviewed at L3, four at L2 abstract-only and An at identity plus secondary abstract only. G01/G02 filled at L3; G03 pending. Seven evidence-required scope edits are visible in a research-copy-only patch. Formal sources/figures/PDF/models/data remain unchanged. Next decision: author reviews scope edits, supplies/obtains five pending primary fulltexts, decides G03 wording. No automatic integration/build/merge.
