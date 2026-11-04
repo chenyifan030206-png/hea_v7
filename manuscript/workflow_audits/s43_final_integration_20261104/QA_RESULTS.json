@@ -1,0 +1,54 @@
+{
+  "pdf_sha256": "23f95c9be70f63b4a8abe758e23606b4ace34c3ec5d2d4fa7e0b2d3db1a94c88",
+  "pdf_bytes": 56984135,
+  "pages": 21,
+  "printed_references": 65,
+  "bib_entries": 118,
+  "s43_references": 18,
+  "s43_start_pages": [
+    12
+  ],
+  "figure7_pages": [
+    14
+  ],
+  "warnings": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 20,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "before_warnings": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 18,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "outside_s43_unsorted_groups": [
+    {
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 68,
+      "keys": "Merchant2023_ScalingDeepLearningMaterialsDiscovery,Rao2022_MLHEADiscovery,Khatamsaz2023_ConstrainedMOBO",
+      "numbers": "60,18,61",
+      "ascending": false,
+      "inside_s43": false
+    },
+    {
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 76,
+      "keys": "Emmerich2018_MultiobjectiveOptimizationTutorial,Khatamsaz2023_ConstrainedMOBO",
+      "numbers": "64,61",
+      "ascending": false,
+      "inside_s43": false
+    }
+  ],
+  "first_use_order_valid": true,
+  "s43_group_order_valid": true
+}
