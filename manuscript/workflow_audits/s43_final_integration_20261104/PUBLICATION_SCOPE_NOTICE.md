@@ -1,0 +1,5 @@
+# Scoped local/remote source protection
+
+Actual compiled PDF comes from latest LOCAL formal source. Remote Results receives ONLY the approved4.3 subsection; its non-target prefix/suffix remains byte-identical to the handoff parent. Local Results non-target prefix/suffix also remains byte-identical to its backup. A pre-existing4.1 wording difference is retained in each, not silently resolved. Main.tex and most wrapper differences are CRLF-only; the local Fig1 caption and Fig1/2/7 image versions also differ from the parent and are protected, not uploaded. See LOCAL_PARENT_ALIGNMENT.csv. Therefore full-tree remote rebuild reproducibility is NOT claimed. Aligning those protected dependencies requires separate authorization; the delivered PDF is a real local build, not a remote CI build.
+
+Figure7 caption correction is based on actual local pixels and frozen task mapping; onlyc/d text patched in the parent wrapper. No image bytes changed. The current PDF is uploaded through the existing LFS rule with a SHA256-equal object.

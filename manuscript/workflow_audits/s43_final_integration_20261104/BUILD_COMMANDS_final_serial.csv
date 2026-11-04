@@ -1,0 +1,5 @@
+﻿step,command,exit_code,elapsed_s,stdout
+1,xelatex -interaction=nonstopmode -file-line-error -halt-on-error main_elsevier.tex,0,55.45,build_logs/final_serial_1.txt
+2,bibtex main_elsevier,0,0.29,build_logs/final_serial_2.txt
+3,xelatex -interaction=nonstopmode -file-line-error -halt-on-error main_elsevier.tex,0,55.56,build_logs/final_serial_3.txt
+4,xelatex -interaction=nonstopmode -file-line-error -halt-on-error main_elsevier.tex,0,55.36,build_logs/final_serial_4.txt

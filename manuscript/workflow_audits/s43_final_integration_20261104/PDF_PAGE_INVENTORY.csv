@@ -1,0 +1,22 @@
+﻿page,text_characters,captions,headings,text_extraction_checked,visual_status,notes
+1,55,,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Inherited title/graphical abstract/highlight placeholders; outside this task
+2,105,,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Inherited title/graphical abstract/highlight placeholders; outside this task
+3,2733,,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+4,3042,,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+5,2483,Fig. 1.;Table 1.,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+6,2813,Fig. 2.,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+7,3270,,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+8,10386,Fig. 3.;Table 2.;Fig. 3.,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+9,2694,Table 3.;Table 4.,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+10,3168,,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+11,815,Fig. 4.,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+12,2954,Fig. 5.,4.3. SHAP;SHAP-based descriptor attribution,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,"S4.3 starts in right column, following4.2; Figure5 left-column float"
+13,682,Fig. 6.,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Existing Figure6 float before Figure7; not moved
+14,1273,Fig. 7.,SHAP-based descriptor attribution,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Figure7 a-f all visible; caption c=UTS/d=YS; body continues below
+15,3657,,Applicability-aware candidate,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,S4.3 continues then4.4 starts right column; natural flow
+16,3693,Fig. 8.;Fig. 9.,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+17,4719,Table 5.,References,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+18,4832,,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+19,4675,,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+20,4773,,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap
+21,227,,,True,REVIEWED_FINAL_PAGE_AND_CONTACT_SHEET,Two-column text/figures/references checked; no new clipping or overlap

@@ -1,0 +1,2 @@
+﻿step,command,exit_code,elapsed_s,stdout
+1,xelatex -interaction=nonstopmode -file-line-error -halt-on-error main_elsevier.tex,1,0.76,build_logs/final_1.txt
