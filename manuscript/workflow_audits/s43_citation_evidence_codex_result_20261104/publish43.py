@@ -24,11 +24,17 @@ def publish():
     tree=git('write-tree','--missing-ok',env=env).strip()
     changed=git('-c','core.quotepath=false','diff','--name-only',PIN,tree).splitlines()
     assert len(changed)==len(files) and all(s.startswith(prefix) for s in changed)
-    commit=git('commit-tree',tree,'-p',PIN,'-m','review: audit all Section 4.3 citations and preserve unresolved evidence gates',env=env).strip()
-    git('branch',BRANCH,commit)
+    # A prior audit-only upload stopped during directory-tree validation, before PR creation.
+    # Advance that known commit normally; never force or rewrite it.
+    prior='04c2aa4c18e9ba97a7b701b01f3f945ef046bb4c'
+    assert git('rev-parse',BRANCH).strip()==prior
+    assert h.gh('/git/ref/heads/'+BRANCH)['object']['sha']==prior
+    commit=git('commit-tree',tree,'-p',prior,'-m','review: validate additive evidence delivery and preserve original source blobs',env=env).strip()
+    git('update-ref','refs/heads/'+BRANCH,commit,prior)
     git('-c','http.postBuffer=268435456','-c','http.version=HTTP/1.1','push','origin','refs/heads/'+BRANCH+':refs/heads/'+BRANCH)
     remote=h.gh('/git/trees/'+commit,params={'recursive':'1'});assert not remote.get('truncated');by={r['path']:r for r in remote['tree']}
-    for r in originaltree:assert by[r['path']]['sha']==r['sha'],'Existing Git tree entry changed: '+r['path']
+    for r in originaltree:
+        if r['type']=='blob':assert by[r['path']]['sha']==r['sha'],'Existing Git blob changed: '+r['path']
     for p in files:assert by[p.relative_to(ROOT).as_posix()]['sha']==blobid(p.read_bytes())
     body='''## Issue36 / PR37 — research author review only
 
