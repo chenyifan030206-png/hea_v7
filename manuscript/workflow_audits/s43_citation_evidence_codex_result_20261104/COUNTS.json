@@ -1,0 +1,20 @@
+{
+  "original_unique_keys": 15,
+  "original_citation_appearances": 29,
+  "original_fulltext_reviewed": 10,
+  "original_abstract_only": 4,
+  "original_identity_plus_secondary_abstract": 1,
+  "original_pending_occurrences": 7,
+  "review_unique_keys": 17,
+  "review_citation_appearances": 31,
+  "new_cited_identities": 2,
+  "reviewed_nonadopted_candidate": 1,
+  "gaps_confirmed_L3": 2,
+  "gaps_pending": 1,
+  "literal_empty_brackets_remaining": 0,
+  "explicit_pending_markers": 1,
+  "body_paragraphs": 10,
+  "blocks_including_heading": 11,
+  "bib_proposals": 12,
+  "formal_build": "NOT_RUN_NOT_AUTHORIZED"
+}

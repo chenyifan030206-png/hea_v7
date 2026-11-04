@@ -1,0 +1,19 @@
+﻿author_key,proposed_reuse_key,doi,existing_doi_keys,existing_key,pre43_count,pre43_keys,pre43_exact_context,same_claim_review,full_bib_duplicate_doi
+Lee2022_MPEAPhaseInterpretability,Lee2022_MPEAPhaseInterpretability,10.1038/s41524-022-00704-y,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Maresca2020_ScrewStrengtheningBCC,Maresca2020_ScrewStrengtheningBCC,10.1016/j.actamat.2019.10.007,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Feng2021_DuctileB2,Feng2021_DuctileB2,10.1038/s41467-021-23689-6,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Varvenne2016_StrengtheningFCC,Varvenne2016_StrengtheningFCC,10.1016/j.actamat.2016.07.040,Varvenne2016_StrengtheningFCC,True,1,Varvenne2016_StrengtheningFCC,"高熵合金（high-entropy alloys, HEAs）由多种主要元素共同构成，可通过调整元素种类及配比改变固溶体性质与相组成，具有较大的成分设计空间~\cite{Yeh2004_HEA,Cantor2004_Equiatomic}。不同组元的原子尺寸和弹性性质存在差异，在固溶体中产生局部应力场，增加位错滑移阻力，从而产生固溶强化作用~\cite{Varvenne2016_StrengtheningFCC}。局部化学有序及化学与微观组织的异质性能够改变位错运动和变形过程中的应变分配，从而影响强度与延性的匹配~\cite{Li2019_LCOStrengthening,Chen2024_ChemicalMicrostructuralHeterogeneity}。此外，适当的析出相可进一步提高强度，部分亚稳合金还可通过变形诱导相变维持塑性~\cite{He2016_PrecipitationHEA,Li2016_TRIPHEA}。多种强化与变形机制使高熵合金具有庞大的性能调控空间，Al/Ti 合金化程度的变化也会改变相关合金的相组成和力学响应~\cite{Wu2022_CoCrFeNiAlTiCodoping}。因此，合金成分设计需要兼顾强化效果，以及相结构对塑性变形的影响。",YES_GENERAL_MECHANISM_OVERLAP: Intro uses the same size/elastic misfit strengthening mechanism. Retained because author locked the citation and 4.3 interprets task attribution; do not falsely label it a new independent physical claim. Author may later consolidate.,False
+YinCurtin2019_FCCMisfit,YinCurtin2019_FCCMisfit,10.1038/s41524-019-0151-x,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+TodaCaraballo2015_SSH,TodaCaraballo2015_SSH,10.1016/j.actamat.2014.11.014,TodaCaraballo2015_SSH,True,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Liang2026_SizeStiffnessMisfit,Liang2026_SizeStiffnessMisfit,10.1038/s41524-025-01910-0,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Troparevsky2015_SinglePhaseCriteria,Troparevsky2015_SinglePhaseCriteria,10.1103/PhysRevX.5.011041,Troparevsky2015_SinglePhaseCriteria,True,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Chen2021_SROStrengthDuctility,Chen2021_SROStrengthDuctility,10.1038/s41467-021-25264-5,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Yue2025_TiSpinodalCladding,Yue2025_TiSpinodalCladding,10.1016/j.jmrt.2024.12.123,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+An2023_MultipleStrainHardening,An2023_MultipleStrainHardening,10.1016/j.actamat.2022.118516,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Guo2025_CellDislocation,Guo2025_CellDislocation,10.1038/s41467-025-56710-3,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Ren2023_RapidSolidification,Ren2023_RapidSolidification,10.1038/s41467-023-43563-x,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Guo2011_VEC,Guo2011_VEC,10.1063/1.3587228,Guo2011_VEC,True,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Yin2020_NiCoCrMisfit,Yin2020_NiCoCrMisfit,10.1038/s41467-020-16083-1,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Zhang2026_DislocationMobility,Zhang2026_DislocationMobility,10.1038/s41524-025-01942-6,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Lu2026_AgedCladMorphology,Lu2026_AgedCladMorphology,10.1016/j.intermet.2026.109299,,False,0,,,NO active pre4.3 occurrence of this DOI/key found,False
+Lundberg2017_SHAP,Lundberg2017_SHAP,,,True,0,,,NO active pre4.3 occurrence of this DOI/key found,False
