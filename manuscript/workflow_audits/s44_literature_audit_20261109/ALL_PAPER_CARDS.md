@@ -59,7 +59,7 @@ Reading depth is this round, not inherited from initial labels. No paper proves 
 - **DOI**：10.1038/s41524-025-01573-x
 - **核实状态**：full_text_checked
 - **独立关键论点**：训练特征密度可用于识别模型适用域，但域内状态不等于每个预测都准确。
-- **材料/工艺/方法**：KDE距离和阈值域分类；四个材料数据集与Friedman合成数据；RF、bagged SVR/NN/OLS；考察化学域、残差域、组残差域和不确定性域。
+- **材料/工艺/方法**：KDE距离和阈值域分类；材料任务为溶质扩散激活能、反应堆钢辐照脆化、钢屈服强度、超导临界温度，另有Friedman合成数据；RF、bagged SVR/NN/OLS；非统一制备状态。
 - **结果和证据位置**：Results: Definition of Model Types / Chemical Intuition / Notes of Caution; Methods Data Curation; Table3。
 - **适用段落与引用方式**：P4；本地第2节已引。P4优先采用Li2023独立分布迁移案例；若复引，仅针对化学域与误差域不同这一新论点并说明理由。
 - **不能支持的推论**：本项目T5不是其KDE模型；0.75/0.35不是正确率或置信概率；near-domain不能保证涂层性能。
@@ -124,7 +124,7 @@ Reading depth is this round, not inherited from initial labels. No paper proves 
 - **DOI**：10.1038/s41524-024-01457-6
 - **核实状态**：full_text_checked
 - **独立关键论点**：不同筛选目标可按相结构和性能分层筛选后实验检验。
-- **材料/工艺/方法**：Al–Nb–Ti–V–Zr–Cr–Mo–Hf轻质难熔合金；相、密度、熔点、硬度、腐蚀层级筛选；与FeCoNiCrAlTi不同。
+- **材料/工艺/方法**：Al–Nb–Ti–V–Zr–Cr–Mo–Hf；真空电弧熔炼、氩气保护、至少五次重熔；铸态XRD/EPMA；硬度500g/15s、五点均值，室温3.5wt.%NaCl极化；非本项目HV0.2。
 - **结果和证据位置**：Results Fig.8硬度/比硬度，Fig.9及Table4腐蚀；三组目标均为bcc_A2；不从摘要最高值推每组合金指标。
 - **适用段落与引用方式**：P1/P3备用；已在本地第2节引用且有相同方法论点，保留审核但不推荐在4.4重复采用。
 - **不能支持的推论**：不是本项目FCC/相风险验证；不得将其样品A1–A3映射为本项目A–D。

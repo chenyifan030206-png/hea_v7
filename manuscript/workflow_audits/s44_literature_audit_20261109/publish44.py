@@ -2,12 +2,15 @@
 from audit44 import *
 import subprocess,time
 def prepare():
+    parent=PIN
+    if (OUT/'PUBLISH_RESULT.json').exists():
+        parent=json.loads((OUT/'PUBLISH_RESULT.json').read_text())['commit']
     assert h.gh('/pulls/42')['head']['ref']==BRANCH
-    assert h.gh('/git/ref/heads/'+BRANCH)['object']['sha']==PIN
+    assert h.gh('/git/ref/heads/'+BRANCH)['object']['sha']==parent
     git('fetch','--depth=1','--filter=blob:none','origin','refs/heads/'+BRANCH+':refs/remotes/origin/'+BRANCH)
-    assert git('rev-parse','refs/remotes/origin/'+BRANCH).strip()==PIN
+    assert git('rev-parse','refs/remotes/origin/'+BRANCH).strip()==parent
     env=os.environ.copy();env['GIT_INDEX_FILE']=str(G/'s44-literature-audit.index')
-    git('read-tree',PIN,env=env)
+    git('read-tree',parent,env=env)
     staged={}
     for root in [OUT,ROOT/PREFIX]:
         for p in root.rglob('*'):
@@ -23,7 +26,7 @@ def prepare():
         oid=git('hash-object','-w','--stdin',data=data).strip();assert oid==blobid(data)
         git('update-index','--add','--cacheinfo','100644,'+oid+','+path,env=env)
     tree=git('write-tree','--missing-ok',env=env).strip()
-    commit=git('commit-tree',tree,'-p',PIN,'-m','research: audit S4.4 literature and frozen candidate provenance').strip()
+    commit=git('commit-tree',tree,'-p',parent,'-m','research: audit S4.4 literature and frozen candidate provenance').strip()
     ref='refs/heads/'+BRANCH
     old=git('rev-parse','--verify',ref).strip() if subprocess.run(['git','--git-dir',str(G),'show-ref','--verify','--quiet',ref]).returncode==0 else None
     if old:git('update-ref',ref,commit,old)
@@ -31,7 +34,7 @@ def prepare():
     diff=git('-c','core.quotepath=false','diff','--name-only',PIN,commit).splitlines()
     assert all(p in staged for p in diff)
     assert not any(p.startswith('manuscript/latex/') for p in diff)
-    write(OUT/'PUBLISH_RESULT.json',json.dumps(dict(parent=PIN,commit=commit,branch=BRANCH,files=diff,expected_blobs={k:blobid(v) for k,v in staged.items()}),ensure_ascii=False,indent=2))
+    write(OUT/'PUBLISH_RESULT.json',json.dumps(dict(parent=parent,original_intake=PIN,commit=commit,branch=BRANCH,files=diff,expected_blobs={k:blobid(v) for k,v in staged.items()}),ensure_ascii=False,indent=2))
     print('COMMIT',commit,'FILES',len(diff),flush=True)
     git('push','origin',ref+':'+ref)
     print('PUSHED',flush=True)
