@@ -40,3 +40,11 @@
 - `manuscript/PROJECT_HANDOFF_LOG.md` — handoff log
 - `reports/` — benchmark, tuning, SHAP, OOD data
 - `scripts/` — generation scripts
+
+## Cumulative literature pools (research review, not frozen snapshots)
+
+| Section | Pool | Status | Record |
+|---|---|---|---|
+| 4.4 Candidate prioritization and A–D validation compositions | [`literature_pools/s4_4_candidate_prioritization_20261109/`](literature_pools/s4_4_candidate_prioritization_20261109/README.md) | Initial publisher-backed intake; **Codex expansion and independent review pending** | 7 papers; 4 keys preexisting, 3 candidate new; 7 claim cards; no formal manuscript changes |
+
+New pools must accumulate rather than overwrite past literature records. After Codex audit, update each paper's verification status and append a dated review note. Do not label a reference “scientifically verified” on DOI metadata alone.
