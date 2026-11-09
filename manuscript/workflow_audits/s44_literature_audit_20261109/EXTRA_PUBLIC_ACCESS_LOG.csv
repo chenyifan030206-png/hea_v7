@@ -1,0 +1,4 @@
+﻿url,status,bytes,auth,final_url
+https://par.nsf.gov/servlets/purl/10343399,SSLError,0,none,
+https://pubs.rsc.org/en/content/articlepdf/2024/dd/d4dd00281d,403,5576,none; trust_env=False,https://pubs.rsc.org/en/content/articlepdf/2024/dd/d4dd00281d
+https://api.openalex.org/works?filter=cites:W4409175124&per-page=8,200,222743,none; trust_env=False,https://api.openalex.org/works?filter=cites:W4409175124&per-page=8

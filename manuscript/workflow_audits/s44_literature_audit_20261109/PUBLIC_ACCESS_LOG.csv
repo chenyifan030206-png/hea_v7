@@ -1,0 +1,27 @@
+﻿url,status,bytes,auth,final_url
+https://api.crossref.org/works/10.1016/j.eng.2023.11.026,200,18959,none; trust_env=False,https://api.crossref.org/works/10.1016/j.eng.2023.11.026
+https://api.crossref.org/works/10.1038/s41524-023-01006-7,200,40170,none; trust_env=False,https://api.crossref.org/works/10.1038/s41524-023-01006-7
+https://api.crossref.org/works/10.1111/j.2517-6161.1982.tb01195.x,200,16633,none; trust_env=False,https://api.crossref.org/works/10.1111/j.2517-6161.1982.tb01195.x
+https://api.crossref.org/works/10.1146/annurev-statistics-042720-124436,200,10614,none; trust_env=False,https://api.crossref.org/works/10.1146/annurev-statistics-042720-124436
+https://api.crossref.org/works/10.1038/s41524-025-01573-x,200,18660,none; trust_env=False,https://api.crossref.org/works/10.1038/s41524-025-01573-x
+https://api.crossref.org/works/10.1016/j.jallcom.2026.187111,200,27163,none; trust_env=False,https://api.crossref.org/works/10.1016/j.jallcom.2026.187111
+https://api.crossref.org/works/10.1021/acs.jctc.5c00143,200,14819,none; trust_env=False,https://api.crossref.org/works/10.1021/acs.jctc.5c00143
+https://api.crossref.org/works/10.1038/s41524-023-01012-9,200,27505,none; trust_env=False,https://api.crossref.org/works/10.1038/s41524-023-01012-9
+https://api.crossref.org/works/10.1038/s41524-024-01358-8,200,17673,none; trust_env=False,https://api.crossref.org/works/10.1038/s41524-024-01358-8
+https://api.crossref.org/works/10.1038/s41524-024-01457-6,200,32982,none; trust_env=False,https://api.crossref.org/works/10.1038/s41524-024-01457-6
+https://api.crossref.org/works/10.1038/s41524-024-01342-2,200,49740,none; trust_env=False,https://api.crossref.org/works/10.1038/s41524-024-01342-2
+https://api.crossref.org/works/10.1016/j.matdes.2025.115331,200,20338,none; trust_env=False,https://api.crossref.org/works/10.1016/j.matdes.2025.115331
+https://api.crossref.org/works/10.1039/D4DD00281D,200,17978,none; trust_env=False,https://api.crossref.org/works/10.1039/D4DD00281D
+https://www.engineering.org.cn/engi/EN/10.1016/j.eng.2023.11.026,200,358633,none; trust_env=False,https://www.engineering.org.cn/engi/EN/10.1016/j.eng.2023.11.026
+https://www.nature.com/articles/s41524-023-01006-7,200,531975,none; trust_env=False,https://www.nature.com/articles/s41524-023-01006-7
+https://www.nature.com/articles/s41524-025-01573-x,200,492746,none; trust_env=False,https://www.nature.com/articles/s41524-025-01573-x
+https://www.nature.com/articles/s41524-023-01012-9,200,445010,none; trust_env=False,https://www.nature.com/articles/s41524-023-01012-9
+https://www.nature.com/articles/s41524-024-01358-8,200,380770,none; trust_env=False,https://www.nature.com/articles/s41524-024-01358-8
+https://www.nature.com/articles/s41524-024-01457-6,200,497619,none; trust_env=False,https://www.nature.com/articles/s41524-024-01457-6
+https://www.nature.com/articles/s41524-024-01342-2,200,649531,none; trust_env=False,https://www.nature.com/articles/s41524-024-01342-2
+https://pubs.rsc.org/en/content/articlehtml/2025/dd/d4dd00281d,403,5579,none; trust_env=False,https://pubs.rsc.org/en/content/articlehtml/2025/dd/d4dd00281d
+https://academic.oup.com/jrsssb/article/44/2/139/7027742,403,5532,none; trust_env=False,https://academic.oup.com/jrsssb/article/44/2/139/7027742
+https://www.annualreviews.org/content/journals/10.1146/annurev-statistics-042720-124436,403,5679,none; trust_env=False,https://www.annualreviews.org/content/journals/10.1146/annurev-statistics-042720-124436
+https://pubs.acs.org/doi/10.1021/acs.jctc.5c00143,403,5561,none; trust_env=False,https://pubs.acs.org/doi/10.1021/acs.jctc.5c00143
+https://www.sciencedirect.com/science/article/pii/S0925838826011795,403,832980,none; trust_env=False,https://www.sciencedirect.com/science/article/pii/S0925838826011795
+https://doi.org/10.1016/j.matdes.2025.115331,200,2739,none; trust_env=False,https://linkinghub.elsevier.com/retrieve/pii/S0264127525017526

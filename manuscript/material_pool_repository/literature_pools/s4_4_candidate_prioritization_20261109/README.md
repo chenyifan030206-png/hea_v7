@@ -23,3 +23,8 @@ Follow [`manuscript/README.md`](../../../README.md) in this order:
 The seven upstream VC labels and all frozen source scores/ranks remain intact. The active experimental group is A–D (A/VC-4, B/VC-1, C/VC-5, D/VC-6). Do not reintroduce excluded coherent nanoprecipitation mechanisms, synthetic active-learning outcomes, or claim a narrower audit window generated all 75,885 frozen candidate records. No `sections/*.tex`, `references.bib`, datasets, models, rankings, figures or experimental evidence were edited by this intake.
 
 **Do not confuse the number of reference records with new citations:** 7 pool papers consist of 4 citation keys already in the active bibliography and 3 not in it (Wen, Liao, Cao). Of these new papers, Wen/Liao are priority BibTeX review candidates; Cao is an optional backup only.
+
+
+## Codex review update — 2026-11-09
+
+Status: CODEX_AUDIT_UPLOADED_PENDING_INDEPENDENT_REVIEW. Seven initial records preserved; seven appended (14 total). See CODEX_REVIEW_SUMMARY.md, row-level audit and unresolved issues. No live manuscript/BibTeX/PDF or frozen source changed. Source/branch divergence is explicitly recorded; no claim of a current successful build.

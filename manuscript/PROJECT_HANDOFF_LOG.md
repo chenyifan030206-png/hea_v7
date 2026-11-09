@@ -1,4 +1,4 @@
-﻿# HEA_v7 Project Handoff Log
+# HEA_v7 Project Handoff Log
 
 ## 0. Purpose of this file
 
@@ -466,6 +466,8 @@ Future prompts to CC must include the exact handoff path, the target section, an
 - 202 legacy demo paths identified in `manuscript/latex/figures/` — migration pending.
 
 ## 14. Recent action log
+
+- 2026-11-09: S4.4 literature-pool continuation for PR42 completed: seven original papers audited and seven additional DOI-unique records appended; evidence reading levels, preceding-section DOI/key reuse, frozen 75885/30271 lineage, A-D/VC mapping, and actual Fig8/Fig9-versus-wrapper/PDF discrepancies recorded. No official prose/BibTeX/PDF, models, candidate scores/ranks/profiles, figures or experiments changed or recomputed. No compilation and no merge. Pending independent scientific review. Audit: manuscript/workflow_audits/s44_literature_audit_20261109/; pool: manuscript/material_pool_repository/literature_pools/s4_4_candidate_prioritization_20261109/.
 
 - 2026-09-14: GitHub repository synchronization completed for the current workspace snapshot. The detached worktree was secured on `sync/current-workspace-20260914`; repository policy was normalized to exclude local environments, root-level bulk data/generated outputs, model binaries, PSD working files, LaTeX intermediates, build copies, and external-skill staging material. `manuscript/latex/main_elsevier.pdf` was published through Git LFS. Remote `master` was advanced without force-push, and `backup-remote-before-sync-20260914` preserves the preceding remote state. Scientific source files and current user edits were preserved; no datasets, models, candidate artifacts, rankings, SHAP artifacts, figure content, experimental source files, or manuscript claims were modified. Audit: `manuscript/workflow_audits/_github_repository_sync_20260914/`.
 

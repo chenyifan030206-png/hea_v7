@@ -1,0 +1,15 @@
+﻿key,doi,local_keys,remote_keys,preceding_locations,action
+Wen2025_RHEAMultiObjectiveExperimental,10.1016/j.eng.2023.11.026,,,,recommended
+Khatamsaz2023_ConstrainedMOBO,10.1038/s41524-023-01006-7,Khatamsaz2023_ConstrainedMOBO,Khatamsaz2023_ConstrainedMOBO,,recommended
+Aitchison1982_CompositionalData,10.1111/j.2517-6161.1982.tb01195.x,Aitchison1982_CompositionalData,Aitchison1982_CompositionalData,,method_only
+Greenacre2021_CompositionalData,10.1146/annurev-statistics-042720-124436,Greenacre2021_CompositionalData,Greenacre2021_CompositionalData,,method_only
+Schultz2025_ApplicabilityDomain,10.1038/s41524-025-01573-x,Schultz2025_ApplicabilityDomain,Schultz2025_ApplicabilityDomain,local:manuscript/latex/sections/02_collaborative_screening_framework.tex:4,reuse_only_if_needed
+Liao2026_TransitionHEAMultiobjective,10.1016/j.jallcom.2026.187111,,,,pending_fulltext
+Cao2025_HEADS_Multiobjective,10.1021/acs.jctc.5c00143,,,,backup_only
+Li2023_MaterialsDistributionShift,10.1038/s41524-023-01012-9,,,,recommended
+Liao2024_UnsupervisedExtrapolation,10.1038/s41524-024-01358-8,,,,recommended
+Gao2024_LW_RHEA,10.1038/s41524-024-01457-6,Gao2024_LW_RHEA,Gao2024_LW_RHEA,local:manuscript/latex/sections/02_collaborative_screening_framework.tex:4; remote:manuscript/latex/sections/04_results_discussion.tex:63,duplicate_preceding_argument
+Moitzi2024_TradeoffAlloys,10.1038/s41524-024-01342-2,,,,recommended
+Dolar2026_CollaborativeBO,10.1016/j.matdes.2025.115331,,,,pending_fulltext
+Myung2025_MaterialExtrusionMOBO,10.1039/D4DD00281D,,,,backup_only
+Khatamsaz2022_ConstrainedRHEA,10.1016/j.actamat.2022.118133,,,,pending_fulltext

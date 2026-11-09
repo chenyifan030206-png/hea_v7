@@ -1,0 +1,27 @@
+{
+  "total": 75885,
+  "unique_compositions": 75885,
+  "six_element_rows": 75884,
+  "narrow_30271": 30271,
+  "integer_roundoff": 3.552713678800501e-15,
+  "sum100": true,
+  "ranks": {
+    "3": 72289,
+    "2": 1401,
+    "1": 1217,
+    "0": 978
+  },
+  "domain": {
+    "out_of_domain": 50388,
+    "near_domain": 12927,
+    "extreme_ood": 12570
+  },
+  "best_profile": {
+    "high_strength": 27687,
+    "ductility_safe": 25023,
+    "phase_safe": 14462,
+    "exploration_boundary": 7653,
+    "balanced_strong_tough": 1060
+  },
+  "rank0_near": 124
+}

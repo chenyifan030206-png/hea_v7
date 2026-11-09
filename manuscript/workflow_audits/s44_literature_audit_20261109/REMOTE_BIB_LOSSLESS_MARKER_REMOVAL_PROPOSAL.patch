@@ -1,0 +1,16 @@
+--- a/manuscript/latex/bib/references.bib
++++ b/manuscript/latex/bib/references.bib
+@@ -491,8 +491,6 @@
+   pages = {585--609},
+   doi = {10.1007/s11047-018-9685-y}
+ }
+-<<<<<<< HEAD
+-=======
+ 
+ % ==== Added for S4.2 citation patch (2026-06-10): verified via DOI/Crossref ====
+ 
+@@ -912,4 +910,3 @@
+   doi = {10.1038/s41524-025-01573-x}
+ }
+ 
+->>>>>>> 04f769c (version 2)

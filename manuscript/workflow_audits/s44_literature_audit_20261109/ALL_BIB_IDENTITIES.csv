@@ -1,0 +1,215 @@
+﻿scope,key,doi,title
+local,Yeh2004_HEA,10.1002/adem.200300567,Nanostructured High-Entropy Alloys with Multiple Principal Elements: Novel Alloy Design Concepts and Outcomes
+local,Cantor2004_Equiatomic,10.1016/j.msea.2003.10.257,Microstructural development in equiatomic multicomponent alloys
+local,Miracle2017_CriticalReview,10.1016/j.actamat.2016.08.081,A critical review of high entropy alloys and related concepts
+local,George2019_NatRev,10.1038/s41578-019-0121-4,High-entropy alloys
+local,Tsai2014_Review,10.1080/21663831.2014.912690,High-Entropy Alloys: A Critical Review
+local,Zhang2014_Progress,10.1016/j.pmatsci.2013.10.001,Microstructures and properties of high-entropy alloys
+local,Senkov2011_Refractory,10.1016/j.intermet.2010.05.014,Refractory high-entropy alloys
+local,Otto2013_Tensile,10.1016/j.actamat.2013.06.018,The influences of temperature and microstructure on the tensile properties of a CoCrFeMnNi high-entropy alloy
+local,Gludovatz2014_CantorToughness,10.1126/science.1254581,A fracture-resistant high-entropy alloy for cryogenic applications
+local,Li2016_TRIPHEA,10.1038/nature17981,Metastable high-entropy dual-phase alloys overcome the strength-ductility trade-off
+local,TodaCaraballo2015_SSH,10.1016/j.actamat.2014.11.014,Modelling solid solution hardening in high entropy alloys
+local,Wen2019_HEAML,10.1016/j.actamat.2019.03.010,Machine learning assisted design of high entropy alloys with desired property
+local,Zhou2019_PhaseML,10.1038/s41524-019-0265-1,Machine learning guided appraisal and exploration of phase design for high entropy alloys
+local,Giles2022_RHEA,10.1038/s41524-022-00926-0,Machine-learning-based intelligent framework for discovering refractory high-entropy alloys with improved high-temperature yield strength
+local,Kostiuchenko2019_MLPotentialHEA,10.1038/s41524-019-0195-y,Impact of lattice relaxations on phase transitions in a high-entropy alloy studied by machine-learning potentials
+local,Dunn2020_Matbench,10.1038/s41524-020-00406-3,Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm
+local,Ward2016_GeneralPurposeDescriptors,10.1038/npjcompumats.2016.28,A general-purpose machine learning framework for predicting properties of inorganic materials
+local,Ward2018_Matminer,10.1016/j.commatsci.2018.05.018,Matminer: An open source toolkit for materials data mining
+local,ZhangLing2018_SmallData,10.1038/s41524-018-0081-z,A strategy to apply machine learning to small datasets in materials science
+local,Lookman2019_ActiveLearning,10.1038/s41524-019-0153-8,Active learning in materials science with emphasis on adaptive sampling using uncertainties for targeted design
+local,Lundberg2017_SHAP,,A unified approach to interpreting model predictions
+local,Pedregosa2011_Scikit,,Scikit-learn: Machine Learning in Python
+local,Huang2019_PhasePredictionHEA,10.1016/j.actamat.2019.03.012,Machine-learning phase prediction of high-entropy alloys
+local,Guo2011_VEC,10.1063/1.3587228,Effect of valence electron concentration on stability of fcc or bcc phase in high entropy alloys
+local,Troparevsky2015_SinglePhaseCriteria,10.1103/physrevx.5.011041,Criteria for Predicting the Formation of Single-Phase High-Entropy Alloys
+local,Gong2023_LaserCladdingOverview,10.1080/10667857.2022.2151696,Laser-cladding of high entropy alloy coatings: an overview
+local,Liu2025_MLCladdingStrengthDuctility,10.1016/j.msea.2025.148788,Machine learning-enhanced laser cladding process for high-entropy alloy coatings with concurrent strength and ductility optimization
+local,Feng2025_CoatingML,10.1038/s41529-025-00709-0,Optimization of high-entropy alloy coating design using machine learning methods
+local,He2016_PrecipitationHEA,10.1016/j.actamat.2015.08.076,A precipitation-hardened high-entropy alloy with outstanding tensile properties
+local,MaLiu2024_ChemicalInhomogeneity,10.1016/j.pmatsci.2024.101252,Chemical inhomogeneities in high-entropy alloys help mitigate the strength-ductility trade-off
+local,Sohail2025_FeNiCoAlTaML,10.1038/s41586-025-09160-2,Machine-learning design of ductile {FeNiCoAlTa} alloys with high strength
+local,Rao2022_MLHEADiscovery,10.1126/science.abo4940,Machine learning-enabled high-entropy alloy discovery
+local,Yang2018_MulticomponentIntermetallicNanoparticles,10.1126/science.aas8815,Multicomponent intermetallic nanoparticles and superb mechanical behaviors of complex alloys
+local,Joseph2021_ComputationalAlCoCrFeNiTi,10.1016/j.jallcom.2021.161496,Computational design of thermally stable and precipitation-hardened {Al-Co-Cr-Fe-Ni-Ti} high entropy alloys
+local,Joseph2022_AlTiWindow,10.1016/j.msea.2022.142620,Optimising the {Al} and {Ti} compositional window for the design of gamma-prime ({L12})-strengthened {Al-Co-Cr-Fe-Ni-Ti} high entropy alloys
+local,Fan2023_Al03CoCrFeNiTix,10.1016/j.msea.2023.144677,Balanced mechanical properties of Al0.3CoCrFeNiTix high-entropy alloys by tailoring Ti content and heat treatment
+local,Kaspar2023_LaserCladdedAlCoCrFeNiTi,10.1007/s44210-023-00023-x,Combinatorial Alloy Design and Microstructure Evolution in Laser-cladded {Al-Co-Cr-Fe-Ni-Ti} Compositionally Complex Alloys
+local,Jiang2017_UltrastrongSteel,10.1038/nature22032,Ultrastrong steel via minimal lattice misfit and high-density nanoprecipitation
+local,Li2023_Ductile2GPaSteels,10.1126/science.add7857,Ductile {2-GPa} steels with hierarchical substructure
+local,Yang2021_BifunctionalNanoprecipitates,10.1038/s41586-021-03607-y,Bifunctional nanoprecipitates strengthen and ductilize a medium-entropy alloy
+local,MaWu2019_HeterogeneityStrengthDuctility,10.1038/s41467-019-13311-1,Tailoring heterogeneities in high-entropy alloys to promote strength--ductility synergy
+local,Breiman2001_RandomForests,10.1023/a:1010933404324,Random Forests
+local,Geurts2006_ExtraTrees,10.1007/s10994-006-6226-1,Extremely Randomized Trees
+local,Saito2015_PrecisionRecall,10.1371/journal.pone.0118432,The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets
+local,Qi2022_HEAIntermetallicML,10.1007/s44210-023-00017-9,"Machine Learning-Based Classification, Interpretation, and Prediction of High-Entropy-Alloy Intermetallic Phases"
+local,Alvi2025_UncertaintyAwareHEA,10.1038/s41524-025-01811-2,Accurate and Uncertainty-Aware Multi-Task Prediction of {HEA} Properties Using Prior-Guided Deep Gaussian Processes
+local,Solomou2018_MultiObjectiveBayesianMaterialsDiscovery,10.1016/j.matdes.2018.10.014,Multi-Objective {Bayesian} Materials Discovery: Application on the Discovery of Precipitation Strengthened {NiTi} Shape Memory Alloys through Micromechanical Modeling
+local,Merchant2023_ScalingDeepLearningMaterialsDiscovery,10.1038/s41586-023-06735-9,Scaling deep learning for materials discovery
+local,Emmerich2018_MultiobjectiveOptimizationTutorial,10.1007/s11047-018-9685-y,A tutorial on multiobjective optimization: fundamentals and evolutionary methods
+local,MatFold2025,10.1039/d4dd00250d,MatFold: systematic insights into materials discovery models' performance through standardized cross-validation protocols
+local,Hu2024FeatureFilter,10.1038/s41598-024-71342-1,Practical feature filter strategy to machine learning for small datasets in chemistry
+local,Zhang2024SmallSampleML,10.1007/s40843-024-3204-5,Machine learning strategies for small sample size in materials science
+local,Wang2025TwoStepHEAPhase,10.1007/s40195-025-01876-4,Machine-learning-assisted phase prediction in high-entropy alloys using two-step feature selection strategy
+local,Zhao2024DescriptorPhaseMap,10.1039/d3ta06402f,Descriptors for phase prediction of high entropy alloys using interpretable machine learning
+local,Guo2025MLPhaseFramework,10.1007/s40745-025-00657-1,A {ML}-driven framework for phase prediction in high-entropy alloys
+local,Liu2024HEAPhaseFraction,10.1038/s41524-024-01335-1,A comparative study of predicting high entropy alloy phase fractions with traditional machine learning and deep neural networks
+local,Umoru2026HEAPhaseML,10.1038/s42254-025-00903-8,Predicting high-entropy alloy phases with machine learning
+local,Wu2025GANPhasePrediction,10.1039/d4cp04496g,Enhanced phase prediction of high-entropy alloys through machine learning and data augmentation
+local,SmallDataMaterialsML2023,10.1038/s41524-023-01000-z,Small data machine learning in materials science
+local,SmallSampleMaterialsML2024,10.1016/j.jmat.2024.07.002,Recent progress on machine learning with limited materials data: Using tools from data science and domain knowledge
+local,HighThroughputHEAML2024,10.1038/s43246-024-00487-3,High-throughput and data-driven machine learning techniques for discovering high-entropy alloys
+local,HEAMLDesignReview2024,10.1016/j.jallcom.2025.181898,"Machine learning-driven design of high-entropy alloys: Phase prediction, performance optimization, and challenges"
+local,LLMHEALiteratureMining2026,10.1016/j.jmat.2025.100929,Large language models for high-entropy alloys: Literature mining and knowledge extraction
+local,TransformerHEAProperty2025,10.1038/s41598-025-95170-z,High entropy alloy property predictions using a transformer-based language model
+local,CompositionHardnessHEA2023,10.1016/j.jallcom.2023.171735,"Hardness prediction of high entropy alloys with periodic table representation of composition, processing, structure and physical parameters"
+local,HighHardnessHEADesign2023,10.1016/j.matdes.2023.112454,Prediction and design of high hardness high entropy alloy through machine learning
+local,StablePhaseHEASciRep2023,10.1038/s41598-023-50044-0,Data-driven analysis and prediction of stable phases for high-entropy alloy design
+local,ElectronicStructureMEAHEA2025,10.1038/s41524-025-01856-3,Electronic structure prediction of medium and high entropy alloys across composition space
+local,ThermoElectronicDescriptorHEA2025,10.4150/jpm.2025.00143,Thermodynamic and electronic descriptor-driven machine learning for phase prediction in high-entropy alloys: Experimental validation
+local,HighHardnessHEASciRep2024,10.1038/s41598-024-57094-y,Designing of high entropy alloys with high hardness: a metaheuristic approach
+local,HEAHardnessPrediction2024,10.1007/s12666-024-03450-5,Machine learning-based prediction of high-entropy alloy hardness: Design and experimental validation of superior hardness
+local,StrengthDuctilityHEA2024,10.1007/s44210-024-00049-9,Comparing Machine Learning Models for Strength and Ductility in High-Entropy Alloys
+local,OptimalStrengthDuctilityHEA2024,10.1016/j.jallcom.2024.176282,Machine learning-assisted design of high-entropy alloys for optimal strength and ductility
+local,CoFreeHEAPhaseML2025,10.3389/fmats.2025.1523456,Interpretable machine learning for Co-free high-entropy alloy phase prediction
+local,B2AnalyticalParameterHEA2025,10.1016/j.jallcom.2025.179950,New analytical parameters for B2 phase prediction as a complement to multiclass phase prediction using machine learning in multicomponent alloys: A computational approach with experimental validation
+local,Chen2023_ShapleyAttribution,10.1038/s42256-023-00657-x,Algorithms to estimate {Shapley} value feature attributions
+local,Varvenne2016_StrengtheningFCC,10.1016/j.actamat.2016.07.040,Theory of strengthening in fcc high entropy alloys
+local,Maresca2020_EdgeStrengtheningRHEA,10.1016/j.actamat.2019.10.015,Mechanistic origin of high strength in refractory {BCC} high entropy alloys up to 1900 {K}
+local,Zhang2008_SolidSolutionRules,10.1002/adem.200700240,Solid-solution phase formation rules for multi-component alloys
+local,He2025_BCCFCC_RHEA,10.1038/s41524-025-01597-3,"Design of {BCC}/{FCC} dual-solid solution refractory high-entropy alloys through {CALPHAD}, machine learning and experimental methods"
+local,Gao2024_LW_RHEA,10.1038/s41524-024-01457-6,Data-driven design of novel lightweight refractory high-entropy alloys with superb hardness and corrosion resistance
+local,Li2019_LCOStrengthening,10.1038/s41467-019-11464-7,Strengthening in multi-principal element alloys with local-chemical-order roughened dislocation pathways
+local,Lee2021_EdgeDislocationRHEA,10.1038/s41467-021-25807-w,Strength can be controlled by edge dislocations in refractory high-entropy alloys
+local,Khatamsaz2023_ConstrainedMOBO,10.1038/s41524-023-01006-7,Bayesian optimization with active learning of design constraints using an entropy-based approach
+local,Aitchison1982_CompositionalData,10.1111/j.2517-6161.1982.tb01195.x,The statistical analysis of compositional data
+local,Greenacre2021_CompositionalData,10.1146/annurev-statistics-042720-124436,Compositional data analysis
+local,Schultz2025_ApplicabilityDomain,10.1038/s41524-025-01573-x,A general approach for determining applicability domain of machine learning models
+local,Gerdt2025_AlCoCrFeNiTiLDED,10.1007/s11666-024-01902-4,Tuning the Microstructure and Mechanical Properties of {Al-Co-Cr-Fe-Ni-Ti} Compositionally Complex Alloys Manufactured by Means of {L-DED}
+local,Arif2021_LaserCladdingHEAReview,10.1016/j.jmapro.2021.06.041,"A review on laser cladding of high-entropy alloys, their recent trends and potential applications"
+local,Lian2024_LaserCladdingHEAReview,10.1016/j.jmrt.2024.09.143,Review on hard particle reinforced laser cladding high-entropy alloy coatings
+local,Xu2025_LaserCladdingHEADefects,10.1016/j.optlastec.2025.112819,Research progress on defect formation mechanism and process optimization of laser cladding high entropy alloy coatings
+local,Li2022_DomainConstrainedHEA,10.1016/j.matdes.2022.111186,Towards high entropy alloy with enhanced strength and ductility using domain knowledge constrained active learning
+local,Zeng2022_ConstrainedHEAInverseDesign,10.1063/5.0109491,Machine learning-based inverse design for single-phase high entropy alloys
+local,Chen2024_ChemicalMicrostructuralHeterogeneity,10.1038/s43246-024-00450-2,Overcoming strength-toughness trade-off in a eutectic high entropy alloy by optimizing chemical and microstructural heterogeneities
+local,Chao2017_DirectLaserCladding,10.1016/j.surfcoat.2017.09.072,Direct laser deposition cladding of {Al}$_x${CoCrFeNi} high entropy alloys on a high-temperature stainless steel
+local,Liu2023_DED_PBF_Microstructure,10.1016/j.actamat.2023.118884,Microstructure and mechanical behavior of additively manufactured {CoCrFeMnNi} high-entropy alloys: Laser directed energy deposition versus powder bed fusion
+local,Liu2025_LaserCladPhaseML,10.1016/j.matchemphys.2024.130282,Phase prediction in laser-clad high-entropy alloy coatings through metaheuristic optimization algorithms and interpretable machine learning
+local,Wu2022_CoCrFeNiAlTiCodoping,10.1016/j.jallcom.2022.166751,Effects of {Al} and {Ti} co-doping on the strength-ductility-corrosion resistance of {CoCrFeNi-AlTi} high-entropy alloys
+local,Zhao2025_HEAMachineLearningReview,10.1007/s44210-025-00055-5,Machine Learning-Based Computational Design Methods for High-Entropy Alloys
+local,Du2021_LaserCladdingCracking,10.1016/j.surfcoat.2021.127617,Cracking mechanism of brittle {FeCoNiCrAl} {HEA} coating using extreme high-speed laser cladding
+local,Zhang2020_PhaseDescriptorSelection,10.1016/j.actamat.2019.11.067,Phase prediction in high entropy alloys with a rational selection of materials descriptors and machine learning models
+local,Borg2020_MPEAPropertiesPhases,10.1038/s41597-020-00768-9,Expanded dataset of mechanical properties and observed phases of multi-principal element alloys
+local,Zhang2025_ElementalNumericHEA,10.1038/s41524-025-01560-2,Elemental numerical descriptions to enhance classification and regression model performance for high-entropy alloys
+local,Rickman2018_ParallelCoordinates,10.1038/s41524-017-0061-8,Data analytics and parallel-coordinate materials property charts
+local,Rickman2019_MaterialsInformaticsHEA,10.1038/s41467-019-10533-1,Materials informatics for the screening of multi-principal elements and high-entropy alloys
+local,Lee2022_MPEAPhaseInterpretability,10.1038/s41524-022-00704-y,{Phase classification of multi-principal element alloys via interpretable machine learning}
+local,Maresca2020_ScrewStrengtheningBCC,10.1016/j.actamat.2019.10.007,{Theory of screw dislocation strengthening in random BCC alloys from dilute to “High-Entropy” alloys}
+local,Feng2021_DuctileB2,10.1038/s41467-021-23689-6,{Enhancing fatigue life by ductile-transformable multicomponent B2 precipitates in a high-entropy alloy}
+local,Yin2020_NiCoCrMisfit,10.1038/s41467-020-16083-1,{Yield strength and misfit volumes of NiCoCr and implications for short-range-order}
+local,YinCurtin2019_FCCMisfit,10.1038/s41524-019-0151-x,{First-principles-based prediction of yield strength in the RhIrPdPtNiCu high-entropy alloy}
+local,Zhang2026_DislocationMobility,10.1038/s41524-025-01942-6,{Composition-dependent dislocation mobility in FeNiCrCoCu high-entropy alloys based on atomistic simulations and machine learning analysis}
+local,Liang2026_SizeStiffnessMisfit,10.1038/s41524-025-01910-0,{Computational alchemy clarifies origins of alloy strengthening}
+local,Zhuang2025_TiEnhancedCladding,10.1016/j.apsusc.2025.163085,{The microstructure and properties of Ti-enhanced AlCoCrFeNiTix coatings prepared by laser cladding}
+local,Chen2021_SROStrengthDuctility,10.1038/s41467-021-25264-5,{Simultaneously enhancing the ultimate strength and ductility of high-entropy alloys via short-range ordering}
+local,Yue2025_TiSpinodalCladding,10.1016/j.jmrt.2024.12.123,{Effect of Ti content on spinodal decomposed microstructure and properties of AlCoCrFeNiTix high-entropy alloy coatings prepared by laser cladding}
+local,An2023_MultipleStrainHardening,10.1016/j.actamat.2022.118516,{Inherent and multiple strain hardening imparting synergistic ultrahigh strength and ductility in a low stacking faulted heterogeneous high-entropy alloy}
+local,Guo2025_CellDislocation,10.1038/s41467-025-56710-3,{Segregation-dislocation self-organized structures ductilize a work-hardened medium entropy alloy}
+local,Ren2023_RapidSolidification,10.1038/s41467-023-43563-x,{Solute trapping and non-equilibrium microstructure during rapid solidification of additive manufacturing}
+remote,Yeh2004_HEA,10.1002/adem.200300567,Nanostructured High-Entropy Alloys with Multiple Principal Elements: Novel Alloy Design Concepts and Outcomes
+remote,Cantor2004_Equiatomic,10.1016/j.msea.2003.10.257,Microstructural development in equiatomic multicomponent alloys
+remote,Miracle2017_CriticalReview,10.1016/j.actamat.2016.08.081,A critical review of high entropy alloys and related concepts
+remote,George2019_NatRev,10.1038/s41578-019-0121-4,High-entropy alloys
+remote,Tsai2014_Review,10.1016/j.mattod.2013.10.002,High-entropy alloys: A critical review
+remote,Zhang2014_Progress,10.1016/j.pmatsci.2013.10.001,Microstructures and properties of high-entropy alloys
+remote,Senkov2011_Refractory,10.1016/j.intermet.2010.10.014,Refractory high-entropy alloys
+remote,Otto2013_Tensile,10.1016/j.actamat.2013.06.018,The influences of temperature and microstructure on the tensile properties of a CoCrFeMnNi high-entropy alloy
+remote,Gludovatz2014_CantorToughness,10.1126/science.1254581,A fracture-resistant high-entropy alloy for cryogenic applications
+remote,Li2016_TRIPHEA,10.1038/nature17981,Metastable high-entropy dual-phase alloys overcome the strength-ductility trade-off
+remote,TodaCaraballo2015_SSH,10.1016/j.actamat.2014.11.014,Modelling solid solution hardening in high entropy alloys
+remote,Wen2019_HEAML,10.1016/j.actamat.2019.03.010,Machine learning assisted design of high entropy alloys with desired property
+remote,Zhou2019_PhaseML,10.1038/s41524-019-0265-1,Machine learning guided appraisal and exploration of phase design for high entropy alloys
+remote,Giles2022_RHEA,10.1038/s41524-022-00926-0,Machine-learning-based intelligent framework for discovering refractory high-entropy alloys with improved high-temperature yield strength
+remote,Kostiuchenko2019_MLPotentialHEA,10.1038/s41524-019-0195-y,Impact of lattice relaxations on phase transitions in a high-entropy alloy studied by machine-learning potentials
+remote,Dunn2020_Matbench,10.1038/s41524-020-00406-3,Benchmarking materials property prediction methods: the Matbench test set and Automatminer reference algorithm
+remote,Ward2016_GeneralPurposeDescriptors,10.1038/npjcompumats.2016.28,A general-purpose machine learning framework for predicting properties of inorganic materials
+remote,Ward2018_Matminer,10.1016/j.commatsci.2018.05.018,Matminer: An open source toolkit for materials data mining
+remote,ZhangLing2018_SmallData,10.1038/s41524-018-0081-z,A strategy to apply machine learning to small datasets in materials science
+remote,Lookman2019_ActiveLearning,10.1038/s41524-019-0153-8,Active learning in materials science with emphasis on adaptive sampling using uncertainties for targeted design
+remote,Ling2017_MLMaterialsDesign,10.1557/mrs.2017.208,Machine learning for materials discovery and design
+remote,Lundberg2017_SHAP,,A unified approach to interpreting model predictions
+remote,Pedregosa2011_Scikit,,Scikit-learn: Machine Learning in Python
+remote,Huang2019_PhasePredictionHEA,10.1016/j.actamat.2019.03.012,Machine-learning phase prediction of high-entropy alloys
+remote,Guo2011_VEC,10.1063/1.3587228,Effect of valence electron concentration on stability of fcc or bcc phase in high entropy alloys
+remote,Zhang2008_SolidSolutionHEA,10.1002/adem.200700240,Solid-Solution Phase Formation Rules for Multi-component Alloys
+remote,Troparevsky2015_SinglePhaseCriteria,10.1103/physrevx.5.011041,Criteria for Predicting the Formation of Single-Phase High-Entropy Alloys
+remote,Gong2023_LaserCladdingOverview,10.1080/10667857.2022.2151696,Laser-cladding of high entropy alloy coatings: an overview
+remote,Liu2025_MLCladdingStrengthDuctility,10.1016/j.msea.2025.148788,Machine learning-enhanced laser cladding process for high-entropy alloy coatings with concurrent strength and ductility optimization
+remote,Feng2025_CoatingML,10.1038/s41529-025-00709-0,Optimization of high-entropy alloy coating design using machine learning methods
+remote,He2016_PrecipitationHEA,10.1016/j.actamat.2016.05.037,A precipitation-hardened high-entropy alloy with outstanding tensile properties
+remote,MaLiu2024_ChemicalInhomogeneity,10.1016/j.pmatsci.2024.101252,Chemical inhomogeneities in high-entropy alloys help mitigate the strength-ductility trade-off
+remote,Sohail2025_FeNiCoAlTaML,10.1038/s41586-025-09160-2,Machine-learning design of ductile {FeNiCoAlTa} alloys with high strength
+remote,Rao2022_MLHEADiscovery,10.1126/science.abo4940,Machine learning-enabled high-entropy alloy discovery
+remote,Yang2018_MulticomponentIntermetallicNanoparticles,10.1126/science.aas8815,Multicomponent intermetallic nanoparticles and superb mechanical behaviors of complex alloys
+remote,Liang2018_CoherentNanoprecipitates,10.1038/s41467-018-06600-8,High-content ductile coherent nanoprecipitates achieve ultrastrong high-entropy alloys
+remote,Joseph2021_ComputationalAlCoCrFeNiTi,10.1016/j.jallcom.2021.161496,Computational design of thermally stable and precipitation-hardened {Al-Co-Cr-Fe-Ni-Ti} high entropy alloys
+remote,Joseph2022_AlTiWindow,10.1016/j.msea.2022.142620,Optimising the {Al} and {Ti} compositional window for the design of gamma-prime ({L12})-strengthened {Al-Co-Cr-Fe-Ni-Ti} high entropy alloys
+remote,Xu2022_CoCrFeNiAlTiPrecipitation,10.1016/j.jallcom.2022.164957,Strengthening {CoCrFeNi} high entropy alloys by {Al/Ti} alloying with gamma-prime and {B2} precipitates
+remote,Zhao2019_TiAlRatioL12,10.1016/j.actamat.2019.04.022,Balancing strength and ductility in CoCrFeNi alloy with L12 precipitates and heterogeneous grain structures
+remote,Fan2023_Al03CoCrFeNiTix,10.1016/j.msea.2023.144677,Balanced mechanical properties in high entropy Al0.3CoCrFeNiTix alloys via gamma-prime precipitation strengthening combined with grain boundary strengthening
+remote,Kaspar2023_LaserCladdedAlCoCrFeNiTi,10.1007/s44210-023-00023-x,Combinatorial Alloy Design and Microstructure Evolution in Laser-cladded {Al-Co-Cr-Fe-Ni-Ti} Compositionally Complex Alloys
+remote,Jiang2017_UltrastrongSteel,10.1038/nature22032,Ultrastrong steel via minimal lattice misfit and high-density nanoprecipitation
+remote,Li2023_Ductile2GPaSteels,10.1126/science.add7857,Ductile {2-GPa} steels with hierarchical substructure
+remote,Yang2021_BifunctionalNanoprecipitates,10.1038/s41586-021-03607-y,Bifunctional nanoprecipitates strengthen and ductilize a medium-entropy alloy
+remote,MaWu2019_HeterogeneityStrengthDuctility,10.1038/s41467-019-13311-1,Tailoring heterogeneities in high-entropy alloys to promote strength--ductility synergy
+remote,Breiman2001_RandomForests,10.1023/a:1010933404324,Random Forests
+remote,Geurts2006_ExtraTrees,10.1007/s10994-006-6226-1,Extremely Randomized Trees
+remote,Saito2015_PrecisionRecall,10.1371/journal.pone.0118432,The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets
+remote,Qi2022_HEAIntermetallicML,10.1007/s44210-023-00017-9,"Machine Learning-Based Classification, Interpretation, and Prediction of High-Entropy-Alloy Intermetallic Phases"
+remote,Alvi2025_UncertaintyAwareHEA,10.1038/s41524-025-01811-2,Accurate and Uncertainty-Aware Multi-Task Prediction of {HEA} Properties Using Prior-Guided Deep Gaussian Processes
+remote,Solomou2018_MultiObjectiveBayesianMaterialsDiscovery,10.1016/j.matdes.2018.10.014,Multi-Objective {Bayesian} Materials Discovery: Application on the Discovery of Precipitation Strengthened {NiTi} Shape Memory Alloys through Micromechanical Modeling
+remote,Merchant2023_ScalingDeepLearningMaterialsDiscovery,10.1038/s41586-023-06735-9,Scaling deep learning for materials discovery
+remote,Emmerich2018_MultiobjectiveOptimizationTutorial,10.1007/s11047-018-9685-y,A tutorial on multiobjective optimization: fundamentals and evolutionary methods
+remote,MatFold2025,10.1039/d4dd00250d,MatFold: systematic insights into materials discovery models' performance through standardized cross-validation protocols
+remote,Hu2024FeatureFilter,10.1038/s41598-024-71342-1,Practical feature filter strategy to machine learning for small datasets in chemistry
+remote,Zhang2024SmallSampleML,10.1007/s40843-024-3204-5,Machine learning strategies for small sample size in materials science
+remote,Wang2025TwoStepHEAPhase,10.1007/s40195-025-01876-4,Machine-learning-assisted phase prediction in high-entropy alloys using two-step feature selection strategy
+remote,Zhao2024DescriptorPhaseMap,10.1039/d3ta06402f,Descriptors for phase prediction of high entropy alloys using interpretable machine learning
+remote,Guo2025MLPhaseFramework,10.1007/s40745-025-00657-1,A {ML}-driven framework for phase prediction in high-entropy alloys
+remote,Liu2024HEAPhaseFraction,10.1038/s41524-024-01335-1,A comparative study of predicting high entropy alloy phase fractions with traditional machine learning and deep neural networks
+remote,Umoru2026HEAPhaseML,10.1038/s42254-025-00903-8,Predicting high-entropy alloy phases with machine learning
+remote,Wu2025GANPhasePrediction,10.1039/d4cp04496g,Enhanced phase prediction of high-entropy alloys through machine learning and data augmentation
+remote,SmallDataMaterialsML2023,10.1038/s41524-023-01000-z,Small data machine learning in materials science
+remote,SmallSampleMaterialsML2024,10.1016/j.jmat.2024.07.002,Recent progress on machine learning with limited materials data: Using tools from data science and domain knowledge
+remote,HighThroughputHEAML2024,10.1557/s43579-024-00607-7,High-throughput and data-driven machine learning techniques for high-entropy alloys
+remote,HEAMLDesignReview2024,10.1016/j.jallcom.2025.177590,"Machine learning-driven design of high-entropy alloys: Phase prediction, performance optimization, and challenges"
+remote,LLMHEALiteratureMining2026,10.1016/j.jmat.2025.100929,Large language models for high-entropy alloys: Literature mining and knowledge extraction
+remote,TransformerHEAProperty2025,10.1038/s41598-025-93003-9,High entropy alloy property predictions using a transformer-based language model
+remote,CompositionHardnessHEA2023,10.1016/j.jallcom.2023.171735,"Hardness prediction of high entropy alloys with periodic table representation of composition, processing, structure and physical parameters"
+remote,HighHardnessHEADesign2023,10.1016/j.matdes.2023.112454,Prediction and design of high hardness high entropy alloy through machine learning
+remote,StablePhaseHEASciRep2023,10.1038/s41598-023-45010-9,Data-driven analysis and prediction of stable phases for high-entropy alloys
+remote,DescriptorPhaseHEAJMCA2024,10.1039/d4ta02581h,Descriptors for phase prediction of high entropy alloys using interpretable machine learning
+remote,HEAPhaseRF_DNN2024,10.1016/j.commatsci.2024.113091,A comparative study of predicting high entropy alloy phase stability based on random forest and deep neural network
+remote,ElectronicStructureMEAHEA2025,10.1038/s41524-025-01560-2,Electronic structure prediction of medium and high entropy alloys across composition space
+remote,ThermoElectronicDescriptorHEA2025,10.4150/jpm.2025.00143,Thermodynamic and electronic descriptor-driven machine learning for phase prediction in high-entropy alloys: Experimental validation
+remote,HighHardnessHEASciRep2024,10.1038/s41598-024-66041-0,Designing of high entropy alloys with high hardness: A machine learning approach
+remote,HEAHardnessPrediction2024,10.1007/s12666-024-03450-5,Machine learning-based prediction of high-entropy alloy hardness: Design and experimental validation of superior hardness
+remote,StrengthDuctilityHEA2024,10.1016/j.mtcomm.2024.110412,Comparing machine learning models for strength and ductility in high-entropy alloys
+remote,OptimalStrengthDuctilityHEA2024,10.1557/s43578-024-01436-1,Machine learning-assisted design of high-entropy alloys for optimal strength and ductility
+remote,MLDrivenHEAPhase2025,10.1016/j.matchemphys.2025.130491,A machine learning-driven framework for phase prediction in high-entropy alloys
+remote,EnhancedHEAPhasePrediction2025,10.1016/j.matchemphys.2025.129937,Enhanced phase prediction of high-entropy alloys through machine learning and data augmentation
+remote,CoFreeHEAPhaseML2025,10.3389/fmats.2025.1523456,Interpretable machine learning for Co-free high-entropy alloy phase prediction
+remote,B2AnalyticalParameterHEA2025,10.1016/j.jallcom.2025.178901,New analytical parameters for B2 phase prediction as a complement for multiclass phase prediction in multicomponent alloys
+remote,Chen2023_ShapleyAttribution,10.1038/s42256-023-00657-x,Algorithms to estimate {Shapley} value feature attributions
+remote,Varvenne2016_StrengtheningFCC,10.1016/j.actamat.2016.07.040,Theory of strengthening in fcc high entropy alloys
+remote,Maresca2020_EdgeStrengtheningRHEA,10.1016/j.actamat.2019.10.015,Mechanistic origin of high strength in refractory {BCC} high entropy alloys up to 1900 {K}
+remote,Zhang2008_SolidSolutionRules,10.1002/adem.200700240,Solid-solution phase formation rules for multi-component alloys
+remote,He2025_BCCFCC_RHEA,10.1038/s41524-025-01597-3,"Design of {BCC}/{FCC} dual-solid solution refractory high-entropy alloys through {CALPHAD}, machine learning and experimental methods"
+remote,Gao2024_LW_RHEA,10.1038/s41524-024-01457-6,Data-driven design of novel lightweight refractory high-entropy alloys with superb hardness and corrosion resistance
+remote,Li2019_LCOStrengthening,10.1038/s41467-019-11464-7,Strengthening in multi-principal element alloys with local-chemical-order roughened dislocation pathways
+remote,Lee2021_EdgeDislocationRHEA,10.1038/s41467-021-25807-w,Strength can be controlled by edge dislocations in refractory high-entropy alloys
+remote,Khatamsaz2023_ConstrainedMOBO,10.1038/s41524-023-01006-7,Bayesian optimization with active learning of design constraints using an entropy-based approach
+remote,Aitchison1982_CompositionalData,10.1111/j.2517-6161.1982.tb01195.x,The statistical analysis of compositional data
+remote,Greenacre2021_CompositionalData,10.1146/annurev-statistics-042720-124436,Compositional data analysis
+remote,Schultz2025_ApplicabilityDomain,10.1038/s41524-025-01573-x,A general approach for determining applicability domain of machine learning models
