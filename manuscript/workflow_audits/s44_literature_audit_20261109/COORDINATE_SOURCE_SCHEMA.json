@@ -1,0 +1,16 @@
+{
+  "rows": 75885,
+  "columns": [
+    "candidate_id_or_row",
+    "C1",
+    "C2",
+    "C1d",
+    "C2d",
+    "C1_plot",
+    "C2_plot",
+    "S_1_4",
+    "O5_applicability_boundary",
+    "pareto_front_rank"
+  ],
+  "sha256": "e2e889c8a59fc0ec0338e393a699a82a879430f1c3f689d7addded2c600ddc0e"
+}

@@ -1,0 +1,12 @@
+{
+  "protected_unchanged": 930,
+  "protected_changed": 0,
+  "local_head_unchanged": true,
+  "local_index_unchanged": true,
+  "pool_unique_dois": 14,
+  "initial_rows_preserved": true,
+  "scripts_syntax": "pass",
+  "csv_shape": "pass",
+  "build": "not_run_research_only",
+  "independent_review": "pending"
+}

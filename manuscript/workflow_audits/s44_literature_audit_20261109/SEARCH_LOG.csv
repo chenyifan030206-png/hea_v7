@@ -1,0 +1,11 @@
+query_id,engine,query_or_source,purpose,outcome
+Q01,web/publisher,exact seven initial DOIs,identity and existing claims,7 Crossref identities and publisher evidence levels
+Q02,web,materials alloys multi objective Bayesian optimization Pareto experimental selection representative clustering 2024 2025,representative selection,Wen full; Liao2024 and Dolar candidates
+Q03,web,materials machine learning extrapolation domain shift alloy design experimental validation 2023 2024 npj,domain,Li2023 and Liao2024
+Q04,web,high entropy alloy local composition perturbation machine learning sensitivity neighbor experimental design,local contrast,no direct FeCoNiCrAlTi1atpercentFeCo experiment established
+Q05,web,high entropy multi-objective Pareto npj 2022 2023 2024,front diversity,Gao2024 duplicate and Moitzi2024 independent computational evidence
+Q06,Crossref,Wen2025 and Liao2024 reference arrays,backward trace,Acta2022 118133
+Q07,OpenAlex/SS,Schultz DOI resolved to OpenAlexW4409175124 then cites filter; SS DOI citations,forward trace,recorded edges; reviews/preprints or remote topics not promoted
+Q08,web,local composition perturbation Fe Co alloy machine learning experiment,targeted closure,Alloy718 computational perturbation not direct evidence; excluded
+Q09,web/publisher,RSC Myung2025 main paper,experimental Pareto comparator,method-transfer backup not metal alloy evidence
+Q10,stop,one further targeted local-perturbation and forward-citation round,avoid padding,no directly matching additional physical evidence; stop expansion

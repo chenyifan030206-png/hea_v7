@@ -1,0 +1,12 @@
+{
+  "initial": 7,
+  "added_pool_rows": 7,
+  "total": 14,
+  "new_to_local_bibliography_among_added": 6,
+  "status": {
+    "full_text_checked": 7,
+    "abstract_checked": 5,
+    "partial_text_checked": 2
+  },
+  "no_live_citations_added": true
+}

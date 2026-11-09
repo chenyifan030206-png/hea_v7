@@ -1,0 +1,49 @@
+{
+  "source": "reports\\derived_rep_cand_v1\\09_REFERENCE_PROFILE_SCALARIZATION.csv",
+  "sha256": "3e38c68587ac95e78704ad788869e3b8566ff70cd7db88aed97b9cfea3b511f9",
+  "profile_records": {
+    "balanced_strong_tough": 75885,
+    "high_strength": 75885,
+    "ductility_safe": 75885,
+    "phase_safe": 75885,
+    "exploration_boundary": 75885
+  },
+  "weights": {
+    "balanced_strong_tough": {
+      "O1_hardness_benefit": 0.28,
+      "O2_strength_threshold": 0.24,
+      "O3_ductility_safety": 0.22,
+      "O4_phase_safety": 0.18,
+      "O5_applicability_boundary": 0.08
+    },
+    "high_strength": {
+      "O1_hardness_benefit": 0.38,
+      "O2_strength_threshold": 0.26,
+      "O3_ductility_safety": 0.12,
+      "O4_phase_safety": 0.16,
+      "O5_applicability_boundary": 0.08
+    },
+    "ductility_safe": {
+      "O1_hardness_benefit": 0.22,
+      "O2_strength_threshold": 0.18,
+      "O3_ductility_safety": 0.32,
+      "O4_phase_safety": 0.18,
+      "O5_applicability_boundary": 0.1
+    },
+    "phase_safe": {
+      "O1_hardness_benefit": 0.22,
+      "O2_strength_threshold": 0.18,
+      "O3_ductility_safety": 0.18,
+      "O4_phase_safety": 0.32,
+      "O5_applicability_boundary": 0.1
+    },
+    "exploration_boundary": {
+      "O1_hardness_benefit": 0.26,
+      "O2_strength_threshold": 0.2,
+      "O3_ductility_safety": 0.18,
+      "O4_phase_safety": 0.16,
+      "O5_applicability_boundary": 0.2
+    }
+  },
+  "rerun": false
+}
