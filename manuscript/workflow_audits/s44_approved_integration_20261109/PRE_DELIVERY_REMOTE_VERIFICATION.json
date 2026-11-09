@@ -1,0 +1,20 @@
+{
+  "commit": "dff31256bcec98724ab31ce885788386222a7cd7",
+  "pr": "https://github.com/chenyifan030206-png/hea_v7/pull/43",
+  "draft": true,
+  "unmerged": true,
+  "source_images_match": true,
+  "preserved_baseline_blobs": 4734,
+  "all_expected_blobs_match": true,
+  "pdf_bytes": 63101879,
+  "pdf_sha256": "f4fdd98075548f8d8a04765cd83eab601371310c1d2036268fbc425b6fde683c",
+  "checks": [
+    {
+      "name": "provenance-and-citations",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/chenyifan030206-png/hea_v7/actions/runs/42633061265/job/129214005759"
+    }
+  ],
+  "pdf_download": "https://github.com/chenyifan030206-png/hea_v7/raw/dff31256bcec98724ab31ce885788386222a7cd7/manuscript/latex/main_elsevier.pdf"
+}
