@@ -1,0 +1,9 @@
+# Author-approved S4.4 formal integration — 2026-11-09
+
+Source-first integration at the formal Windows manuscript, using attached author-locked task as the unique prose baseline and independently approved PR42 literature. No fresh writing/research expansion. Read current AGENTS/README/handoff, local Intro/Methods3.4/S4.3/S4.4/BibTeX, relevant writing/citation/PDF skills, source scripts and frozen fullranking/shortlist, author-provided A-D PNGs and all six approved reference records. Prior source planning files remain historical and do not override the author.
+
+Changed: only Results4.4, Fig8caption, Fig9caption/path,4 missing verifiedBib entries, actual mainPDF/normalaux, and additive audit/handoff records. Non4.4 Results and all Methods bytes identical to local pre-task backup. Original dirty master worktreeHEAD/index unchanged. Backups retained locally but excluded from upload; Git task uses isolated object/index store.
+
+Git baseline: local Intro/4.1 contain pre-existing author changes relative to PR40, so an explicit separate source-baseline branch preserves their current bytes before the controlled4.4 commit. Writing DraftPR compares against that baseline, not against the older source on PR42/master. The baseline is a provenance synchronization, not newly authored scientific changes. PR42 and every existingPR remain unmerged. NewPR is Draft, not merged. No source from older remote replaces formal source.
+
+Deliverables: AUTHOR_APPROVED_TASK.txt, integrated subsection, exact author-prose and formal-source diffs, four-row/source checks,6-reference metadata/reuse audit, finalcitationnumbers,20-page build/logs and renderQA, figures/tables labels, proposed-not-applied3.4patch, full protection hashes. Attachment SHA256 in BASELINE.json. No L12/precipitation claim added, no ranking/scoring or experimental artifact change. Stop for independent review.

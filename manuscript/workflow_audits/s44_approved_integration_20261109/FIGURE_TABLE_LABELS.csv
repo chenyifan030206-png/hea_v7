@@ -1,0 +1,15 @@
+﻿label,number
+fig:framework,1
+tab:task_releases,1
+fig:descriptor_feature,2
+fig:model_benchmark,3
+tab:frozen_surrogate_models,2
+tab:vc_reference_profiles,3
+tab:validation_alloy_compositions,4
+fig:data_task_role,4
+fig:feature_optimization_gain,5
+fig:surrogate_oof_diagnostics,6
+fig:shap_descriptor_attribution,7
+fig:candidate_prioritization,8
+tab:validation_compositions,5
+fig:validation_evidence_heatmap,9

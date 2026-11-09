@@ -1,0 +1,25 @@
+{
+  "fatal": 0,
+  "undefined_citations": 0,
+  "undefined_references": 0,
+  "duplicate_labels": 0,
+  "overfull_hbox": 0,
+  "underfull_hbox": 17,
+  "overfull_vbox": 2,
+  "missing_characters": 0,
+  "pdf_pages": 20,
+  "pdf_sha256": "f4fdd98075548f8d8a04765cd83eab601371310c1d2036268fbc425b6fde683c",
+  "reference_count": 65,
+  "prior_warnings": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 20,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "table_label_number": "5",
+  "temporary_jobname": false
+}

@@ -62,55 +62,53 @@ Fe--Co--Ni--Cr--Al--Ti 合金设计需要同时考虑力学性能、相兼容性
 
 综合图~\ref{fig:shap_descriptor_attribution}，原子尺寸、弹性性质、电子结构及热物性描述符在不同任务中的贡献差异，可以进一步归纳为局部变形阻力、凝固组织形成和相结构竞争之间的联系。尺寸与模量差异能够参与固溶强化，而相同的局部障碍对塑性承载的作用，还受到凝固亚结构、化学分布及变形协调程度的影响~\cite{An2023_MultipleStrainHardening,Guo2025_CellDislocation}。
 
-\subsection{Applicability-aware candidate prioritization and validation-composition selection}
+\subsection{适用域约束下的候选优先级与验证成分选择}
 \label{subsec:candidate_prioritization}
 
-机器学习辅助合金设计的核心任务之一，是将高维成分空间中的大量候选压缩为少量具有实验可执行性的验证成分。已有材料发现和 HEA/MPEA 设计研究表明，候选生成之后通常还需要结合 surrogate response、多目标排序、applicability-domain 审查和实验角色分配，才能把计算筛选结果转化为可追踪的 validation queue~\cite{Merchant2023_ScalingDeepLearningMaterialsDiscovery,Rao2022_MLHEADiscovery,Khatamsaz2023_ConstrainedMOBO}。基于这一方法学经验，Fig.~\ref{fig:shap_descriptor_attribution} 已先将六条 feature-optimized surrogate task lines 解析为 descriptor-resolved evidence，本节进一步将这些 evidence lines 投影到受限 Fe--Co--Ni--Cr--Al--Ti nominal candidate space 中。本文将 \(T_1\)--\(T_4\) 分别用于表征 hardness benefit、strength threshold、ductility safety 和 phase compatibility，并将 \(T_5\) 作为 applicability-boundary evidence 参与 candidate review，从而形成面向实验验证的 role-defined validation compositions。
+前述 SHAP 分析已经给出了硬度、强度、延性和相兼容性响应各自的描述符基础。进入候选空间后，还需要比较这些响应在同一成分上的组合关系。本文以 \(T_1\)--\(T_4\) 分别表征硬度收益、强度阈值、延性安全和相兼容性，并以 \(T_5\) 表征适用域支持，建立候选成分的优先级关系。多目标合金设计需要同时考虑性能目标与设计约束~\cite{Khatamsaz2023_ConstrainedMOBO}。为直观展示候选成分在筛选空间中的相对位置，Fig.~\ref{fig:candidate_prioritization} 将 75{,}885 条名义成分映射到 \(C_1^*\)--\(C_2^*\) 二维坐标。该坐标由 Fe、Co、Ni、Cr、Al 和 Ti 六元名义成分经过中心化对数比变换、标准化及稳健显示缩放得到，用于表征受限成分空间中的相对邻近关系。由于元素原子分数具有定和约束，采用对数比表示能够更合理地描述不同成分之间的相对变化 \cite{Greenacre2021_CompositionalData}。在同一坐标下分别叠加平均筛选响应、Pareto 层级和适用域支持后，可以进一步比较不同筛选依据在成分空间中的分布差异。
 
 \input{figures/fig8/fig8}
 
-Fig.~\ref{fig:candidate_prioritization} 将 75{,}885 个 nominal candidates 映射到 composition-map coordinates 中。这里的 \(C_1^*\) 和 \(C_2^*\) 由 Fe、Co、Ni、Cr、Al 和 Ti 六元 nominal compositions 经过 clr transformation、standardization 和 robust display scaling 得到，用于展示受限候选空间内部的相对成分邻近关系。采用 clr-transformed coordinates 的依据来自 compositional-data analysis：合金成分属于 fixed-sum data，更适合通过 log-ratio-based representations 进行相对成分比较，而不宜直接视作无约束 Euclidean vectors~\cite{Aitchison1982_CompositionalData,Greenacre2021_CompositionalData}。在本文中，该 composition map 用于组织 candidate-space landscape 和 screening response distribution；实验相组成、actual coating composition 以及 coating-scale microstructure 仍需由后续实验验证提供证据。
+Fig.~\ref{fig:candidate_prioritization}(a) 展示了候选成分的平均筛选响应。以
 
-Fig.~\ref{fig:candidate_prioritization}(a) 以 \(S_{1-4}=\mathrm{mean}(T_1,T_2,T_3,T_4)\) 标记四个 Pareto objectives 的综合 response strength。较高 \(S_{1-4}\) 的 candidates 在 composition map 中表现出局部富集，并沿多个连续区域展开，说明 hardness benefit、strength threshold、ductility safety 和 phase compatibility 的联合响应集中在若干 nominal-composition neighborhoods 中。七个 validation compositions 分布在这些 response regions 的不同位置，使 validation set 同时覆盖 high-response boundary、near-domain phase-compatible region 和 ductility-preserving alternatives。
+\[
+S_{1-4}=\mathrm{mean}(T_1,T_2,T_3,T_4)
+\]
 
-Pareto sorting 进一步将这一 response landscape 转化为 front-structured priorities。以 \(T_1\)--\(T_4\) 为 objectives 的 non-dominated sorting 在 75{,}885 个 candidates 中得到 978 个 rank-0 candidates、1{,}217 个 rank-1 candidates 和 1{,}401 个 rank-2 candidates，其余 72{,}289 个 candidates 归入更低优先级区域。Fig.~\ref{fig:candidate_prioritization}(b) 显示，rank-0/1/2 candidates 沿 composition map 的多个区域分布，反映出 hardness benefit、strength threshold、ductility safety 和 phase compatibility 之间存在多种 non-dominated trade-off。Pareto front 在这里保留可比较的响应组合，使 candidate selection 能够围绕多类可实验检验的 materials roles 展开，而不提前压缩为单一 scalar optimum~\cite{Emmerich2018_MultiobjectiveOptimizationTutorial,Khatamsaz2023_ConstrainedMOBO}。
+表示四项响应的平均水平，可以看到高响应候选分布于多个连续区域，并未集中在单一成分中心。四组核心候选中，B 和 C 的 \(S_{1-4}\) 分别为 0.779 和 0.761，A 和 D 分别为 0.682 和 0.658。B/C 更偏向较高的硬度和强度响应，而 A/D 的优势逐渐转向延性安全和相兼容性。由于各筛选任务的权重和目标侧重不同，四组候选最终分布在不同的响应区域，并分别承担不同的验证角色。
 
-Applicability-boundary evidence 为 Pareto-ranked candidates 提供进一步的 review layer。Fig.~\ref{fig:candidate_prioritization}(c) 在同一 composition map 中展示 \(T_5\) support landscape；该分布与 Fig.~\ref{fig:candidate_prioritization}(a) 中的 \(S_{1-4}\) response landscape 呈现不同空间结构。定量上，candidate registry 和 Table~\ref{tab:validation_compositions} 给出了 applicability-domain breakdown：全候选空间中 near-domain candidates 为 12{,}927 个，占 17.0\%；out-of-domain 和 extreme-OOD candidates 分别为 50{,}388 个和 12{,}570 个。Rank-0 candidates 中 near-domain entries 为 124 个，占 rank-0 set 的 12.7\%。这一分布表明，高 response priority 与 literature-supported descriptor domain 之间存在分离，因此 \(T_5\) 在本节中提供 applicability-boundary evidence：near-domain entries 具有更强的 literature-derived descriptor support，out-of-domain entries 则作为 boundary-validation positions 保留，用于评估高优先级计算信号在外推区域中的实验转移表现。Applicability-domain assessment 和 chemically motivated validation 对材料机器学习尤为关键，因为实验制备、组织表征和力学测试的成本通常显著高于计算筛选本身~\cite{Schultz2025_ApplicabilityDomain,MatFold2025}。
+这种差异在 Pareto 排序中进一步展开。以 \(T_1\)--\(T_4\) 进行非支配排序后，75{,}885 条候选中有 978 条位于 Pareto 第0层，1{,}217 条位于第1层，1{,}401 条位于第2层，其余 72{,}289 条归入后续优先级集合。Fig.~\ref{fig:candidate_prioritization}(b) 中，前三层候选沿多个成分区域展开，说明不同目标组合可以在不同成分位置形成非支配优势，这种多区域分布也见于多目标多组元合金的 Pareto 成分空间 \cite{Moitzi2024_TradeoffAlloys}。A--D 均位于第0层。虽然 A 和 D 的 \(S_{1-4}\) 低于 B/C，但 A 的 \(T_3\) 和 \(T_4\) 较高，D 则具有四组中最高的 \(T_3\)。因此，四组候选能够同时保留在第一非支配前沿，并形成不同目标之间的互补优势。
 
-Reference profiles 进一步将 front membership 和 domain support 转化为 validation roles。五类 profiles 在候选空间中的规模依次为：高强 profile 27{,}687、延性安全 profile 25{,}023、相兼容 profile 14{,}462、均衡强韧 profile 1{,}060 和边界探索 profile 7{,}653。不同 profiles 对 response strength、phase compatibility、ductility safety 和 applicability support 的偏重不同，使 candidate prioritization 从 Pareto front ranking 延伸到 role coverage。最终 validation set 采用 VC-1 至 VC-6 以及 VC-S1 七个 nominal compositions，其中五个来自 Pareto rank 0，两个来自 Pareto rank 1，覆盖相兼容、高强和延性安全三类 manuscript-facing roles。Table~\ref{tab:validation_compositions} consolidates the numerical context behind this prioritization step, including the Pareto-front distribution, applicability-domain counts, profile-pool sizes, and the \(T_1\)--\(T_5\) evidence scores of the seven role-defined validation compositions.
+Fig.~\ref{fig:candidate_prioritization}(c) 进一步给出了 \(T_5\) 在候选空间中的分布。与Fig.~\ref{fig:candidate_prioritization}(a) 中较为连续的平均响应梯度相比，适用域支持呈现出更明显的区域分化，近域与域外候选在二维成分空间中形成不同的分布范围。全部候选中，近域、域外和极端域外成分分别为 12{,}927、50{,}388 和 12{,}570 条，其中近域候选占 17.0\%；在第0层的 978 条候选中，近域成分仅有 124 条，占 12.7\%。第一非支配前沿因此同时延伸至训练数据邻近区域和外推区域。材料数据发生分布迁移时，模型在原有随机划分上的预测表现与新材料区域中的泛化能力可能出现明显差异 \cite{Li2023_MaterialsDistributionShift}。四组核心候选也呈现出相应的空间分化。B 和 C 均属于近域，\(T_5=0.750\)；A 和 D 位于域外，\(T_5=0.350\)。由此，四组候选在性能响应之外，又进一步覆盖了近域与域外两类不同的适用范围。
+
+在 Pareto 优先级的基础上，角色化筛选继续收缩候选空间。综合排序最高的成分形成主候选 B，其邻近区域进一步得到局部扰动候选 C。随后，在保持成分差异的条件下，延性安全方向的代表位置对应 D，相兼容性方向则对应 A。代表性选样同时考虑预测响应和成分差异，可以减少候选过度集中在同一高分区域 \cite{Wen2025_RHEAMultiObjectiveExperimental,Liao2024_UnsupervisedExtrapolation}。最终得到的 A--D 因而具有不同的筛选侧重。B 位于综合优先级最高的位置，C 用于考察其邻域内的局部响应变化，D 更偏向延性安全，A 则兼顾较高的延性安全与相兼容性。四组均位于 Pareto 第0层，其名义成分及 \(T_1\)--\(T_5\) 得分列于Table~\ref{tab:validation_compositions}。
 
 \begin{table*}[!t]
 \centering
-\caption{Validation-composition summary and candidate-space context for applicability-aware prioritization.}
+\caption{Nominal compositions, Pareto ranks, screening roles, applicability-domain status and evidence scores of the four core validation candidates.}
 \label{tab:validation_compositions}
-\scriptsize
-\setlength{\tabcolsep}{3.0pt}
-\renewcommand{\arraystretch}{1.10}
-\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{0.19\textwidth} c c c c c c c c >{\raggedright\arraybackslash}X@{}}
+\small
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}p{0.17\textwidth} c *{5}{r}@{}}
 \toprule
-VC & Nominal composition (at.\%) & Rank & Profile & AD & \(T_1\) & \(T_2\) & \(T_3\) & \(T_4\) & \(T_5\) & Validation role and rationale \\
+Alloy & \shortstack[l]{Nominal composition\\(at.\%)} & \shortstack{Pareto\\rank} & Screening role & Domain & \(T_1\) & \(T_2\) & \(T_3\) & \(T_4\) & \(T_5\) \\
 \midrule
-VC-1  & Fe25Co19Ni23Cr23Al4Ti6  & 0 & PS & ND  & 0.844 & 0.945 & 0.349 & 0.979 & 0.750 & Near-domain phase-safe validation entry with high \(T_4/T_5\) and strong \(T_2\). \\
-VC-2  & Fe18Co15Ni29Cr24Al7Ti7  & 1 & HS & OOD & 1.000 & 0.999 & 0.215 & 0.223 & 0.350 & High-strength boundary entry with maximal \(T_1/T_2\) and low phase/ductility support. \\
-VC-3  & Fe22Co15Ni35Cr18Al5Ti5  & 0 & DS & OOD & 0.748 & 0.539 & 0.646 & 0.619 & 0.350 & Ductility-safe balanced entry with intermediate \(T_2/T_3/T_4\) balance. \\
-VC-4  & Fe22Co21Ni32Cr16Al4Ti5  & 0 & DS & OOD & 0.541 & 0.457 & 0.751 & 0.979 & 0.350 & Ductility-safe and phase-compatible entry with high \(T_3/T_4\). \\
-VC-5  & Fe24Co20Ni23Cr23Al4Ti6  & 0 & PS & ND  & 0.712 & 0.956 & 0.396 & 0.979 & 0.750 & Local perturbation of VC-1 within the near-domain phase-safe route. \\
-VC-6  & Fe20Co16Ni34Cr24Al4Ti2  & 0 & DS & OOD & 0.434 & 0.292 & 0.971 & 0.933 & 0.350 & Ductility-preserving entry with highest \(T_3\) and high \(T_4\). \\
-VC-S1 & Fe19Co16Ni28Cr23Al6Ti8  & 1 & HS & OOD & 1.000 & 0.999 & 0.289 & 0.485 & 0.350 & High-strength composition-space reference and boundary entry. \\
+A & Fe22Co21Ni32Cr16Al4Ti5 & 0 & Phase-compatible & OOD & 0.541 & 0.457 & 0.751 & 0.979 & 0.350 \\
+B & Fe25Co19Ni23Cr23Al4Ti6 & 0 & Primary & ND & 0.844 & 0.945 & 0.349 & 0.979 & 0.750 \\
+C & Fe24Co20Ni23Cr23Al4Ti6 & 0 & Near-neighbor perturbation & ND & 0.712 & 0.956 & 0.396 & 0.979 & 0.750 \\
+D & Fe20Co16Ni34Cr24Al4Ti2 & 0 & Ductility-safe & OOD & 0.434 & 0.292 & 0.971 & 0.933 & 0.350 \\
 \bottomrule
 \end{tabularx}
-\vspace{2pt}
-\begin{minipage}{\textwidth}
-\footnotesize
-\(T_1\)--\(T_5\) denote hardness-benefit, strength-threshold, ductility-safety, phase-compatibility and applicability-boundary evidence, respectively. AD denotes applicability-domain status; ND, near-domain; OOD, out-of-domain; PS, phase-safe; HS, high-strength; DS, ductility-safe. Candidate-space context: 75{,}885 constrained nominal candidates; Pareto rank 0/1/2/lower-priority counts = 978/1{,}217/1{,}401/72{,}289; near-domain/out-of-domain/extreme-OOD counts = 12{,}927/50{,}388/12{,}570; rank-0 near-domain entries = 124 (12.7\%). Profile pool sizes: high-strength 27{,}687; ductility-safe 25{,}023; phase-safe 14{,}462; balanced strong-tough 1{,}060; boundary-exploration 7{,}653.
-\end{minipage}
 \end{table*}
 
 \input{figures/fig9/fig9}
 
-Fig.~\ref{fig:validation_evidence_heatmap} 以 evidence matrix 的形式展示同一组 validation compositions 的 \(T_1\)--\(T_5\) 组合。VC-1 和 VC-5 构成 near-domain phase-safe pair。二者均具有较高 \(T_4\) 和 \(T_5\)，同时保持较高 \(T_2\)，为 phase-compatible route 提供两个相邻但成分上存在局部扰动的 nominal entries。VC-2 和 VC-S1 定位于 high-strength boundary route。二者的 \(T_1\) 和 \(T_2\) 接近 1.0，而 \(T_3\)、\(T_4\) 和 \(T_5\) 相对较低，反映出高 hardness/strength response 与 phase compatibility、ductility safety 以及 applicability support 之间的边界型组合。VC-3、VC-4 和 VC-6 则覆盖 ductility-safe route 中的不同折中：VC-3 保留中等 strength、ductility-safety 和 phase-compatibility evidence，VC-4 兼具较高 \(T_3\) 与 \(T_4\)，VC-6 提供最高 \(T_3\) response 并保持较高 \(T_4\)。这一 evidence structure 使 validation set 具备明确的实验角色分布，而不只是高分候选的简单集合。
+Fig.~\ref{fig:validation_evidence_heatmap} 并列展示了四组候选的五项筛选响应，B/C 之间的局部敏感性更加清晰。两者的 Ni、Cr、Al 和 Ti 含量完全相同，仅有 1 at.\% 的 Fe 被 Co 替代。对应的 \(T_1\) 由 0.844 降至 0.712，降幅为 15.6\%；\(T_2\) 从 0.945 变化至 0.956，\(T_3\) 由 0.349 增至 0.396，\(T_4\) 和 \(T_5\) 则保持不变。在相同适用域和相兼容性背景下，这一局部成分变化主要反映在硬度收益响应上，强度阈值和延性安全的变化相对较小。B/C 因而构成了四组候选中最直接的局部扰动对照。
 
-综合 Fig.~\ref{fig:candidate_prioritization}、Fig.~\ref{fig:validation_evidence_heatmap} 和 Table~\ref{tab:validation_compositions}，本节完成了从 descriptor-interpretable surrogate responses 到 role-defined validation compositions 的转换。Fig.~\ref{fig:candidate_prioritization}(a) 建立 candidate-space response landscape，Fig.~\ref{fig:candidate_prioritization}(b) 展示 Pareto-priority structure，Fig.~\ref{fig:candidate_prioritization}(c) 引入 applicability-boundary support，Fig.~\ref{fig:validation_evidence_heatmap} 则并列呈现七个 validation entries 的 \(T_1\)--\(T_5\) evidence balance。由此得到的七个 nominal compositions 为后续实验提供了可追踪的 validation queue，可用于比较 high-strength、phase-safe 和 ductility-preserving routes 在 powder-to-coating composition transfer、phase constitution 和 mechanical response 中的表现。
+对于 A 和 D，Fig.~\ref{fig:validation_evidence_heatmap} 中还可以看到一条明显的强度--延性取舍趋势。\(T_1\) 从 B 的 0.844、C 的 0.712 逐步降至 A 的 0.541 和 D 的 0.434，与之相反，\(T_3\) 从 0.349 和 0.396 升至 0.751 和 0.971。\(T_2\) 在 B/C 中保持在 0.945--0.956，到 A 和 D 分别降至 0.457 和 0.292。相比之下，四组的 \(T_4\) 始终维持在 0.933--0.979 的较高水平。这组变化表明，候选响应从 B/C 向 A、D 延伸时，强化相关信号逐渐减弱，而延性安全响应持续提高。A 处于两类响应之间的过渡位置，D 则进一步偏向延性安全一侧。
+
+结合Fig.~\ref{fig:candidate_prioritization} 的成分空间分布和Fig.~\ref{fig:validation_evidence_heatmap} 的响应矩阵，四组候选之间的联系逐渐清晰。B 与 C 在成分空间中彼此接近，并处于相同的近域范围，因此可以直接比较局部 Fe/Co 配比变化带来的响应差异。A 和 D 则远离这一局部邻域，随着硬度和强度相关响应降低，延性安全逐步提高，同时两者进入域外区域。虽然 A--D 均位于第一非支配前沿，但其性能取舍和适用域位置明显不同。这样的分布为后续实验提供了具有互补性的比较基础，也便于进一步判断模型在局部成分扰动、强度--延性取舍以及近域向域外迁移过程中的实际表现。
 
 \subsection{Composition transfer and phase constitution}
 \label{subsec:composition-transfer-phase-constitution}

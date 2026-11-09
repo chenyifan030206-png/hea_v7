@@ -1,0 +1,45 @@
+Fig. 1. Multi-objective collaborative screening and experimental validation framework for Fe–Co–Ni–Cr–Al–Ti alloys. Literature-derived
+HEA/MPEA data are organized into six task-wise datasets and corresponding descriptors. Task-specific surrogate models provide hardness,
+strength, elongation and multilabel phase responses, which are organized into four Pareto objectives ( T1–T4) and an independent applicability-
+boundary evidence line ( T5). Pareto non-dominated sorting and reference-profile review guide the selection of four experimental alloys (A–D)
+from 75,885 nominal candidates. The alloys are deposited on 316L stainless steel by laser cladding and evaluated using XRD, SEM/EDS,
+HV0.2, room-temperature tensile testing and fracture-surface SEM. Diagrammatic XRD, EDS and tensile panels illustrate measurement
+types rather than measured data. HEA, high-entropy alloy; MPEA, multi-principal-element alloy; HV, Vickers hardness; YS, yield strength;
+UTS, ultimate tensile strength; EL, elongation; XRD, X-ray diffraction; SEM, scanning electron microscopy; EDS, energy-dispersive X-ray
+spectroscopy.
+Table 1. Task-wise data releases and screening roles used for surrogate modelling.
+Task / stream Records Target definition Data type Screening role
+HV regression 530 HV = 94.7–1183.0 Hardness regression Continuous strengthening signal
+HV-high 530 HV ≥ 586 High-hardness label Hardness-threshold evidence
+YS-high 1,067 YS ≥ 1170 MPa High-yield-strength label Strength-threshold evidence
+UTS-high 538 UTS ≥ 1344 MPa High-tensile-strength label Strength-threshold evidence
+EL-good 617 EL ≥ 27.5% Elongation label Ductility-safety evidence
+phase-risk 4,957 Nine phase labels Multilabel phase evidence Phase-compatibility evidence
+中的固溶体及金属间相进行分类，并通过特征分析讨论相
+形成倾向。针对激光熔覆合金，Liu 等 [28] 将稀释率和碳
+当量纳入相预测特征，用于描述熔覆工艺和基板对相形成
+的影响。
+图 2 展示了六个预测任务、共享描述符池及任务特异
+特征子集优化之间的关系。六个任务采用相同的底层描述
+符体系，再根据各自的标签特点选择不同的特征子集。描
+述符池主要包括成分、物理性质、热力学、机制相关代理
+变量以及加工和测试条件五类信息。其中，成分描述符包
+含 Fe–Co–Ni–Cr–Al–Ti 的元素原子分数及成分派生变
+量。 物理描述符通过元素性质的加权统计量引入原子半径、
+电负性、价电子浓度、熔点、密度、剪切模量和体积模量
+等信息，用于反映与固溶强化、晶格畸变和弹性响应相关
+的元素性质差异。热力学描述符包括构型熵、理想构型熵
+和 Ω 等变量， 为判断固溶体形成倾向和热力学稳定性提供
+参考。机制相关代理描述符围绕 Al/Ti 对相选择的影响设
+置， 包括Al/Ti、Ni/(Al+Ti)、BCC/B2 稳定化倾向、L12
+readiness、B2 risk 和 Laves risk 等变量，用于表征不同成
+分配比下有序相及竞争相的形成倾向。加工和测试条件描
+述符则保留铸造、退火、测试温度及温度缺失标记等信息，
+以记录不同加工和测试状态下的性能差异。
+六个任务共享同一描述符池， 但各任务的数据规模和标
+签形式存在差异，因此需要分别进行特征筛选与优化 [29]。
+图 2 中的 O1–O5 对应本文采用的特征构建与筛选操作。
+O1 将共享描述符池整理为任务级特征表。针对采用相关
+性剪枝的任务，本文使用 Spearman 秩相关系数识别高度
+相关的描述符。当任意两个候选描述符 xi 和 x j 的绝对
+3

@@ -1,0 +1,26 @@
+{
+  "total": 75885,
+  "ranks": {
+    "3": 72289,
+    "2": 1401,
+    "1": 1217,
+    "0": 978
+  },
+  "domain": {
+    "out_of_domain": 50388,
+    "near_domain": 12927,
+    "extreme_ood": 12570
+  },
+  "BC_T1_drop_full_percent": 15.708504236312484,
+  "BC_T1_drop_display_percent": 15.639810426540285,
+  "author_display_percent": 15.6,
+  "role_order_from_frozen_shortlist": [
+    "B primary",
+    "C near-neighbor",
+    "D ductility-safe",
+    "A phase-safe"
+  ],
+  "source_sha256": "fc7b15f00148121c5292aee0a53c5033510de68ee97f125cafcbcfb082d685db",
+  "shortlist_sha256": "e574c2962bac7f2360020d94b9470c44df610ed330421e3a9e118726e2aa2d2f",
+  "rerun": false
+}
