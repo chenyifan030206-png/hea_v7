@@ -1,5 +1,11 @@
 # HEA_v7 Project Handoff Log
 
+## Author follow-up - 2026-11-10
+
+- Read live GitHub root README, manuscript README and AGENTS at PR43 head `3bb026dd0b7be6848565f9775715dd2dfaf06215` before manuscript editing. Future manuscript edits must re-read current GitHub README workflow rules; all active manuscript headings remain English. Rules recorded in `manuscript/README.md`.
+- Restored S4.4 English title `Applicability-aware candidate prioritization and validation-composition selection`; replaced the displayed mean(T1--T4) formula with the exact author text `以4项任务的平均值表征响应水平。` No scores, citations or other scientific prose changed. Prior S4.4 integration was already in the official local Results source; default GitHub content differs because PR43 is unmerged, not because the local source was omitted.
+- Audit: `manuscript/workflow_audits/s44_heading_response_text_fix_20261110/`. Actual compile and protection results are recorded in `QA.json` and `PROTECTION.json`. Frozen models, candidate scores/ranks, raw experiments and images remain unchanged. No automatic merge.
+
 ## 0. Purpose of this file
 
 Source-of-truth notice (P03 / Issue #4, 2026-10-23): the only formal authoring root is `C:/Users/user/Desktop/科研小论文/hea_v7/manuscript`. The review repository's current copy is `manuscript/`; `snapshot/` is historical provenance only. Always edit and build the formal local source first, then synchronize one-way and submit a Draft PR. Scientific differences between local text and earlier P01/P02 review patches are recorded, not silently overwritten. Current audit: `workflow_audits/p03_source_sync_issue4_20261023/`.

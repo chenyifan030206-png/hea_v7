@@ -1,0 +1,4 @@
+item,source,action
+heading,prior S4.4 English heading,restore English heading
+response definition,user request 2026-11-10,replace displayed mean with author sentence
+workflow,GitHub README and user request 2026-11-10,record read-before-write and English-heading rules

@@ -22,3 +22,8 @@ The manuscript centers on a multi-objective collaborative screening framework fo
 
 ## Protection boundary
 This folder is for manuscript preparation only. Scientific artifacts remain read-only unless the user explicitly authorizes a separate scientific workflow.
+
+## Authoring rules confirmed 2026-11-10
+- Before every manuscript writing or editing task, read the current GitHub root README, manuscript README and their referenced workflow rules on the relevant authorized branch. Record the branch/commit and rules read in the task audit. If GitHub cannot be reached, report this instead of claiming the live rules were checked.
+- Keep all manuscript section, subsection and subsubsection titles in English, including during Chinese prose drafting.
+- Edit and compile the official local manuscript first, then synchronize the authorized review branch. An unmerged Draft PR does not update the default branch; report the exact delivery branch and PDF commit. Never merge without explicit author authorization.
