@@ -1,0 +1,99 @@
+对于 A 和 D，Fig. 9 中还可以看到一条明显的强度–延
+性取舍趋势。T1 从 B 的 0.844、C 的 0.712 逐步降至 A 的
+0.541 和 D 的 0.434，与之相反，T3 从 0.349 和 0.396 升
+至 0.751 和 0.971。T2 在 B/C 中保持在 0.945–0.956，到
+A 和 D 分别降至 0.457 和 0.292。相比之下，四组的 T4
+始终维持在 0.933–0.979 的较高水平。这组变化表明，候
+选响应从 B/C 向 A、D 延伸时，强化相关信号逐渐减弱，
+而延性安全响应持续提高。A 处于两类响应之间的过渡位
+置，D 则进一步偏向延性安全一侧。
+结合 Fig. 8 的成分空间分布和 Fig. 9 的响应矩阵，四
+组候选之间的联系逐渐清晰。 B 与 C 在成分空间中彼此
+接近，并处于相同的近域范围，因此可以直接比较局部
+Fe/Co 配比变化带来的响应差异。 A 和 D 则远离这一局
+部邻域，随着硬度和强度相关响应降低，延性安全逐步提
+高，同时两者进入域外区域。虽然 A–D 均位于第一非支
+配前沿，但其性能取舍和适用域位置明显不同。这样的分
+布为后续实验提供了具有互补性的比较基础，也便于进一
+步判断模型在局部成分扰动、强度 –延性取舍以及近域向
+域外迁移过程中的实际表现。
+4.5. Composition transfer and phase constitution
+[Placeholder: Experimental validation results
+placeholder.]
+4.6. Mechanical response and crack resistance
+[Placeholder: Experimental validation results
+placeholder.]
+4.7. Mechanistic interpretation and transferability criteria
+[Placeholder: Discussion placeholder.]
+5. Conclusions
+[Placeholder: Draft after all evidence-bearing
+sections are complete.]
+References
+[1] S. Jiang, H. Wang, Y. Wu, X. Liu, H. Chen, M. Yao,
+B. Gault, D. Ponge, D. Raabe, A. Hirata, M. Chen,
+Y. Wang, Z. Lu, Ultrastrong steel via minimal lat-
+tice misfit and high-density nanoprecipitation, Na-
+ture 544 (7651) (2017) 460–464. doi:10.1038/
+nature22032.
+[2] Y. Li, G. Yuan, L. Li, J. Kang, F. Yan, P. Du,
+D. Raabe, G. Wang, Ductile 2-GPa steels with hier-
+archical substructure, Science 379 (6628) (2023) 168–
+173. doi:10.1126/science.add7857.
+[3] J.-W. Yeh, S.-K. Chen, S.-J. Lin, J.-Y. Gan, T.-S.
+Chin, T.-T. Shun, C.-H. Tsau, S.-Y. Chang, Nanos-
+tructured high-entropy alloys with multiple principal
+elements: Novel alloy design concepts and outcomes,
+Advanced Engineering Materials 6 (5) (2004) 299–
+303. doi:10.1002/adem.200300567.
+[4] B. Cantor, I. T. H. Chang, P. Knight, A. J. B.
+Vincent, Microstructural development in equiatomic
+multicomponent alloys, Materials Science and Engi-
+neering A 375–377 (2004) 213–218. doi:10.1016/j.
+msea.2003.10.257.
+[5] C. Varvenne, A. Luque, W. A. Curtin, Theory of
+strengthening in fcc high entropy alloys, Acta Mate-
+rialia 118 (2016) 164–176. doi:10.1016/j.actamat.
+2016.07.040.
+[6] Q.-J. Li, H. Sheng, E. Ma, Strengthening in
+multi-principal element alloys with local-chemical-
+order roughened dislocation pathways, Nature Com-
+munications 10 (1) (2019) 3563. doi:10.1038/
+s41467-019-11464-7 .
+[7] Z. Chen, W. Zhu, H. Wang, Q. He, Q. Fang, X. Liu,
+J. Li, Y. Yang, Overcoming strength-toughness trade-
+off in a eutectic high entropy alloy by optimizing
+chemical and microstructural heterogeneities, Com-
+munications Materials 5 (2024) 12. doi:10.1038/
+s43246-024-00450-2 .
+[8] J. Y. He, H. Wang, H. L. Huang, X. D. Xu, M. W.
+Chen, Y. Wu, X. J. Liu, T. G. Nieh, K. An, Z. P.
+Lu, A precipitation-hardened high-entropy alloy with
+outstanding tensile properties, Acta Materialia 102
+(2016) 187–196. doi:10.1016/j.actamat.2015.08.
+076.
+[9] Z. Li, K. G. Pradeep, Y. Deng, D. Raabe, C. C. Tasan,
+Metastable high-entropy dual-phase alloys overcome
+the strength-ductility trade-off, Nature 534 (7606)
+(2016) 227–230. doi:10.1038/nature17981.
+[10] W. Qi, W. Wang, X. Yang, G. Zhang, W. Ye,
+Y. Su, Y. Li, S. Chen, Effects of Al and Ti co-
+doping on the strength-ductility-corrosion resistance
+of CoCrFeNi-AlTi high-entropy alloys, Journal of Al-
+loys and Compounds 925 (2022) 166751. doi:10.
+1016/j.jallcom.2022.166751.
+[11] J. Joseph, M. Annasamy, S. Kada, P. Hodgson,
+M. Barnett, D. Fabijanic, Optimising the Al and
+Ti compositional window for the design of gamma-
+prime (L12)-strengthened Al-Co-Cr-Fe-Ni-Ti high en-
+tropy alloys, Materials Science and Engineering A 835
+(2022) 142620. doi:10.1016/j.msea.2022.142620.
+[12] J. Kaspar, A. Hilhorst, L. Gerdt, M. Müller, M. Heid-
+owitzsch, M. Kuczyk, A. M. Bettanini, P. J. Jacques,
+M. Zimmermann, C. Leyens, Combinatorial alloy de-
+sign and microstructure evolution in laser-cladded Al-
+Co-Cr-Fe-Ni-Ti compositionally complex alloys, High
+Entropy Alloys & Materials 1 (2) (2023) 361–378.
+doi:10.1007/s44210-023-00023-x .
+[13] L. Gerdt, A. Hilhorst, M. Müller, M. Heidowitzsch,
+J. Kaspar, E. Lopez, M. Zimmermann, P. J. Jacques,
+15

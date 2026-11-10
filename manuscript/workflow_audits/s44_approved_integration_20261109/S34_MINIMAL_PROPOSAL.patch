@@ -1,0 +1,11 @@
+--- a/manuscript/latex/sections/03_materials_methods.tex
++++ b/manuscript/latex/sections/03_materials_methods.tex
+@@ -246,7 +246,7 @@
+ \label{eq:vc_consensus_score}
+ C_{i,p}^{\mathrm{cons}}=f_{20}+0.5f_{50}+0.25f_{100},
+ \end{equation}
+-其中，$f_n$ 表示候选进入前 $n$ 名的频率。最终结合式~\eqref{eq:vc_profile_score} 的参考剖面评分、式~\eqref{eq:vc_consensus_score} 的共识得分、Pareto rank 及成分差异，确定 A--D 四组承担不同验证角色的名义合金成分。
++其中，$f_n$ 表示候选进入前 $n$ 名的频率。最终结合式~\eqref{eq:vc_profile_score} 的参考剖面评分、式~\eqref{eq:vc_consensus_score} 的共识得分、Pareto rank 及成分差异，确定 A--D 四组承担不同验证角色的名义合金成分。首先选取冻结综合排序中的首位成分作为 B；在其后 299 条候选中，选择与 B 的成分 L1 距离大于 0 且不超过 2 at.\% 的首个候选作为 C。在冻结综合排序前 1000 条候选中，分别按 $T_3$ 和 $T_4$ 降序考察 D 和 A；所选成分与此前非局部扰动候选的成分 L1 距离不低于 2 at.\%。
+ 
+ \subsection{Laser-cladding validation and characterization}
+ \label{subsec:laser_validation}

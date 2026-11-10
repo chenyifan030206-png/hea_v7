@@ -1,0 +1,9 @@
+# Section3.4 read-only consistency and proposal
+
+Latest formal3.4 already states broad75884grid+1reference=75885, separate30271 narrow intersection, and D ratio34/6>5.0. Therefore the handoff's warning of an unresolved count/window mismatch is stale for the formal local source, though it applies to older remote versions. No count-window rewrite proposed or applied.
+
+Actual upstream select_shortlist(full) source was inspected read-only: primary=full.iloc[0]; C=first nonzero L1distance<=2 within full.iloc[1:300]; D=first diverse candidate among top1000 sorted descendingO3; A=first diverse candidate among top1000 sorted descendingO4. Diversity rejects L1distance<2 to already selected non-neighbor entries and skips the neighbor role in this check. Frozen shortlist confirms B/C/D/A IDs46825/41073/13154/28842 and original full ranks1/7/614/430. This matches the author paragraph's role order, while best_profile for A is ductility_safe, distinct from its assigned phase-safe role. Do not confuse these labels.
+
+S34_MINIMAL_PROPOSAL.patch adds only the missing extraction details after existing final selection sentence, pending separate author approval. NOT applied. It documents the existing frozen procedure, not a newly run selection algorithm. In T4 ties, retain frozen ordering; do not imply a unique globalT4 maximum or rerank with new tie-breaking. No 3.4 scientific bytes changed.
+
+Other scientific boundary notes, not prose rewrites: mean-response values are unweighted averages; profile weights belong to later prioritization, not Pareto sorting. 2D display uses PCA/asinh/jitter/epsilon beyond rawclr and cannot prove all high-dimensional metric distances or chemical mechanism. Counts refer to frozen full pool, not all narrow-window experiments. No claim that nominal Fe/Co perturbation alone establishes a measured coating mechanism.

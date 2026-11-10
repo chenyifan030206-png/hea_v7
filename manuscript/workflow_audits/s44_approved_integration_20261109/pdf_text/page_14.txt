@@ -1,0 +1,28 @@
+Fig. 7. SHAP-based descriptor attribution of the feature-optimized task-wise surrogate responses. (a) HV regression, (b) HV-high, (c)
+UTS-high, (d) YS-high, (e) EL-good, and (f) phase-risk. Each panel combines the ranked SHAP contribution summary with representative
+dependence plots, linking the model responses to composition, physical-property, thermodynamic, mechanism-proxy and processing/testing
+descriptors. The SHAP values provide post-hoc attributions of the frozen surrogate responses and offer descriptor-level interpretation for T1
+hardness-benefit, T2 strength-threshold, T3 ductility-safety and T4 phase-compatibility evidence.
+高水平往往需要足够的局部滑移阻力，而原子尺寸差异与
+弹性不均匀性能够共同改变位错穿越固溶体时的能量障
+碍 [50, 51]。此外，合金化对硬度的影响还与第二相的形
+貌、尺寸及分布有关 [53]。两项硬度任务在特征排序上的
+差异，反映了连续硬度水平与高硬度阈值识别对多元成分
+信息的不同敏感性。
+强度任务进一步体现了局部变形阻力与宏观承载能力
+之间的联系。 图7(c) 中，UTS-high 的前三项重要描述符分
+别为原子半径离散度、 价电子均值和剪切模量离散度， 平均
+绝对 SHAP 贡献为 0.0274、0.0251 和 0.0199；Fe+Co+Ni
+总量、Al+Ti 含量及熔点离散度也进入前列。右侧依赖图
+显示，电负性离散度的贡献总体随取值增加而增强，但变
+化具有明显的非线性特征；原子半径均值的响应在不同区
+间有所起伏， 熔点离散度呈峰形变化， 剪切模量离散度则表
+现出阶段性的贡献差异。原子尺寸和弹性差异能够提高位
+错运动阻力，而价电子分布及电负性差异还与元素间的化
+学结合、 固溶体稳定性和局部有序化倾向有关[52, 54]。Fe、
+Co、Ni 是形成 FCC 固溶体背景的重要组成元素，Al、Ti
+的加入则可能改变局部化学相互作用及竞争相形成条件。
+相关激光熔覆研究表明，Ti 合金化能够调节 AlCoCrFeNi
+基涂层中 B2 相的形成与分布，较高 Ti 含量下还可出现
+Laves 相 [55]。这些因素共同影响材料的初始变形阻力及
+12

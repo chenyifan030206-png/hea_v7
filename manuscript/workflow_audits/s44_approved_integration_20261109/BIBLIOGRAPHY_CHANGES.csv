@@ -1,0 +1,7 @@
+﻿key,doi,action,evidence_status,source
+Khatamsaz2023_ConstrainedMOBO,10.1038/s41524-023-01006-7,KEEP_EXISTING,full_text_checked,https://doi.org/10.1038/s41524-023-01006-7
+Greenacre2021_CompositionalData,10.1146/annurev-statistics-042720-124436,KEEP_EXISTING,abstract_checked,https://doi.org/10.1146/annurev-statistics-042720-124436
+Moitzi2024_TradeoffAlloys,10.1038/s41524-024-01342-2,APPEND_VERIFIED_ENTRY,full_text_checked,https://doi.org/10.1038/s41524-024-01342-2
+Li2023_MaterialsDistributionShift,10.1038/s41524-023-01012-9,APPEND_VERIFIED_ENTRY,full_text_checked,https://doi.org/10.1038/s41524-023-01012-9
+Wen2025_RHEAMultiObjectiveExperimental,10.1016/j.eng.2023.11.026,APPEND_VERIFIED_ENTRY,full_text_checked,https://www.engineering.org.cn/engi/EN/10.1016/j.eng.2023.11.026
+Liao2024_UnsupervisedExtrapolation,10.1038/s41524-024-01358-8,APPEND_VERIFIED_ENTRY,full_text_checked,https://doi.org/10.1038/s41524-024-01358-8

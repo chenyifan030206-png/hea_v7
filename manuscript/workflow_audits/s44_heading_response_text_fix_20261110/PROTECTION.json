@@ -1,0 +1,24 @@
+{
+  "checked": 929,
+  "changed": [
+    "manuscript/latex/main_elsevier.aux",
+    "manuscript/latex/main_elsevier.bbl",
+    "manuscript/latex/main_elsevier.fdb_latexmk",
+    "manuscript/latex/main_elsevier.fls",
+    "manuscript/latex/main_elsevier.log",
+    "manuscript/latex/main_elsevier.out",
+    "manuscript/latex/main_elsevier.pdf",
+    "manuscript/latex/main_elsevier.xdv",
+    "manuscript/latex/sections/01_introduction.tex",
+    "manuscript/latex/sections/04_results_discussion.tex"
+  ],
+  "unexpected": [],
+  "external_editor_changes": [
+    {
+      "path": "manuscript/latex/sections/01_introduction.tex",
+      "reason": "External editor saved trailing whitespace only during this task; not edited, reverted or uploaded by this task; normalized text matches published baseline."
+    }
+  ],
+  "outside_s44_bytes_unchanged": true,
+  "all_section_headings_english": true
+}

@@ -1,0 +1,9 @@
+{
+  "base": "6f9a43376e33e60d288436a52e1d4dfe7276b15c",
+  "branch": "codex/s44-approved-manuscript-integration-20261109",
+  "base_branch": "codex/s44-local-source-baseline-20261109",
+  "local_head": "76187f2445cdab12f8a02c477a6f158b9fdf335f",
+  "local_index": "8b06bd064e2cfa29e8dd4d71fe830155230c214ef7b5807a5e62eb7b3f2009ac",
+  "task_sha256": "dd7b7eef8dfa80aaa3429919aaa134d6415df5c4bbc06770b6a5b1ade1092a73",
+  "pdf_before_sha256": "96428faa89dbb9b2c33042b0767a75af6fa5d2ce156e58e7b44ae1fa712fbd88"
+}

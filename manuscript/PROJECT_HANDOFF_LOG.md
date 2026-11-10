@@ -1,5 +1,11 @@
 # HEA_v7 Project Handoff Log
 
+## Author follow-up - 2026-11-10
+
+- Read live GitHub root README, manuscript README and AGENTS at PR43 head `3bb026dd0b7be6848565f9775715dd2dfaf06215` before manuscript editing. Future manuscript edits must re-read current GitHub README workflow rules; all active manuscript headings remain English. Rules recorded in `manuscript/README.md`.
+- Restored S4.4 English title `Applicability-aware candidate prioritization and validation-composition selection`; replaced the displayed mean(T1--T4) formula with the exact author text `以4项任务的平均值表征响应水平。` No scores, citations or other scientific prose changed. Prior S4.4 integration was already in the official local Results source; default GitHub content differs because PR43 is unmerged, not because the local source was omitted.
+- Audit: `manuscript/workflow_audits/s44_heading_response_text_fix_20261110/`. Actual compile and protection results are recorded in `QA.json` and `PROTECTION.json`. Frozen models, candidate scores/ranks, raw experiments and images remain unchanged. No automatic merge.
+
 ## 0. Purpose of this file
 
 Source-of-truth notice (P03 / Issue #4, 2026-10-23): the only formal authoring root is `C:/Users/user/Desktop/科研小论文/hea_v7/manuscript`. The review repository's current copy is `manuscript/`; `snapshot/` is historical provenance only. Always edit and build the formal local source first, then synchronize one-way and submit a Draft PR. Scientific differences between local text and earlier P01/P02 review patches are recorded, not silently overwritten. Current audit: `workflow_audits/p03_source_sync_issue4_20261023/`.
@@ -468,6 +474,8 @@ Future prompts to CC must include the exact handoff path, the target section, an
 - 202 legacy demo paths identified in `manuscript/latex/figures/` — migration pending.
 
 ## 14. Recent action log
+
+- 2026-11-09: Author-approved Section4.4 formally integrated without prose polishing. Preserved non4.4 Results bytes and complete Methods bytes; supplied A-D table and captions applied, Fig9 wrapper now uses existing A-D PNG. Added only4 verified missing references;6 approved keys resolve as60-65. Fresh20-page XeLaTeX/latexmk build:0 fatal/undefined cite/ref/duplicate label/overfullhbox/missingchar;17underfullhbox and2 pre-existing Fig7vbox warnings retained. Fig8/Table5/Fig9 physicallypage16;4.4 starts15 and ends17. Original table label retained; automaticallyTable5 because Methods already has4 tables, not manuallyrenumbered3. B/C15.6percent retained;fullprecision15.7085percent recorded. S3.4 proposal only, not applied. No frozen model/score/rank/profile/SHAP,source image or experimental data modified. Audit: manuscript/workflow_audits/s44_approved_integration_20261109/. Separate writing DraftPR;PR42 remains unmerged.
 
 - 2026-11-09: S4.4 literature-pool continuation for PR42 completed: seven original papers audited and seven additional DOI-unique records appended; evidence reading levels, preceding-section DOI/key reuse, frozen 75885/30271 lineage, A-D/VC mapping, and actual Fig8/Fig9-versus-wrapper/PDF discrepancies recorded. No official prose/BibTeX/PDF, models, candidate scores/ranks/profiles, figures or experiments changed or recomputed. No compilation and no merge. Pending independent scientific review. Audit: manuscript/workflow_audits/s44_literature_audit_20261109/; pool: manuscript/material_pool_repository/literature_pools/s4_4_candidate_prioritization_20261109/.
 

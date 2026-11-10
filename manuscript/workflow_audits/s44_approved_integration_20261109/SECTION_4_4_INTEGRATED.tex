@@ -1,0 +1,48 @@
+\subsection{适用域约束下的候选优先级与验证成分选择}
+\label{subsec:candidate_prioritization}
+
+前述 SHAP 分析已经给出了硬度、强度、延性和相兼容性响应各自的描述符基础。进入候选空间后，还需要比较这些响应在同一成分上的组合关系。本文以 \(T_1\)--\(T_4\) 分别表征硬度收益、强度阈值、延性安全和相兼容性，并以 \(T_5\) 表征适用域支持，建立候选成分的优先级关系。多目标合金设计需要同时考虑性能目标与设计约束~\cite{Khatamsaz2023_ConstrainedMOBO}。为直观展示候选成分在筛选空间中的相对位置，Fig.~\ref{fig:candidate_prioritization} 将 75{,}885 条名义成分映射到 \(C_1^*\)--\(C_2^*\) 二维坐标。该坐标由 Fe、Co、Ni、Cr、Al 和 Ti 六元名义成分经过中心化对数比变换、标准化及稳健显示缩放得到，用于表征受限成分空间中的相对邻近关系。由于元素原子分数具有定和约束，采用对数比表示能够更合理地描述不同成分之间的相对变化 \cite{Greenacre2021_CompositionalData}。在同一坐标下分别叠加平均筛选响应、Pareto 层级和适用域支持后，可以进一步比较不同筛选依据在成分空间中的分布差异。
+
+\input{figures/fig8/fig8}
+
+Fig.~\ref{fig:candidate_prioritization}(a) 展示了候选成分的平均筛选响应。以
+
+\[
+S_{1-4}=\mathrm{mean}(T_1,T_2,T_3,T_4)
+\]
+
+表示四项响应的平均水平，可以看到高响应候选分布于多个连续区域，并未集中在单一成分中心。四组核心候选中，B 和 C 的 \(S_{1-4}\) 分别为 0.779 和 0.761，A 和 D 分别为 0.682 和 0.658。B/C 更偏向较高的硬度和强度响应，而 A/D 的优势逐渐转向延性安全和相兼容性。由于各筛选任务的权重和目标侧重不同，四组候选最终分布在不同的响应区域，并分别承担不同的验证角色。
+
+这种差异在 Pareto 排序中进一步展开。以 \(T_1\)--\(T_4\) 进行非支配排序后，75{,}885 条候选中有 978 条位于 Pareto 第0层，1{,}217 条位于第1层，1{,}401 条位于第2层，其余 72{,}289 条归入后续优先级集合。Fig.~\ref{fig:candidate_prioritization}(b) 中，前三层候选沿多个成分区域展开，说明不同目标组合可以在不同成分位置形成非支配优势，这种多区域分布也见于多目标多组元合金的 Pareto 成分空间 \cite{Moitzi2024_TradeoffAlloys}。A--D 均位于第0层。虽然 A 和 D 的 \(S_{1-4}\) 低于 B/C，但 A 的 \(T_3\) 和 \(T_4\) 较高，D 则具有四组中最高的 \(T_3\)。因此，四组候选能够同时保留在第一非支配前沿，并形成不同目标之间的互补优势。
+
+Fig.~\ref{fig:candidate_prioritization}(c) 进一步给出了 \(T_5\) 在候选空间中的分布。与Fig.~\ref{fig:candidate_prioritization}(a) 中较为连续的平均响应梯度相比，适用域支持呈现出更明显的区域分化，近域与域外候选在二维成分空间中形成不同的分布范围。全部候选中，近域、域外和极端域外成分分别为 12{,}927、50{,}388 和 12{,}570 条，其中近域候选占 17.0\%；在第0层的 978 条候选中，近域成分仅有 124 条，占 12.7\%。第一非支配前沿因此同时延伸至训练数据邻近区域和外推区域。材料数据发生分布迁移时，模型在原有随机划分上的预测表现与新材料区域中的泛化能力可能出现明显差异 \cite{Li2023_MaterialsDistributionShift}。四组核心候选也呈现出相应的空间分化。B 和 C 均属于近域，\(T_5=0.750\)；A 和 D 位于域外，\(T_5=0.350\)。由此，四组候选在性能响应之外，又进一步覆盖了近域与域外两类不同的适用范围。
+
+在 Pareto 优先级的基础上，角色化筛选继续收缩候选空间。综合排序最高的成分形成主候选 B，其邻近区域进一步得到局部扰动候选 C。随后，在保持成分差异的条件下，延性安全方向的代表位置对应 D，相兼容性方向则对应 A。代表性选样同时考虑预测响应和成分差异，可以减少候选过度集中在同一高分区域 \cite{Wen2025_RHEAMultiObjectiveExperimental,Liao2024_UnsupervisedExtrapolation}。最终得到的 A--D 因而具有不同的筛选侧重。B 位于综合优先级最高的位置，C 用于考察其邻域内的局部响应变化，D 更偏向延性安全，A 则兼顾较高的延性安全与相兼容性。四组均位于 Pareto 第0层，其名义成分及 \(T_1\)--\(T_5\) 得分列于Table~\ref{tab:validation_compositions}。
+
+\begin{table*}[!t]
+\centering
+\caption{Nominal compositions, Pareto ranks, screening roles, applicability-domain status and evidence scores of the four core validation candidates.}
+\label{tab:validation_compositions}
+\small
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}p{0.17\textwidth} c *{5}{r}@{}}
+\toprule
+Alloy & \shortstack[l]{Nominal composition\\(at.\%)} & \shortstack{Pareto\\rank} & Screening role & Domain & \(T_1\) & \(T_2\) & \(T_3\) & \(T_4\) & \(T_5\) \\
+\midrule
+A & Fe22Co21Ni32Cr16Al4Ti5 & 0 & Phase-compatible & OOD & 0.541 & 0.457 & 0.751 & 0.979 & 0.350 \\
+B & Fe25Co19Ni23Cr23Al4Ti6 & 0 & Primary & ND & 0.844 & 0.945 & 0.349 & 0.979 & 0.750 \\
+C & Fe24Co20Ni23Cr23Al4Ti6 & 0 & Near-neighbor perturbation & ND & 0.712 & 0.956 & 0.396 & 0.979 & 0.750 \\
+D & Fe20Co16Ni34Cr24Al4Ti2 & 0 & Ductility-safe & OOD & 0.434 & 0.292 & 0.971 & 0.933 & 0.350 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\input{figures/fig9/fig9}
+
+Fig.~\ref{fig:validation_evidence_heatmap} 并列展示了四组候选的五项筛选响应，B/C 之间的局部敏感性更加清晰。两者的 Ni、Cr、Al 和 Ti 含量完全相同，仅有 1 at.\% 的 Fe 被 Co 替代。对应的 \(T_1\) 由 0.844 降至 0.712，降幅为 15.6\%；\(T_2\) 从 0.945 变化至 0.956，\(T_3\) 由 0.349 增至 0.396，\(T_4\) 和 \(T_5\) 则保持不变。在相同适用域和相兼容性背景下，这一局部成分变化主要反映在硬度收益响应上，强度阈值和延性安全的变化相对较小。B/C 因而构成了四组候选中最直接的局部扰动对照。
+
+对于 A 和 D，Fig.~\ref{fig:validation_evidence_heatmap} 中还可以看到一条明显的强度--延性取舍趋势。\(T_1\) 从 B 的 0.844、C 的 0.712 逐步降至 A 的 0.541 和 D 的 0.434，与之相反，\(T_3\) 从 0.349 和 0.396 升至 0.751 和 0.971。\(T_2\) 在 B/C 中保持在 0.945--0.956，到 A 和 D 分别降至 0.457 和 0.292。相比之下，四组的 \(T_4\) 始终维持在 0.933--0.979 的较高水平。这组变化表明，候选响应从 B/C 向 A、D 延伸时，强化相关信号逐渐减弱，而延性安全响应持续提高。A 处于两类响应之间的过渡位置，D 则进一步偏向延性安全一侧。
+
+结合Fig.~\ref{fig:candidate_prioritization} 的成分空间分布和Fig.~\ref{fig:validation_evidence_heatmap} 的响应矩阵，四组候选之间的联系逐渐清晰。B 与 C 在成分空间中彼此接近，并处于相同的近域范围，因此可以直接比较局部 Fe/Co 配比变化带来的响应差异。A 和 D 则远离这一局部邻域，随着硬度和强度相关响应降低，延性安全逐步提高，同时两者进入域外区域。虽然 A--D 均位于第一非支配前沿，但其性能取舍和适用域位置明显不同。这样的分布为后续实验提供了具有互补性的比较基础，也便于进一步判断模型在局部成分扰动、强度--延性取舍以及近域向域外迁移过程中的实际表现。
+

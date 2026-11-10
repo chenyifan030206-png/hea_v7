@@ -1,0 +1,13 @@
+{
+  "protected_existing": 930,
+  "protected_non_authorized": 916,
+  "unauthorized_changes": 0,
+  "scope_byte_check": true,
+  "author_prose_normalization_check": true,
+  "local_git_index_unchanged": true,
+  "local_head_unchanged": true,
+  "pdf_pages": 20,
+  "actual_references": 65,
+  "added_bib": 4,
+  "source_images_unchanged": true
+}

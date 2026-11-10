@@ -1,0 +1,15 @@
+{
+  "fatal": 0,
+  "undefined_citation": 0,
+  "undefined_reference": 0,
+  "duplicate_labels": 0,
+  "overfull_hbox": 0,
+  "underfull_hbox": 18,
+  "overfull_vbox": 2,
+  "missing_characters": 0,
+  "pages": 20,
+  "pdf_sha256": "c16ffabe0cf08e848e2ed504b82da5a7893c2a0551e7b4f61ba62c040f99a822",
+  "new_wording_physical_pages": [
+    15
+  ]
+}

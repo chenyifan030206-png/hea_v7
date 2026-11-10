@@ -1,0 +1,10 @@
+{
+  "status": "failure",
+  "job_url": "https://github.com/chenyifan030206-png/hea_v7/actions/runs/42633061265/job/129214005759",
+  "assertion": "manuscript/latex/sections/04_results_discussion.tex",
+  "expected": "7bc64fc67c92bf12afd735867c2a8397d6ec6d3c5bbcd3ad0a49dd0405b56d62",
+  "before_task": "098c0c10e7ee22835b26fd7019f75a3fe58bb1a56dad1eccb3d30a2f33d0d08f",
+  "after_task": "690c2c1d6441c9afff4cc7568f8dd8f482af6ad95d02291b5c804ceaab758385",
+  "already_stale_before_task": true,
+  "ci_configuration_modified": false
+}

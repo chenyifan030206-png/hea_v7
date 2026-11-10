@@ -1,0 +1,59 @@
+Fig. 8. Candidate-space distribution and multi-objective prioritization of Fe–Co–Ni–Cr–Al–Ti nominal compositions. (a) Mean screening
+response S 1−4 calculated from T1–T4. (b) Distribution of candidates in the first three Pareto fronts. (c) Applicability-domain support T5.
+A–D denote the four core validation candidates. Black and red marker outlines indicate near-domain (ND) and out-of-domain (OOD) status,
+respectively. C∗
+1 and C∗
+2 are two-dimensional display coordinates derived from the nominal compositions using centered log-ratio transformation,
+standardization and robust display scaling.
+Table 5. Nominal compositions, Pareto ranks, screening roles, applicability-domain status and evidence scores of the four core validation
+candidates.
+Alloy
+Nominal composition
+(at.%)
+Pareto
+rank Screening role Domain T1 T2 T3 T4 T5
+A Fe22Co21Ni32Cr16Al4Ti5 0 Phase-compatible OOD 0.541 0.457 0.751 0.979 0.350
+B Fe25Co19Ni23Cr23Al4Ti6 0 Primary ND 0.844 0.945 0.349 0.979 0.750
+C Fe24Co20Ni23Cr23Al4Ti6 0 Near-neighbor
+perturbation
+ND 0.712 0.956 0.396 0.979 0.750
+D Fe20Co16Ni34Cr24Al4Ti2 0 Ductility-safe OOD 0.434 0.292 0.971 0.933 0.350
+则具有四组中最高的 T3。因此，四组候选能够同时保留在
+第一非支配前沿，并形成不同目标之间的互补优势。
+Fig. 8(c) 进一步给出了 T5 在候选空间中的分布。与
+Fig. 8(a) 中较为连续的平均响应梯度相比，适用域支持呈
+现出更明显的区域分化，近域与域外候选在二维成分空间
+中形成不同的分布范围。全部候选中，近域、域外和极端
+域外成分分别为 12,927、50,388 和 12,570 条，其中近域
+候选占 17.0%；在第 0 层的 978 条候选中，近域成分仅有
+124 条，占 12.7%。第一非支配前沿因此同时延伸至训练
+数据邻近区域和外推区域。材料数据发生分布迁移时，模
+型在原有随机划分上的预测表现与新材料区域中的泛化能
+力可能出现明显差异 [63]。四组核心候选也呈现出相应的
+空间分化。B 和 C 均属于近域，T5 = 0.750；A 和 D 位于
+域外，T5 = 0.350。由此，四组候选在性能响应之外，又进
+一步覆盖了近域与域外两类不同的适用范围。
+在 Pareto 优先级的基础上，角色化筛选继续收缩候选
+空间。综合排序最高的成分形成主候选 B，其邻近区域进
+一步得到局部扰动候选 C。随后，在保持成分差异的条件
+下，延性安全方向的代表位置对应 D，相兼容性方向则
+对应 A。代表性选样同时考虑预测响应和成分差异，可以
+减少候选过度集中在同一高分区域 [64, 65]。最终得到的
+A–D 因而具有不同的筛选侧重。B 位于综合优先级最高的
+位置，C 用于考察其邻域内的局部响应变化，D 更偏向延
+性安全，A 则兼顾较高的延性安全与相兼容性。四组均位
+于 Pareto 第 0 层， 其名义成分及T1–T5 得分列于 Table 5。
+Fig. 9 并列展示了四组候选的五项筛选响应， B/C 之
+间的局部敏感性更加清晰。两者的 Ni、Cr、Al 和 Ti 含
+Fig. 9. Screening-evidence matrix of the four core validation candi-
+dates A–D. Columns correspond to hardness benefit ( T1), strength
+threshold ( T2), ductility safety ( T3), phase compatibility ( T4) and
+applicability-domain support ( T5). Colors and numerical annota-
+tions indicate the normalized evidence scores.
+量完全相同，仅有 1 at.% 的 Fe 被 Co 替代。对应的 T1
+由 0.844 降至 0.712，降幅为 15.6%；T2 从 0.945 变化至
+0.956，T3 由 0.349 增至 0.396，T4 和 T5 则保持不变。在
+相同适用域和相兼容性背景下，这一局部成分变化主要反
+映在硬度收益响应上，强度阈值和延性安全的变化相对较
+小。B/C 因而构成了四组候选中最直接的局部扰动对照。
+14
