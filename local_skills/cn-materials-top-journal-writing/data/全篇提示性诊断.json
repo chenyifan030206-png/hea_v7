@@ -1,0 +1,18 @@
+{
+  "chinese_chars": 17052,
+  "sentences": 275,
+  "mean_hanzi_sentence_length": 62.0,
+  "median_hanzi_sentence_length": 49,
+  "p25_hanzi": 33,
+  "p75_hanzi": 75,
+  "count": {
+    "figure_mentions": 105,
+    "formulaic_figure_intro": 17,
+    "causals": 113,
+    "defensive_markers": 5,
+    "strong_verbs": 22,
+    "colons": 62,
+    "semicolons": 72
+  },
+  "method_note": "Descriptive heuristic, not an AI authorship detector; PDF may include captions/headers."
+}
