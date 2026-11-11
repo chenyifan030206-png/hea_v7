@@ -1,0 +1,1201 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        21
+      ]
+    ],
+    "date-time": "2026-10-21T17:45:57Z",
+    "timestamp": 1792604757224,
+    "version": "4.5.0"
+  },
+  "reference-count": 85,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2020,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2020-10-01T00:00:00Z",
+        "timestamp": 1601510400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2020,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2020-10-01T00:00:00Z",
+        "timestamp": 1601510400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100001809",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Additive Manufacturing"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2020,
+        10
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.addma.2020.101340",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2020,
+        5,
+        21
+      ]
+    ],
+    "date-time": "2020-05-21T21:48:59Z",
+    "timestamp": 1590097739000
+  },
+  "page": "101340",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 26,
+  "special_numbering": "C",
+  "title": [
+    "A Si-containing FeCoCrNi high-entropy alloy with high strength and ductility synthesized in situ via selective laser melting"
+  ],
+  "prefix": "10.1016",
+  "volume": "35",
+  "author": [
+    {
+      "given": "Danyang",
+      "family": "Lin",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lianyong",
+      "family": "Xu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiaojie",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hongyang",
+      "family": "Jing",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gang",
+      "family": "Qin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hongning",
+      "family": "Pang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fumiyoshi",
+      "family": "Minami",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0005",
+      "doi-asserted-by": "crossref",
+      "first-page": "74",
+      "DOI": "10.1002/adem.200300507",
+      "article-title": "Multi-principal-Element alloys with improved oxidation and wear resistance for thermal spray coating",
+      "volume": "6",
+      "author": "Huang",
+      "year": "2004",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "299",
+      "DOI": "10.1002/adem.200300567",
+      "article-title": "Nanostructured high-entropy alloys with multiple principal elements: novel alloy design concepts and outcomes",
+      "volume": "6",
+      "author": "Yeh",
+      "year": "2004",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "213",
+      "DOI": "10.1016/j.msea.2003.10.257",
+      "article-title": "Microstructural development in equiatomic multicomponent alloys",
+      "volume": "375–377",
+      "author": "Cantor",
+      "year": "2004",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0020",
+      "doi-asserted-by": "crossref",
+      "first-page": "258",
+      "DOI": "10.1016/j.actamat.2015.06.025",
+      "article-title": "Mechanical properties, microstructure and thermal stability of a nanocrystalline CoCrFeMnNi high-entropy alloy after severe plastic deformation",
+      "volume": "96",
+      "author": "Schuh",
+      "year": "2015",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "228",
+      "DOI": "10.1016/j.actamat.2016.08.072",
+      "article-title": "The effect of interstitial carbon on the mechanical properties and dislocation substructure evolution in Fe40.4Ni11.3Mn34.8Al7.5Cr6 high entropy alloys",
+      "volume": "120",
+      "author": "Wang",
+      "year": "2016",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "187",
+      "DOI": "10.1016/j.actamat.2015.08.076",
+      "article-title": "A precipitation-hardened high-entropy alloy with outstanding tensile properties",
+      "volume": "102",
+      "author": "He",
+      "year": "2016",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "51",
+      "DOI": "10.1016/j.scriptamat.2019.07.008",
+      "article-title": "A novel face-centered-cubic high-entropy alloy strengthened by nanoscale precipitates",
+      "volume": "172",
+      "author": "Qin",
+      "year": "2019",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0040",
+      "doi-asserted-by": "crossref",
+      "first-page": "224",
+      "DOI": "10.1016/j.msea.2018.11.009",
+      "article-title": "Laser weldability of cast and rolled high-entropy alloys for cryogenic applications",
+      "volume": "742",
+      "author": "Nam",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0045",
+      "doi-asserted-by": "crossref",
+      "first-page": "73",
+      "DOI": "10.1007/s12540-017-7248-x",
+      "article-title": "Microstructure and mechanical properties of friction stir welded and laser welded high entropy alloy CrMnFeCoNi",
+      "volume": "24",
+      "author": "Jo",
+      "year": "2018",
+      "journal-title": "Met. Mater. Int."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0050",
+      "doi-asserted-by": "crossref",
+      "first-page": "366",
+      "DOI": "10.1016/j.actamat.2018.04.004",
+      "article-title": "Boron doped ultrastrong and ductile high-entropy alloys",
+      "volume": "151",
+      "author": "Seol",
+      "year": "2018",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0055",
+      "first-page": "412",
+      "article-title": "Mechanical and corrosion properties of CoCrFeNiTi-based high-entropy alloy additive manufactured using selective laser melting",
+      "volume": "25",
+      "author": "Fujieda",
+      "year": "2019",
+      "journal-title": "Add. Manuf."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0060",
+      "doi-asserted-by": "crossref",
+      "first-page": "131",
+      "DOI": "10.1016/j.corsci.2018.02.031",
+      "article-title": "Corrosion behavior of an equiatomic CoCrFeMnNi high-entropy alloy compared with 304 stainless steel in sulfuric acid solution",
+      "volume": "134",
+      "author": "Luo",
+      "year": "2018",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0065",
+      "doi-asserted-by": "crossref",
+      "first-page": "3481",
+      "DOI": "10.1016/j.corsci.2010.06.025",
+      "article-title": "Pitting corrosion of the high-entropy alloy Co1.5CrFeNi1.5Ti0.5Mo0.1 in chloride-containing sulphate solutions",
+      "volume": "52",
+      "author": "Chou",
+      "year": "2010",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0070",
+      "doi-asserted-by": "crossref",
+      "first-page": "44",
+      "DOI": "10.1016/j.corsci.2018.10.025",
+      "article-title": "Effect of roughness on general corrosion and pitting of (FeCoCrNi)0.89(WC)0.11 high-entropy alloy composite in 3.5 wt.% NaCl solution",
+      "volume": "146",
+      "author": "Wei",
+      "year": "2019",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0075",
+      "doi-asserted-by": "crossref",
+      "first-page": "310",
+      "DOI": "10.1016/j.actamat.2014.06.007",
+      "article-title": "The design of a compositionally robust martensitic creep-resistant steel with an optimized combination of precipitation hardening and solid-solution strengthening for high-temperature use",
+      "volume": "77",
+      "author": "Lu",
+      "year": "2014",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0080",
+      "doi-asserted-by": "crossref",
+      "first-page": "160",
+      "DOI": "10.1016/j.scriptamat.2016.07.014",
+      "article-title": "Stabilization of nanocrystalline alloys at high temperatures via utilizing high-entropy grain boundary complexions",
+      "volume": "124",
+      "author": "Zhou",
+      "year": "2016",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0085",
+      "doi-asserted-by": "crossref",
+      "first-page": "206",
+      "DOI": "10.1016/j.jallcom.2015.11.050",
+      "article-title": "Microstructure and mechanical properties at elevated temperatures of a new Al-containing refractory high-entropy alloy Nb-Mo-Cr-Ti-Al",
+      "volume": "661",
+      "author": "Chen",
+      "year": "2016",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0090",
+      "doi-asserted-by": "crossref",
+      "first-page": "195",
+      "DOI": "10.1016/j.jallcom.2018.12.267",
+      "article-title": "Elemental segregation in an AlCoCrFeNi high-entropy alloy-A comparison between selective laser melting and induction melting",
+      "volume": "784",
+      "author": "Karlsson",
+      "year": "2019",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0095",
+      "doi-asserted-by": "crossref",
+      "first-page": "337",
+      "DOI": "10.1016/j.jallcom.2018.01.174",
+      "article-title": "Effect of heat treatment on microstructure, corrosion, and shape memory characteristics of laser deposited NiTi alloy",
+      "volume": "744",
+      "author": "Marattukalam",
+      "year": "2018",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0100",
+      "doi-asserted-by": "crossref",
+      "first-page": "93",
+      "DOI": "10.1016/j.scriptamat.2014.11.037",
+      "article-title": "The use of high-entropy alloys in additive manufacturing",
+      "volume": "99",
+      "author": "Brif",
+      "year": "2015",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0105",
+      "doi-asserted-by": "crossref",
+      "first-page": "933",
+      "DOI": "10.1126/science.aas8815",
+      "article-title": "Multicomponent intermetallic nanoparticles and superb mechanical behaviors of complex alloys",
+      "volume": "362",
+      "author": "Yang",
+      "year": "2018",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0110",
+      "doi-asserted-by": "crossref",
+      "first-page": "420",
+      "DOI": "10.1080/13621718.2017.1405564",
+      "article-title": "Effect of post weld heat treatment on weldability of high entropy alloy welds",
+      "volume": "23",
+      "author": "Nam",
+      "year": "2018",
+      "journal-title": "Sci. Technol. Weld Joi."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0115",
+      "doi-asserted-by": "crossref",
+      "first-page": "63",
+      "DOI": "10.1016/j.intermet.2018.02.014",
+      "article-title": "Laser beam welding of a CoCrFeNiMn-type high entropy alloy produced by self-propagating high-temperature synthesis",
+      "volume": "96",
+      "author": "Kashaev",
+      "year": "2018",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0120",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2019.138358",
+      "article-title": "Fatigue behaviour of a laser beam welded CoCrFeNiMn-type high entropy alloy",
+      "volume": "766",
+      "author": "Kashaev",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0125",
+      "doi-asserted-by": "crossref",
+      "first-page": "605",
+      "DOI": "10.1016/j.matchar.2018.08.019",
+      "article-title": "Nanosized precipitates and dislocation networks reinforced C-containing CoCrFeNi high-entropy alloy fabricated by selective laser melting",
+      "volume": "144",
+      "author": "Wu",
+      "year": "2018",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0130",
+      "doi-asserted-by": "crossref",
+      "first-page": "165",
+      "DOI": "10.1016/j.intermet.2018.01.002",
+      "article-title": "Microstructures and mechanical properties of C-containing FeCoCrNi high-entropy alloy fabricated by selective laser melting",
+      "volume": "94",
+      "author": "Zhou",
+      "year": "2018",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0135",
+      "doi-asserted-by": "crossref",
+      "first-page": "20",
+      "DOI": "10.1016/j.intermet.2018.12.001",
+      "article-title": "Precipitation behavior of selective laser melted FeCoCrNiC0.05 high entropy alloy",
+      "volume": "106",
+      "author": "Zhou",
+      "year": "2019",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0140",
+      "doi-asserted-by": "crossref",
+      "first-page": "471",
+      "DOI": "10.1016/j.actamat.2017.01.034",
+      "article-title": "Deformation mechanisms of Mo alloyed FeCoCrNi high entropy alloy: in situ neutron diffraction",
+      "volume": "127",
+      "author": "Cai",
+      "year": "2017",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0145",
+      "doi-asserted-by": "crossref",
+      "first-page": "578",
+      "DOI": "10.1016/j.jmst.2018.10.009",
+      "article-title": "Strengthening FCC-CoCrFeMnNi high entropy alloys by Mo addition",
+      "volume": "35",
+      "author": "Qin",
+      "year": "2019",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0150",
+      "doi-asserted-by": "crossref",
+      "first-page": "99",
+      "DOI": "10.1016/j.msea.2016.08.048",
+      "article-title": "Tailoring nanostructures and mechanical properties of AlCoCrFeNi2.1 eutectic high entropy alloy using thermo-mechanical processing",
+      "volume": "675",
+      "author": "Wani",
+      "year": "2016",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0155",
+      "doi-asserted-by": "crossref",
+      "first-page": "233",
+      "DOI": "10.1016/j.matchemphys.2011.11.021",
+      "article-title": "Prediction of high-entropy stabilized solid-solution in multi-component alloys",
+      "volume": "132",
+      "author": "Yang",
+      "year": "2012",
+      "journal-title": "Mater. Chem. Phys."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0160",
+      "doi-asserted-by": "crossref",
+      "first-page": "534",
+      "DOI": "10.1002/adem.200700240",
+      "article-title": "Solid-solution phase formation rules for multi-component alloys",
+      "volume": "10",
+      "author": "Zhang",
+      "year": "2008",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0165",
+      "doi-asserted-by": "crossref",
+      "first-page": "211",
+      "DOI": "10.1016/j.matdes.2018.05.012",
+      "article-title": "On the machining of selective laser melting CoCrFeMnNi high-entropy alloy",
+      "volume": "153",
+      "author": "Guo",
+      "year": "2018",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0170",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1002/adem.201700874",
+      "article-title": "Additive manufacturing of advanced multi-component alloys: bulk metallic glasses and high entropy alloys",
+      "volume": "20",
+      "author": "Li",
+      "year": "2018",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0175",
+      "first-page": "12",
+      "article-title": "AlSi12 in-situ alloy formation and residual stress reduction using anchorless selective laser melting",
+      "volume": "7",
+      "author": "Vora",
+      "year": "2015",
+      "journal-title": "Add. Manuf."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0180",
+      "doi-asserted-by": "crossref",
+      "first-page": "180",
+      "DOI": "10.1016/j.msea.2017.01.099",
+      "article-title": "Combining thermodynamic modeling and 3D printing of elemental powder blends for high-throughput investigation of high-entropy alloys-Towards rapid alloy screening and design",
+      "volume": "688",
+      "author": "Haase",
+      "year": "2017",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0185",
+      "doi-asserted-by": "crossref",
+      "first-page": "193",
+      "DOI": "10.1016/j.msea.2016.10.038",
+      "article-title": "Additive manufacturing of an aluminum matrix composite reinforced with nanocrystalline high-entropy alloy particles",
+      "volume": "679",
+      "author": "Karthik",
+      "year": "2017",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0190",
+      "doi-asserted-by": "crossref",
+      "first-page": "118",
+      "DOI": "10.1016/j.matchar.2018.05.039",
+      "article-title": "A comparison of Ti-6Al-4V in-situ alloying in Selective Laser Melting using simply-mixed and satellited powder blend feedstocks",
+      "volume": "143",
+      "author": "Simonelli",
+      "year": "2018",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0195",
+      "doi-asserted-by": "crossref",
+      "first-page": "268",
+      "DOI": "10.1016/j.matdes.2017.04.026",
+      "article-title": "Effect of Nb content on microstructure, property and in vitro apatite-forming capability of Ti-Nb alloys fabricated via selective laser melting",
+      "volume": "126",
+      "author": "Wang",
+      "year": "2017",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0200",
+      "doi-asserted-by": "crossref",
+      "first-page": "141",
+      "DOI": "10.1016/j.matdes.2017.01.036",
+      "article-title": "Microstructure and mechanical properties of Ni1.5Co1.5CrFeTi0.5 high entropy alloy fabricated by mechanical alloying and spark plasma sintering",
+      "volume": "119",
+      "author": "Moravcik",
+      "year": "2017",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0205",
+      "doi-asserted-by": "crossref",
+      "first-page": "433",
+      "DOI": "10.1016/S1002-0071(12)60080-X",
+      "article-title": "Phase stability in high entropy alloys: formation of solid-solution phase or amorphous phase",
+      "volume": "21",
+      "author": "Guo",
+      "year": "2011",
+      "journal-title": "Prog. Nat. Sci-Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0210",
+      "doi-asserted-by": "crossref",
+      "first-page": "1363",
+      "DOI": "10.1007/s11661-006-0081-3",
+      "article-title": "Effect of vanadium addition on the microstructure, hardness, and wear resistance of Al0.5CoCrCuFeNi high-entropy alloy",
+      "volume": "37A",
+      "author": "Chen",
+      "year": "2006",
+      "journal-title": "Metall. Mater. Trans. A"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0215",
+      "doi-asserted-by": "crossref",
+      "first-page": "111",
+      "DOI": "10.1016/j.matchar.2017.02.027",
+      "article-title": "Amorphization at twin-twin intersected region in FeCoCrNi high-entropy alloy subjected to high-pressure torsion",
+      "volume": "127",
+      "author": "Wu",
+      "year": "2017",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0220",
+      "doi-asserted-by": "crossref",
+      "first-page": "125",
+      "DOI": "10.1016/j.jallcom.2018.02.298",
+      "article-title": "Selective laser melting of an equiatomic CoCrFeMnNi high-entropy alloy: processability, non-equilibrium microstructure and mechanical property",
+      "volume": "746",
+      "author": "Li",
+      "year": "2018",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0225",
+      "doi-asserted-by": "crossref",
+      "first-page": "118",
+      "DOI": "10.1016/j.matchar.2018.05.039",
+      "article-title": "A comparison of Ti-6Al-4V in-situ alloying in selective laser melting using simply-mixed and satellited powder blend feedstocks",
+      "volume": "143",
+      "author": "Simonelli",
+      "year": "2018",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0230",
+      "doi-asserted-by": "crossref",
+      "first-page": "675",
+      "DOI": "10.1016/J.ENG.2017.05.011",
+      "article-title": "A multiscale understanding of the thermodynamic and kinetic mechanisms of laser additive manufacturing",
+      "volume": "3",
+      "author": "Gu",
+      "year": "2017",
+      "journal-title": "Engineering"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0235",
+      "first-page": "104",
+      "article-title": "Selective laser melting of tungsten carbide reinforced maraging steel composite",
+      "volume": "22",
+      "author": "Kang",
+      "year": "2018",
+      "journal-title": "Add. Manuf."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0240",
+      "doi-asserted-by": "crossref",
+      "first-page": "86",
+      "DOI": "10.1016/j.msea.2018.10.035",
+      "article-title": "Al0.5FeCoCrNi high entropy alloy prepared by selective laser melting with gas-atomized pre-alloy powders",
+      "volume": "739",
+      "author": "Zhou",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0245",
+      "doi-asserted-by": "crossref",
+      "first-page": "22",
+      "DOI": "10.1016/j.matlet.2018.04.052",
+      "article-title": "Printability and microstructure of the CoCrFeMnNi high-entropy alloy fabricated by laser powder bed fusion",
+      "volume": "224",
+      "author": "Piglione",
+      "year": "2018",
+      "journal-title": "Mater. Lett."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0250",
+      "doi-asserted-by": "crossref",
+      "first-page": "20",
+      "DOI": "10.1016/j.scriptamat.2018.05.015",
+      "article-title": "Hierarchical microstructure and strengthening mechanisms of a CoCrFeNiMn high entropy alloy additively manufactured by selective laser melting",
+      "volume": "154",
+      "author": "Zhu",
+      "year": "2018",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0255",
+      "doi-asserted-by": "crossref",
+      "first-page": "119",
+      "DOI": "10.1016/S1359-6462(02)00335-4",
+      "article-title": "Geometrically necessary dislocations and strain-gradient plasticity: a few critical issues",
+      "volume": "48",
+      "author": "Kubin",
+      "year": "2003",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0260",
+      "doi-asserted-by": "crossref",
+      "first-page": "1239",
+      "DOI": "10.1016/S0022-5096(98)00103-3",
+      "article-title": "Mechanism-based strain gradient plasticity— I. Theory",
+      "volume": "47",
+      "author": "Gao",
+      "year": "1999",
+      "journal-title": "J. Mech. Phys. Solids"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0265",
+      "doi-asserted-by": "crossref",
+      "first-page": "387",
+      "DOI": "10.1016/j.jallcom.2018.08.290",
+      "article-title": "Selective laser melting of an equiatomic AlCrCuFeNi high-entropy alloy: processability, non-equilibrium microstructure and mechanical behavior",
+      "volume": "771",
+      "author": "Luo",
+      "year": "2019",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0270",
+      "article-title": "Effects of annealing on the structure and mechanical properties of FeCoCrNi high-entropy alloy fabricated via selective laser melting",
+      "volume": "32",
+      "author": "Lin",
+      "year": "2020",
+      "journal-title": "Add. Manuf."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0275",
+      "first-page": "269",
+      "article-title": "Microstructure of neutron-irradiated iron before and after tensile deformation",
+      "volume": "351",
+      "author": "Zinkle",
+      "year": "2006",
+      "journal-title": "J. Nucl. Phys. Mater. Sci. Radiat. Appl."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0280",
+      "first-page": "402",
+      "article-title": "TEM characterization of dislocation loops in irradiated bcc Fe-based steels",
+      "volume": "434",
+      "author": "Yao",
+      "year": "2013",
+      "journal-title": "J. Nucl. Phys. Mater. Sci. Radiat. Appl."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0285",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.intermet.2020.106788",
+      "article-title": "Characterization of the microstructure and deformation substructure evolution in a hierarchal high-entropy alloy by correlative EBSD and ECCI",
+      "volume": "121",
+      "author": "Wang",
+      "year": "2020",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0290",
+      "article-title": "Nitrogen induced heterogeneous structures overcome strength-ductility trade-off in an additively manufactured high-entropy alloy",
+      "volume": "18",
+      "author": "Song",
+      "year": "2020",
+      "journal-title": "Appl. Mater. Today"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0295",
+      "doi-asserted-by": "crossref",
+      "first-page": "431",
+      "DOI": "10.1016/j.jmatprotec.2015.09.048",
+      "article-title": "Dynamic coupling between molten pool and metallic vapor ejection for fiber laser welding under subatmospheric pressure",
+      "volume": "229",
+      "author": "Luo",
+      "year": "2016",
+      "journal-title": "J. Mater. Proc. Technol."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0300",
+      "doi-asserted-by": "crossref",
+      "first-page": "409",
+      "DOI": "10.1016/j.jallcom.2017.01.149",
+      "article-title": "In-situ formation of novel TiC-particle-reinforced 316L stainless steel bulk-form composites by selective laser melting",
+      "volume": "706",
+      "author": "AlMangour",
+      "year": "2017",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0305",
+      "doi-asserted-by": "crossref",
+      "first-page": "9230",
+      "DOI": "10.1016/j.apsusc.2009.07.008",
+      "article-title": "In-situ TiC particle reinforced Ti-Al matrix composites: powder preparation by mechanical alloying and Selective Laser melting behavior",
+      "volume": "255",
+      "author": "Gu",
+      "year": "2009",
+      "journal-title": "Appl. Surf. Sci."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0310",
+      "doi-asserted-by": "crossref",
+      "first-page": "280",
+      "DOI": "10.1016/j.jmapro.2017.02.009",
+      "article-title": "Heat transfer and fluid flow of molten pool during selective laser melting of AlSi10Mg powder: simulation and experiment",
+      "volume": "26",
+      "author": "Ding",
+      "year": "2017",
+      "journal-title": "J. Manuf. Process."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0315",
+      "doi-asserted-by": "crossref",
+      "first-page": "239",
+      "DOI": "10.1016/j.jmbbm.2015.08.013",
+      "article-title": "Laser processing of in situ TiN/Ti composite coating on titanium",
+      "volume": "53",
+      "author": "Sahasrabudhe",
+      "year": "2016",
+      "journal-title": "J. Mech. Behav. Biomed. Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0320",
+      "article-title": "Effect of Si and C additions on the reaction mechanism and mechanical properties of FeCrNiCu high entropy alloy",
+      "volume": "9",
+      "author": "Wu",
+      "year": "2019",
+      "journal-title": "SCI REP-UK"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0325",
+      "doi-asserted-by": "crossref",
+      "first-page": "6914",
+      "DOI": "10.1038/s41598-018-25285-z",
+      "article-title": "Effects of precipitates and dislocation loops on the yield stress of irradiated iron",
+      "volume": "8",
+      "author": "Lehtinen",
+      "year": "2018",
+      "journal-title": "Sci. Rep-Uk"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0330",
+      "doi-asserted-by": "crossref",
+      "first-page": "3748",
+      "DOI": "10.1016/j.actamat.2012.03.041",
+      "article-title": "A dislocation dynamics study of the transition from homogeneous to heterogeneous deformation in irradiated body-centered cubic iron",
+      "volume": "60",
+      "author": "Arsenlis",
+      "year": "2012",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0335",
+      "doi-asserted-by": "crossref",
+      "first-page": "651",
+      "DOI": "10.1016/j.matdes.2015.06.072",
+      "article-title": "Phase composition and solid solution strengthening effect in TiZrNbMoV high-entropy alloys",
+      "volume": "83",
+      "author": "Wu",
+      "year": "2015",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0340",
+      "doi-asserted-by": "crossref",
+      "first-page": "203",
+      "DOI": "10.1016/0001-6160(63)90213-X",
+      "article-title": "Substitutional solution hardening",
+      "volume": "11",
+      "author": "Fleischer",
+      "year": "1963",
+      "journal-title": "Acta Metall."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0345",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1039/C9NR08338C",
+      "article-title": "An as-cast high-entropy alloy with remarkable mechanical properties strengthened by nanometer precipitates",
+      "author": "Qin",
+      "year": "2020",
+      "journal-title": "Nanoscale"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0350",
+      "series-title": "Computational Quantum Mechanics for Materials Engineers: the Emto Method and Applications",
+      "author": "Vitos",
+      "year": "2007"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0355",
+      "doi-asserted-by": "crossref",
+      "first-page": "3865",
+      "DOI": "10.1103/PhysRevLett.77.3865",
+      "article-title": "Generalized gradient approximation made simple",
+      "volume": "77",
+      "author": "Perdew",
+      "year": "1998",
+      "journal-title": "Phys. Rev. Lett."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0360",
+      "doi-asserted-by": "crossref",
+      "first-page": "2382",
+      "DOI": "10.1103/PhysRevB.5.2382",
+      "article-title": "Coherent-Potential Approximation for a nonoverlapping-muffin-tin-potential model of random substitutional alloys",
+      "volume": "5",
+      "author": "Gyorffy",
+      "year": "1972",
+      "journal-title": "Phys. Rev. B"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0365",
+      "first-page": "1466",
+      "article-title": "Spin fluctuations in itinerant electron magnetism",
+      "volume": "39",
+      "author": "Moriya",
+      "year": "1978",
+      "journal-title": "Journal de physique colloques"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0370",
+      "doi-asserted-by": "crossref",
+      "first-page": "260",
+      "DOI": "10.1016/j.matdes.2018.03.009",
+      "article-title": "Understanding the mechanical properties of reduced activation steels",
+      "volume": "146",
+      "author": "Li",
+      "year": "2018",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0375",
+      "doi-asserted-by": "crossref",
+      "first-page": "4568",
+      "DOI": "10.1016/j.actamat.2009.06.030",
+      "article-title": "Relationship between microstructure, properties and reaction conditions for Cu-TiB2 alloys prepared by in situ reaction",
+      "volume": "57",
+      "author": "Guo",
+      "year": "2009",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0380",
+      "doi-asserted-by": "crossref",
+      "first-page": "139",
+      "DOI": "10.1016/j.tafmec.2017.02.004",
+      "article-title": "Basic modelling of creep rupture in austenitic stainless steels",
+      "volume": "89",
+      "author": "He",
+      "year": "2017",
+      "journal-title": "Theor. Appl. Fract. Mec."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0385",
+      "doi-asserted-by": "crossref",
+      "first-page": "11",
+      "DOI": "10.1016/j.jallcom.2013.12.210",
+      "article-title": "Effect of Mn and V on structure and mechanical properties of high-entropy alloys based on CoCrFeNi system",
+      "volume": "591",
+      "author": "Salishchev",
+      "year": "2014",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0390",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.intermet.2015.01.004",
+      "article-title": "Effects of Nb additions on the microstructure and mechanical property of CoCrFeNi high-entropy alloys",
+      "volume": "60",
+      "author": "Liu",
+      "year": "2015",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0395",
+      "doi-asserted-by": "crossref",
+      "first-page": "196",
+      "DOI": "10.1016/j.msea.2018.04.014",
+      "article-title": "Effect of Ti on phase stability and strengthening mechanisms of a nanocrystalline CoCrFeMnNi high-entropy alloy",
+      "volume": "725",
+      "author": "Shahmir",
+      "year": "2018",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0400",
+      "doi-asserted-by": "crossref",
+      "first-page": "279",
+      "DOI": "10.1016/j.jallcom.2015.10.258",
+      "article-title": "Microstructure and mechanical properties of Al20−xCr20+0.5xFe20Co20Ni20+0.5X high entropy alloys",
+      "volume": "659",
+      "author": "Chen",
+      "year": "2016",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0405",
+      "doi-asserted-by": "crossref",
+      "first-page": "105",
+      "DOI": "10.1016/j.actamat.2013.09.037",
+      "article-title": "Effects of Al addition on structural evolution and tensile properties of the FeCoNiCrMn high-entropy alloy system",
+      "volume": "62",
+      "author": "He",
+      "year": "2014",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0410",
+      "doi-asserted-by": "crossref",
+      "first-page": "341",
+      "DOI": "10.1016/j.msea.2018.08.014",
+      "article-title": "Properties of a high-strength ultrafine-grained CoCrFeNiMn high-entropy alloy prepared by short-term mechanical alloying and spark plasma sintering",
+      "volume": "734",
+      "author": "Průša",
+      "year": "2018",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0415",
+      "doi-asserted-by": "crossref",
+      "first-page": "1144",
+      "DOI": "10.1016/j.jallcom.2019.01.213",
+      "article-title": "Laser additive manufacturing of FeCrCoMnNi high-entropy alloy: effect of heat treatment on microstructure, residual stress and mechanical property",
+      "volume": "785",
+      "author": "Tong",
+      "year": "2019",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0420",
+      "doi-asserted-by": "crossref",
+      "first-page": "25",
+      "DOI": "10.1016/j.intermet.2016.05.006",
+      "article-title": "Microstructure and mechanical properties of equimolar FeCoCrNi high entropy alloy prepared via powder extrusion",
+      "volume": "75",
+      "author": "Liu",
+      "year": "2016",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.addma.2020.101340_bib0425",
+      "doi-asserted-by": "crossref",
+      "first-page": "387",
+      "DOI": "10.1016/j.jallcom.2018.09.235",
+      "article-title": "Microstructures and mechanical properties of CrMnFeCoNi high entropy alloys fabricated using laser metal deposition technique",
+      "volume": "773",
+      "author": "Xiang",
+      "year": "2019",
+      "journal-title": "J. Alloys. Compd."
+    }
+  ],
+  "container-title": [
+    "Additive Manufacturing"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2214860420307120?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2214860420307120?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        11,
+        6
+      ]
+    ],
+    "date-time": "2025-11-06T04:56:57Z",
+    "timestamp": 1762405017000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2214860420307120"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2020,
+        10
+      ]
+    ]
+  },
+  "references-count": 85,
+  "alternative-id": [
+    "S2214860420307120"
+  ],
+  "URL": "https://doi.org/10.1016/j.addma.2020.101340",
+  "relation": {},
+  "ISSN": [
+    "2214-8604"
+  ],
+  "issn-type": [
+    {
+      "value": "2214-8604",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2020,
+        10
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "A Si-containing FeCoCrNi high-entropy alloy with high strength and ductility synthesized in situ via selective laser melting",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Additive Manufacturing",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.addma.2020.101340",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2020 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "101340"
+}

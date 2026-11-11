@@ -1,0 +1,106 @@
+Fig. 2. Task-adapted descriptor construction and feature subset opti-
+mization for surrogate modelling. Six modelling tasks are mapped to
+a shared hierarchical descriptor pool and then to task-specific frozen
+feature subsets. The descriptor hierarchy encodes composition de-
+scriptors, physical-property descriptors, thermodynamic descriptors,
+mechanism-proxy descriptors and processing/testing context descrip-
+tors. O1, task-wise descriptor table assembly from the common
+descriptor pool; O2, Spearman correlation pruning with τ = 0.95;
+O3, Spearman correlation pruning with τ = 0.975; O4, ExtraTrees
+importance ranking; O5, GA-style multi-objective pilot search con-
+sidering importance rank, descriptor-group coverage and parsimony.
+The final boxes indicate the retained feature numbers used for each
+surrogate-modelling task.
+Spearman 秩相关系数满足
+|rs(xi, x j)| > τ, (1)
+则将其视为高度相关的特征对，并在筛选过程中保留更
+适合当前任务的特征。其中， rs(xi, x j) 为两个描述符在对
+应任务数据集上的 Spearman 秩相关系数，τ 为相关性剪
+枝阈值。O2 和 O3 分别采用 τ = 0.95 和 τ = 0.975 的剪
+枝设置，用于减少同源统计量及高度相关描述符的重复输
+入。O4 根据 ExtraTrees 的特征重要性排序选择特征。O5
+用于 EL-good 任务，采用 GA-style multi-objective pilot
+search，综合考虑特征重要性排名、描述符组覆盖和特征
+数量，对候选特征组合进行多目标筛选。
+六个任务最终保留的特征数量及筛选方法有所不同。
+HV regression 和 HV-high 根据 ExtraTrees 特征重要性
+排序，分别保留 50 和 120 个特征，用于预测连续硬度响
+应和高硬度阈值。YS-high 和 UTS-high 采用 τ = 0.95 的
+Spearman 相关性剪枝， 分别保留135 和 137 个特征。EL-
+good 经过 GA-style multi-objective pilot search ， 最终保留
+62 个特征，以控制延性分类任务的输入维度。 phase-risk
+采用 τ = 0.975 的 Spearman 相关性剪枝，保留 148 个特
+征，用于多标签相风险预测。各任务的特征子集确定后，
+在后续代理模型训练和候选成分预测中保持不变。
+3.3. Surrogate-model development and evaluation
+完成各任务的特征子集选择后，本文分别训练并比较
+相应的代理模型。HV regression 用于连续硬度预测，HV-
+high、YS-high、UTS-high 和 EL-good 对应四个二分类任
+务，phase-risk 则用于多标签相风险识别。由于各任务的
+标签形式和评价指标不同，模型比较与选择均在任务内部
+进行，以保留不同性能与相信息的预测特点。
+为兼顾模型预测表现、不同数据划分下的稳定性和特
+征数量，本文采用综合选择分数对各任务的候选特征子集
+与模型组合进行排序。候选组合在三折交叉验证下进行评
+价，综合选择分数定义为
+S selection = Mprimary − 0.15 σseeds + 0.02 Bparsimony (2)
+其中，Mprimary 为任务主评价指标在不同随机种子下的平均
+值，σseeds 表示该指标随随机种子变化的波动程度，Bparsimony
+为特征简洁性奖励。综合选择分数以模型的主评价指标为
+主要依据，同时对划分稳定性和输入特征数量进行小权重
+修正，减少有限样本条件下由随机划分或过多冗余特征造
+成的模型选择偏差。
+对于每组候选模型与特征子集，本文分别在两个固定
+随机种子下进行三折交叉验证，并汇总各折的折外预测
+（out-of-fold，OOF） ，计算对应的主评价指标M(k)
+primary。跨
+随机种子的主指标均值为
+Mprimary = 1
+K
+KX
+k=1
+M(k)
+primary, (3)
+其中 K = 2。不同随机种子之间的指标波动由标准差表示：
+σseeds =
+vut
+1
+K − 1
+KX
+k=1
+
+M(k)
+primary − Mprimary
+2
+. (4)
+特征简洁性奖励根据候选特征子集包含的特征数量计算：
+Bparsimony = 1
+Nfeat
+, (5)
+其中 Nfeat 为候选特征数量。 当不同模型组合的主评价指标
+接近时，较小的特征子集能够获得更高的简洁性奖励。
+不同任务采用与标签类型相对应的主评价指标。 HV
+regression 使用决定系数 R2 评价连续硬度的预测效果：
+R2 = 1 −
+Pn
+j=1(y j − ˆy j)2
+Pn
+j=1(y j − ¯y)2 , (6)
+其中 y j、ˆy j 和 ¯y 分别为观测硬度、折外预测硬度和观测硬
+度均值。
+HV-high、YS-high、UTS-high 和 EL-good 均为阈值型
+分类任务， 采用PR-AUC 作为主评价指标。 本文按照平均
+精度（average precision）的形式计算 PR-AUC：
+PR-AUC =
+TX
+m=1
+(Rm − Rm−1) Pm, (7)
+其中 T 为 precision–recall 曲线上的有效操作点数量， Pm
+和 Rm 分别为第 m 个阈值操作点的精确率和召回率，其计
+算方式为
+Pm = TPm
+TPm + FPm
+, Rm = TPm
+TPm + FNm
+. (8)
+4

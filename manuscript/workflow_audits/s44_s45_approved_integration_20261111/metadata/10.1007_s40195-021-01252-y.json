@@ -1,0 +1,1337 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        6
+      ]
+    ],
+    "date-time": "2026-09-06T04:57:20Z",
+    "timestamp": 1788670640580,
+    "version": "build-2803163510"
+  },
+  "reference-count": 98,
+  "publisher": "Elsevier BV",
+  "issue": "11",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            6,
+            23
+          ]
+        ],
+        "date-time": "2021-06-23T00:00:00Z",
+        "timestamp": 1624406400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            6,
+            23
+          ]
+        ],
+        "date-time": "2021-06-23T00:00:00Z",
+        "timestamp": 1624406400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Acta Metall. Sin. (Engl. Lett.)"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2021,
+        11
+      ]
+    ]
+  },
+  "DOI": "10.1007/s40195-021-01252-y",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2021,
+        6,
+        23
+      ]
+    ],
+    "date-time": "2021-06-23T12:02:31Z",
+    "timestamp": 1624449751000
+  },
+  "page": "1461-1482",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 77,
+  "title": [
+    "Relation Between Strength and Hardness of High-Entropy Alloys"
+  ],
+  "prefix": "10.1016",
+  "volume": "34",
+  "author": [
+    {
+      "given": "Xiaojuan",
+      "family": "Fan",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ruitao",
+      "family": "Qu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zhefeng",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "published-online": {
+    "date-parts": [
+      [
+        2021,
+        6,
+        23
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "1252_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "299",
+      "DOI": "10.1002/adem.200300567",
+      "volume": "6",
+      "author": "JW Yeh",
+      "year": "2004",
+      "unstructured": "J.W. Yeh, S.K. Chen, S.J. Lin, J.Y. Gan, T.S. Chin, T.T. Shun, C.H. Tsau, S.Y. Chang, Adv. Eng. Mater. 6, 299 (2004)",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "1252_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "213",
+      "DOI": "10.1016/j.msea.2003.10.257",
+      "volume": "375",
+      "author": "B Cantor",
+      "year": "2004",
+      "unstructured": "B. Cantor, I.T.H. Chang, P. Knight, A.J.B. Vincent, Mater. Sci. Eng. A 375, 213 (2004)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "41",
+      "DOI": "10.1016/j.matchemphys.2007.01.003",
+      "volume": "103",
+      "author": "JW Yeh",
+      "year": "2007",
+      "unstructured": "J.W. Yeh, S.Y. Chang, Y.D. Hong, S.K. Chen, S.J. Lin, Mater. Chem. Phys. 103, 41 (2007)",
+      "journal-title": "Mater. Chem. Phys."
+    },
+    {
+      "key": "1252_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "1758",
+      "DOI": "10.1016/j.intermet.2010.05.014",
+      "volume": "18",
+      "author": "ON Senkov",
+      "year": "2010",
+      "unstructured": "O.N. Senkov, G.B. Wilks, D.B. Miracle, C.P. Chuang, P.K. Liaw, Intermetallics 18, 1758 (2010)",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "1252_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "448",
+      "DOI": "10.1016/j.actamat.2016.08.081",
+      "volume": "122",
+      "author": "DB Miracle",
+      "year": "2017",
+      "unstructured": "D.B. Miracle, O.N. Senkov, Acta Mater. 122, 448 (2017)",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1252_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "152626",
+      "DOI": "10.1016/j.jallcom.2019.152626",
+      "volume": "816",
+      "author": "MY Li",
+      "year": "2020",
+      "unstructured": "M.Y. Li, Q. Zhang, B. Han, L.X. Song, J.L. Li, J. Yang, J. Alloys Compd. 816, 152626 (2020)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "11",
+      "DOI": "10.1016/j.jallcom.2013.12.210",
+      "volume": "591",
+      "author": "GA Salishchev",
+      "year": "2014",
+      "unstructured": "G.A. Salishchev, M.A. Tikhonovsky, D.G. Shaysultanov, N.D. Stepanov, A.V. Kuznetsov, I.V. Kolodiy, A.S. Tortika, O.N. Senkov, J. Alloys Compd. 591, 11 (2014)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR8",
+      "doi-asserted-by": "publisher",
+      "first-page": "514",
+      "DOI": "10.1016/j.jallcom.2018.02.003",
+      "volume": "743",
+      "author": "YX Zhuang",
+      "year": "2018",
+      "unstructured": "Y.X. Zhuang, X.L. Zhang, X.Y. Gu, J. Alloys Compd. 743, 514 (2018)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "96",
+      "DOI": "10.1016/j.jallcom.2013.03.253",
+      "volume": "573",
+      "author": "Y Dong",
+      "year": "2013",
+      "unstructured": "Y. Dong, Y.P. Lu, J.R. Kong, J.J. Zhang, T.J. Li, J. Alloys Compd. 573, 96 (2013)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "5743",
+      "DOI": "10.1016/j.actamat.2013.06.018",
+      "volume": "61",
+      "author": "F Otto",
+      "year": "2013",
+      "unstructured": "F. Otto, A. Dlouhy, C. Somsen, H. Bei, G. Eggeler, E.P. George, Acta Mater. 61, 5743 (2013)",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1252_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "428",
+      "DOI": "10.1016/j.actamat.2014.08.026",
+      "volume": "81",
+      "author": "Z Wu",
+      "year": "2014",
+      "unstructured": "Z. Wu, H. Bei, G.M. Pharr, E.P. George, Acta Mater. 81, 428 (2014)",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1252_CR12",
+      "doi-asserted-by": "publisher",
+      "first-page": "1153",
+      "DOI": "10.1126/science.1254581",
+      "volume": "345",
+      "author": "B Gludovatz",
+      "year": "2014",
+      "unstructured": "B. Gludovatz, A. Hohenwarter, D. Catoor, E.H. Chang, E.P. George, R.O. Ritchie, Science 345, 1153 (2014)",
+      "journal-title": "Science"
+    },
+    {
+      "key": "1252_CR13",
+      "doi-asserted-by": "publisher",
+      "first-page": "24",
+      "DOI": "10.1016/j.intermet.2015.11.002",
+      "volume": "70",
+      "author": "DY Li",
+      "year": "2016",
+      "unstructured": "D.Y. Li, Y. Zhang, Intermetallics 70, 24 (2016)",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "1252_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "213",
+      "DOI": "10.1016/j.matchemphys.2017.06.021",
+      "volume": "210",
+      "author": "SQ Xia",
+      "year": "2018",
+      "unstructured": "S.Q. Xia, M.C. Gao, Y. Zhang, Mater. Chem. Phys. 210, 213 (2018)",
+      "journal-title": "Mater. Chem. Phys."
+    },
+    {
+      "key": "1252_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "21",
+      "DOI": "10.1016/j.intermet.2017.04.007",
+      "volume": "87",
+      "author": "PP Li",
+      "year": "2017",
+      "unstructured": "P.P. Li, A.D. Wang, C.T. Liu, Intermetallics 87, 21 (2017)",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "1252_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "164902",
+      "DOI": "10.1063/1.4966659",
+      "volume": "120",
+      "author": "S Sheikh",
+      "year": "2016",
+      "unstructured": "S. Sheikh, S. Shafeie, Q. Hu, J. Ahlstrom, C. Persson, J. Vesely, J. Zyka, U. Klement, S. Guo, J. Appl. Phys. 120, 164902 (2016)",
+      "journal-title": "J. Appl. Phys."
+    },
+    {
+      "key": "1252_CR17",
+      "doi-asserted-by": "publisher",
+      "first-page": "4062",
+      "DOI": "10.1007/s10853-012-6260-2",
+      "volume": "47",
+      "author": "ON Senkov",
+      "year": "2012",
+      "unstructured": "O.N. Senkov, J.M. Scott, S.V. Senkova, F. Meisenkothen, D.B. Miracle, C.F. Woodward, J. Mater. Sci. 47, 4062 (2012)",
+      "journal-title": "J. Mater. Sci."
+    },
+    {
+      "key": "1252_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "270",
+      "DOI": "10.1016/j.jallcom.2014.11.012",
+      "volume": "624",
+      "author": "B Gorr",
+      "year": "2015",
+      "unstructured": "B. Gorr, M. Azim, H.J. Christ, T. Mueller, D. Schliephake, M. Heilmaier, J. Alloys Compd. 624, 270 (2015)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "6200",
+      "DOI": "10.1038/srep06200",
+      "volume": "4",
+      "author": "Y Lu",
+      "year": "2014",
+      "unstructured": "Y. Lu, Y. Dong, S. Guo, L. Jiang, H. Kang, T. Wang, B. Wen, Z. Wang, J. Jie, Z. Cao, H. Ruan, T. Li, Sci. Rep. 4, 6200 (2014)",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "1252_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "6308",
+      "DOI": "10.1016/j.actamat.2011.06.041",
+      "volume": "59",
+      "author": "MH Chuang",
+      "year": "2011",
+      "unstructured": "M.H. Chuang, M.H. Tsai, W.R. Wang, S.J. Lin, J.W. Yeh, Acta Mater. 59, 6308 (2011)",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1252_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "3581",
+      "DOI": "10.1016/j.msea.2011.01.072",
+      "volume": "528",
+      "author": "CY Hsu",
+      "year": "2011",
+      "unstructured": "C.Y. Hsu, C.C. Juan, W.R. Wang, T.S. Sheu, J.W. Yeh, S.K. Chen, Mater. Sci. Eng. A 528, 3581 (2011)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "767",
+      "DOI": "10.1557/jmr.2019.18",
+      "volume": "34",
+      "author": "D Kumar",
+      "year": "2019",
+      "unstructured": "D. Kumar, V.K. Sharma, Y.V.S.S. Prasad, V. Kumar, J. Mater. Res. 34, 767 (2019)",
+      "journal-title": "J. Mater. Res."
+    },
+    {
+      "key": "1252_CR23",
+      "doi-asserted-by": "publisher",
+      "first-page": "988",
+      "DOI": "10.1080/02670836.2017.1415016",
+      "volume": "34",
+      "author": "Y Zhou",
+      "year": "2018",
+      "unstructured": "Y. Zhou, X. Jin, X.Y. Du, L. Zhang, B.S. Li, Mater. Sci. Technol. 34, 988 (2018)",
+      "journal-title": "Mater. Sci. Technol."
+    },
+    {
+      "key": "1252_CR24",
+      "doi-asserted-by": "publisher",
+      "first-page": "147",
+      "DOI": "10.1088/0959-5309/57/3/301",
+      "volume": "57",
+      "author": "RF Bishop",
+      "year": "1945",
+      "unstructured": "R.F. Bishop, N.F. Mott, Proc. Phys. Soc. London 57, 147 (1945)",
+      "journal-title": "Proc. Phys. Soc. London"
+    },
+    {
+      "key": "1252_CR25",
+      "doi-asserted-by": "publisher",
+      "first-page": "115",
+      "DOI": "10.1016/0022-5096(70)90029-3",
+      "volume": "18",
+      "author": "K Johnson",
+      "year": "1970",
+      "unstructured": "K. Johnson, J. Mech. Phys. Solids 18, 115 (1970)",
+      "journal-title": "J. Mech. Phys. Solids"
+    },
+    {
+      "key": "1252_CR26",
+      "volume-title": "The Hardness of Metals",
+      "author": "D Tabor",
+      "year": "1951",
+      "unstructured": "D. Tabor, The Hardness of Metals (Clarendon Press, Oxford, 1951)."
+    },
+    {
+      "key": "1252_CR27",
+      "volume-title": "Engineering Materials",
+      "author": "MF Ashby",
+      "year": "1980",
+      "unstructured": "M.F. Ashby, D.R.H. Jones, Engineering Materials (Pergamon, Oxford, 1980)."
+    },
+    {
+      "key": "1252_CR28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1017/CBO9780511810947",
+      "volume-title": "Mechanical Behavior of Materials",
+      "author": "MA Meyers",
+      "year": "2008",
+      "unstructured": "M.A. Meyers, K.K. Chawla, Mechanical Behavior of Materials (Cambridge University Press, New York, 2008)."
+    },
+    {
+      "key": "1252_CR29",
+      "doi-asserted-by": "publisher",
+      "first-page": "93",
+      "DOI": "10.1016/S0921-5093(02)00586-5",
+      "volume": "347",
+      "author": "HQ Li",
+      "year": "2003",
+      "unstructured": "H.Q. Li, F. Ebrahimi, Mater. Sci. Eng. A 347, 93 (2003)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR30",
+      "doi-asserted-by": "publisher",
+      "first-page": "2169",
+      "DOI": "10.1016/j.actamat.2005.01.031",
+      "volume": "53",
+      "author": "L Lu",
+      "year": "2005",
+      "unstructured": "L. Lu, R. Schwaiger, Z.W. Shan, M. Dao, K. Lu, S. Suresh, Acta Mater. 53, 2169 (2005)",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1252_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "77",
+      "DOI": "10.1016/S0921-5093(97)00185-8",
+      "volume": "234",
+      "author": "PG Sanders",
+      "year": "1997",
+      "unstructured": "P.G. Sanders, C.J. Youngdahl, J.R. Weertman, Mater. Sci. Eng. A 234, 77 (1997)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR32",
+      "doi-asserted-by": "publisher",
+      "first-page": "62",
+      "DOI": "10.1016/j.msea.2011.08.061",
+      "volume": "529",
+      "author": "P Zhang",
+      "year": "2011",
+      "unstructured": "P. Zhang, S.X. Li, Z.F. Zhang, Mater. Sci. Eng. A 529, 62 (2011)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR33",
+      "unstructured": "M. Bauccio (ed.), ASM Metals Reference Book, 3rd Edition, (ASM international, Materials Park, OH, 1993)"
+    },
+    {
+      "key": "1252_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "3040",
+      "DOI": "10.1007/BF02652880",
+      "volume": "3",
+      "author": "J Cahoon",
+      "year": "1972",
+      "unstructured": "J. Cahoon, Metall. Mater. Trans. B 3, 3040 (1972)",
+      "journal-title": "Metall. Mater. Trans. B"
+    },
+    {
+      "key": "1252_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "1979",
+      "DOI": "10.1007/BF02913433",
+      "volume": "2",
+      "author": "J Cahoon",
+      "year": "1971",
+      "unstructured": "J. Cahoon, W. Broughton, A. Kutzak, Metall. Trans. 2, 1979 (1971)",
+      "journal-title": "Metall. Trans."
+    },
+    {
+      "key": "1252_CR36",
+      "doi-asserted-by": "publisher",
+      "first-page": "518",
+      "DOI": "10.1016/S0022-3115(86)80093-9",
+      "volume": "141",
+      "author": "CY Hsu",
+      "year": "1986",
+      "unstructured": "C.Y. Hsu, J. Nucl. Mater. 141, 518 (1986)",
+      "journal-title": "J. Nucl. Mater."
+    },
+    {
+      "key": "1252_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "353",
+      "DOI": "10.1088/0034-4885/43/4/001",
+      "volume": "43",
+      "author": "H Chen",
+      "year": "1980",
+      "unstructured": "H. Chen, Rep. Prog. Phys. 43, 353 (1980)",
+      "journal-title": "Rep. Prog. Phys."
+    },
+    {
+      "key": "1252_CR38",
+      "doi-asserted-by": "publisher",
+      "first-page": "4093",
+      "DOI": "10.1016/j.actamat.2004.05.022",
+      "volume": "52",
+      "author": "A Inoue",
+      "year": "2004",
+      "unstructured": "A. Inoue, B. Shen, C. Chang, Acta Mater. 52, 4093 (2004)",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1252_CR39",
+      "doi-asserted-by": "publisher",
+      "first-page": "1487",
+      "DOI": "10.1557/JMR.2003.0205",
+      "volume": "18",
+      "author": "A Inoue",
+      "year": "2003",
+      "unstructured": "A. Inoue, B.L. Shen, A.R. Yavari, A.L. Greer, J. Mater. Res. 18, 1487 (2003)",
+      "journal-title": "J. Mater. Res."
+    },
+    {
+      "key": "1252_CR40",
+      "doi-asserted-by": "publisher",
+      "first-page": "1539",
+      "DOI": "10.1557/JMR.2004.0206",
+      "volume": "19",
+      "author": "A Inoue",
+      "year": "2004",
+      "unstructured": "A. Inoue, S. Sobu, D.V. Louzguine, H. Kimura, K. Sasamori, J. Mater. Res. 19, 1539 (2004)",
+      "journal-title": "J. Mater. Res."
+    },
+    {
+      "key": "1252_CR41",
+      "doi-asserted-by": "publisher",
+      "first-page": "115503",
+      "DOI": "10.1103/PhysRevLett.112.115503",
+      "volume": "112",
+      "author": "L Qi",
+      "year": "2014",
+      "unstructured": "L. Qi, D.C. Chrzan, Phys. Rev. Lett. 112, 115503 (2014)",
+      "journal-title": "Phys. Rev. Lett."
+    },
+    {
+      "key": "1252_CR42",
+      "doi-asserted-by": "publisher",
+      "first-page": "105",
+      "DOI": "10.1016/j.actamat.2013.09.037",
+      "volume": "62",
+      "author": "JY He",
+      "year": "2014",
+      "unstructured": "J.Y. He, W.H. Liu, H. Wang, Y. Wu, X.J. Liu, T.G. Nieh, Z.P. Lu, Acta Mater. 62, 105 (2014)",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1252_CR43",
+      "doi-asserted-by": "publisher",
+      "first-page": "138681",
+      "DOI": "10.1016/j.msea.2019.138681",
+      "volume": "772",
+      "author": "P Cheng",
+      "year": "2020",
+      "unstructured": "P. Cheng, Y. Zhao, X. Xu, S. Wang, Y. Sun, H. Hou, Mater. Sci. Eng. A 772, 138681 (2020)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR44",
+      "doi-asserted-by": "publisher",
+      "first-page": "1",
+      "DOI": "10.1016/j.intermet.2016.09.003",
+      "volume": "79",
+      "author": "ZG Zhu",
+      "year": "2016",
+      "unstructured": "Z.G. Zhu, K.H. Ma, Q. Wang, C.H. Shek, Intermetallics 79, 1 (2016)",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "1252_CR45",
+      "doi-asserted-by": "publisher",
+      "first-page": "551",
+      "DOI": "10.1016/j.jmrt.2019.10.084",
+      "volume": "9",
+      "author": "P Bala",
+      "year": "2020",
+      "unstructured": "P. Bala, K. Gorecki, W. Bednarczyk, M. Watroba, S. Lech, J. Katualko, J. Mater. Res. Technol. 9, 551 (2020)",
+      "journal-title": "J. Mater. Res. Technol."
+    },
+    {
+      "key": "1252_CR46",
+      "doi-asserted-by": "publisher",
+      "first-page": "150",
+      "DOI": "10.1016/j.msea.2018.01.045",
+      "volume": "716",
+      "author": "LB Chen",
+      "year": "2018",
+      "unstructured": "L.B. Chen, R. Wei, K. Tang, J. Zhang, F. Jiang, L. He, J. Sun, Mater. Sci. Eng. A 716, 150 (2018)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR47",
+      "doi-asserted-by": "publisher",
+      "first-page": "2945",
+      "DOI": "10.1016/j.jallcom.2016.11.376",
+      "volume": "695",
+      "author": "ZG Zhu",
+      "year": "2017",
+      "unstructured": "Z.G. Zhu, K.H. Ma, X. Yang, C.H. Shek, J. Alloys Compd. 695, 2945 (2017)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR48",
+      "doi-asserted-by": "publisher",
+      "first-page": "138181",
+      "DOI": "10.1016/j.msea.2019.138181",
+      "volume": "763",
+      "author": "T-T Shun",
+      "year": "2019",
+      "unstructured": "T.-T. Shun, C.-H. Chang, Mater. Sci. Eng. A 763, 138181 (2019)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR49",
+      "doi-asserted-by": "publisher",
+      "first-page": "7642",
+      "DOI": "10.1007/s11665-019-04463-8",
+      "volume": "28",
+      "author": "TT Xu",
+      "year": "2019",
+      "unstructured": "T.T. Xu, Y.P. Lu, Z.Q. Cao, T.M. Wang, T.J. Li, J. Mater. Eng. Perform. 28, 7642 (2019)",
+      "journal-title": "J. Mater. Eng. Perform."
+    },
+    {
+      "key": "1252_CR50",
+      "doi-asserted-by": "publisher",
+      "first-page": "279",
+      "DOI": "10.1016/j.jallcom.2015.10.258",
+      "volume": "659",
+      "author": "C Chen",
+      "year": "2016",
+      "unstructured": "C. Chen, S. Pang, Y. Cheng, T. Zhang, J. Alloys Compd. 659, 279 (2016)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR51",
+      "doi-asserted-by": "publisher",
+      "first-page": "114",
+      "DOI": "10.3390/e21020114",
+      "volume": "21",
+      "author": "J Zyka",
+      "year": "2019",
+      "unstructured": "J. Zyka, J. Malek, J. Vesely, F. Lukac, J. Cizek, J. Kuriplach, O. Melikhova, Entropy 21, 114 (2019)",
+      "journal-title": "Entropy"
+    },
+    {
+      "key": "1252_CR52",
+      "doi-asserted-by": "publisher",
+      "first-page": "3630",
+      "DOI": "10.1007/s11661-017-4140-8",
+      "volume": "48",
+      "author": "R Sokkalingam",
+      "year": "2017",
+      "unstructured": "R. Sokkalingam, S. Mishra, S.R. Cheethirala, V. Muthupandi, K. Sivaprasad, Metall. Mater. Trans. A 48, 3630 (2017)",
+      "journal-title": "Metall. Mater. Trans. A"
+    },
+    {
+      "key": "1252_CR53",
+      "doi-asserted-by": "publisher",
+      "first-page": "223",
+      "DOI": "10.1016/j.matdes.2012.08.019",
+      "volume": "44",
+      "author": "L Liu",
+      "year": "2013",
+      "unstructured": "L. Liu, J.B. Zhu, L. Li, J.C. Li, Q. Jiang, Mater. Des. 44, 223 (2013)",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "1252_CR54",
+      "doi-asserted-by": "publisher",
+      "first-page": "4111",
+      "DOI": "10.1007/s11665-019-04162-4",
+      "volume": "28",
+      "author": "S Kumar",
+      "year": "2019",
+      "unstructured": "S. Kumar, A. Patnaik, A.K. Pradhan, V. Kumar, J. Mater. Eng. Perform. 28, 4111 (2019)",
+      "journal-title": "J. Mater. Eng. Perform."
+    },
+    {
+      "key": "1252_CR55",
+      "doi-asserted-by": "publisher",
+      "first-page": "299",
+      "DOI": "10.1016/j.msea.2018.07.069",
+      "volume": "733",
+      "author": "M Zhang",
+      "year": "2018",
+      "unstructured": "M. Zhang, L. Zhang, J. Fan, G. Li, P.K. Liaw, R. Liu, Mater. Sci. Eng. A 733, 299 (2018)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR56",
+      "doi-asserted-by": "publisher",
+      "first-page": "775",
+      "DOI": "10.4028/www.scientific.net/MSF.745-746.775",
+      "volume": "42",
+      "author": "Y Dong",
+      "year": "2013",
+      "unstructured": "Y. Dong, Y. Lu, Mater. Sci. Forum 42, 775 (2013)",
+      "journal-title": "Mater. Sci. Forum"
+    },
+    {
+      "key": "1252_CR57",
+      "doi-asserted-by": "publisher",
+      "first-page": "170",
+      "DOI": "10.1016/j.jallcom.2014.12.157",
+      "volume": "628",
+      "author": "ND Stepanov",
+      "year": "2015",
+      "unstructured": "N.D. Stepanov, D.G. Shaysultanov, G.A. Salishchev, M.A. Tikhonovsky, E.E. Oleynik, A.S. Tortika, O.N. Senkov, J. Alloys Compd. 628, 170 (2015)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR58",
+      "doi-asserted-by": "publisher",
+      "first-page": "60",
+      "DOI": "10.1016/j.jmmm.2014.07.023",
+      "volume": "371",
+      "author": "TT Zuo",
+      "year": "2014",
+      "unstructured": "T.T. Zuo, R.B. Li, X.J. Ren, Y. Zhang, J. Magn. Magn. Mater. 371, 60 (2014)",
+      "journal-title": "J. Magn. Magn. Mater."
+    },
+    {
+      "key": "1252_CR59",
+      "doi-asserted-by": "publisher",
+      "first-page": "585",
+      "DOI": "10.1016/j.jallcom.2015.07.185",
+      "volume": "649",
+      "author": "L Jiang",
+      "year": "2015",
+      "unstructured": "L. Jiang, Z.Q. Cao, J.C. Jie, J.J. Zhang, Y.P. Lu, T.M. Wang, T.J. Li, J. Alloys Compd. 649, 585 (2015)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR60",
+      "doi-asserted-by": "publisher",
+      "first-page": "699",
+      "DOI": "10.1007/s00339-019-2959-0",
+      "volume": "125",
+      "author": "LG Cao",
+      "year": "2019",
+      "unstructured": "L.G. Cao, X.H. Wang, Y.M. Wang, L.L. Zhang, Y. Yang, F.B. Liu, Y. Cui, Appl. Phys. A Mater. 125, 699 (2019)",
+      "journal-title": "Appl. Phys. A Mater."
+    },
+    {
+      "key": "1252_CR61",
+      "doi-asserted-by": "publisher",
+      "first-page": "480",
+      "DOI": "10.1016/j.msea.2011.10.110",
+      "volume": "532",
+      "author": "SG Ma",
+      "year": "2012",
+      "unstructured": "S.G. Ma, Y. Zhang, Mater. Sci. Eng. A 532, 480 (2012)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR62",
+      "doi-asserted-by": "publisher",
+      "first-page": "67",
+      "DOI": "10.1016/j.matdes.2013.12.048",
+      "volume": "57",
+      "author": "Y Dong",
+      "year": "2014",
+      "unstructured": "Y. Dong, K. Zhou, Y. Lu, X. Gao, T. Wang, T. Li, Mater. Des. 57, 67 (2014)",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "1252_CR63",
+      "doi-asserted-by": "publisher",
+      "first-page": "3473",
+      "DOI": "10.1007/s11837-019-03416-9",
+      "volume": "71",
+      "author": "XL Ding",
+      "year": "2019",
+      "unstructured": "X.L. Ding, Y.Z. Zhan, H.Q. Tang, JOM 71, 3473 (2019)",
+      "journal-title": "JOM"
+    },
+    {
+      "key": "1252_CR64",
+      "doi-asserted-by": "publisher",
+      "first-page": "100",
+      "DOI": "10.1016/j.jallcom.2014.11.064",
+      "volume": "624",
+      "author": "CM Lin",
+      "year": "2015",
+      "unstructured": "C.M. Lin, C.C. Juan, C.H. Chang, C.W. Tsai, J.W. Yeh, J. Alloys Compd. 624, 100 (2015)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR65",
+      "doi-asserted-by": "publisher",
+      "first-page": "214",
+      "DOI": "10.1016/j.actamat.2014.01.029",
+      "volume": "68",
+      "author": "ON Senkov",
+      "year": "2014",
+      "unstructured": "O.N. Senkov, S.V. Senkova, C. Woodward, Acta Mater. 68, 214 (2014)",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1252_CR66",
+      "doi-asserted-by": "publisher",
+      "first-page": "2030",
+      "DOI": "10.1007/s11837-014-1066-0",
+      "volume": "66",
+      "author": "ON Senkov",
+      "year": "2014",
+      "unstructured": "O.N. Senkov, C. Woodward, D.B. Miracle, JOM 66, 2030 (2014)",
+      "journal-title": "JOM"
+    },
+    {
+      "key": "1252_CR67",
+      "doi-asserted-by": "publisher",
+      "first-page": "870",
+      "DOI": "10.3390/e16020870",
+      "volume": "16",
+      "author": "SY Chen",
+      "year": "2014",
+      "unstructured": "S.Y. Chen, X. Yang, K.A. Dahmen, P.K. Liaw, Y. Zhang, Entropy 16, 870 (2014)",
+      "journal-title": "Entropy"
+    },
+    {
+      "key": "1252_CR68",
+      "doi-asserted-by": "publisher",
+      "first-page": "153",
+      "DOI": "10.1016/j.matlet.2014.11.162",
+      "volume": "142",
+      "author": "ND Stepanov",
+      "year": "2015",
+      "unstructured": "N.D. Stepanov, D.G. Shaysultanov, G.A. Salishchev, M.A. Tikhonovsky, Mater. Lett. 142, 153 (2015)",
+      "journal-title": "Mater. Lett."
+    },
+    {
+      "key": "1252_CR69",
+      "doi-asserted-by": "publisher",
+      "first-page": "284",
+      "DOI": "10.1016/j.matlet.2016.03.133",
+      "volume": "175",
+      "author": "CC Juan",
+      "year": "2016",
+      "unstructured": "C.C. Juan, K.K. Tseng, W.L. Hsu, M.H. Tsai, C.W. Tsai, C.M. Lin, S.K. Chen, S.J. Lin, J.W. Yeh, Mater. Lett. 175, 284 (2016)",
+      "journal-title": "Mater. Lett."
+    },
+    {
+      "key": "1252_CR70",
+      "doi-asserted-by": "publisher",
+      "first-page": "76",
+      "DOI": "10.1016/j.intermet.2015.03.013",
+      "volume": "62",
+      "author": "CC Juan",
+      "year": "2015",
+      "unstructured": "C.C. Juan, M.H. Tsai, C.W. Tsai, C.M. Lin, W.R. Wang, C.C. Yang, S.K. Chen, S.J. Lin, J.W. Yeh, Intermetallics 62, 76 (2015)",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "1252_CR71",
+      "doi-asserted-by": "publisher",
+      "first-page": "6043",
+      "DOI": "10.1016/j.jallcom.2011.02.171",
+      "volume": "509",
+      "author": "ON Senkov",
+      "year": "2011",
+      "unstructured": "O.N. Senkov, J.M. Scott, S.V. Senkova, D.B. Miracle, C.F. Woodward, J. Alloys Compd. 509, 6043 (2011)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR72",
+      "doi-asserted-by": "publisher",
+      "first-page": "87",
+      "DOI": "10.1016/j.actamat.2016.01.018",
+      "volume": "106",
+      "author": "S Maiti",
+      "year": "2016",
+      "unstructured": "S. Maiti, W. Steurer, Acta Mater. 106, 87 (2016)",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1252_CR73",
+      "doi-asserted-by": "publisher",
+      "first-page": "189",
+      "DOI": "10.3390/e18050189",
+      "volume": "18",
+      "author": "H Yao",
+      "year": "2016",
+      "unstructured": "H. Yao, J.-W. Qiao, M. Gao, J. Hawk, S.-G. Ma, H. Zhou, Entropy 18, 189 (2016)",
+      "journal-title": "Entropy"
+    },
+    {
+      "key": "1252_CR74",
+      "doi-asserted-by": "publisher",
+      "first-page": "203",
+      "DOI": "10.1016/j.msea.2016.07.102",
+      "volume": "674",
+      "author": "HW Yao",
+      "year": "2016",
+      "unstructured": "H.W. Yao, J.W. Qiao, M.C. Gao, J.A. Hawk, S.G. Ma, H.F. Zhou, Y. Zhang, Mater. Sci. Eng. A 674, 203 (2016)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR75",
+      "doi-asserted-by": "publisher",
+      "first-page": "295",
+      "DOI": "10.1016/j.jallcom.2009.11.104",
+      "volume": "502",
+      "author": "KB Zhang",
+      "year": "2010",
+      "unstructured": "K.B. Zhang, Z.Y. Fu, J.Y. Zhang, J. Shi, W.M. Wang, H. Wang, Y.C. Wang, Q.J. Zhang, J. Alloys Compd. 502, 295 (2010)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR76",
+      "doi-asserted-by": "publisher",
+      "first-page": "395",
+      "DOI": "10.1016/j.msea.2012.07.003",
+      "volume": "556",
+      "author": "YX Zhuang",
+      "year": "2012",
+      "unstructured": "Y.X. Zhuang, W.J. Liu, Z.Y. Chen, H.D. Xue, J.C. He, Mater. Sci. Eng. A 556, 395 (2012)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR77",
+      "doi-asserted-by": "publisher",
+      "first-page": "1334",
+      "DOI": "10.1016/j.apt.2014.03.014",
+      "volume": "25",
+      "author": "C Wang",
+      "year": "2014",
+      "unstructured": "C. Wang, W. Ji, Z.Y. Fu, Adv. Powder Technol. 25, 1334 (2014)",
+      "journal-title": "Adv. Powder Technol."
+    },
+    {
+      "key": "1252_CR78",
+      "doi-asserted-by": "publisher",
+      "first-page": "854",
+      "DOI": "10.1016/j.matdes.2013.04.061",
+      "volume": "51",
+      "author": "W Chen",
+      "year": "2013",
+      "unstructured": "W. Chen, Z. Fu, S. Fang, H. Xiao, D. Zhu, Mater. Des. 51, 854 (2013)",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "1252_CR79",
+      "doi-asserted-by": "publisher",
+      "first-page": "826",
+      "DOI": "10.1016/j.jallcom.2018.01.247",
+      "volume": "741",
+      "author": "SY Jiang",
+      "year": "2018",
+      "unstructured": "S.Y. Jiang, Z.F. Lin, H.M. Xu, Y.X. Sun, J. Alloys Compd. 741, 826 (2018)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR80",
+      "doi-asserted-by": "publisher",
+      "first-page": "1950196",
+      "DOI": "10.1155/2017/1950196",
+      "volume": "2017",
+      "author": "G Cakmak",
+      "year": "2017",
+      "unstructured": "G. Cakmak, Adv. Mater. Sci. Eng. 2017, 1950196 (2017)",
+      "journal-title": "Adv. Mater. Sci. Eng."
+    },
+    {
+      "key": "1252_CR81",
+      "doi-asserted-by": "publisher",
+      "first-page": "30",
+      "DOI": "10.1016/j.msea.2013.01.081",
+      "volume": "572",
+      "author": "YX Zhuang",
+      "year": "2013",
+      "unstructured": "Y.X. Zhuang, H.D. Xue, Z.Y. Chen, Z.Y. Hu, J.C. He, Mater. Sci. Eng. A 572, 30 (2013)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR82",
+      "doi-asserted-by": "publisher",
+      "first-page": "137",
+      "DOI": "10.1016/j.msea.2014.09.077",
+      "volume": "619",
+      "author": "ZQ Fu",
+      "year": "2014",
+      "unstructured": "Z.Q. Fu, W.P. Chen, Z. Chen, H.M. Wen, E.J. Lavernia, Mater. Sci. Eng. A 619, 137 (2014)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR83",
+      "doi-asserted-by": "publisher",
+      "first-page": "439",
+      "DOI": "10.1016/j.msea.2012.12.072",
+      "volume": "565",
+      "author": "WP Chen",
+      "year": "2013",
+      "unstructured": "W.P. Chen, Z.Q. Fu, S.C. Fang, Y.P. Wang, H.Q. Xiao, D.Z. Zhu, Mater. Sci. Eng. A 565, 439 (2013)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR84",
+      "doi-asserted-by": "publisher",
+      "first-page": "63",
+      "DOI": "10.1016/j.matchar.2012.05.005",
+      "volume": "70",
+      "author": "TT Shun",
+      "year": "2012",
+      "unstructured": "T.T. Shun, L.Y. Chang, M.H. Shiu, Mater. Charact. 70, 63 (2012)",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "1252_CR85",
+      "doi-asserted-by": "publisher",
+      "first-page": "535",
+      "DOI": "10.1016/j.matdes.2012.08.048",
+      "volume": "44",
+      "author": "Z Fu",
+      "year": "2013",
+      "unstructured": "Z. Fu, W. Chen, H. Xiao, L. Zhou, D. Zhu, S. Yang, Mater. Des. 44, 535 (2013)",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "1252_CR86",
+      "doi-asserted-by": "publisher",
+      "first-page": "1053",
+      "DOI": "10.1007/s40195-019-00935-x",
+      "volume": "32",
+      "author": "C Xiang",
+      "year": "2019",
+      "unstructured": "C. Xiang, Z.M. Zhang, H.M. Fu, E.H. Han, J.Q. Wang, H.F. Zhang, G.D. Hu, Acta Metall. Sin. -Engl. Lett. 32, 1053 (2019)",
+      "journal-title": "Acta Metall. Sin. -Engl. Lett."
+    },
+    {
+      "key": "1252_CR87",
+      "doi-asserted-by": "publisher",
+      "first-page": "153352",
+      "DOI": "10.1016/j.jallcom.2019.153352",
+      "volume": "818",
+      "author": "C Xiang",
+      "year": "2020",
+      "unstructured": "C. Xiang, H.M. Fu, Z.M. Zhang, E.H. Han, H.F. Zhang, J.Q. Wang, G.D. Hu, J. Alloys Compd. 818, 153352 (2020)",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1252_CR88",
+      "doi-asserted-by": "publisher",
+      "first-page": "51",
+      "DOI": "10.1016/j.msea.2012.12.018",
+      "volume": "565",
+      "author": "ON Senkov",
+      "year": "2013",
+      "unstructured": "O.N. Senkov, S.V. Senkova, D.B. Miracle, C. Woodward, Mater. Sci. Eng. A 565, 51 (2013)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR89",
+      "doi-asserted-by": "publisher",
+      "first-page": "82",
+      "DOI": "10.1016/j.matlet.2016.03.092",
+      "volume": "174",
+      "author": "Y Zhang",
+      "year": "2016",
+      "unstructured": "Y. Zhang, Y. Liu, Y.X. Li, X. Chen, H.W. Zhang, Mater. Lett. 174, 82 (2016)",
+      "journal-title": "Mater. Lett."
+    },
+    {
+      "key": "1252_CR90",
+      "doi-asserted-by": "publisher",
+      "first-page": "204",
+      "DOI": "10.1016/j.msea.2013.12.096",
+      "volume": "597",
+      "author": "ZQ Fu",
+      "year": "2014",
+      "unstructured": "Z.Q. Fu, W.P. Chen, S.C. Fang, X.M. Li, Mater. Sci. Eng. A 597, 204 (2014)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR91",
+      "doi-asserted-by": "publisher",
+      "first-page": "228",
+      "DOI": "10.1016/j.msea.2011.11.063",
+      "volume": "534",
+      "author": "P Jinhong",
+      "year": "2012",
+      "unstructured": "P. Jinhong, P. Ye, Z. Hui, Z. Lu, Mater. Sci. Eng. A 534, 228 (2012)",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1252_CR92",
+      "doi-asserted-by": "publisher",
+      "first-page": "2876",
+      "DOI": "10.1007/s11661-018-4646-8",
+      "volume": "49",
+      "author": "ON Senkov",
+      "year": "2018",
+      "unstructured": "O.N. Senkov, A.L. Pilchak, S.L. Semiatin, Metall. Mater. Trans. A 49, 2876 (2018)",
+      "journal-title": "Metall. Mater. Trans. A"
+    },
+    {
+      "key": "1252_CR93",
+      "doi-asserted-by": "publisher",
+      "first-page": "1124",
+      "DOI": "10.1007/s40195-020-01086-0",
+      "volume": "33",
+      "author": "C Yang",
+      "year": "2020",
+      "unstructured": "C. Yang, J. Zhang, M. Li, X. Liu, Acta Metall. Sin. -Engl. Lett. 33, 1124 (2020)",
+      "journal-title": "Acta Metall. Sin. -Engl. Lett."
+    },
+    {
+      "key": "1252_CR94",
+      "doi-asserted-by": "publisher",
+      "first-page": "187",
+      "DOI": "10.1016/j.actamat.2015.08.076",
+      "volume": "102",
+      "author": "JY He",
+      "year": "2016",
+      "unstructured": "J.Y. He, H. Wang, H.L. Huang, X.D. Xu, M.W. Chen, Y. Wu, X.J. Liu, T.G. Nieh, K. An, Z.P. Lu, Acta Mater. 102, 187 (2016)",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1252_CR95",
+      "doi-asserted-by": "publisher",
+      "first-page": "1117",
+      "DOI": "10.1007/s40195-020-01029-9",
+      "volume": "33",
+      "author": "H Jiang",
+      "year": "2020",
+      "unstructured": "H. Jiang, T.D. Huang, C. Su, H.B. Zhang, K.M. Han, S.X. Qin, Acta Metall. Sin. -Engl. Lett. 33, 1117 (2020)",
+      "journal-title": "Acta Metall. Sin. -Engl. Lett."
+    },
+    {
+      "key": "1252_CR96",
+      "doi-asserted-by": "publisher",
+      "first-page": "817",
+      "DOI": "10.1038/nmat3115",
+      "volume": "10",
+      "author": "RO Ritchie",
+      "year": "2011",
+      "unstructured": "R.O. Ritchie, Nat. Mater. 10, 817 (2011)",
+      "journal-title": "Nat. Mater."
+    },
+    {
+      "key": "1252_CR97",
+      "doi-asserted-by": "publisher",
+      "first-page": "698",
+      "DOI": "10.1016/j.intermet.2011.01.004",
+      "volume": "19",
+      "author": "ON Senkov",
+      "year": "2011",
+      "unstructured": "O.N. Senkov, G.B. Wilks, J.M. Scott, D.B. Miracle, Intermetallics 19, 698 (2011)",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "1252_CR98",
+      "doi-asserted-by": "publisher",
+      "first-page": "1800028",
+      "DOI": "10.1002/adem.201800028",
+      "volume": "20",
+      "author": "SJ Wu",
+      "year": "2018",
+      "unstructured": "S.J. Wu, X.D. Wang, J.T. Lu, R.T. Qu, Z.F. Zhang, Adv. Eng. Mater. 20, 1800028 (2018)",
+      "journal-title": "Adv. Eng. Mater."
+    }
+  ],
+  "container-title": [
+    "Acta Metallurgica Sinica (English Letters)"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s40195-021-01252-y.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://link.springer.com/article/10.1007/s40195-021-01252-y/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s40195-021-01252-y.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        1,
+        5
+      ]
+    ],
+    "date-time": "2026-01-05T14:16:46Z",
+    "timestamp": 1767622606000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://link.springer.com/10.1007/s40195-021-01252-y"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2021,
+        6,
+        23
+      ]
+    ]
+  },
+  "references-count": 98,
+  "journal-issue": {
+    "issue": "11",
+    "published-print": {
+      "date-parts": [
+        [
+          2021,
+          11
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "1252"
+  ],
+  "URL": "https://doi.org/10.1007/s40195-021-01252-y",
+  "relation": {},
+  "ISSN": [
+    "1006-7191",
+    "2194-1289"
+  ],
+  "issn-type": [
+    {
+      "value": "1006-7191",
+      "type": "print"
+    },
+    {
+      "value": "2194-1289",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2021,
+        6,
+        23
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "27 January 2021",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "3 March 2021",
+      "order": 2,
+      "name": "revised",
+      "label": "Revised",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "16 March 2021",
+      "order": 3,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "23 June 2021",
+      "order": 4,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+的晶体结构背景。在这一背景下，材料的总延伸率仍从 B
+的 0.60% 变化至 D 的 42.83%，A 与 C 的屈服后承载能
+力也存在明显差异。已有研究表明， FCC 高熵合金能够
+通过成分调节、快速凝固组织细化及变形亚结构调控，在
+保持较好塑性的同时获得较高强度，即使主要晶体结构相
+同，其硬度、强度和延性仍具有较大的调节范围 [70, 71]。
+因此， 四组材料的性能差异还需进一步联系实际凝固组织、
+局部成分分布和变形过程中的损伤行为进行分析。
+5. Conclusions
+[Placeholder: Draft after all evidence-bearing
+sections are complete.]
+References
+[1] S. Jiang, H. Wang, Y. Wu, X. Liu, H. Chen, M. Yao,
+B. Gault, D. Ponge, D. Raabe, A. Hirata, M. Chen,
+Y. Wang, Z. Lu, Ultrastrong steel via minimal lat-
+tice misfit and high-density nanoprecipitation, Na-
+ture 544 (7651) (2017) 460–464. doi:10.1038/
+nature22032.
+[2] Y. Li, G. Yuan, L. Li, J. Kang, F. Yan, P. Du,
+D. Raabe, G. Wang, Ductile 2-GPa steels with hier-
+archical substructure, Science 379 (6628) (2023) 168–
+173. doi:10.1126/science.add7857.
+[3] J.-W. Yeh, S.-K. Chen, S.-J. Lin, J.-Y. Gan, T.-S.
+Chin, T.-T. Shun, C.-H. Tsau, S.-Y. Chang, Nanos-
+tructured high-entropy alloys with multiple principal
+elements: Novel alloy design concepts and outcomes,
+Advanced Engineering Materials 6 (5) (2004) 299–
+303. doi:10.1002/adem.200300567.
+[4] B. Cantor, I. T. H. Chang, P. Knight, A. J. B.
+Vincent, Microstructural development in equiatomic
+multicomponent alloys, Materials Science and Engi-
+neering A 375–377 (2004) 213–218. doi:10.1016/j.
+msea.2003.10.257.
+[5] C. Varvenne, A. Luque, W. A. Curtin, Theory of
+strengthening in fcc high entropy alloys, Acta Mate-
+rialia 118 (2016) 164–176. doi:10.1016/j.actamat.
+2016.07.040.
+[6] Q.-J. Li, H. Sheng, E. Ma, Strengthening in
+multi-principal element alloys with local-chemical-
+order roughened dislocation pathways, Nature Com-
+munications 10 (1) (2019) 3563. doi:10.1038/
+s41467-019-11464-7 .
+[7] Z. Chen, W. Zhu, H. Wang, Q. He, Q. Fang, X. Liu,
+J. Li, Y. Yang, Overcoming strength-toughness trade-
+off in a eutectic high entropy alloy by optimizing
+chemical and microstructural heterogeneities, Com-
+munications Materials 5 (2024) 12. doi:10.1038/
+s43246-024-00450-2 .
+[8] J. Y. He, H. Wang, H. L. Huang, X. D. Xu, M. W.
+Chen, Y. Wu, X. J. Liu, T. G. Nieh, K. An, Z. P.
+Lu, A precipitation-hardened high-entropy alloy with
+outstanding tensile properties, Acta Materialia 102
+(2016) 187–196. doi:10.1016/j.actamat.2015.08.
+076.
+[9] Z. Li, K. G. Pradeep, Y. Deng, D. Raabe, C. C. Tasan,
+Metastable high-entropy dual-phase alloys overcome
+the strength-ductility trade-off, Nature 534 (7606)
+(2016) 227–230. doi:10.1038/nature17981.
+[10] W. Qi, W. Wang, X. Yang, G. Zhang, W. Ye,
+Y. Su, Y. Li, S. Chen, Effects of Al and Ti co-
+doping on the strength-ductility-corrosion resistance
+of CoCrFeNi-AlTi high-entropy alloys, Journal of Al-
+loys and Compounds 925 (2022) 166751. doi:10.
+1016/j.jallcom.2022.166751.
+[11] J. Joseph, M. Annasamy, S. Kada, P. Hodgson,
+M. Barnett, D. Fabijanic, Optimising the Al and
+Ti compositional window for the design of gamma-
+prime (L12)-strengthened Al-Co-Cr-Fe-Ni-Ti high en-
+tropy alloys, Materials Science and Engineering A 835
+(2022) 142620. doi:10.1016/j.msea.2022.142620.
+[12] J. Kaspar, A. Hilhorst, L. Gerdt, M. Müller, M. Heid-
+owitzsch, M. Kuczyk, A. M. Bettanini, P. J. Jacques,
+M. Zimmermann, C. Leyens, Combinatorial alloy de-
+sign and microstructure evolution in laser-cladded Al-
+Co-Cr-Fe-Ni-Ti compositionally complex alloys, High
+Entropy Alloys & Materials 1 (2) (2023) 361–378.
+doi:10.1007/s44210-023-00023-x .
+[13] L. Gerdt, A. Hilhorst, M. Müller, M. Heidowitzsch,
+J. Kaspar, E. Lopez, M. Zimmermann, P. J. Jacques,
+Tuning the microstructure and mechanical proper-
+ties of Al-Co-Cr-Fe-Ni-Ti compositionally complex al-
+loys manufactured by means of L-DED, Journal of
+Thermal Spray Technology 34 (2-3) (2025) 920–927.
+doi:10.1007/s11666-024-01902-4 .
+[14] Y. Liu, J. Ren, S. Guan, C. Li, Y. Zhang, S. Muskeri,
+Z. Liu, D. Yu, Y. Chen, K. An, Y. Cao, W. Liu,
+Y. Zhu, W. Chen, S. Mukherjee, T. Zhu, W. Chen,
+Microstructure and mechanical behavior of addi-
+tively manufactured CoCrFeMnNi high-entropy al-
+loys: Laser directed energy deposition versus pow-
+der bed fusion, Acta Materialia 250 (2023) 118884.
+doi:10.1016/j.actamat.2023.118884.
+[15] Q. Chao, T. Guo, T. Jarvis, X. Wu, P. Hodg-
+son, D. Fabijanic, Direct laser deposition cladding
+of Al xCoCrFeNi high entropy alloys on a high-
+temperature stainless steel, Surface and Coatings
+Technology 332 (2017) 440–451. doi:10.1016/j.
+surfcoat.2017.09.072.
+[16] C. Du, L. Hu, X. Ren, Y. Li, F. Zhang, P. Liu,
+Y. Li, Cracking mechanism of brittle FeCoNiCrAl
+16

@@ -1,0 +1,100 @@
+HEA coating using extreme high-speed laser cladding,
+Surface and Coatings Technology 424 (2021) 127617.
+doi:10.1016/j.surfcoat.2021.127617.
+[17] C. Wen, Y. Zhang, C. Wang, D. Xue, Y. Bai,
+S. Antonov, L. Dai, T. Lookman, Y. Su, Machine
+learning assisted design of high entropy alloys with
+desired property, Acta Materialia 170 (2019) 109–117.
+doi:10.1016/j.actamat.2019.03.010.
+[18] Z. Rao, P.-Y. Tung, R. Xie, Y. Wei, H. Zhang,
+A. Ferrari, T. Klaver, F. Körmann, P. T. Sukumar,
+A. Kwiatkowski da Silva, Y. Chen, Z. Li, D. Ponge,
+J. Neugebauer, O. Gutfleisch, S. Bauer, D. Raabe,
+Machine learning-enabled high-entropy alloy discov-
+ery, Science 378 (6615) (2022) 78–85. doi:10.1126/
+science.abo4940.
+[19] Y. Sohail, C. Zhang, D. Xue, J. Zhang, D. Zhang,
+S. Gao, Y. Yang, X. Fan, H. Zhang, G. Liu,
+J. Sun, E. Ma, Machine-learning design of duc-
+tile FeNiCoAlTa alloys with high strength, Na-
+ture 643 (8070) (2025) 119–124. doi:10.1038/
+s41586-025-09160-2 .
+[20] H. Liu, D. Wu, F. Ding, W. Wang, S. Pan, P. Chen,
+H. Liu, Machine learning-enhanced laser cladding pro-
+cess for high-entropy alloy coatings with concurrent
+strength and ductility optimization, Materials Sci-
+ence and Engineering: A 943 (2025) 148788. doi:
+10.1016/j.msea.2025.148788.
+[21] S. M. A. A. Alvi, M. Mulukutla, N. Flores,
+D. Khatamsaz, J. Janssen, D. Perez, D. Allaire,
+V. Attari, R. Arróyave, Accurate and uncertainty-
+aware multi-task prediction of HEA properties using
+prior-guided deep gaussian processes, npj Computa-
+tional Materials 11 (1) (2025) 306. doi:10.1038/
+s41524-025-01811-2 .
+[22] L. E. Schultz, Y. Wang, R. Jacobs, D. Morgan, A
+general approach for determining applicability do-
+main of machine learning models, npj Computa-
+tional Materials 11 (1) (2025) 95. doi:10.1038/
+s41524-025-01573-x .
+[23] S. A. Giles, D. Sengupta, S. R. Broderick, K. Ra-
+jan, Machine-learning-based intelligent framework for
+discovering refractory high-entropy alloys with im-
+proved high-temperature yield strength, npj Compu-
+tational Materials 8 (1) (2022) 235. doi:10.1038/
+s41524-022-00926-0 .
+[24] T. Gao, J. Gao, S. Yang, L. Zhang, Data-driven de-
+sign of novel lightweight refractory high-entropy al-
+loys with superb hardness and corrosion resistance,
+npj Computational Materials 10 (1) (2024) 256. doi:
+10.1038/s41524-024-01457-6 .
+[25] Y. M. Zhao, J. Y. Zhang, P. K. Liaw, T. Yang,
+Machine learning-based computational design meth-
+ods for high-entropy alloys, High Entropy Alloys
+& Materials 3 (1) (2025) 41–100. doi:10.1007/
+s44210-025-00055-5 .
+[26] A. Dunn, Q. Wang, A. Ganose, D. Dopp, A. Jain,
+Benchmarking materials property prediction meth-
+ods: the matbench test set and automatminer ref-
+erence algorithm, npj Computational Materials 6 (1)
+(2020) 138. doi:10.1038/s41524-020-00406-3 .
+[27] J. Qi, D. Ibarra Hoyos, S. J. Poon, Machine learning-
+based classification, interpretation, and prediction of
+high-entropy-alloy intermetallic phases, High Entropy
+Alloys & Materials 1 (2) (2023) 312–326. doi:10.
+1007/s44210-023-00017-9 .
+[28] H. Liu, F. Ding, P. Chen, J. Hao, R. Geng, X. Liu,
+Phase prediction in laser-clad high-entropy alloy coat-
+ings through metaheuristic optimization algorithms
+and interpretable machine learning, Materials Chem-
+istry and Physics 332 (2025) 130282. doi:10.1016/
+j.matchemphys.2024.130282.
+[29] Y. Zhang, C. Wen, C. Wang, S. Antonov, D. Xue,
+Y. Bai, Y. Su, Phase prediction in high entropy alloys
+with a rational selection of materials descriptors and
+machine learning models, Acta Materialia 185 (2020)
+528–539. doi:10.1016/j.actamat.2019.11.067.
+[30] T. Saito, M. Rehmsmeier, The precision-recall plot
+is more informative than the roc plot when evalu-
+ating binary classifiers on imbalanced datasets, PLoS
+ONE 10 (3) (2015) e0118432. doi:10.1371/journal.
+pone.0118432.
+[31] L. Breiman, Random forests, Machine Learning 45 (1)
+(2001) 5–32. doi:10.1023/A:1010933404324.
+[32] P. Geurts, D. Ernst, L. Wehenkel, Extremely ran-
+domized trees, Machine Learning 63 (1) (2006) 3–42.
+doi:10.1007/s10994-006-6226-1 .
+[33] H. Li, R. Yuan, H. Liang, W. Y. Wang, J. Li, J. Wang,
+Towards high entropy alloy with enhanced strength
+and ductility using domain knowledge constrained ac-
+tive learning, Materials & Design 223 (2022) 111186.
+doi:10.1016/j.matdes.2022.111186.
+[34] Y. Zeng, M. Man, C. K. Ng, D. Wuu, J. J. Lee, F. Wei,
+P. Wang, K. Bai, D. C. Cheh Tan, Y.-W. Zhang, Ma-
+chine learning-based inverse design for single-phase
+high entropy alloys, APL Materials 10 (10) (2022)
+101104. doi:10.1063/5.0109491.
+[35] P. Xu, X. Ji, M. Li, W. Lu, Small data machine learn-
+ing in materials science, npj Computational Materials
+9 (1) (2023) 42. doi:10.1038/s41524-023-01000-z .
+17

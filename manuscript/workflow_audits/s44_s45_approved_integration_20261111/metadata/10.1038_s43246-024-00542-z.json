@@ -1,0 +1,1078 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        8
+      ]
+    ],
+    "date-time": "2026-11-08T11:51:25Z",
+    "timestamp": 1794138685786,
+    "version": "4.8.0"
+  },
+  "reference-count": 64,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            18
+          ]
+        ],
+        "date-time": "2024-06-18T00:00:00Z",
+        "timestamp": 1718668800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            18
+          ]
+        ],
+        "date-time": "2024-06-18T00:00:00Z",
+        "timestamp": 1718668800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Commun Mater"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>\n                    The far-from-equilibrium solidification during additive manufacturing often creates large residual stresses that induce solid-state cracking. Here we present a strategy to suppress solid-state cracking in an additively manufactured AlCrFe\n                    <jats:sub>2</jats:sub>\n                    Ni\n                    <jats:sub>2</jats:sub>\n                    high-entropy alloy via engineering phase transformation pathway. We investigate the solidification microstructures formed during laser powder-bed fusion and directed energy deposition, encompassing a broad range of cooling rates. At high cooling rates (10\n                    <jats:sup>4</jats:sup>\n                    −10\n                    <jats:sup>6</jats:sup>\n                     K/s), we observe a single-phase BCC/B2 microstructure that is susceptible to solid-state cracking. At low cooling rates (10\n                    <jats:sup>2</jats:sup>\n                    −10\n                    <jats:sup>4</jats:sup>\n                     K/s), FCC phase precipitates out from the BCC/B2 matrix, resulting in enhanced ductility (~10 %) and resistance to solid-state cracking. Site-specific residual stress/strain analysis reveals that the ductile FCC phase can largely accommodate residual stresses, a feature which helps relieve residual strains within the BCC/B2 phase to prevent cracking. Our work underscores the value of exploiting the toolbox of phase transformation pathway engineering for material design during additive manufacturing.\n                  </jats:p>",
+  "DOI": "10.1038/s43246-024-00542-z",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        6,
+        18
+      ]
+    ],
+    "date-time": "2024-06-18T11:04:59Z",
+    "timestamp": 1718708699000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 41,
+  "title": [
+    "Crack mitigation in additively manufactured AlCrFe2Ni2 high-entropy alloys through engineering phase transformation pathway"
+  ],
+  "prefix": "10.1038",
+  "volume": "5",
+  "author": [
+    {
+      "given": "Shahryar",
+      "family": "Mooraj",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xizhen",
+      "family": "Dong",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shengbiao",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yanming",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jie",
+      "family": "Ren",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shuai",
+      "family": "Guan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4193-2811",
+      "authenticated-orcid": false,
+      "given": "Chenyang",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rameshwari",
+      "family": "Naorem",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6473-7568",
+      "authenticated-orcid": false,
+      "given": "Nicolas",
+      "family": "Argibay",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-1135-7721",
+      "authenticated-orcid": false,
+      "given": "Wei",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8480-6375",
+      "authenticated-orcid": false,
+      "given": "Wentao",
+      "family": "Yan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dierk",
+      "family": "Raabe",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-9108-3280",
+      "authenticated-orcid": false,
+      "given": "Zhongji",
+      "family": "Sun",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2048-1107",
+      "authenticated-orcid": false,
+      "given": "Wen",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2024,
+        6,
+        18
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "542_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "110008",
+      "DOI": "10.1016/j.matdes.2021.110008",
+      "volume": "209",
+      "author": "B Blakey-Milner",
+      "year": "2021",
+      "unstructured": "Blakey-Milner, B. et al. Metal additive manufacturing in aerospace: A review. Mater. Des. 209, 110008 (2021).",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "542_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "1917",
+      "DOI": "10.1007/s11665-014-0958-z",
+      "volume": "23",
+      "author": "WE Frazier",
+      "year": "2014",
+      "unstructured": "Frazier, W. E. Metal additive manufacturing: a review. J. Mater. Eng. Perform. 23, 1917–1928 (2014).",
+      "journal-title": "J. Mater. Eng. Perform"
+    },
+    {
+      "key": "542_CR3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41598-017-16760-0",
+      "volume": "7",
+      "author": "C Kenel",
+      "year": "2017",
+      "unstructured": "Kenel, C. et al. In situ investigation of phase transformations in Ti-6Al-4V under additive manufacturing conditions combining laser melting and high-speed micro-X-ray diffraction. Sci. Rep. 7, 16358 (2017).",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "542_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "116632",
+      "DOI": "10.1016/j.actamat.2021.116632",
+      "volume": "206",
+      "author": "Y Lu",
+      "year": "2021",
+      "unstructured": "Lu, Y. et al. Controllable additive manufacturing of gradient bulk metallic glass composite with high strength and tensile ductility. Acta Mater. 206, 116632 (2021).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "118884",
+      "DOI": "10.1016/j.actamat.2023.118884",
+      "volume": "250",
+      "author": "Y Liu",
+      "year": "2023",
+      "unstructured": "Liu, Y. et al. Microstructure and mechanical behavior of additively manufactured CoCrFeMnNi high-entropy alloys: Laser directed energy deposition versus powder bed fusion. Acta Mater. 250, 118884 (2023).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "63",
+      "DOI": "10.1038/nmat5021",
+      "volume": "17",
+      "author": "YM Wang",
+      "year": "2018",
+      "unstructured": "Wang, Y. M. et al. Additively manufactured hierarchical stainless steels with high strength and ductility. Nat. Mater. 17, 63–71 (2018).",
+      "journal-title": "Nat. Mater."
+    },
+    {
+      "key": "542_CR7",
+      "first-page": "100862",
+      "volume": "13",
+      "author": "C Kumara",
+      "year": "2020",
+      "unstructured": "Kumara, C., Balachandramurthi, A. R., Goel, S., Hanning, F. & Moverare, J. Toward a better understanding of phase transformations in additive manufacturing of Alloy 718. Mater 13, 100862 (2020).",
+      "journal-title": "Mater"
+    },
+    {
+      "key": "542_CR8",
+      "doi-asserted-by": "publisher",
+      "first-page": "371",
+      "DOI": "10.1016/j.actamat.2016.07.019",
+      "volume": "117",
+      "author": "D Herzog",
+      "year": "2016",
+      "unstructured": "Herzog, D., Seyda, V., Wycisk, E. & Emmelmann, C. Additive manufacturing of metals. Acta Mater. 117, 371–392 (2016).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.apmt.2020.100650",
+      "volume": "20",
+      "author": "Y Chen",
+      "year": "2020",
+      "unstructured": "Chen, Y. et al. In-situ Synchrotron imaging of keyhole mode multi-layer laser powder bed fusion additive manufacturing. Appl. Mater. Today 20, 100650 (2020).",
+      "journal-title": "Appl. Mater. Today"
+    },
+    {
+      "key": "542_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "225108",
+      "DOI": "10.1063/5.0132137",
+      "volume": "132",
+      "author": "S Mooraj",
+      "year": "2022",
+      "unstructured": "Mooraj, S., Dong, J., Xie, K. Y. & Chen, W. Formation of printing defects and their effects on mechanical properties of additively manufactured metal alloys. J. Appl. Phys. 132, 225108 (2022).",
+      "journal-title": "J. Appl. Phys."
+    },
+    {
+      "key": "542_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "104077",
+      "DOI": "10.1016/j.ijmachtools.2023.104077",
+      "volume": "193",
+      "author": "L Wang",
+      "year": "2023",
+      "unstructured": "Wang, L., Guo, Q., Chen, L. & Yan, W. In-situ experimental and high-fidelity modeling tools to advance understanding of metal additive manufacturing. Int. J. Mach. Tools Manuf. 193, 104077 (2023).",
+      "journal-title": "Int. J. Mach. Tools Manuf."
+    },
+    {
+      "key": "542_CR12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ijmachtools.2021.103743",
+      "volume": "166",
+      "author": "SJ Wolff",
+      "year": "2021",
+      "unstructured": "Wolff, S. J. et al. In situ X-ray imaging of pore formation mechanisms and dynamics in laser powder-blown directed energy deposition additive manufacturing. Int. J. Mach. Tools Manuf. 166, 103743 (2021).",
+      "journal-title": "Int. J. Mach. Tools Manuf."
+    },
+    {
+      "key": "542_CR13",
+      "first-page": "102399",
+      "volume": "48",
+      "author": "J Bustillos",
+      "year": "2021",
+      "unstructured": "Bustillos, J., Kim, J. & Moridi, A. Exploiting lack of fusion defects for microstructural engineering in additive manufacturing. Addit. Manuf. 48, 102399 (2021).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "542_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "112",
+      "DOI": "10.1016/j.pmatsci.2017.10.001",
+      "volume": "92",
+      "author": "T DebRoy",
+      "year": "2018",
+      "unstructured": "DebRoy, T. et al. Additive manufacturing of metallic components – Process, structure and properties. Prog. Mater. Sci. 92, 112–224 (2018).",
+      "journal-title": "Prog. Mater. Sci."
+    },
+    {
+      "key": "542_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "22",
+      "DOI": "10.1038/s41524-022-00699-6",
+      "volume": "8",
+      "author": "L Wang",
+      "year": "2022",
+      "unstructured": "Wang, L., Zhang, Y., Chia, H. Y. & Yan, W. Mechanism of keyhole pore formation in metal additive manufacturing. npj Comput Mater. 8, 22 (2022).",
+      "journal-title": "npj Comput Mater."
+    },
+    {
+      "key": "542_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "849",
+      "DOI": "10.1126/science.aav4687",
+      "volume": "363",
+      "author": "R Cunningham",
+      "year": "2019",
+      "unstructured": "Cunningham, R. et al. Keyhole threshold and morphology in laser melting revealed by ultrahigh-speed x-ray imaging. Science 363, 849–852 (2019).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "542_CR17",
+      "first-page": "102158",
+      "volume": "46",
+      "author": "B Vrancken",
+      "year": "2021",
+      "unstructured": "Vrancken, B., Ganeriwala, R. K., Martin, A. A. & Matthews, M. J. Microcrack mitigation during laser scanning of tungsten via preheating and alloying strategies. Addit. Manuf. 46, 102158 (2021).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "542_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "464",
+      "DOI": "10.1016/j.actamat.2020.04.060",
+      "volume": "194",
+      "author": "B Vrancken",
+      "year": "2020",
+      "unstructured": "Vrancken, B., Ganeriwala, R. K. & Matthews, M. J. Analysis of laser-induced microcracking in tungsten under additive manufacturing conditions: Experiment and simulation. Acta Mater. 194, 464–472 (2020).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "165",
+      "DOI": "10.1016/j.jmst.2022.02.015",
+      "volume": "122",
+      "author": "J Fu",
+      "year": "2022",
+      "unstructured": "Fu, J., Li, H., Song, X. & Fu, M. W. Multi-scale defects in powder-based additively manufactured metals and alloys. J. Mater. Sci. Technol. 122, 165–199 (2022).",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "542_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "158803",
+      "DOI": "10.1016/j.jallcom.2021.158803",
+      "volume": "864",
+      "author": "A Iveković",
+      "year": "2021",
+      "unstructured": "Iveković, A., Montero-Sistiaga, M. L., Vleugels, J., Kruth, J.-P. & Vanmeensel, K. Crack mitigation in Laser Powder Bed Fusion processed Hastelloy X using a combined numerical-experimental approach. J. Alloy. Compd. 864, 158803 (2021).",
+      "journal-title": "J. Alloy. Compd."
+    },
+    {
+      "key": "542_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "366",
+      "DOI": "10.1016/j.actamat.2015.01.034",
+      "volume": "88",
+      "author": "S Kou",
+      "year": "2015",
+      "unstructured": "Kou, S. A criterion for cracking during solidification. Acta Mater. 88, 366–374 (2015).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR22",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-022-31969-y",
+      "volume": "13",
+      "author": "Z Sun",
+      "year": "2022",
+      "unstructured": "Sun, Z. et al. Thermodynamics-guided alloy and process design for additive manufacturing. Nat. Commun. 13, 4361 (2022).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "542_CR23",
+      "doi-asserted-by": "publisher",
+      "first-page": "365",
+      "DOI": "10.1038/nature23894",
+      "volume": "549",
+      "author": "JH Martin",
+      "year": "2017",
+      "unstructured": "Martin, J. H. et al. 3D printing of high-strength aluminium alloys. Nature 549, 365–369 (2017).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "542_CR24",
+      "doi-asserted-by": "publisher",
+      "first-page": "82",
+      "DOI": "10.1016/j.actamat.2017.09.047",
+      "volume": "142",
+      "author": "E Chauvet",
+      "year": "2018",
+      "unstructured": "Chauvet, E. et al. Hot cracking mechanism affecting a non-weldable Ni-based superalloy produced by selective electron Beam Melting. Acta Mater. 142, 82–94 (2018).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR25",
+      "doi-asserted-by": "publisher",
+      "first-page": "116505",
+      "DOI": "10.1016/j.actamat.2020.116505",
+      "volume": "204",
+      "author": "Z Sun",
+      "year": "2021",
+      "unstructured": "Sun, Z. et al. Reducing hot tearing by grain boundary segregation engineering in additive manufacturing: example of an AlxCoCrFeNi high-entropy alloy. Acta Mater. 204, 116505 (2021).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR26",
+      "volume": "71",
+      "author": "P Niu",
+      "year": "2023",
+      "unstructured": "Niu, P. et al. Inhibiting cracking and improving strength for additive manufactured AlxCoCrFeNi high entropy alloy via changing crystal structure from BCC-to-FCC. Addit. Manuf. 71, 103584 (2023).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "542_CR27",
+      "first-page": "103009",
+      "volume": "58",
+      "author": "A Talignani",
+      "year": "2022",
+      "unstructured": "Talignani, A. et al. A review on additive manufacturing of refractory tungsten and tungsten alloys. Addit. Manuf. 58, 103009 (2022).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "542_CR28",
+      "doi-asserted-by": "publisher",
+      "first-page": "1899",
+      "DOI": "10.1557/jmr.2014.208",
+      "volume": "29",
+      "author": "DC Hofmann",
+      "year": "2014",
+      "unstructured": "Hofmann, D. C. et al. Compositionally graded metals: A new frontier of additive manufacturing. J. Mater. Res. 29, 1899–1910 (2014).",
+      "journal-title": "J. Mater. Res."
+    },
+    {
+      "key": "542_CR29",
+      "doi-asserted-by": "publisher",
+      "first-page": "248",
+      "DOI": "10.3389/fmats.2020.00248",
+      "volume": "7",
+      "author": "D Vogiatzief",
+      "year": "2020",
+      "unstructured": "Vogiatzief, D. et al. Laser powder bed fusion and heat treatment of an AlCrFe2Ni2 high entropy alloy. Front. Mater. 7, 248 (2020).",
+      "journal-title": "Front. Mater."
+    },
+    {
+      "key": "542_CR30",
+      "doi-asserted-by": "publisher",
+      "first-page": "285",
+      "DOI": "10.1016/j.matdes.2018.01.061",
+      "volume": "143",
+      "author": "N Li",
+      "year": "2018",
+      "unstructured": "Li, N., Zhang, J., Xing, W., Ouyang, D. & Liu, L. 3D printing of Fe-based bulk metallic glass composites with combined high strength and fracture toughness. Mater. Des. 143, 285–296 (2018).",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "542_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "515",
+      "DOI": "10.1038/s41578-019-0121-4",
+      "volume": "4",
+      "author": "EP George",
+      "year": "2019",
+      "unstructured": "George, E. P., Raabe, D. & Ritchie, R. O. High-entropy alloys. Nat. Rev. Mater. 4, 515–534 (2019).",
+      "journal-title": "Nat. Rev. Mater."
+    },
+    {
+      "key": "542_CR32",
+      "doi-asserted-by": "publisher",
+      "first-page": "299",
+      "DOI": "10.1002/adem.200300567",
+      "volume": "6",
+      "author": "J-W Yeh",
+      "year": "2004",
+      "unstructured": "Yeh, J.-W. et al. Nanostructured high‐entropy alloys with multiple principal elements: novel alloy design concepts and outcomes. Adv. Eng. Mater. 6, 299–303 (2004).",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "542_CR33",
+      "doi-asserted-by": "publisher",
+      "first-page": "213",
+      "DOI": "10.1016/j.msea.2003.10.257",
+      "volume": "375–377",
+      "author": "B Cantor",
+      "year": "2004",
+      "unstructured": "Cantor, B., Chang, I. T. H., Knight, P. & Vincent, A. J. B. Microstructural development in equiatomic multicomponent alloys. Mater. Sci. Eng. A 375–377, 213–218 (2004).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "542_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "94",
+      "DOI": "10.1016/j.scriptamat.2018.09.011",
+      "volume": "159",
+      "author": "J Kottke",
+      "year": "2019",
+      "unstructured": "Kottke, J. et al. Tracer diffusion in the Ni–CoCrFeMn system: Transition from a dilute solid solution to a high entropy alloy. Scr. Mater. 159, 94–98 (2019).",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "542_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "40",
+      "DOI": "10.1016/j.actamat.2016.04.005",
+      "volume": "112",
+      "author": "F Otto",
+      "year": "2016",
+      "unstructured": "Otto, F. et al. Decomposition of the single-phase high-entropy alloy CrMnFeCoNi after prolonged anneals at intermediate temperatures. Acta Mater. 112, 40–52 (2016).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR36",
+      "doi-asserted-by": "publisher",
+      "first-page": "392",
+      "DOI": "10.1016/j.scriptamat.2020.05.049",
+      "volume": "186",
+      "author": "SA Kube",
+      "year": "2020",
+      "unstructured": "Kube, S. A. & Schroers, J. Metastability in high entropy alloys. Scr. Mater. 186, 392–400 (2020).",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "542_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "18",
+      "DOI": "10.1016/j.jmst.2021.05.033",
+      "volume": "99",
+      "author": "T Han",
+      "year": "2022",
+      "unstructured": "Han, T. et al. Refined microstructure and enhanced mechanical properties of AlCrFe2Ni2 medium entropy alloy produced via laser remelting. J. Mater. Sci. Technol. 99, 18–27 (2022).",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "542_CR38",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.msea.2022.142868",
+      "volume": "839",
+      "author": "T Han",
+      "year": "2022",
+      "unstructured": "Han, T. et al. Effect of annealing on microstructure and mechanical properties of AlCrFe2Ni2 medium entropy alloy fabricated by laser powder bed fusion additive manufacturing. Mater. Sci. Eng.: A 839, 142868 (2022).",
+      "journal-title": "Mater. Sci. Eng.: A"
+    },
+    {
+      "key": "542_CR39",
+      "doi-asserted-by": "publisher",
+      "first-page": "62",
+      "DOI": "10.1016/j.matlet.2016.01.096",
+      "volume": "169",
+      "author": "Y Dong",
+      "year": "2016",
+      "unstructured": "Dong, Y., Gao, X., Lu, Y., Wang, T. & Li, T. A multi-component AlCrFe2Ni2 alloy with excellent mechanical properties. Mater. Lett. 169, 62–64 (2016).",
+      "journal-title": "Mater. Lett."
+    },
+    {
+      "key": "542_CR40",
+      "doi-asserted-by": "publisher",
+      "first-page": "275",
+      "DOI": "10.3389/fmats.2020.00275",
+      "volume": "7",
+      "author": "VR Molina",
+      "year": "2020",
+      "unstructured": "Molina, V. R., Weisheit, A., Gein, S., Hecht, U. & Vogiatzief, D. Laser metal deposition of ultra-fine duplex AlCrFe2Ni2-based high-entropy alloy. Front. Mater. 7, 275 (2020).",
+      "journal-title": "Front. Mater."
+    },
+    {
+      "key": "542_CR41",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jallcom.2021.158892",
+      "volume": "865",
+      "author": "L Guo",
+      "year": "2021",
+      "unstructured": "Guo, L. et al. Effects of elemental segregation and scanning strategy on the mechanical properties and hot cracking of a selective laser melted FeCoCrNiMn-(N,Si) high entropy alloy. J. Alloy. Compd. 865, 158892 (2021).",
+      "journal-title": "J. Alloy. Compd."
+    },
+    {
+      "key": "542_CR42",
+      "doi-asserted-by": "publisher",
+      "first-page": "129",
+      "DOI": "10.1016/j.scriptamat.2019.04.036",
+      "volume": "168",
+      "author": "Z Sun",
+      "year": "2019",
+      "unstructured": "Sun, Z. et al. Revealing hot tearing mechanism for an additively manufactured high-entropy alloy via selective laser melting. Scr. Materialia 168, 129–133 (2019).",
+      "journal-title": "Scr. Materialia"
+    },
+    {
+      "key": "542_CR43",
+      "doi-asserted-by": "publisher",
+      "first-page": "417",
+      "DOI": "10.1016/j.actamat.2020.09.023",
+      "volume": "202",
+      "author": "YT Tang",
+      "year": "2021",
+      "unstructured": "Tang, Y. T. et al. Alloys-by-design: Application to new superalloys for additive manufacturing. Acta Mater. 202, 417–436 (2021).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR44",
+      "first-page": "101337",
+      "volume": "35",
+      "author": "HY Jung",
+      "year": "2020",
+      "unstructured": "Jung, H. Y. et al. Bulk nanostructured AlCoCrFeMnNi chemically complex alloy synthesized by laser-powder bed fusion. Addit. Manuf. 35, 101337 (2020).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "542_CR45",
+      "volume-title": "Phase Transformations in Metals and Alloys",
+      "author": "DA Porter",
+      "year": "2009",
+      "unstructured": "Porter, D. A. Phase Transformations in Metals and Alloys. (CRC Press, Boca Raton, FL, 2009)."
+    },
+    {
+      "key": "542_CR46",
+      "doi-asserted-by": "publisher",
+      "first-page": "161676",
+      "DOI": "10.1016/j.jallcom.2021.161676",
+      "volume": "889",
+      "author": "Y Guo",
+      "year": "2021",
+      "unstructured": "Guo, Y. et al. Effects of electromagnetic pulse treatment on spinodal decomposed microstructure, mechanical and corrosion properties of AlCoCrFeNi high entropy alloy. J. Alloy. Compd. 889, 161676 (2021).",
+      "journal-title": "J. Alloy. Compd."
+    },
+    {
+      "key": "542_CR47",
+      "doi-asserted-by": "publisher",
+      "first-page": "62",
+      "DOI": "10.1038/s41586-022-04914-8",
+      "volume": "608",
+      "author": "J Ren",
+      "year": "2022",
+      "unstructured": "Ren, J. et al. Strong yet ductile nanolamellar high-entropy alloys by additive manufacturing. Nature 608, 62–68 (2022).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "542_CR48",
+      "doi-asserted-by": "publisher",
+      "first-page": "eabf3039",
+      "DOI": "10.1126/sciadv.abf3039",
+      "volume": "7",
+      "author": "T Xin",
+      "year": "2021",
+      "unstructured": "Xin, T. et al. Ultrahigh specific strength in a magnesium alloy strengthened by spinodal decomposition. Sci. Adv. 7, eabf3039 (2021).",
+      "journal-title": "Sci. Adv."
+    },
+    {
+      "key": "542_CR49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ijmachtools.2023.104072",
+      "volume": "192",
+      "author": "W Fan",
+      "year": "2023",
+      "unstructured": "Fan, W. et al. Partially melted powder in laser based directed energy deposition: Formation mechanism and its influence on microstructure. Int. J. Mach. Tools Manuf. 192, 104072 (2023).",
+      "journal-title": "Int. J. Mach. Tools Manuf."
+    },
+    {
+      "key": "542_CR50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ijmachtools.2023.104031",
+      "volume": "189",
+      "author": "G Dai",
+      "year": "2023",
+      "unstructured": "Dai, G. et al. Grain refinement and columnar-to-equiaxed transition of Ti6Al4V during additive manufacturing via different laser oscillations. Int. J. Mach. Tools Manuf. 189, 104031 (2023).",
+      "journal-title": "Int. J. Mach. Tools Manuf."
+    },
+    {
+      "key": "542_CR51",
+      "doi-asserted-by": "publisher",
+      "first-page": "91",
+      "DOI": "10.1038/s41586-019-1783-1",
+      "volume": "576",
+      "author": "D Zhang",
+      "year": "2019",
+      "unstructured": "Zhang, D. et al. Additive manufacturing of ultrafine-grained high-strength titanium alloys. Nature 576, 91–95 (2019).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "542_CR52",
+      "doi-asserted-by": "publisher",
+      "first-page": "35",
+      "DOI": "10.1179/imr.1989.34.1.35",
+      "volume": "34",
+      "author": "PL Harrison",
+      "year": "1989",
+      "unstructured": "Harrison, P. L. & Farrar, R. A. Application of continuous cooling transformation diagrams for welding of steels. Int. Mater. Rev. 34, 35–51 (1989).",
+      "journal-title": "Int. Mater. Rev."
+    },
+    {
+      "key": "542_CR53",
+      "doi-asserted-by": "publisher",
+      "first-page": "1679",
+      "DOI": "10.1007/s11661-021-06162-3",
+      "volume": "52",
+      "author": "JP Panda",
+      "year": "2021",
+      "unstructured": "Panda, J. P. et al. Studies on kinetics of BCC to FCC phase transformation in AlCoCrFeNi equiatomic high entropy alloy. Met. Mater. Trans. A 52, 1679–1688 (2021).",
+      "journal-title": "Met. Mater. Trans. A"
+    },
+    {
+      "key": "542_CR54",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Markov, I. V. Crystal growth for beginners: fundamentals of nucleation, crystal growth and epitaxy. (World Scientific, New Jersey, 2016).",
+      "DOI": "10.1142/10127"
+    },
+    {
+      "key": "542_CR55",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/adem.202300164",
+      "volume": "25",
+      "author": "J Charkhchian",
+      "year": "2023",
+      "unstructured": "Charkhchian, J. et al. Spinodal Decomposition of B2‐phase and Formation of Cr‐Rich Nano‐precipitates in AlCoCrFeNi2.1 Eutectic High‐Entropy Alloy. Adv. Eng. Mater. 25, 2300164 (2023).",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "542_CR56",
+      "doi-asserted-by": "publisher",
+      "first-page": "112508",
+      "DOI": "10.1016/j.matdes.2023.112508",
+      "volume": "236",
+      "author": "K Bai",
+      "year": "2023",
+      "unstructured": "Bai, K. et al. Unexpected spinodal decomposition in as-cast eutectic high entropy alloy Al30Co10Cr30Fe15Ni15. Mater. Des. 236, 112508 (2023).",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "542_CR57",
+      "doi-asserted-by": "publisher",
+      "first-page": "125",
+      "DOI": "10.1016/j.actamat.2016.11.039",
+      "volume": "125",
+      "author": "A Vilalta-Clemente",
+      "year": "2017",
+      "unstructured": "Vilalta-Clemente, A. et al. Cross-correlation based high resolution electron backscatter diffraction and electron channelling contrast imaging for strain mapping and dislocation distributions in InAlN thin films. Acta Mater. 125, 125–135 (2017).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR58",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.msea.2019.138056",
+      "volume": "761",
+      "author": "S Guan",
+      "year": "2019",
+      "unstructured": "Guan, S. et al. Additive manufacturing of fine-grained and dislocation-populated CrMnFeCoNi high entropy alloy by laser engineered net shaping. Mater. Sci. Eng. A 761, 138056 (2019).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "542_CR59",
+      "doi-asserted-by": "publisher",
+      "first-page": "117426",
+      "DOI": "10.1016/j.actamat.2021.117426",
+      "volume": "221",
+      "author": "JM Park",
+      "year": "2021",
+      "unstructured": "Park, J. M. et al. Nano-scale heterogeneity-driven metastability engineering in ferrous medium-entropy alloy induced by additive manufacturing. Acta Mater. 221, 117426 (2021).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR60",
+      "doi-asserted-by": "publisher",
+      "first-page": "82",
+      "DOI": "10.1016/j.ultramic.2012.01.004",
+      "volume": "114",
+      "author": "TB Britton",
+      "year": "2012",
+      "unstructured": "Britton, T. B. & Wilkinson, A. J. High resolution electron backscatter diffraction measurements of elastic strain variations in the presence of larger lattice rotations. Ultramicroscopy 114, 82–95 (2012).",
+      "journal-title": "Ultramicroscopy"
+    },
+    {
+      "key": "542_CR61",
+      "doi-asserted-by": "publisher",
+      "first-page": "403",
+      "DOI": "10.1016/j.actamat.2016.06.022",
+      "volume": "115",
+      "author": "W Yan",
+      "year": "2016",
+      "unstructured": "Yan, W. Multi-scale modeling of electron beam melting of functionally graded materials. Acta Mater. 115, 403–412 (2016).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "542_CR62",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.msea.2021.141607",
+      "volume": "821",
+      "author": "Q Fan",
+      "year": "2021",
+      "unstructured": "Fan, Q. et al. Ultrasonic induces grain refinement in gas tungsten arc cladding AlCoCrFeNi high-entropy alloy coatings. Mater. Sci. Eng. A 821, 141607 (2021).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "542_CR63",
+      "doi-asserted-by": "publisher",
+      "first-page": "2566",
+      "DOI": "10.1007/s10853-018-2943-7",
+      "volume": "54",
+      "author": "Z Wen",
+      "year": "2019",
+      "unstructured": "Wen, Z. et al. Computation of stability, elasticity and thermodynamics in equiatomic AlCrFeNi medium-entropy alloys. J. Mater. Sci. 54, 2566–2576 (2019).",
+      "journal-title": "J. Mater. Sci."
+    },
+    {
+      "key": "542_CR64",
+      "doi-asserted-by": "publisher",
+      "first-page": "80",
+      "DOI": "10.1016/j.vacuum.2017.07.026",
+      "volume": "144",
+      "author": "Y Sui",
+      "year": "2017",
+      "unstructured": "Sui, Y. et al. Microstructures and electrothermal properties of AlxCrFeNi multi-component alloys. Vacuum 144, 80–85 (2017).",
+      "journal-title": "Vacuum"
+    }
+  ],
+  "container-title": [
+    "Communications Materials"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.nature.com/articles/s43246-024-00542-z.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s43246-024-00542-z",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s43246-024-00542-z.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        6,
+        18
+      ]
+    ],
+    "date-time": "2024-06-18T11:15:57Z",
+    "timestamp": 1718709357000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.nature.com/articles/s43246-024-00542-z"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        6,
+        18
+      ]
+    ]
+  },
+  "references-count": 64,
+  "journal-issue": {
+    "issue": "1",
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "542"
+  ],
+  "URL": "https://doi.org/10.1038/s43246-024-00542-z",
+  "relation": {},
+  "ISSN": [
+    "2662-4443"
+  ],
+  "issn-type": [
+    {
+      "value": "2662-4443",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        6,
+        18
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "20 November 2023",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "5 June 2024",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "18 June 2024",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "The authors declare no competing interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Competing interests"
+      }
+    }
+  ],
+  "article-number": "101"
+}

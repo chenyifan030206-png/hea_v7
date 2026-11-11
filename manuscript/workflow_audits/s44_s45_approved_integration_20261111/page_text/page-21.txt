@@ -1,0 +1,88 @@
+[56] Z. An, S. Mao, Y. Liu, L. Yang, A. Vayyala, X. Wei,
+C. Liu, C. Shi, H. Jin, C. Liu, J. Zhang, Z. Zhang,
+X. Han, Inherent and multiple strain hardening im-
+parting synergistic ultrahigh strength and ductility
+in a low stacking faulted heterogeneous high-entropy
+alloy, Acta Materialia 243 (2023) 118516. doi:10.
+1016/j.actamat.2022.118516.
+[57] B. Guo, D. Cui, Q. Wu, Y. Ma, D. Wei,
+K. L. S. R, Y. Zhang, C. Xu, Z. Wang, J. Li,
+X. Lin, J. Wang, X. li Wang, F. He, Segregation-
+dislocation self-organized structures ductilize a work-
+hardened medium entropy alloy, Nature Commu-
+nications 16 (1) (2025) 1475. doi:10.1038/
+s41467-025-56710-3 .
+[58] N. Ren, J. Li, R. Zhang, C. Panwisawas, M. Xia,
+H. Dong, J. Li, Solute trapping and non-equilibrium
+microstructure during rapid solidification of addi-
+tive manufacturing, Nature Communications 14 (1)
+(2023) 7990. doi:10.1038/s41467-023-43563-x .
+[59] S. Guo, C. Ng, J. Lu, C. T. Liu, Effect of valence
+electron concentration on stability of fcc or bcc phase
+in high entropy alloys, Journal of Applied Physics
+109 (10) (2011) 103505. doi:10.1063/1.3587228.
+[60] D. Khatamsaz, B. Vela, P. Singh, D. D. Johnson,
+D. Allaire, R. Arróyave, Bayesian optimization with
+active learning of design constraints using an entropy-
+based approach, npj Computational Materials 9 (1)
+(2023) 49. doi:10.1038/s41524-023-01006-7 .
+[61] M. Greenacre, Compositional data analy-
+sis, Annual Review of Statistics and Its
+Application 8 (1) (2021) 271–299. doi:
+10.1146/annurev-statistics-042720-124436 .
+[62] F. Moitzi, L. Romaner, A. V. Ruban, M. Hodapp,
+O. E. Peil, Ab initio framework for deciphering trade-
+off relationships in multi-component alloys, npj Com-
+putational Materials 10 (2024) 152. doi:10.1038/
+s41524-024-01342-2 .
+[63] K. Li, B. DeCost, K. Choudhary, M. Green-
+wood, J. Hattrick-Simpers, A critical examination
+of robustness and generalizability of machine learn-
+ing prediction of materials properties, npj Com-
+putational Materials 9 (2023) 55. doi:10.1038/
+s41524-023-01012-9 .
+[64] C. Wen, Y. Zhang, C. Wang, H. Huang, Y. Wu,
+T. Lookman, Y. Su, Machine-learning-assisted com-
+positional design of refractory high-entropy alloys
+with optimal strength and ductility, Engineering 46
+(2025) 214–223. doi:10.1016/j.eng.2023.11.026.
+[65] W. Liao, R. Yuan, X. Xue, J. Wang, J. Li,
+T. Lookman, Unsupervised learning-aided extrapola-
+tion for accelerated design of superalloys, npj Com-
+putational Materials 10 (2024) 171. doi:10.1038/
+s41524-024-01358-8 .
+[66] P. Gao, H. Hu, J. Xu, Y. You, T. Qi, L. Zhang,
+W. Cai, L. Cao, J. Li, Tailored microstructure and
+mechanical properties of AlCoCrFeNi2.1 eutectic high-
+entropy alloy fabricated by laser-directed energy de-
+position with different energy densities, Journal of
+Materials Research and Technology 39 (2025) 4246–
+4261. doi:10.1016/j.jmrt.2025.10.074.
+[67] L. Huang, Y. Sun, A. Amar, C. Wu, X. Liu, G. Le,
+X. Wang, J. Wu, K. Li, C. Jiang, J. Li, Microstructure
+evolution and mechanical properties of Al xCoCrFeNi
+high-entropy alloys by laser melting deposition, Vac-
+uum 183 (2021) 109875. doi:10.1016/j.vacuum.
+2020.109875.
+[68] X. Song, W. Zhang, Z. Liu, Y. Zhang, Microstruc-
+tures and cracking behaviors of AlCoCrFeNiTi 0.2
+high-entropy alloy fabricated by laser powder bed fu-
+sion, Journal of Alloys and Compounds 1031 (2025)
+180999. doi:10.1016/j.jallcom.2025.180999.
+[69] S. Mooraj, X. Dong, S. Zhang, Y. Zhang, J. Ren,
+S. Guan, C. Li, R. Naorem, N. Argibay, W. Chen,
+W. Yan, D. Raabe, Z. Sun, W. Chen, Crack miti-
+gation in additively manufactured AlCrFe 2Ni2 high-
+entropy alloys through engineering phase transforma-
+tion pathway, Communications Materials 5 (2024)
+101. doi:10.1038/s43246-024-00542-z .
+[70] D. Lin, L. Xu, X. Li, H. Jing, G. Qin, H. Pang, F. Mi-
+nami, A Si-containing FeCoCrNi high-entropy alloy
+with high strength and ductility synthesized in situ
+via selective laser melting, Additive Manufacturing 35
+(2020) 101340. doi:10.1016/j.addma.2020.101340.
+[71] X. Fan, R. Qu, Z. Zhang, Relation Between Strength
+and Hardness of High-Entropy Alloys, Acta Metal-
+lurgica Sinica (English Letters) 34 (2021) 1461–1482.
+doi:10.1007/s40195-021-01252-y .
+19
