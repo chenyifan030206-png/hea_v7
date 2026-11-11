@@ -1,5 +1,14 @@
 # HEA_v7 Project Handoff Log
 
+## S4.4 table spacing - 2026-11-10
+
+- Read live GitHub root/manuscript README rules at approved PR43 commit `86d5bd7264d006a8c25f088df772b0a1d92bfecc` before editing. Increased screening-role column from 0.17 to 0.24 textwidth so the flexible composition column narrows, Pareto rank shifts left and the C role can remain on one line. Uniform arraystretch, font, caption/label, all row values and scientific prose retained. Audit and source/PDF backups: `manuscript/workflow_audits/s44_table_column_spacing_20261110/`. Actual build and page QA recorded there. No scientific artifacts modified.
+
+## Chapter 4 accidental-overwrite recovery - 2026-11-10
+
+- Author reported replacing Chapter 4 with an older file. Compared current official Results source against approved PR43 commit `86d5bd7264d006a8c25f088df772b0a1d92bfecc`; 4.2-4.4 had reverted, while 4.1 and 4.5-4.7 were identical. Restored the exact approved Chapter 4 text, including the English S4.4 heading and `以4项任务的平均值表征响应水平。` No new prose or numerical changes.
+- Live GitHub README/manuscript README/AGENTS read before restoration. Overwritten local source and existing PDF preserved in audit `manuscript/workflow_audits/ch4_accidental_overwrite_recovery_20261110/`. Actual build and protection checks are recorded there. No model, score/rank, SHAP, image, bibliography or raw experimental changes; no merge/reset/checkout. Remote approved Chapter 4 was already correct and did not require restoration.
+
 ## Author follow-up - 2026-11-10
 
 - Read live GitHub root README, manuscript README and AGENTS at PR43 head `3bb026dd0b7be6848565f9775715dd2dfaf06215` before manuscript editing. Future manuscript edits must re-read current GitHub README workflow rules; all active manuscript headings remain English. Rules recorded in `manuscript/README.md`.
