@@ -1,0 +1,5 @@
+alloy,old_PPT_mean,new_author_figure_mean,new_author_figure_SD,delta_new_minus_old,decision
+A,376.77,376.77,8.98,0.0,Current figure values for review; never substitute old PPT values; raw point provenance remains separate gate
+B,472.6,472.6,3.19,0.0,Current figure values for review; never substitute old PPT values; raw point provenance remains separate gate
+C,399.92,402.54,24.15,2.6200000000000045,Current figure values for review; never substitute old PPT values; raw point provenance remains separate gate
+D,288.44,311.58,16.82,23.139999999999986,Current figure values for review; never substitute old PPT values; raw point provenance remains separate gate

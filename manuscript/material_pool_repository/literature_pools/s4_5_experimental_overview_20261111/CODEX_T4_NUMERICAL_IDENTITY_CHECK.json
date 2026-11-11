@@ -1,0 +1,27 @@
+{
+  "existing_v2_rows": 531195,
+  "nominal_candidates": 75885,
+  "frozen_ranked_candidates": 75885,
+  "max_abs_risk_formula_difference": 9.974659986866641e-17,
+  "max_abs_nominal_risk_copy_difference": 0.0,
+  "max_abs_T4_rank_identity_difference": 1.1102230246251565e-16,
+  "phase_risk_coefficients": {
+    "B2": 0.45,
+    "Laves": 0.35,
+    "Sigma": 0.2
+  },
+  "BCC_in_risk_formula": false,
+  "rank_formula": "1 - pandas.Series.rank(method=average,pct=True)",
+  "normalization_population": "75885 nominal candidates in frozen final score release",
+  "rankings": {
+    "T1": "B>C>A>D",
+    "current_figure_HV_mean": "B>C>A>D",
+    "T2": "C>B>A>D",
+    "Rp02_MPa": "A>B>C>D",
+    "UTS_MPa": "A>C>B>D",
+    "T3": "D>A>C>B",
+    "EL_total_pct": "D>A>C>B"
+  },
+  "generator_executed": false,
+  "new_predictions_or_scores_written": false
+}

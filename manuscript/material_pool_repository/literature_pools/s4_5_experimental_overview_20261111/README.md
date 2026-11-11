@@ -1,6 +1,6 @@
 # HEA_v7 4.5 实验验证概述：独立论证与文献池（2026-11-11）
 
-状态：**初始研究入库，待 Codex 扩充/逐篇审核，未获准引入正式正文。**
+状态：**初始研究保留；2026-11-11 Codex扩充与独立审核已形成池内结果，待ChatGPT复核，未获准引入正式正文。**
 
 ## 当前唯一正文安排
 
@@ -24,3 +24,13 @@
 ## 工作阶段和不可更改事项
 
 先完成“初池 → GitHub → Codex 扩充/审核 → GitHub PR → ChatGPT 独立复核 → 按 Skill 写 4.5 正文”的全流程。此提交为阅读材料/证据笔记，无论文主稿修改。不得加入 L1₂ 机制、未经证实的单相 FCC、B2 导致 B 早断或从 T4 反推出相分数。无源数据的T4“权重0.9”不得写入正文或图注。
+
+## Codex审核结果（2026-11-11）
+
+- 原7篇初池及四份规划/指令文件保留；新增6篇、共13个唯一DOI完成身份核实，7篇达到相关全文/主图表核实，6篇仍是摘要/出版社片段。请勿把身份核实数量当全文核实或正式采用数量。
+- 优先读 `CODEX_CLAIM_FIGURE_EVIDENCE.md`、`CODEX_DEDUP_AND_T4_SOURCE_AUDIT.md`、`CODEX_451_PARAGRAPH_GATE.md`、`CODEX_OPEN_ISSUES.md`。
+- 完整逐篇表：`CODEX_VERIFIED_LITERATURE_POOL.csv`；单句对证据：`CODEX_SENTENCE_TO_SOURCE_REVIEW.csv`；前文去重：`CODEX_DUPLICATION_AUDIT.csv`。
+- 初池“Li2025”第一作者实际为Wei Yang。T4内部风险项实际为B2/Laves/Sigma的0.45/0.35/0.20组合，再作反向百分位；不含BCC独立惩罚，不是FCC占比。
+- 图面新C/D硬度已核；原十点追溯仍有缺口。A原01–10号登记块与当前汇总值相符，但不能只靠算术替代中间层位置确认。江西拉伸已对账；T1/T3同序仅是四组成分次序对照，不能写绝对精度。
+- 正式Fig9包装仍是旧单热图图注，本轮不修正；4.4截断与4.5图文同步须另经作者批准。正文标题继续英文，4.5.1–4.5.4只是内部规划，不生成三级标题。
+- 不改正式主稿/BibTeX/PDF/图件/数据；全文缓存、Skill及原始材料的本地阅读副本不上传。原始科学文件935项和Git HEAD/index保护检查见 `CODEX_PROTECTED_ARTIFACT_CHECK.json`。所有新增研究文件仅在本目录提交，PR46保持Draft未合并。
