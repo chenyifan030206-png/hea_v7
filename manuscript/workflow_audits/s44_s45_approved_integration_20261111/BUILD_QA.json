@@ -1,0 +1,33 @@
+{
+  "command": "latexmk -xelatex -interaction=nonstopmode -file-line-error -halt-on-error main_elsevier.tex",
+  "exit_code": 0,
+  "pages": 21,
+  "previous_pages": 20,
+  "warning_counts": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 17,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "previous_warning_counts": {
+    "fatal": 0,
+    "undefined_citations": 0,
+    "undefined_references": 0,
+    "duplicate_labels": 0,
+    "overfull_hbox": 0,
+    "underfull_hbox": 18,
+    "overfull_vbox": 2,
+    "missing_characters": 0
+  },
+  "bib_entries": 128,
+  "cited_references": 71,
+  "pdf_sha256": "df13eb679e83428bb864d9a18c842d47bcdd462340b8507125e60dadf27cd355",
+  "protected_S41_S43_identical": true,
+  "table5_bytes_identical": true,
+  "author_seven_paragraphs_exact": true,
+  "temporary_jobname": false
+}

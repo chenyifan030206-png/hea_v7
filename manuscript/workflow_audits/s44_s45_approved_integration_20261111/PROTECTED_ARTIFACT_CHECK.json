@@ -1,0 +1,38 @@
+{
+  "files_checked": 935,
+  "unchanged": 921,
+  "authorized_modified": [
+    "manuscript/latex/bib/references.bib",
+    "manuscript/latex/figures/fig9/fig9.tex",
+    "manuscript/latex/main_elsevier.aux",
+    "manuscript/latex/main_elsevier.bbl",
+    "manuscript/latex/main_elsevier.blg",
+    "manuscript/latex/main_elsevier.fdb_latexmk",
+    "manuscript/latex/main_elsevier.fls",
+    "manuscript/latex/main_elsevier.log",
+    "manuscript/latex/main_elsevier.out",
+    "manuscript/latex/main_elsevier.pdf",
+    "manuscript/latex/main_elsevier.synctex.gz",
+    "manuscript/latex/main_elsevier.xdv",
+    "manuscript/latex/sections/04_results_discussion.tex"
+  ],
+  "external_changes": [
+    {
+      "path": "manuscript/latex/figures/fig9/fig9.psd",
+      "before": "7e707cefec7749495ac1e324fb9d8e2e38f0bafaa1470448558c5c646c478f12",
+      "after": "5d9951dc3f6c3bbdb9d032842522e3d76fd10e28baf1609d547e63c996af510f",
+      "unchanged": false,
+      "authorized": false,
+      "external_edit_observed": true
+    }
+  ],
+  "unauthorized_agent_modified": [],
+  "original_HEAD_unchanged": true,
+  "original_index_unchanged": true,
+  "fig9_PNG_unchanged": true,
+  "PSD_never_written_or_published_by_agent": true,
+  "models_loaded": false,
+  "models_trained": false,
+  "SHAP_recomputed": false,
+  "rankings_recomputed": false
+}

@@ -1,0 +1,813 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        29
+      ]
+    ],
+    "date-time": "2026-10-29T23:45:19Z",
+    "timestamp": 1793317519085,
+    "version": "4.5.0"
+  },
+  "reference-count": 34,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+    }
+  ],
+  "funder": [
+    {
+      "name": "CAEP Foundation",
+      "award": [
+        "CX2019020"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "CX2019020"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CAEP Foundation",
+      "award": [
+        "YZJJLX2019010"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "YZJJLX2019010"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "National MCF Energy R&D Program",
+      "award": [
+        "2018YFE0312400"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2018YFE0312400"
+          ]
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Vacuum"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2021,
+        1
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.vacuum.2020.109875",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2020,
+        10,
+        24
+      ]
+    ],
+    "date-time": "2020-10-24T02:04:40Z",
+    "timestamp": 1603505080000
+  },
+  "page": "109875",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 104,
+  "special_numbering": "C",
+  "title": [
+    "Microstructure evolution and mechanical properties of Al CoCrFeNi high-entropy alloys by laser melting deposition"
+  ],
+  "prefix": "10.1016",
+  "volume": "183",
+  "author": [
+    {
+      "given": "Liufei",
+      "family": "Huang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yaoning",
+      "family": "Sun",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Abdukadir",
+      "family": "Amar",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Changgui",
+      "family": "Wu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xue",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Guomin",
+      "family": "Le",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiaoying",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jian",
+      "family": "Wu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kun",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chunli",
+      "family": "Jiang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jinfeng",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib1",
+      "doi-asserted-by": "crossref",
+      "first-page": "397",
+      "DOI": "10.1016/j.jmst.2014.09.011",
+      "article-title": "Mechanical properties improvement of AlCrFeNi2Ti0.5 high entropy alloy through annealing design and its relationship with its particle-reinforced microstructures",
+      "volume": "31",
+      "author": "Jiang",
+      "year": "2015",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib2",
+      "doi-asserted-by": "crossref",
+      "first-page": "143",
+      "DOI": "10.1016/j.vacuum.2018.12.009",
+      "article-title": "The effect of Al content on microstructures and comprehensive properties in AlxCoCrCuFeNi high entropy alloys",
+      "volume": "161",
+      "author": "Liu",
+      "year": "2019",
+      "journal-title": "Vacuum"
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib3",
+      "doi-asserted-by": "crossref",
+      "first-page": "6200",
+      "DOI": "10.1038/srep06200",
+      "article-title": "A promising new class of high-temperature alloys: eutectic high-entropy alloys",
+      "volume": "4",
+      "author": "Lu",
+      "year": "2014",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib4",
+      "doi-asserted-by": "crossref",
+      "first-page": "5158",
+      "DOI": "10.1007/s10853-010-4246-5",
+      "article-title": "Hot consolidation and mechanical properties of nanocrystalline equiatomic AlFeTiCrZnCu high entropy alloy after mechanical alloying",
+      "volume": "45",
+      "author": "Varalakshmi",
+      "year": "2010",
+      "journal-title": "J. Mater. Sci."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib5",
+      "doi-asserted-by": "crossref",
+      "first-page": "263",
+      "DOI": "10.1016/j.vacuum.2019.01.053",
+      "article-title": "Influence of Al content on high temperature oxidation behavior of AlxCoCrFeNiTi0.5 high entropy alloys",
+      "volume": "163",
+      "author": "Wang",
+      "year": "2019",
+      "journal-title": "Vacuum"
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib6",
+      "doi-asserted-by": "crossref",
+      "first-page": "143",
+      "DOI": "10.1016/j.actamat.2016.11.016",
+      "article-title": "Directly cast bulk eutectic and near-eutectic high entropy alloys with balanced strength and ductility in a wide temperature range",
+      "volume": "124",
+      "author": "Lu",
+      "year": "2017",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib7",
+      "doi-asserted-by": "crossref",
+      "first-page": "213",
+      "DOI": "10.1016/j.msea.2003.10.257",
+      "article-title": "Microstructural development in equiatomic multicomponent alloys",
+      "volume": "375–377",
+      "author": "Cantor",
+      "year": "2004",
+      "journal-title": "Mater. Sci. Eng."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib8",
+      "doi-asserted-by": "crossref",
+      "first-page": "299",
+      "DOI": "10.1002/adem.200300567",
+      "article-title": "Nanostructured high-entropy alloys with multiple principal elements: novel alloy design concepts and outcomes**",
+      "volume": "6",
+      "author": "Yeh",
+      "year": "2004",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib9",
+      "doi-asserted-by": "crossref",
+      "first-page": "74",
+      "DOI": "10.1016/j.intermet.2013.03.018",
+      "article-title": "Tensile properties of high- and medium-entropy alloys",
+      "volume": "39",
+      "author": "Gali",
+      "year": "2013",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib10",
+      "doi-asserted-by": "crossref",
+      "first-page": "11",
+      "DOI": "10.1016/j.jallcom.2013.12.210",
+      "article-title": "Effect of Mn and V on structure and mechanical properties of high-entropy alloys based on CoCrFeNi system",
+      "volume": "591",
+      "author": "Salishchev",
+      "year": "2014",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib11",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.intermet.2015.01.004",
+      "article-title": "Effects of Nb additions on the microstructure and mechanical property of CoCrFeNi high-entropy alloys",
+      "volume": "60",
+      "author": "Liu",
+      "year": "2015",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib12",
+      "doi-asserted-by": "crossref",
+      "first-page": "43",
+      "DOI": "10.1016/j.matchemphys.2017.05.056",
+      "article-title": "Effects of Ta addition on the microstructures and mechanical properties of CoCrFeNi high entropy alloy",
+      "volume": "210",
+      "author": "Jiang",
+      "year": "2018",
+      "journal-title": "Mater. Chem. Phys."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib13",
+      "doi-asserted-by": "crossref",
+      "first-page": "108837",
+      "DOI": "10.1016/j.vacuum.2019.108837",
+      "article-title": "Effect of Al content on high temperature oxidation resistance of AlxCoCrCuFeNi high entropy alloys (x = 0, 0.5, 1, 1.5, 2)",
+      "volume": "169",
+      "author": "Liu",
+      "year": "2019",
+      "journal-title": "Vacuum"
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib14",
+      "first-page": "264",
+      "article-title": "Mechanical and corrosion properties of AlCoCrFeNi high-entropy alloy fabricated with selective electron beam melting",
+      "volume": "23",
+      "author": "Kuwabara",
+      "year": "2018",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib15",
+      "first-page": "72",
+      "article-title": "Binder jetting of the AlCoCrFeNi alloy",
+      "volume": "27",
+      "author": "Karlsson",
+      "year": "2019",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib16",
+      "first-page": "100925",
+      "article-title": "Selective laser melting of dual phase AlCrCuFeNix high entropy alloys: formability, heterogeneous microstructures and deformation mechanisms",
+      "volume": "31",
+      "author": "Luo",
+      "year": "2020",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib17",
+      "doi-asserted-by": "crossref",
+      "first-page": "387",
+      "DOI": "10.1016/j.jallcom.2018.09.235",
+      "article-title": "Microstructures and mechanical properties of CrMnFeCoNi high entropy alloys fabricated using laser metal deposition technique",
+      "volume": "773",
+      "author": "Xiang",
+      "year": "2019",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib18",
+      "doi-asserted-by": "crossref",
+      "first-page": "412",
+      "DOI": "10.1016/j.msea.2018.11.110",
+      "article-title": "Effects of process parameters on microstructures and tensile properties of laser melting deposited CrMnFeCoNi high entropy alloys",
+      "volume": "743",
+      "author": "Xiang",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib19",
+      "doi-asserted-by": "crossref",
+      "first-page": "162",
+      "DOI": "10.1016/j.intermet.2019.04.005",
+      "article-title": "Additive manufacturing of high-strength CrMnFeCoNi-based high entropy alloys with TiC addition",
+      "volume": "109",
+      "author": "Amar",
+      "year": "2019",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib20",
+      "doi-asserted-by": "crossref",
+      "first-page": "2430",
+      "DOI": "10.1016/j.jmst.2019.05.062",
+      "article-title": "Additive manufacturing of high-strength CrMnFeCoNi high-entropy alloys-based composites with WC addition",
+      "volume": "35",
+      "author": "Li",
+      "year": "2019",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib21",
+      "doi-asserted-by": "crossref",
+      "first-page": "206",
+      "DOI": "10.1016/j.actamat.2017.03.066",
+      "article-title": "Secondary phases in AlxCoCrFeNi high-entropy alloys: an in-situ TEM heating study and thermodynamic appraisal",
+      "volume": "131",
+      "author": "Rao",
+      "year": "2017",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib22",
+      "doi-asserted-by": "crossref",
+      "first-page": "425",
+      "DOI": "10.1016/j.matdes.2016.07.073",
+      "article-title": "Understanding phase stability of Al-Co-Cr-Fe-Ni high entropy alloys",
+      "volume": "109",
+      "author": "Zhang",
+      "year": "2016",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib23",
+      "doi-asserted-by": "crossref",
+      "first-page": "110",
+      "DOI": "10.1016/j.intermet.2018.01.021",
+      "article-title": "Evaluation of microstructure and mechanical property variations in AlxCoCrFeNi high entropy alloys produced by a high-throughput laser deposition method",
+      "volume": "95",
+      "author": "Li",
+      "year": "2018",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib24",
+      "doi-asserted-by": "crossref",
+      "first-page": "184",
+      "DOI": "10.1016/j.msea.2015.02.072",
+      "article-title": "Comparative study of the microstructures and mechanical properties of direct laser fabricated and arc-melted AlxCoCrFeNi high entropy alloys",
+      "volume": "633",
+      "author": "Joseph",
+      "year": "2015",
+      "journal-title": "Mater. Sci. Eng."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib25",
+      "doi-asserted-by": "crossref",
+      "first-page": "59",
+      "DOI": "10.1016/j.msea.2018.07.036",
+      "article-title": "Effect of hot isostatic pressing on the microstructure and mechanical properties of additive manufactured AlxCoCrFeNi high entropy alloys",
+      "volume": "733",
+      "author": "Joseph",
+      "year": "2018",
+      "journal-title": "Mater. Sci. Eng."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib26",
+      "series-title": "Tensile Testing",
+      "year": "2004"
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib27",
+      "doi-asserted-by": "crossref",
+      "first-page": "44",
+      "DOI": "10.1016/j.intermet.2012.03.005",
+      "article-title": "Effects of Al addition on the microstructure and mechanical property of AlxCoCrFeNi high-entropy alloys",
+      "volume": "26",
+      "author": "R Wang",
+      "year": "2012",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib28",
+      "doi-asserted-by": "crossref",
+      "first-page": "885",
+      "DOI": "10.1016/j.jallcom.2017.08.067",
+      "article-title": "Understanding the mechanical behaviour and the large strength/ductility differences between FCC and BCC AlxCoCrFeNi high entropy alloys",
+      "volume": "726",
+      "author": "Joseph",
+      "year": "2017",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib29",
+      "doi-asserted-by": "crossref",
+      "first-page": "107910",
+      "DOI": "10.1016/j.matdes.2019.107910",
+      "article-title": "Ultrafine-grained dual phase Al0.45CoCrFeNi high-entropy alloys",
+      "volume": "180",
+      "author": "Hou",
+      "year": "2019",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib30",
+      "doi-asserted-by": "crossref",
+      "first-page": "110098",
+      "DOI": "10.1016/j.matchar.2019.110098",
+      "article-title": "Effect of phase transformation on densification kinetics and properties of spark plasma sintered Al0.7CoCrFeNi high-entropy alloy",
+      "volume": "160",
+      "author": "Xie",
+      "year": "2020",
+      "journal-title": "Mater. Char."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib31",
+      "doi-asserted-by": "crossref",
+      "first-page": "534",
+      "DOI": "10.1002/adem.200700240",
+      "article-title": "Solid-solution phase formation rules for multi-component alloys",
+      "volume": "10",
+      "author": "Zhang",
+      "year": "2008",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib32",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1063/1.3587228",
+      "article-title": "Effect of valence electron concentration on stability of fcc or bcc phase in high entropy alloys",
+      "volume": "109",
+      "author": "Guo",
+      "year": "2011",
+      "journal-title": "J. Appl. Phys."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib33",
+      "doi-asserted-by": "crossref",
+      "first-page": "433",
+      "DOI": "10.1016/S1002-0071(12)60080-X",
+      "article-title": "Phase stability in high entropy alloys: formation of solid-solution phase or amorphous phase",
+      "volume": "21",
+      "author": "Guo",
+      "year": "2011",
+      "journal-title": "Prog. Nat. Sci-Ma."
+    },
+    {
+      "key": "10.1016/j.vacuum.2020.109875_bib34",
+      "doi-asserted-by": "crossref",
+      "first-page": "30",
+      "DOI": "10.1016/j.scriptamat.2016.10.023",
+      "article-title": "Tension/compression asymmetry in additive manufactured face centered cubic high entropy alloy",
+      "volume": "129",
+      "author": "Joseph",
+      "year": "2017",
+      "journal-title": "Scripta Mater."
+    }
+  ],
+  "container-title": [
+    "Vacuum"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0042207X20307363?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0042207X20307363?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        9,
+        22
+      ]
+    ],
+    "date-time": "2025-09-22T22:24:58Z",
+    "timestamp": 1758579898000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0042207X20307363"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2021,
+        1
+      ]
+    ]
+  },
+  "references-count": 34,
+  "alternative-id": [
+    "S0042207X20307363"
+  ],
+  "URL": "https://doi.org/10.1016/j.vacuum.2020.109875",
+  "relation": {},
+  "ISSN": [
+    "0042-207X"
+  ],
+  "issn-type": [
+    {
+      "value": "0042-207X",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2021,
+        1
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Microstructure evolution and mechanical properties of AlxCoCrFeNi high-entropy alloys by laser melting deposition",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Vacuum",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.vacuum.2020.109875",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2020 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "109875"
+}

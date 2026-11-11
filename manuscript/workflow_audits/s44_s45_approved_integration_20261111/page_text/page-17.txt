@@ -1,0 +1,50 @@
+Fig. 9. Multi-objective screening scores and experimental validation of the four laser-clad alloys A–D. (a) Screening evidence scores for
+hardness benefit ( T1), strength threshold ( T2), ductility safety ( T3), phase compatibility ( T4), and applicability-domain support ( T5). (b)
+Microhardness of the middle-layer regions, expressed as mean ± standard deviation from ten indentations per alloy (HV0.2). (c) Room-
+temperature engineering stress–strain curves with yield-strength details, ultimate tensile strengths, and total elongations. (d) XRD patterns
+showing the principal FCC-type (111), (200), and (220) reflections.
+图 9(c) 展示了四组合金的室温工程应力–应变曲线。A
+的屈服强度为 665.19 MPa ，抗拉强度达到 1040.35 MPa ，
+为四组最高， 同时保持了26.61% 的总延伸率。B 的屈服强
+度与 A 接近， 为646.16 MPa， 但拉伸曲线在较小应变下便
+终止，抗拉强度仅为 740.93 MPa ，总延伸率为 0.60%。C
+的屈服强度降至 578.10 MPa， 随后仍能持续承载至896.69
+MPa，总延伸率提高至 8.69%。D 则表现出较低的屈服强
+度 （384.23 MPa） 和抗拉强度 （717.86 MPa） ， 但其总延伸
+率达到 42.83%， 具有四组中最大的塑性变形范围。 实测延
+伸率遵循 D>A>C>B 的顺序，与 T3 完全一致。值得关注
+的是，硬度最高的 B 并未获得最高的抗拉强度，而 A 在
+硬度低于 B/C 的情况下仍表现出较高的强度和塑性，说
+明局部压入阻力与宏观拉伸承载能力之间存在不同的响应
+规律。
+强度相关筛选指标与实验结果之间也存在一定差异。T2
+按 C>B>A>D 排列，而实测屈服强度和抗拉强度分别遵
+循 A>B>C>D 和 A>C>B>D 的顺序。 特别是A， 其T2 低
+于 B/C，却获得了最高的抗拉强度。这与 T2 的评价方式
+有关，该指标综合了模型对高屈服强度和高抗拉强度阈值
+的支持程度，而实际拉伸性能还受到屈服后持续承载及最
+终失效过程的影响。激光定向能量沉积合金中，不同工艺
+条件下的最高抗拉强度和最大延伸率也可能出现在不同的
+组织状态，对应的力学性能变化并不完全同步 [66]。因此，
+四组材料在拉伸曲线中表现出的不同承载过程，还需要结
+合其实际组织特征进一步分析。
+除力学响应外，四组材料的相结构也表现出共同特征。
+图 9(d) 中，A–D 均呈现 FCC 型 (111)、(200) 和 (220) 主
+要衍射特征，其中 (111) 为主要衍射峰，未观察到能够独
+立识别的 BCC/B2 强衍射峰，与其较高的相兼容性筛选
+得分相对应。在 Al–Co–Cr–Fe–Ni 基激光沉积合金中，Al
+等元素含量及凝固热史的变化能够促进 FCC 向 BCC/B2
+相关组织转变 [67]。富集的 BCC/B2 组织通常具有较高
+的局部变形阻力，但当较硬的有序相大量形成或集中分布
+于相界、晶界时，容易加剧变形不协调，使合金在强度提
+高的同时出现延性损失 [13]。在部分激光增材制造体系中，
+这类组织还表现出较高的固态开裂敏感性 [68]。相比之下，
+FCC 基体通常具有较好的室温塑性变形能力， 有利于容纳
+局部应变并缓解裂纹尖端的应力集中 [69]。
+基于上述相结构与力学性能的关系，本研究在多目标
+筛选中将 B2、Laves 和 σ 相的预测风险纳入 T4 评价，以
+降低竞争相形成对强塑性匹配可能带来的不利影响。四组
+实验合金均呈现 FCC 型主要衍射特征，说明其实际相结
+构与筛选所侧重的相兼容性方向具有较好的一致性。四组
+合金的主要 FCC 衍射特征为后续强塑性分析提供了相近
+15

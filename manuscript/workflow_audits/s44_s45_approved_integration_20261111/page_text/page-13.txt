@@ -1,0 +1,6 @@
+Fig. 6. Final out-of-fold diagnostics of the feature-optimized task-wise surrogate models. (a1) HV regression parity and residual analysis
+based on out-of-fold predictions for literature-derived HV records. (a2) HV-high precision–recall, ROC, calibration and confusion-matrix
+diagnostics. (b1,b2) UTS-high and YS-high diagnostics for strength-threshold responses. (c) EL-good diagnostics for the ductility-safety
+response. (d) Multilabel phase-risk diagnostics, including label-wise PR-AUC, label prevalence, prevalence-dependent response behaviour and
+micro-average PR/ROC performance. The panels establish the task-response layer used for downstream evidence-line construction.
+11

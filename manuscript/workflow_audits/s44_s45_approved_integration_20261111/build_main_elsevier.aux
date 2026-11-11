@@ -1,0 +1,226 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand*\HyPL@Entry[1]{}
+\HyPL@Entry{0<</S/D>>}
+\citation{Jiang2017_UltrastrongSteel}
+\citation{Li2023_Ductile2GPaSteels}
+\citation{Yeh2004_HEA,Cantor2004_Equiatomic}
+\citation{Varvenne2016_StrengtheningFCC}
+\citation{Li2019_LCOStrengthening,Chen2024_ChemicalMicrostructuralHeterogeneity}
+\citation{He2016_PrecipitationHEA,Li2016_TRIPHEA}
+\citation{Wu2022_CoCrFeNiAlTiCodoping}
+\citation{Joseph2022_AlTiWindow}
+\citation{Kaspar2023_LaserCladdedAlCoCrFeNiTi}
+\citation{Gerdt2025_AlCoCrFeNiTiLDED}
+\citation{Liu2023_DED_PBF_Microstructure}
+\citation{Chao2017_DirectLaserCladding}
+\citation{Du2021_LaserCladdingCracking}
+\citation{Wen2019_HEAML}
+\citation{Rao2022_MLHEADiscovery}
+\citation{Sohail2025_FeNiCoAlTaML}
+\citation{Liu2025_MLCladdingStrengthDuctility}
+\HyPL@Entry{2<</S/D>>}
+\Newlabel{inst1}{a}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\newlabel{sec:introduction}{{1}{1}{Introduction}{section.1}{}}
+\citation{Alvi2025_UncertaintyAwareHEA,Schultz2025_ApplicabilityDomain}
+\citation{Giles2022_RHEA}
+\citation{Gao2024_LW_RHEA}
+\citation{Zhao2025_HEAMachineLearningReview}
+\citation{Dunn2020_Matbench}
+\citation{Qi2022_HEAIntermetallicML}
+\citation{Liu2025_LaserCladPhaseML}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Multi-objective collaborative screening framework}{2}{section.2}\protected@file@percent }
+\newlabel{sec:framework}{{2}{2}{Multi-objective collaborative screening framework}{section.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Materials and Methods}{2}{section.3}\protected@file@percent }
+\newlabel{sec:materials-methods}{{3}{2}{Materials and Methods}{section.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Data curation and task definition}{2}{subsection.3.1}\protected@file@percent }
+\newlabel{subsec:data_task_definition}{{3.1}{2}{Data curation and task definition}{subsection.3.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Descriptor construction and feature subset optimization}{2}{subsection.3.2}\protected@file@percent }
+\newlabel{subsec:descriptor_feature}{{3.2}{2}{Descriptor construction and feature subset optimization}{subsection.3.2}{}}
+\citation{Zhang2020_PhaseDescriptorSelection}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Multi-objective collaborative screening and experimental validation framework for Fe--Co--Ni--Cr--Al--Ti alloys. Literature-derived HEA/MPEA data are organized into six task-wise datasets and corresponding descriptors. Task-specific surrogate models provide hardness, strength, elongation and multilabel phase responses, which are organized into four Pareto objectives ($T_1$--$T_4$) and an independent applicability-boundary evidence line ($T_5$). Pareto non-dominated sorting and reference-profile review guide the selection of four experimental alloys (A--D) from 75,885 nominal candidates. The alloys are deposited on 316L stainless steel by laser cladding and evaluated using XRD, SEM/EDS, HV0.2, room-temperature tensile testing and fracture-surface SEM. Diagrammatic XRD, EDS and tensile panels illustrate measurement types rather than measured data. HEA, high-entropy alloy; MPEA, multi-principal-element alloy; HV, Vickers hardness; YS, yield strength; UTS, ultimate tensile strength; EL, elongation; XRD, X-ray diffraction; SEM, scanning electron microscopy; EDS, energy-dispersive X-ray spectroscopy.}}{3}{figure.caption.1}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{fig:framework}{{1}{3}{Multi-objective collaborative screening and experimental validation framework for Fe--Co--Ni--Cr--Al--Ti alloys. Literature-derived HEA/MPEA data are organized into six task-wise datasets and corresponding descriptors. Task-specific surrogate models provide hardness, strength, elongation and multilabel phase responses, which are organized into four Pareto objectives ($T_1$--$T_4$) and an independent applicability-boundary evidence line ($T_5$). Pareto non-dominated sorting and reference-profile review guide the selection of four experimental alloys (A--D) from 75,885 nominal candidates. The alloys are deposited on 316L stainless steel by laser cladding and evaluated using XRD, SEM/EDS, HV0.2, room-temperature tensile testing and fracture-surface SEM. Diagrammatic XRD, EDS and tensile panels illustrate measurement types rather than measured data. HEA, high-entropy alloy; MPEA, multi-principal-element alloy; HV, Vickers hardness; YS, yield strength; UTS, ultimate tensile strength; EL, elongation; XRD, X-ray diffraction; SEM, scanning electron microscopy; EDS, energy-dispersive X-ray spectroscopy}{figure.caption.1}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Task-wise data releases and screening roles used for surrogate modelling.}}{3}{table.caption.2}\protected@file@percent }
+\newlabel{tab:task_releases}{{1}{3}{Task-wise data releases and screening roles used for surrogate modelling}{table.caption.2}{}}
+\citation{Saito2015_PrecisionRecall}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Task-adapted descriptor construction and feature subset optimization for surrogate modelling. Six modelling tasks are mapped to a shared hierarchical descriptor pool and then to task-specific frozen feature subsets. The descriptor hierarchy encodes composition descriptors, physical-property descriptors, thermodynamic descriptors, mechanism-proxy descriptors and processing/testing context descriptors. O1, task-wise descriptor table assembly from the common descriptor pool; O2, Spearman correlation pruning with \(\tau =0.95\); O3, Spearman correlation pruning with \(\tau =0.975\); O4, ExtraTrees importance ranking; O5, GA-style multi-objective pilot search considering importance rank, descriptor-group coverage and parsimony. The final boxes indicate the retained feature numbers used for each surrogate-modelling task.}}{4}{figure.caption.3}\protected@file@percent }
+\newlabel{fig:descriptor_feature}{{2}{4}{Task-adapted descriptor construction and feature subset optimization for surrogate modelling. Six modelling tasks are mapped to a shared hierarchical descriptor pool and then to task-specific frozen feature subsets. The descriptor hierarchy encodes composition descriptors, physical-property descriptors, thermodynamic descriptors, mechanism-proxy descriptors and processing/testing context descriptors. O1, task-wise descriptor table assembly from the common descriptor pool; O2, Spearman correlation pruning with \(\tau =0.95\); O3, Spearman correlation pruning with \(\tau =0.975\); O4, ExtraTrees importance ranking; O5, GA-style multi-objective pilot search considering importance rank, descriptor-group coverage and parsimony. The final boxes indicate the retained feature numbers used for each surrogate-modelling task}{figure.caption.3}{}}
+\newlabel{eq:spearman_pruning}{{1}{4}{Descriptor construction and feature subset optimization}{equation.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Surrogate-model development and evaluation}{4}{subsection.3.3}\protected@file@percent }
+\newlabel{subsec:surrogate_model}{{3.3}{4}{Surrogate-model development and evaluation}{subsection.3.3}{}}
+\newlabel{eq:selection_score}{{2}{4}{Surrogate-model development and evaluation}{equation.2}{}}
+\newlabel{eq:primary_metric_mean}{{3}{4}{Surrogate-model development and evaluation}{equation.3}{}}
+\newlabel{eq:seed_stability}{{4}{4}{Surrogate-model development and evaluation}{equation.4}{}}
+\newlabel{eq:parsimony_bonus}{{5}{4}{Surrogate-model development and evaluation}{equation.5}{}}
+\newlabel{eq:r2_score}{{6}{4}{Surrogate-model development and evaluation}{equation.6}{}}
+\newlabel{eq:prauc_score}{{7}{4}{Surrogate-model development and evaluation}{equation.7}{}}
+\newlabel{eq:precision_recall}{{8}{4}{Surrogate-model development and evaluation}{equation.8}{}}
+\citation{Breiman2001_RandomForests,Geurts2006_ExtraTrees}
+\citation{Li2022_DomainConstrainedHEA,Zeng2022_ConstrainedHEAInverseDesign}
+\newlabel{eq:micro_prauc}{{9}{5}{Surrogate-model development and evaluation}{equation.9}{}}
+\newlabel{eq:micro_precision}{{10}{5}{Surrogate-model development and evaluation}{equation.10}{}}
+\newlabel{eq:micro_recall}{{11}{5}{Surrogate-model development and evaluation}{equation.11}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Candidate prioritization and validation-composition selection}{5}{subsection.3.4}\protected@file@percent }
+\newlabel{subsec:vc_prioritization}{{3.4}{5}{Candidate prioritization and validation-composition selection}{subsection.3.4}{}}
+\newlabel{eq:vc_percentile_rank}{{12}{5}{Candidate prioritization and validation-composition selection}{equation.12}{}}
+\newlabel{eq:vc_objective_scores}{{13}{5}{Candidate prioritization and validation-composition selection}{equation.13}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Task-wise benchmark comparison for surrogate-model selection. Bars show the selection scores computed under the same benchmark protocol on task-specific feature subsets. Red bars indicate the selected surrogate models used for downstream evidence-line construction, whereas grey bars indicate comparator models in the task-specific model pools. The phase-risk panel reports micro-averaged PR-AUC-based selection scores for one-vs-rest multilabel classifiers. RF, random forest; ET, ExtraTrees; HGB, HistGradientBoosting; GBM, GradientBoosting; LogReg-L2, L2-regularized logistic regression; SVC, support-vector classifier; KNN, k-nearest neighbors; GNB, Gaussian naive Bayes; ovr, one-vs-rest.}}{6}{figure.caption.4}\protected@file@percent }
+\newlabel{fig:model_benchmark}{{3}{6}{Task-wise benchmark comparison for surrogate-model selection. Bars show the selection scores computed under the same benchmark protocol on task-specific feature subsets. Red bars indicate the selected surrogate models used for downstream evidence-line construction, whereas grey bars indicate comparator models in the task-specific model pools. The phase-risk panel reports micro-averaged PR-AUC-based selection scores for one-vs-rest multilabel classifiers. RF, random forest; ET, ExtraTrees; HGB, HistGradientBoosting; GBM, GradientBoosting; LogReg-L2, L2-regularized logistic regression; SVC, support-vector classifier; KNN, k-nearest neighbors; GNB, Gaussian naive Bayes; ovr, one-vs-rest}{figure.caption.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Selected task-wise surrogate models used for downstream evidence-line construction.}}{6}{table.caption.5}\protected@file@percent }
+\newlabel{tab:frozen_surrogate_models}{{2}{6}{Selected task-wise surrogate models used for downstream evidence-line construction}{table.caption.5}{}}
+\newlabel{eq:vc_profile_score}{{14}{6}{Candidate prioritization and validation-composition selection}{equation.14}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Weight coefficients of the five screening indicators for different reference profiles.}}{7}{table.caption.6}\protected@file@percent }
+\newlabel{tab:vc_reference_profiles}{{3}{7}{Weight coefficients of the five screening indicators for different reference profiles}{table.caption.6}{}}
+\newlabel{eq:vc_window_deviation}{{15}{7}{Candidate prioritization and validation-composition selection}{equation.15}{}}
+\newlabel{eq:vc_penalty}{{16}{7}{Candidate prioritization and validation-composition selection}{equation.16}{}}
+\newlabel{eq:vc_perturbed_score}{{17}{7}{Candidate prioritization and validation-composition selection}{equation.17}{}}
+\newlabel{eq:vc_consensus_score}{{18}{7}{Candidate prioritization and validation-composition selection}{equation.18}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5}Laser-cladding validation and characterization}{7}{subsection.3.5}\protected@file@percent }
+\newlabel{subsec:laser_validation}{{3.5}{7}{Laser-cladding validation and characterization}{subsection.3.5}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Nominal chemical compositions of the four validation alloys (at.\%).}}{7}{table.caption.7}\protected@file@percent }
+\newlabel{tab:validation_alloy_compositions}{{4}{7}{Nominal chemical compositions of the four validation alloys (at.\%)}{table.caption.7}{}}
+\citation{SmallDataMaterialsML2023,Borg2020_MPEAPropertiesPhases}
+\citation{Rickman2018_ParallelCoordinates,Rickman2019_MaterialsInformaticsHEA}
+\citation{CompositionHardnessHEA2023,Zhang2025_ElementalNumericHEA}
+\citation{He2025_BCCFCC_RHEA,Zhao2024DescriptorPhaseMap}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Results and Discussion}{8}{section.4}\protected@file@percent }
+\newlabel{sec:results-discussion}{{4}{8}{Results and Discussion}{section.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Data adequacy and task-role support}{8}{subsection.4.1}\protected@file@percent }
+\newlabel{subsec:data_task_role}{{4.1}{8}{Data adequacy and task-role support}{subsection.4.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Feature-optimized surrogate performance and final out-of-fold diagnostics}{8}{subsection.4.2}\protected@file@percent }
+\newlabel{subsec:surrogate_performance}{{4.2}{8}{Feature-optimized surrogate performance and final out-of-fold diagnostics}{subsection.4.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Dataset coverage and task-role support for Fe--Co--Ni--Cr--Al--Ti alloy screening. (a) Parallel-coordinate representation of task records across elemental concentrations and Al/Ti-derived composition descriptors. Thin trajectories denote individual records, shaded regions indicate task-level coverage, and bold curves summarize task-wise central trends. (b) Violin and strip distributions of the mechanical responses used to define hardness, strength, and ductility task lines; dashed lines mark the working thresholds for HV-high, YS-high, UTS-high, and EL-good. (c) Phase-label coverage in the phase-risk dataset. The outer ring reports the size of each phase label, internal links indicate label co-occurrence within multilabel records, and the inset summarizes positive-record counts for the phase labels.}}{9}{figure.caption.8}\protected@file@percent }
+\newlabel{fig:data_task_role}{{4}{9}{Dataset coverage and task-role support for Fe--Co--Ni--Cr--Al--Ti alloy screening. (a) Parallel-coordinate representation of task records across elemental concentrations and Al/Ti-derived composition descriptors. Thin trajectories denote individual records, shaded regions indicate task-level coverage, and bold curves summarize task-wise central trends. (b) Violin and strip distributions of the mechanical responses used to define hardness, strength, and ductility task lines; dashed lines mark the working thresholds for HV-high, YS-high, UTS-high, and EL-good. (c) Phase-label coverage in the phase-risk dataset. The outer ring reports the size of each phase label, internal links indicate label co-occurrence within multilabel records, and the inset summarizes positive-record counts for the phase labels}{figure.caption.8}{}}
+\citation{Lundberg2017_SHAP,Lee2022_MPEAPhaseInterpretability}
+\citation{Maresca2020_ScrewStrengtheningBCC,Feng2021_DuctileB2}
+\citation{Yin2020_NiCoCrMisfit}
+\citation{Varvenne2016_StrengtheningFCC,YinCurtin2019_FCCMisfit}
+\citation{YinCurtin2019_FCCMisfit,TodaCaraballo2015_SSH}
+\citation{Zhang2026_DislocationMobility}
+\citation{Liang2026_SizeStiffnessMisfit}
+\citation{Troparevsky2015_SinglePhaseCriteria}
+\citation{Zhang2026_DislocationMobility,Liang2026_SizeStiffnessMisfit}
+\citation{Zhuang2025_TiEnhancedCladding}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Feature-optimization gain in the task-wise surrogate response layer. Each horizontal bar is decomposed into the FS0 primary metric and the OOF gain obtained after feature engineering. Numbers inside the bars indicate the descriptor reduction from the FS0 feature pool to the task-specific feature subset. HV regression is evaluated by \(R^{2}\), the binary threshold tasks by PR-AUC, and the multilabel phase-risk task by micro PR-AUC.}}{10}{figure.caption.9}\protected@file@percent }
+\newlabel{fig:feature_optimization_gain}{{5}{10}{Feature-optimization gain in the task-wise surrogate response layer. Each horizontal bar is decomposed into the FS0 primary metric and the OOF gain obtained after feature engineering. Numbers inside the bars indicate the descriptor reduction from the FS0 feature pool to the task-specific feature subset. HV regression is evaluated by \(R^{2}\), the binary threshold tasks by PR-AUC, and the multilabel phase-risk task by micro PR-AUC}{figure.caption.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}SHAP-based descriptor attribution of task-wise surrogate responses}{10}{subsection.4.3}\protected@file@percent }
+\newlabel{subsec:shap_descriptor_attribution}{{4.3}{10}{SHAP-based descriptor attribution of task-wise surrogate responses}{subsection.4.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Final out-of-fold diagnostics of the feature-optimized task-wise surrogate models. (a1) HV regression parity and residual analysis based on out-of-fold predictions for literature-derived HV records. (a2) HV-high precision--recall, ROC, calibration and confusion-matrix diagnostics. (b1,b2) UTS-high and YS-high diagnostics for strength-threshold responses. (c) EL-good diagnostics for the ductility-safety response. (d) Multilabel phase-risk diagnostics, including label-wise PR-AUC, label prevalence, prevalence-dependent response behaviour and micro-average PR/ROC performance. The panels establish the task-response layer used for downstream evidence-line construction.}}{11}{figure.caption.10}\protected@file@percent }
+\newlabel{fig:surrogate_oof_diagnostics}{{6}{11}{Final out-of-fold diagnostics of the feature-optimized task-wise surrogate models. (a1) HV regression parity and residual analysis based on out-of-fold predictions for literature-derived HV records. (a2) HV-high precision--recall, ROC, calibration and confusion-matrix diagnostics. (b1,b2) UTS-high and YS-high diagnostics for strength-threshold responses. (c) EL-good diagnostics for the ductility-safety response. (d) Multilabel phase-risk diagnostics, including label-wise PR-AUC, label prevalence, prevalence-dependent response behaviour and micro-average PR/ROC performance. The panels establish the task-response layer used for downstream evidence-line construction}{figure.caption.10}{}}
+\citation{Troparevsky2015_SinglePhaseCriteria,Chen2021_SROStrengthDuctility}
+\citation{Yue2025_TiSpinodalCladding}
+\citation{An2023_MultipleStrainHardening}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces SHAP-based descriptor attribution of the feature-optimized task-wise surrogate responses. (a) HV regression, (b) HV-high, (c) UTS-high, (d) YS-high, (e) EL-good, and (f) phase-risk. Each panel combines the ranked SHAP contribution summary with representative dependence plots, linking the model responses to composition, physical-property, thermodynamic, mechanism-proxy and processing/testing descriptors. The SHAP values provide post-hoc attributions of the frozen surrogate responses and offer descriptor-level interpretation for \(T_1\) hardness-benefit, \(T_2\) strength-threshold, \(T_3\) ductility-safety and \(T_4\) phase-compatibility evidence.}}{12}{figure.caption.11}\protected@file@percent }
+\newlabel{fig:shap_descriptor_attribution}{{7}{12}{SHAP-based descriptor attribution of the feature-optimized task-wise surrogate responses. (a) HV regression, (b) HV-high, (c) UTS-high, (d) YS-high, (e) EL-good, and (f) phase-risk. Each panel combines the ranked SHAP contribution summary with representative dependence plots, linking the model responses to composition, physical-property, thermodynamic, mechanism-proxy and processing/testing descriptors. The SHAP values provide post-hoc attributions of the frozen surrogate responses and offer descriptor-level interpretation for \(T_1\) hardness-benefit, \(T_2\) strength-threshold, \(T_3\) ductility-safety and \(T_4\) phase-compatibility evidence}{figure.caption.11}{}}
+\citation{YinCurtin2019_FCCMisfit}
+\citation{Guo2025_CellDislocation}
+\citation{Feng2021_DuctileB2}
+\citation{Ren2023_RapidSolidification}
+\citation{Guo2025_CellDislocation}
+\citation{Guo2011_VEC}
+\citation{Liang2026_SizeStiffnessMisfit}
+\citation{Troparevsky2015_SinglePhaseCriteria}
+\citation{Guo2011_VEC}
+\citation{Troparevsky2015_SinglePhaseCriteria}
+\citation{Yue2025_TiSpinodalCladding}
+\citation{An2023_MultipleStrainHardening,Guo2025_CellDislocation}
+\citation{Khatamsaz2023_ConstrainedMOBO}
+\citation{Greenacre2021_CompositionalData}
+\citation{Moitzi2024_TradeoffAlloys}
+\citation{Li2023_MaterialsDistributionShift}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Multi-objective prioritization of candidate compositions and assignment of validation roles}{13}{subsection.4.4}\protected@file@percent }
+\newlabel{subsec:candidate_prioritization}{{4.4}{13}{Multi-objective prioritization of candidate compositions and assignment of validation roles}{subsection.4.4}{}}
+\citation{Wen2025_RHEAMultiObjectiveExperimental,Liao2024_UnsupervisedExtrapolation}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Candidate-space distribution and multi-objective prioritization of Fe--Co--Ni--Cr--Al--Ti nominal compositions. (a) Mean screening response \(S_{1-4}\) calculated from \(T_1\)--\(T_4\). (b) Distribution of candidates in the first three Pareto fronts. (c) Applicability-domain support \(T_5\). A--D denote the four core validation candidates. Black and red marker outlines indicate near-domain (ND) and out-of-domain (OOD) status, respectively. \(C_1^*\) and \(C_2^*\) are two-dimensional display coordinates derived from the nominal compositions using centered log-ratio transformation, standardization and robust display scaling.}}{14}{figure.caption.12}\protected@file@percent }
+\newlabel{fig:candidate_prioritization}{{8}{14}{Candidate-space distribution and multi-objective prioritization of Fe--Co--Ni--Cr--Al--Ti nominal compositions. (a) Mean screening response \(S_{1-4}\) calculated from \(T_1\)--\(T_4\). (b) Distribution of candidates in the first three Pareto fronts. (c) Applicability-domain support \(T_5\). A--D denote the four core validation candidates. Black and red marker outlines indicate near-domain (ND) and out-of-domain (OOD) status, respectively. \(C_1^*\) and \(C_2^*\) are two-dimensional display coordinates derived from the nominal compositions using centered log-ratio transformation, standardization and robust display scaling}{figure.caption.12}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Nominal compositions, Pareto ranks, screening roles, applicability-domain status and evidence scores of the four core validation candidates.}}{14}{table.caption.13}\protected@file@percent }
+\newlabel{tab:validation_compositions}{{5}{14}{Nominal compositions, Pareto ranks, screening roles, applicability-domain status and evidence scores of the four core validation candidates}{table.caption.13}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5}Experimental validation and mechanisms underlying the strength--ductility response of laser-clad alloys}{14}{subsection.4.5}\protected@file@percent }
+\newlabel{subsec:composition-transfer-phase-constitution}{{4.5}{14}{Experimental validation and mechanisms underlying the strength--ductility response of laser-clad alloys}{subsection.4.5}{}}
+\citation{Gao2025_LDEDEnergyDensity}
+\citation{Huang2021_AlxCoCrFeNiLMD}
+\citation{Gerdt2025_AlCoCrFeNiTiLDED}
+\citation{Song2025_AlCoCrFeNiTiCracking}
+\citation{Mooraj2024_CrackMitigation}
+\citation{Lin2020_SiFeCoCrNiSLM,Fan2021_StrengthHardnessHEA}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Multi-objective screening scores and experimental validation of the four laser-clad alloys A--D. (a) Screening evidence scores for hardness benefit (\(T_1\)), strength threshold (\(T_2\)), ductility safety (\(T_3\)), phase compatibility (\(T_4\)), and applicability-domain support (\(T_5\)). (b) Microhardness of the middle-layer regions, expressed as mean \(\pm \) standard deviation from ten indentations per alloy (HV0.2). (c) Room-temperature engineering stress--strain curves with yield-strength details, ultimate tensile strengths, and total elongations. (d) XRD patterns showing the principal FCC-type (111), (200), and (220) reflections.}}{15}{figure.caption.14}\protected@file@percent }
+\newlabel{fig:validation_evidence_heatmap}{{9}{15}{Multi-objective screening scores and experimental validation of the four laser-clad alloys A--D. (a) Screening evidence scores for hardness benefit (\(T_1\)), strength threshold (\(T_2\)), ductility safety (\(T_3\)), phase compatibility (\(T_4\)), and applicability-domain support (\(T_5\)). (b) Microhardness of the middle-layer regions, expressed as mean \(\pm \) standard deviation from ten indentations per alloy (HV0.2). (c) Room-temperature engineering stress--strain curves with yield-strength details, ultimate tensile strengths, and total elongations. (d) XRD patterns showing the principal FCC-type (111), (200), and (220) reflections}{figure.caption.14}{}}
+\bibstyle{elsarticle-num}
+\bibdata{bib/references}
+\bibcite{Jiang2017_UltrastrongSteel}{{1}{}{{}}{{}}}
+\bibcite{Li2023_Ductile2GPaSteels}{{2}{}{{}}{{}}}
+\bibcite{Yeh2004_HEA}{{3}{}{{}}{{}}}
+\bibcite{Cantor2004_Equiatomic}{{4}{}{{}}{{}}}
+\bibcite{Varvenne2016_StrengtheningFCC}{{5}{}{{}}{{}}}
+\bibcite{Li2019_LCOStrengthening}{{6}{}{{}}{{}}}
+\bibcite{Chen2024_ChemicalMicrostructuralHeterogeneity}{{7}{}{{}}{{}}}
+\bibcite{He2016_PrecipitationHEA}{{8}{}{{}}{{}}}
+\bibcite{Li2016_TRIPHEA}{{9}{}{{}}{{}}}
+\bibcite{Wu2022_CoCrFeNiAlTiCodoping}{{10}{}{{}}{{}}}
+\bibcite{Joseph2022_AlTiWindow}{{11}{}{{}}{{}}}
+\bibcite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}{{12}{}{{}}{{}}}
+\bibcite{Gerdt2025_AlCoCrFeNiTiLDED}{{13}{}{{}}{{}}}
+\bibcite{Liu2023_DED_PBF_Microstructure}{{14}{}{{}}{{}}}
+\bibcite{Chao2017_DirectLaserCladding}{{15}{}{{}}{{}}}
+\bibcite{Du2021_LaserCladdingCracking}{{16}{}{{}}{{}}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Conclusions}{16}{section.5}\protected@file@percent }
+\newlabel{sec:conclusions}{{5}{16}{Conclusions}{section.5}{}}
+\bibcite{Wen2019_HEAML}{{17}{}{{}}{{}}}
+\bibcite{Rao2022_MLHEADiscovery}{{18}{}{{}}{{}}}
+\bibcite{Sohail2025_FeNiCoAlTaML}{{19}{}{{}}{{}}}
+\bibcite{Liu2025_MLCladdingStrengthDuctility}{{20}{}{{}}{{}}}
+\bibcite{Alvi2025_UncertaintyAwareHEA}{{21}{}{{}}{{}}}
+\bibcite{Schultz2025_ApplicabilityDomain}{{22}{}{{}}{{}}}
+\bibcite{Giles2022_RHEA}{{23}{}{{}}{{}}}
+\bibcite{Gao2024_LW_RHEA}{{24}{}{{}}{{}}}
+\bibcite{Zhao2025_HEAMachineLearningReview}{{25}{}{{}}{{}}}
+\bibcite{Dunn2020_Matbench}{{26}{}{{}}{{}}}
+\bibcite{Qi2022_HEAIntermetallicML}{{27}{}{{}}{{}}}
+\bibcite{Liu2025_LaserCladPhaseML}{{28}{}{{}}{{}}}
+\bibcite{Zhang2020_PhaseDescriptorSelection}{{29}{}{{}}{{}}}
+\bibcite{Saito2015_PrecisionRecall}{{30}{}{{}}{{}}}
+\bibcite{Breiman2001_RandomForests}{{31}{}{{}}{{}}}
+\bibcite{Geurts2006_ExtraTrees}{{32}{}{{}}{{}}}
+\bibcite{Li2022_DomainConstrainedHEA}{{33}{}{{}}{{}}}
+\bibcite{Zeng2022_ConstrainedHEAInverseDesign}{{34}{}{{}}{{}}}
+\bibcite{SmallDataMaterialsML2023}{{35}{}{{}}{{}}}
+\bibcite{Borg2020_MPEAPropertiesPhases}{{36}{}{{}}{{}}}
+\bibcite{Rickman2018_ParallelCoordinates}{{37}{}{{}}{{}}}
+\bibcite{Rickman2019_MaterialsInformaticsHEA}{{38}{}{{}}{{}}}
+\bibcite{CompositionHardnessHEA2023}{{39}{}{{}}{{}}}
+\bibcite{Zhang2025_ElementalNumericHEA}{{40}{}{{}}{{}}}
+\bibcite{He2025_BCCFCC_RHEA}{{41}{}{{}}{{}}}
+\bibcite{Zhao2024DescriptorPhaseMap}{{42}{}{{}}{{}}}
+\bibcite{Lundberg2017_SHAP}{{43}{}{{}}{{}}}
+\bibcite{Lee2022_MPEAPhaseInterpretability}{{44}{}{{}}{{}}}
+\bibcite{Maresca2020_ScrewStrengtheningBCC}{{45}{}{{}}{{}}}
+\bibcite{Feng2021_DuctileB2}{{46}{}{{}}{{}}}
+\bibcite{Yin2020_NiCoCrMisfit}{{47}{}{{}}{{}}}
+\bibcite{YinCurtin2019_FCCMisfit}{{48}{}{{}}{{}}}
+\bibcite{TodaCaraballo2015_SSH}{{49}{}{{}}{{}}}
+\bibcite{Zhang2026_DislocationMobility}{{50}{}{{}}{{}}}
+\bibcite{Liang2026_SizeStiffnessMisfit}{{51}{}{{}}{{}}}
+\bibcite{Troparevsky2015_SinglePhaseCriteria}{{52}{}{{}}{{}}}
+\bibcite{Zhuang2025_TiEnhancedCladding}{{53}{}{{}}{{}}}
+\bibcite{Chen2021_SROStrengthDuctility}{{54}{}{{}}{{}}}
+\bibcite{Yue2025_TiSpinodalCladding}{{55}{}{{}}{{}}}
+\bibcite{An2023_MultipleStrainHardening}{{56}{}{{}}{{}}}
+\bibcite{Guo2025_CellDislocation}{{57}{}{{}}{{}}}
+\bibcite{Ren2023_RapidSolidification}{{58}{}{{}}{{}}}
+\bibcite{Guo2011_VEC}{{59}{}{{}}{{}}}
+\bibcite{Khatamsaz2023_ConstrainedMOBO}{{60}{}{{}}{{}}}
+\bibcite{Greenacre2021_CompositionalData}{{61}{}{{}}{{}}}
+\bibcite{Moitzi2024_TradeoffAlloys}{{62}{}{{}}{{}}}
+\bibcite{Li2023_MaterialsDistributionShift}{{63}{}{{}}{{}}}
+\bibcite{Wen2025_RHEAMultiObjectiveExperimental}{{64}{}{{}}{{}}}
+\bibcite{Liao2024_UnsupervisedExtrapolation}{{65}{}{{}}{{}}}
+\bibcite{Gao2025_LDEDEnergyDensity}{{66}{}{{}}{{}}}
+\bibcite{Huang2021_AlxCoCrFeNiLMD}{{67}{}{{}}{{}}}
+\bibcite{Song2025_AlCoCrFeNiTiCracking}{{68}{}{{}}{{}}}
+\bibcite{Mooraj2024_CrackMitigation}{{69}{}{{}}{{}}}
+\bibcite{Lin2020_SiFeCoCrNiSLM}{{70}{}{{}}{{}}}
+\bibcite{Fan2021_StrengthHardnessHEA}{{71}{}{{}}{{}}}
+\providecommand\NAT@force@numbers{}\NAT@force@numbers
+\gdef \@abspage@last{21}

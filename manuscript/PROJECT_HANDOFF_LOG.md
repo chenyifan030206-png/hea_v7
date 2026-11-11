@@ -1,5 +1,12 @@
 # HEA_v7 Project Handoff Log
 
+## S4.4-S4.5 author-approved integration - 2026-11-11
+
+- Read live GitHub README/AGENTS/manuscript README and Chinese materials-writing Skill before integration; rule commits/hashes recorded in `manuscript/workflow_audits/s44_s45_approved_integration_20261111/RULES_READ.csv`. Current author-approved A--D instructions supersede historical planning/nanoprecipitation assumptions; no historical mainline restored.
+- Source-first: integrated the locked two-paragraph S4.4 ending and seven-paragraph S4.5 opening into official local `04_results_discussion.tex`, retaining English headings. Table5 and S4.1--S4.3 bytes unchanged. Removed only superseded Fig9 heatmap discussion and three pure placeholder subsections. Latest author Fig9 PNG has (a) scores, (b) hardness, (c) tensile, (d) XRD; image bytes unchanged; wrapper now spans two columns with matching English caption and stable label.
+- Six verified-identity BibTeX entries appended; existing Gerdt DOI/key reused. Actual XeLaTeX/latexmk/BibTeX build passed:21 physical pages,71 cited references, no fatal/undefined citations/undefined references/duplicate labels/missing characters/overfull hbox. Underfull hbox17 versus18; existing overfull vbox2 unchanged. Table5/S4.5 physical16, Fig9 physical17; actual page renders inspected.
+- C/D raw ten-indent/SD provenance remains unclosed; A/B point-location linkage and citation evidence limitations remain explicitly listed in `OPEN_ISSUES.md`. Approved text preserved, no invented data or claim repairs. Model pipelines, scores/ranks, SHAP, raw experiments and image pixels protected. Independent sparse worktree used for Git; original dirty index preserved. Submit unmerged Draft only, then stop. Audit: `manuscript/workflow_audits/s44_s45_approved_integration_20261111/`.
+
 ## S4.4 table spacing - 2026-11-10
 
 - Read live GitHub root/manuscript README rules at approved PR43 commit `86d5bd7264d006a8c25f088df772b0a1d92bfecc` before editing. Increased screening-role column from 0.17 to 0.24 textwidth so the flexible composition column narrows, Pareto rank shifts left and the C role can remain on one line. Uniform arraystretch, font, caption/label, all row values and scientific prose retained. Audit and source/PDF backups: `manuscript/workflow_audits/s44_table_column_spacing_20261110/`. Actual build and page QA recorded there. No scientific artifacts modified.

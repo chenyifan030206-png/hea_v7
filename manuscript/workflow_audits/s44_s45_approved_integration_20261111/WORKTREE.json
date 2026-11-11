@@ -1,0 +1,8 @@
+{
+  "path": "C:\\Users\\user\\.codex\\worktrees\\hea-s445-20261111",
+  "base_commit": "ca36c3088c0a2664f702f597438af29821e11f32",
+  "base_branch": "codex/s44-s45-local-source-baseline-20261111",
+  "branch": "codex/s44-s45-approved-manuscript-integration-20261111",
+  "remote_parent": "86d5bd7264d006a8c25f088df772b0a1d92bfecc",
+  "checkout_recovery": "First bulk partial-clone checkout failed with schannel EOF; sparse source-only read-tree -mu HEAD restored this new isolated worktree. Original checkout/index never altered."
+}

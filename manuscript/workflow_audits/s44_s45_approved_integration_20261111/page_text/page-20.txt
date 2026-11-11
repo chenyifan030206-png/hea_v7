@@ -1,0 +1,103 @@
+[36] C. K. H. Borg, C. Frey, J. Moh, T. M. Pollock,
+S. Gorsse, D. B. Miracle, O. N. Senkov, B. Meredig,
+J. E. Saal, Expanded dataset of mechanical proper-
+ties and observed phases of multi-principal element
+alloys, Scientific Data 7 (2020) 430. doi:10.1038/
+s41597-020-00768-9 .
+[37] J. M. Rickman, Data analytics and parallel-
+coordinate materials property charts, npj Com-
+putational Materials 4 (2018) 5. doi:10.1038/
+s41524-017-0061-8 .
+[38] J. M. Rickman, H. M. Chan, M. P. Harmer, J. A.
+Smeltzer, C. J. Marvel, A. Roy, G. Balasubrama-
+nian, Materials informatics for the screening of multi-
+principal elements and high-entropy alloys, Nature
+Communications 10 (2019) 2618. doi:10.1038/
+s41467-019-10533-1 .
+[39] S. Li, S. Li, D. Liu, J. Yang, M. Zhang, Hardness
+prediction of high entropy alloys with periodic ta-
+ble representation of composition, processing, struc-
+ture and physical parameters, Journal of Alloys and
+Compounds 967 (2023) 171735. doi:10.1016/j.
+jallcom.2023.171735.
+[40] Y. Zhang, C. Wen, P. Dang, X. Jiang, D. Xue,
+Y. Su, Elemental numerical descriptions to enhance
+classification and regression model performance for
+high-entropy alloys, npj Computational Materials 11
+(2025) 75. doi:10.1038/s41524-025-01560-2 .
+[41] L. He, C. Wang, M. Zhang, J. Li, T. Chen, X. Zhou,
+Design of BCC/FCC dual-solid solution refractory
+high-entropy alloys through CALPHAD, machine
+learning and experimental methods, npj Computa-
+tional Materials 11 (1) (2025) 105. doi:10.1038/
+s41524-025-01597-3 .
+[42] S. Zhao, R. Yuan, W. Liao, Y. Zhao, J. Wang, J. Li,
+T. Lookman, Descriptors for phase prediction of high
+entropy alloys using interpretable machine learning,
+Journal of Materials Chemistry A 12 (5) (2024) 2807–
+2819. doi:10.1039/D3TA06402F.
+[43] S. M. Lundberg, S.-I. Lee, A unified approach to inter-
+preting model predictions, in: Advances in Neural In-
+formation Processing Systems, Vol. 30, Curran Asso-
+ciates, Inc., 2017, pp. 4765–4774. arXiv:1705.07874.
+[44] K. Lee, M. V. Ayyasamy, P. Delsa, T. Q. Hartnett,
+P. V. Balachandran, Phase classification of multi-
+principal element alloys via interpretable machine
+learning, npj Computational Materials 8 (1) (2022)
+25. doi:10.1038/s41524-022-00704-y .
+[45] F. Maresca, W. A. Curtin, Theory of screw disloca-
+tion strengthening in random BCC alloys from dilute
+to“High-Entropy”alloys, Acta Materialia 182 (2020)
+144–162. doi:10.1016/j.actamat.2019.10.007.
+[46] R. Feng, Y. Rao, C. Liu, X. Xie, D. Yu, Y. Chen,
+M. Ghazisaeidi, T. Ungar, H. Wang, K. An, P. K.
+Liaw, Enhancing fatigue life by ductile-transformable
+multicomponent B2 precipitates in a high-entropy
+alloy, Nature Communications 12 (1) (2021) 3588.
+doi:10.1038/s41467-021-23689-6 .
+[47] B. Yin, S. Yoshida, N. Tsuji, W. A. Curtin,
+Yield strength and misfit volumes of NiCoCr and
+implications for short-range-order, Nature Com-
+munications 11 (1) (2020) 2507. doi:10.1038/
+s41467-020-16083-1 .
+[48] B. Yin, W. A. Curtin, First-principles-based predic-
+tion of yield strength in the RhIrPdPtNiCu high-
+entropy alloy, npj Computational Materials 5 (1)
+(2019) 14. doi:10.1038/s41524-019-0151-x .
+[49] I. Toda-Caraballo, P. E. J. Rivera-Díaz-del Castillo,
+Modelling solid solution hardening in high entropy al-
+loys, Acta Materialia 85 (2015) 14–23. doi:10.1016/
+j.actamat.2014.11.014.
+[50] J. Zhang, Y. Zhang, Composition-dependent dislo-
+cation mobility in FeNiCrCoCu high-entropy alloys
+based on atomistic simulations and machine learning
+analysis, npj Computational Materials 12 (1) (2026)
+70. doi:10.1038/s41524-025-01942-6 .
+[51] A. Liang, N. Bertin, X. Zhou, S. Aubry, V. V. Bula-
+tov, Computational alchemy clarifies origins of alloy
+strengthening, npj Computational Materials 12 (1)
+(2026) 44. doi:10.1038/s41524-025-01910-0 .
+[52] M. C. Troparevsky, J. R. Morris, P. R. C. Kent,
+A. R. Lupini, G. M. Stocks, Criteria for predict-
+ing the formation of single-phase high-entropy al-
+loys, Physical Review X 5 (1) (2015) 011041. doi:
+10.1103/PhysRevX.5.011041.
+[53] D.-D. Zhuang, W.-S. Yao, W.-W. Tao, X.-L. Lian, L.-
+S. Zhang, X.-B. Li, The microstructure and properties
+of Ti-enhanced AlCoCrFeNiTix coatings prepared by
+laser cladding, Applied Surface Science 698 (2025)
+163085. doi:10.1016/j.apsusc.2025.163085.
+[54] S. Chen, Z. H. Aitken, S. Pattamatta, Z. Wu, Z. G.
+Yu, D. J. Srolovitz, P. K. Liaw, Y.-W. Zhang, Si-
+multaneously enhancing the ultimate strength and
+ductility of high-entropy alloys via short-range or-
+dering, Nature Communications 12 (1) (2021) 4953.
+doi:10.1038/s41467-021-25264-5 .
+[55] K. Yue, X. Yang, L. Wang, L. Su, Q. Xu, Z. Xu,
+C. Cheng, Y. Wang, Z. Wang, Z. Chen, Effect of
+Ti content on spinodal decomposed microstructure
+and properties of AlCoCrFeNiTix high-entropy alloy
+coatings prepared by laser cladding, Journal of Mate-
+rials Research and Technology 34 (2025) 1120–1129.
+doi:10.1016/j.jmrt.2024.12.123.
+18

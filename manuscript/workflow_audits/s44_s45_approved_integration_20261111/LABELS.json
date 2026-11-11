@@ -1,0 +1,237 @@
+[
+  {
+    "key": "sec:introduction",
+    "number": "1",
+    "printed_page": "1"
+  },
+  {
+    "key": "sec:framework",
+    "number": "2",
+    "printed_page": "2"
+  },
+  {
+    "key": "sec:materials-methods",
+    "number": "3",
+    "printed_page": "2"
+  },
+  {
+    "key": "subsec:data_task_definition",
+    "number": "3.1",
+    "printed_page": "2"
+  },
+  {
+    "key": "subsec:descriptor_feature",
+    "number": "3.2",
+    "printed_page": "2"
+  },
+  {
+    "key": "fig:framework",
+    "number": "1",
+    "printed_page": "3"
+  },
+  {
+    "key": "tab:task_releases",
+    "number": "1",
+    "printed_page": "3"
+  },
+  {
+    "key": "fig:descriptor_feature",
+    "number": "2",
+    "printed_page": "4"
+  },
+  {
+    "key": "eq:spearman_pruning",
+    "number": "1",
+    "printed_page": "4"
+  },
+  {
+    "key": "subsec:surrogate_model",
+    "number": "3.3",
+    "printed_page": "4"
+  },
+  {
+    "key": "eq:selection_score",
+    "number": "2",
+    "printed_page": "4"
+  },
+  {
+    "key": "eq:primary_metric_mean",
+    "number": "3",
+    "printed_page": "4"
+  },
+  {
+    "key": "eq:seed_stability",
+    "number": "4",
+    "printed_page": "4"
+  },
+  {
+    "key": "eq:parsimony_bonus",
+    "number": "5",
+    "printed_page": "4"
+  },
+  {
+    "key": "eq:r2_score",
+    "number": "6",
+    "printed_page": "4"
+  },
+  {
+    "key": "eq:prauc_score",
+    "number": "7",
+    "printed_page": "4"
+  },
+  {
+    "key": "eq:precision_recall",
+    "number": "8",
+    "printed_page": "4"
+  },
+  {
+    "key": "eq:micro_prauc",
+    "number": "9",
+    "printed_page": "5"
+  },
+  {
+    "key": "eq:micro_precision",
+    "number": "10",
+    "printed_page": "5"
+  },
+  {
+    "key": "eq:micro_recall",
+    "number": "11",
+    "printed_page": "5"
+  },
+  {
+    "key": "subsec:vc_prioritization",
+    "number": "3.4",
+    "printed_page": "5"
+  },
+  {
+    "key": "eq:vc_percentile_rank",
+    "number": "12",
+    "printed_page": "5"
+  },
+  {
+    "key": "eq:vc_objective_scores",
+    "number": "13",
+    "printed_page": "5"
+  },
+  {
+    "key": "fig:model_benchmark",
+    "number": "3",
+    "printed_page": "6"
+  },
+  {
+    "key": "tab:frozen_surrogate_models",
+    "number": "2",
+    "printed_page": "6"
+  },
+  {
+    "key": "eq:vc_profile_score",
+    "number": "14",
+    "printed_page": "6"
+  },
+  {
+    "key": "tab:vc_reference_profiles",
+    "number": "3",
+    "printed_page": "7"
+  },
+  {
+    "key": "eq:vc_window_deviation",
+    "number": "15",
+    "printed_page": "7"
+  },
+  {
+    "key": "eq:vc_penalty",
+    "number": "16",
+    "printed_page": "7"
+  },
+  {
+    "key": "eq:vc_perturbed_score",
+    "number": "17",
+    "printed_page": "7"
+  },
+  {
+    "key": "eq:vc_consensus_score",
+    "number": "18",
+    "printed_page": "7"
+  },
+  {
+    "key": "subsec:laser_validation",
+    "number": "3.5",
+    "printed_page": "7"
+  },
+  {
+    "key": "tab:validation_alloy_compositions",
+    "number": "4",
+    "printed_page": "7"
+  },
+  {
+    "key": "sec:results-discussion",
+    "number": "4",
+    "printed_page": "8"
+  },
+  {
+    "key": "subsec:data_task_role",
+    "number": "4.1",
+    "printed_page": "8"
+  },
+  {
+    "key": "subsec:surrogate_performance",
+    "number": "4.2",
+    "printed_page": "8"
+  },
+  {
+    "key": "fig:data_task_role",
+    "number": "4",
+    "printed_page": "9"
+  },
+  {
+    "key": "fig:feature_optimization_gain",
+    "number": "5",
+    "printed_page": "10"
+  },
+  {
+    "key": "subsec:shap_descriptor_attribution",
+    "number": "4.3",
+    "printed_page": "10"
+  },
+  {
+    "key": "fig:surrogate_oof_diagnostics",
+    "number": "6",
+    "printed_page": "11"
+  },
+  {
+    "key": "fig:shap_descriptor_attribution",
+    "number": "7",
+    "printed_page": "12"
+  },
+  {
+    "key": "subsec:candidate_prioritization",
+    "number": "4.4",
+    "printed_page": "13"
+  },
+  {
+    "key": "fig:candidate_prioritization",
+    "number": "8",
+    "printed_page": "14"
+  },
+  {
+    "key": "tab:validation_compositions",
+    "number": "5",
+    "printed_page": "14"
+  },
+  {
+    "key": "subsec:composition-transfer-phase-constitution",
+    "number": "4.5",
+    "printed_page": "14"
+  },
+  {
+    "key": "fig:validation_evidence_heatmap",
+    "number": "9",
+    "printed_page": "15"
+  },
+  {
+    "key": "sec:conclusions",
+    "number": "5",
+    "printed_page": "16"
+  }
+]

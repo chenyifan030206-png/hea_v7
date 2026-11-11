@@ -1,0 +1,20 @@
+{
+  "path": "manuscript/latex/figures/fig9/fig9.png",
+  "sha256": "368706e7ef7efe6cbfdf50e9c67f43571a96e58beb5ade4f514bf14ea542b3dd",
+  "pixels": [
+    10654,
+    6990
+  ],
+  "dpi": [
+    1199.9976,
+    1199.9976
+  ],
+  "bytes": 3975653,
+  "panels": [
+    "a scores",
+    "b hardness",
+    "c tensile",
+    "d XRD"
+  ],
+  "pixels_modified": false
+}

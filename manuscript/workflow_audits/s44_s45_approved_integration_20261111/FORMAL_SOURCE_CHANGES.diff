@@ -1,0 +1,135 @@
+--- manuscript/latex/sections/04_results_discussion.tex.before
++++ manuscript/latex/sections/04_results_discussion.tex
+@@ -62,7 +62,7 @@
+ 
+ 综合图~\ref{fig:shap_descriptor_attribution}，原子尺寸、弹性性质、电子结构及热物性描述符在不同任务中的贡献差异，可以进一步归纳为局部变形阻力、凝固组织形成和相结构竞争之间的联系。尺寸与模量差异能够参与固溶强化，而相同的局部障碍对塑性承载的作用，还受到凝固亚结构、化学分布及变形协调程度的影响~\cite{An2023_MultipleStrainHardening,Guo2025_CellDislocation}。
+ 
+-\subsection{Applicability-aware candidate prioritization and validation-composition selection}
++\subsection{Multi-objective prioritization of candidate compositions and assignment of validation roles}
+ \label{subsec:candidate_prioritization}
+ 
+ 前述 SHAP 分析已经给出了硬度、强度、延性和相兼容性响应各自的描述符基础。进入候选空间后，还需要比较这些响应在同一成分上的组合关系。本文以 \(T_1\)--\(T_4\) 分别表征硬度收益、强度阈值、延性安全和相兼容性，并以 \(T_5\) 表征适用域支持，建立候选成分的优先级关系。多目标合金设计需要同时考虑性能目标与设计约束~\cite{Khatamsaz2023_ConstrainedMOBO}。为直观展示候选成分在筛选空间中的相对位置，Fig.~\ref{fig:candidate_prioritization} 将 75{,}885 条名义成分映射到 \(C_1^*\)--\(C_2^*\) 二维坐标。该坐标由 Fe、Co、Ni、Cr、Al 和 Ti 六元名义成分经过中心化对数比变换、标准化及稳健显示缩放得到，用于表征受限成分空间中的相对邻近关系。由于元素原子分数具有定和约束，采用对数比表示能够更合理地描述不同成分之间的相对变化 \cite{Greenacre2021_CompositionalData}。在同一坐标下分别叠加平均筛选响应、Pareto 层级和适用域支持后，可以进一步比较不同筛选依据在成分空间中的分布差异。
+@@ -75,7 +75,7 @@
+ 
+ Fig.~\ref{fig:candidate_prioritization}(c) 进一步给出了 \(T_5\) 在候选空间中的分布。与Fig.~\ref{fig:candidate_prioritization}(a) 中较为连续的平均响应梯度相比，适用域支持呈现出更明显的区域分化，近域与域外候选在二维成分空间中形成不同的分布范围。全部候选中，近域、域外和极端域外成分分别为 12{,}927、50{,}388 和 12{,}570 条，其中近域候选占 17.0\%；在第0层的 978 条候选中，近域成分仅有 124 条，占 12.7\%。第一非支配前沿因此同时延伸至训练数据邻近区域和外推区域。材料数据发生分布迁移时，模型在原有随机划分上的预测表现与新材料区域中的泛化能力可能出现明显差异 \cite{Li2023_MaterialsDistributionShift}。四组核心候选也呈现出相应的空间分化。B 和 C 均属于近域，\(T_5=0.750\)；A 和 D 位于域外，\(T_5=0.350\)。由此，四组候选在性能响应之外，又进一步覆盖了近域与域外两类不同的适用范围。
+ 
+-在 Pareto 优先级的基础上，角色化筛选继续收缩候选空间。综合排序最高的成分形成主候选 B，其邻近区域进一步得到局部扰动候选 C。随后，在保持成分差异的条件下，延性安全方向的代表位置对应 D，相兼容性方向则对应 A。代表性选样同时考虑预测响应和成分差异，可以减少候选过度集中在同一高分区域 \cite{Wen2025_RHEAMultiObjectiveExperimental,Liao2024_UnsupervisedExtrapolation}。最终得到的 A--D 因而具有不同的筛选侧重。B 位于综合优先级最高的位置，C 用于考察其邻域内的局部响应变化，D 更偏向延性安全，A 则兼顾较高的延性安全与相兼容性。四组均位于 Pareto 第0层，其名义成分及 \(T_1\)--\(T_5\) 得分列于Table~\ref{tab:validation_compositions}。
++在 Pareto 优先级的基础上，角色化筛选继续收缩候选空间。综合排序最高的成分形成主候选 B，其邻近区域进一步得到局部扰动候选 C。在保持成分差异的条件下，延性安全方向的代表位置对应 D，相兼容性方向则对应 A。代表性选样同时考虑预测响应和成分差异，可以减少候选过度集中在同一高分区域 \cite{Wen2025_RHEAMultiObjectiveExperimental,Liao2024_UnsupervisedExtrapolation}。最终得到的 A--D 因而具有不同的筛选侧重。B 位于综合优先级最高的位置，C 用于考察其邻域内的局部响应变化，D 更偏向延性安全，A 则兼顾较高的延性安全与相兼容性。四组均位于 Pareto 第0层，其名义成分及 \(T_1\)--\(T_5\) 得分列于 Table~\ref{tab:validation_compositions}。
+ 
+ \begin{table*}[!t]
+ \centering
+@@ -96,22 +96,23 @@
+ \end{tabularx}
+ \end{table*}
+ 
++上述筛选过程将大规模候选空间收缩为四组具有不同验证作用的实验合金。四组在性能目标、成分邻近关系和适用域位置上的差异，为后续比较实际熔覆材料的硬度、拉伸性能及相结构提供了依据。
++
++\subsection{Experimental validation and mechanisms underlying the strength--ductility response of laser-clad alloys}
++\label{subsec:composition-transfer-phase-constitution}
++
++上一节通过多目标排序确定了 A--D 四组具有不同筛选侧重的候选成分。为考察其在实际激光熔覆条件下的性能响应，图~\ref{fig:validation_evidence_heatmap} 汇总了各组的筛选得分、显微硬度、室温拉伸和 XRD 测试结果。四组材料在硬度和延性方面表现出与模型筛选方向一致的变化，而强度相关指标的对应关系有所不同，反映出不同性能目标在实际材料中的响应差异。
++
+ \input{figures/fig9/fig9}
+ 
+-Fig.~\ref{fig:validation_evidence_heatmap} 并列展示了四组候选的五项筛选响应。B/C 之间的局部敏感性更加清晰，两者的 Ni、Cr、Al 和 Ti 含量完全相同，仅有 1 at.\% 的 Fe 被 Co 替代。对应的 \(T_1\) 由 0.844 降至 0.712，降幅为 15.6\%；\(T_2\) 从 0.945 变化至 0.956，\(T_3\) 由 0.349 增至 0.396，\(T_4\) 和 \(T_5\) 则保持不变。在相同适用域和相兼容性背景下，这一局部成分变化主要反映在硬度收益响应上，强度阈值和延性安全的变化相对较小。B/C 因而构成了四组候选中最直接的局部扰动对照。
++图~\ref{fig:validation_evidence_heatmap}(a) 给出了四组合金在五项筛选指标上的得分。B 的硬度收益和强度阈值得分较高，\(T_1\) 和 \(T_2\) 分别为 0.844 和 0.945，C 与其具有相近的响应特征，但 \(T_1\) 降至 0.712，\(T_2\) 略升至 0.956。相比之下，A 的 \(T_3\) 达到 0.751，D 则具有四组中最高的延性安全得分（0.971），表明两者更偏向延性安全方向。同时，四组的 \(T_4\) 均保持在 0.933--0.979，具有较高的相兼容性得分。这些差异与前述角色化筛选结果相对应，也为比较不同筛选目标下的实际力学性能提供了依据。
+ 
+-对于 A 和 D，Fig.~\ref{fig:validation_evidence_heatmap} 中还可以看到一条明显的强度--延性取舍趋势。\(T_1\) 从 B 的 0.844、C 的 0.712 逐步降至 A 的 0.541 和 D 的 0.434，与之相反，\(T_3\) 从 0.349 和 0.396 升至 0.751 和 0.971。\(T_2\) 在 B/C 中保持在 0.945--0.956，到 A 和 D 分别降至 0.457 和 0.292。相比之下，四组的 \(T_4\) 始终维持在 0.933--0.979 的较高水平。这组变化表明，候选响应从 B/C 向 A、D 延伸时，强化相关信号逐渐减弱，而延性安全响应持续提高。A 处于两类响应之间的过渡位置，D 则进一步偏向延性安全一侧。
++图~\ref{fig:validation_evidence_heatmap}(b) 给出了四组合金的显微硬度结果。B 的硬度最高，达到 \(472.60\pm3.19\) HV0.2，其次为 C 的 \(402.54\pm24.15\) HV0.2，A 和 D 分别为 \(376.77\pm8.98\) HV0.2 和 \(311.58\pm16.82\) HV0.2。根据各组 10 个压痕的统计结果，硬度变异系数约为 0.7\%--6.0\%，表明所测中间层位置的硬度分布总体较为集中，反映出当前制备条件下较稳定的局部力学响应。其中，C 的硬度离散程度相对较大，而 B 的压痕结果最为集中。四组平均硬度由高到低依次为 B、C、A、D，与 \(T_1\) 的预测排序完全一致，说明硬度收益指标能够有效区分这些候选在实际熔覆状态下的相对硬度水平。
+ 
+-结合Fig.~\ref{fig:candidate_prioritization} 的成分空间分布和Fig.~\ref{fig:validation_evidence_heatmap} 的响应矩阵，四组候选之间的联系逐渐清晰。B 与 C 在成分空间中彼此接近，并处于相同的近域范围，因此可以直接比较局部 Fe/Co 配比变化带来的响应差异。A 和 D 则远离这一局部邻域，随着硬度和强度相关响应降低，延性安全逐步提高，同时两者进入域外区域。虽然 A--D 均位于第一非支配前沿，但其性能取舍和适用域位置明显不同。这样的分布为后续实验提供了具有互补性的比较基础，也便于进一步判断模型在局部成分扰动、强度--延性取舍以及近域向域外迁移过程中的实际表现。
++图~\ref{fig:validation_evidence_heatmap}(c) 展示了四组合金的室温工程应力--应变曲线。A 的屈服强度为 665.19 MPa，抗拉强度达到 1040.35 MPa，为四组最高，同时保持了 26.61\% 的总延伸率。B 的屈服强度与 A 接近，为 646.16 MPa，但拉伸曲线在较小应变下便终止，抗拉强度仅为 740.93 MPa，总延伸率为 0.60\%。C 的屈服强度降至 578.10 MPa，随后仍能持续承载至 896.69 MPa，总延伸率提高至 8.69\%。D 则表现出较低的屈服强度（384.23 MPa）和抗拉强度（717.86 MPa），但其总延伸率达到 42.83\%，具有四组中最大的塑性变形范围。实测延伸率遵循 D\(>\)A\(>\)C\(>\)B 的顺序，与 \(T_3\) 完全一致。值得关注的是，硬度最高的 B 并未获得最高的抗拉强度，而 A 在硬度低于 B/C 的情况下仍表现出较高的强度和塑性，说明局部压入阻力与宏观拉伸承载能力之间存在不同的响应规律。
+ 
+-\subsection{Composition transfer and phase constitution}
+-\label{subsec:composition-transfer-phase-constitution}
+-\placeholder{Experimental validation results placeholder.}
++强度相关筛选指标与实验结果之间也存在一定差异。\(T_2\) 按 C\(>\)B\(>\)A\(>\)D 排列，而实测屈服强度和抗拉强度分别遵循 A\(>\)B\(>\)C\(>\)D 和 A\(>\)C\(>\)B\(>\)D 的顺序。特别是 A，其 \(T_2\) 低于 B/C，却获得了最高的抗拉强度。这与 \(T_2\) 的评价方式有关，该指标综合了模型对高屈服强度和高抗拉强度阈值的支持程度，而实际拉伸性能还受到屈服后持续承载及最终失效过程的影响。激光定向能量沉积合金中，不同工艺条件下的最高抗拉强度和最大延伸率也可能出现在不同的组织状态，对应的力学性能变化并不完全同步 \cite{Gao2025_LDEDEnergyDensity}。因此，四组材料在拉伸曲线中表现出的不同承载过程，还需要结合其实际组织特征进一步分析。
+ 
+-\subsection{Mechanical response and crack resistance}
+-\label{subsec:mechanical-response-crack-resistance}
+-\placeholder{Experimental validation results placeholder.}
++除力学响应外，四组材料的相结构也表现出共同特征。图~\ref{fig:validation_evidence_heatmap}(d) 中，A--D 均呈现 FCC 型 (111)、(200) 和 (220) 主要衍射特征，其中 (111) 为主要衍射峰，未观察到能够独立识别的 BCC/B2 强衍射峰，与其较高的相兼容性筛选得分相对应。在 Al--Co--Cr--Fe--Ni 基激光沉积合金中，Al 等元素含量及凝固热史的变化能够促进 FCC 向 BCC/B2 相关组织转变 \cite{Huang2021_AlxCoCrFeNiLMD}。富集的 BCC/B2 组织通常具有较高的局部变形阻力，但当较硬的有序相大量形成或集中分布于相界、晶界时，容易加剧变形不协调，使合金在强度提高的同时出现延性损失 \cite{Gerdt2025_AlCoCrFeNiTiLDED}。在部分激光增材制造体系中，这类组织还表现出较高的固态开裂敏感性 \cite{Song2025_AlCoCrFeNiTiCracking}。相比之下，FCC 基体通常具有较好的室温塑性变形能力，有利于容纳局部应变并缓解裂纹尖端的应力集中 \cite{Mooraj2024_CrackMitigation}。
+ 
+-\subsection{Mechanistic interpretation and transferability criteria}
+-\label{subsec:mechanistic-interpretation-transferability}
+-\placeholder{Discussion placeholder.}
++基于上述相结构与力学性能的关系，本研究在多目标筛选中将 B2、Laves 和 \(\sigma\) 相的预测风险纳入 \(T_4\) 评价，以降低竞争相形成对强塑性匹配可能带来的不利影响。四组实验合金均呈现 FCC 型主要衍射特征，说明其实际相结构与筛选所侧重的相兼容性方向具有较好的一致性。四组合金的主要 FCC 衍射特征为后续强塑性分析提供了相近的晶体结构背景。在这一背景下，材料的总延伸率仍从 B 的 0.60\% 变化至 D 的 42.83\%，A 与 C 的屈服后承载能力也存在明显差异。已有研究表明，FCC 高熵合金能够通过成分调节、快速凝固组织细化及变形亚结构调控，在保持较好塑性的同时获得较高强度，即使主要晶体结构相同，其硬度、强度和延性仍具有较大的调节范围 \cite{Lin2020_SiFeCoCrNiSLM,Fan2021_StrengthHardnessHEA}。因此，四组材料的性能差异还需进一步联系实际凝固组织、局部成分分布和变形过程中的损伤行为进行分析。
+--- manuscript/latex/bib/references.bib.before
++++ manuscript/latex/bib/references.bib
+@@ -1327,3 +1327,63 @@
+  volume = {10},
+  year = {2024}
+ }
++
++@article{Gao2025_LDEDEnergyDensity,
++  author = {Piao Gao and Hang Hu and Jinnan Xu and Yuankui You and Ting Qi and Libin Zhang and Wang Cai and Longchao Cao and Jingchang Li},
++  title = {{Tailored microstructure and mechanical properties of AlCoCrFeNi$_{2.1}$ eutectic high-entropy alloy fabricated by laser-directed energy deposition with different energy densities}},
++  journal = {Journal of Materials Research and Technology},
++  year = {2025},
++  volume = {39},
++  pages = {4246--4261},
++  doi = {10.1016/j.jmrt.2025.10.074}
++}
++
++@article{Huang2021_AlxCoCrFeNiLMD,
++  author = {Liufei Huang and Yaoning Sun and Abdukadir Amar and Changgui Wu and Xue Liu and Guomin Le and Xiaoying Wang and Jian Wu and Kun Li and Chunli Jiang and Jinfeng Li},
++  title = {{Microstructure evolution and mechanical properties of Al$_x$CoCrFeNi high-entropy alloys by laser melting deposition}},
++  journal = {Vacuum},
++  year = {2021},
++  volume = {183},
++  pages = {109875},
++  doi = {10.1016/j.vacuum.2020.109875}
++}
++
++@article{Song2025_AlCoCrFeNiTiCracking,
++  author = {Xinfang Song and Weiran Zhang and Zhuangzhuang Liu and Yong Zhang},
++  title = {{Microstructures and cracking behaviors of AlCoCrFeNiTi$_{0.2}$ high-entropy alloy fabricated by laser powder bed fusion}},
++  journal = {Journal of Alloys and Compounds},
++  year = {2025},
++  volume = {1031},
++  pages = {180999},
++  doi = {10.1016/j.jallcom.2025.180999}
++}
++
++@article{Mooraj2024_CrackMitigation,
++  author = {Shahryar Mooraj and Xizhen Dong and Shengbiao Zhang and Yanming Zhang and Jie Ren and Shuai Guan and Chenyang Li and Rameshwari Naorem and Nicolas Argibay and Wei Chen and Wentao Yan and Dierk Raabe and Zhongji Sun and Wen Chen},
++  title = {{Crack mitigation in additively manufactured AlCrFe$_2$Ni$_2$ high-entropy alloys through engineering phase transformation pathway}},
++  journal = {Communications Materials},
++  year = {2024},
++  volume = {5},
++  pages = {101},
++  doi = {10.1038/s43246-024-00542-z}
++}
++
++@article{Lin2020_SiFeCoCrNiSLM,
++  author = {Danyang Lin and Lianyong Xu and Xiaojie Li and Hongyang Jing and Gang Qin and Hongning Pang and Fumiyoshi Minami},
++  title = {{A Si-containing FeCoCrNi high-entropy alloy with high strength and ductility synthesized in situ via selective laser melting}},
++  journal = {Additive Manufacturing},
++  year = {2020},
++  volume = {35},
++  pages = {101340},
++  doi = {10.1016/j.addma.2020.101340}
++}
++
++@article{Fan2021_StrengthHardnessHEA,
++  author = {Xiaojuan Fan and Ruitao Qu and Zhefeng Zhang},
++  title = {{Relation Between Strength and Hardness of High-Entropy Alloys}},
++  journal = {Acta Metallurgica Sinica (English Letters)},
++  year = {2021},
++  volume = {34},
++  pages = {1461--1482},
++  doi = {10.1007/s40195-021-01252-y}
++}
+--- manuscript/latex/figures/fig9/fig9.tex.before
++++ manuscript/latex/figures/fig9/fig9.tex
+@@ -1,6 +1,6 @@
+-\begin{figure}[!t]
++\begin{figure*}[!t]
+ \centering
+-\includegraphics[width=\columnwidth]{figures/fig9/fig9.png}
+-\caption{Screening-evidence matrix of the four core validation candidates A--D. Columns correspond to hardness benefit (\(T_1\)), strength threshold (\(T_2\)), ductility safety (\(T_3\)), phase compatibility (\(T_4\)) and applicability-domain support (\(T_5\)). Colors and numerical annotations indicate the normalized evidence scores.}
++\includegraphics[width=\textwidth]{figures/fig9/fig9.png}
++\caption{Multi-objective screening scores and experimental validation of the four laser-clad alloys A--D. (a) Screening evidence scores for hardness benefit (\(T_1\)), strength threshold (\(T_2\)), ductility safety (\(T_3\)), phase compatibility (\(T_4\)), and applicability-domain support (\(T_5\)). (b) Microhardness of the middle-layer regions, expressed as mean \(\pm\) standard deviation from ten indentations per alloy (HV0.2). (c) Room-temperature engineering stress--strain curves with yield-strength details, ultimate tensile strengths, and total elongations. (d) XRD patterns showing the principal FCC-type (111), (200), and (220) reflections.}
+ \label{fig:validation_evidence_heatmap}
+-\end{figure}
++\end{figure*}

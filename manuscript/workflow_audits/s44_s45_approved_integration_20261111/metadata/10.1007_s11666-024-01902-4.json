@@ -1,0 +1,602 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        20
+      ]
+    ],
+    "date-time": "2026-02-20T19:31:42Z",
+    "timestamp": 1771615902624,
+    "version": "3.50.1"
+  },
+  "reference-count": 23,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "2-3",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            23
+          ]
+        ],
+        "date-time": "2024-12-23T00:00:00Z",
+        "timestamp": 1734912000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            23
+          ]
+        ],
+        "date-time": "2024-12-23T00:00:00Z",
+        "timestamp": 1734912000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "funder": [
+    {
+      "name": "Fraunhofer-Institut für Werkstoff- und Strahltechnik IWS"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "J Therm Spray Tech"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        3
+      ]
+    ]
+  },
+  "abstract": "<jats:title>Abstract</jats:title>\n          <jats:p>In the current study, a combinatorial high-throughput screening approach based on CALPHAD simulations and experimental validation has been utilized to explore a Co<jats:sub>2</jats:sub>CrFeNi<jats:sub>2</jats:sub>-Al-Ti CCA-system. This technique, introduced by Kaspar et al. (High Entropy Alloys Mater. <jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"https://doi.org/10.1007/s44210-023-00023-x\" ext-link-type=\"uri\">https://doi.org/10.1007/s44210-023-00023-x</jats:ext-link>), allows to perform an accelerated alloy development within a wide compositional range and automated fabrication of graded components with varying chemical composition and microstructure. Extended by semi-automated analytical characterization of the produced samples, this approach enables to design novel compositionally complex alloys (CCAs) with promising properties for specific requirements. In our current work, a multiphase design of L1<jats:sub>2</jats:sub> γ′-strengthened Co<jats:sub>2</jats:sub>CrFeNi<jats:sub>2</jats:sub>-Al-Ti CCAs partially tolerating the disordered BCC-A2 or ordered B2 phases in the alloy microstructure has been utilized. The samples with three different chemical compositions were manufactured by means of laser directed energy deposition (L-DED). By subsequent two-step heat treatment, different phase compositions and microstructures have been realized with a main objective to achieve a high volume fraction of L1<jats:sub>2</jats:sub> γ′ precipitations. Mechanical properties of investigated alloys were characterized by means of tensile tests. Depending on chemical and phase composition of the alloys, the ultimate tensile strength varied in the range of 1060-1150 MPa. The formation of BCC-B2 phase led to decreased yield to tensile strength and showed a detrimental effect on ductility of investigated alloys.</jats:p>",
+  "DOI": "10.1007/s11666-024-01902-4",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        23
+      ]
+    ],
+    "date-time": "2024-12-23T22:31:32Z",
+    "timestamp": 1734993092000
+  },
+  "page": "920-927",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 1,
+  "title": [
+    "Tuning the Microstructure and Mechanical Properties of Al-Co-Cr-Fe-Ni-Ti Compositionally Complex Alloys Manufactured by Means of L-DED"
+  ],
+  "prefix": "10.1007",
+  "volume": "34",
+  "author": [
+    {
+      "given": "L.",
+      "family": "Gerdt",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "A.",
+      "family": "Hilhorst",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "M.",
+      "family": "Müller",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "M.",
+      "family": "Heidowitzsch",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "J.",
+      "family": "Kaspar",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "E.",
+      "family": "Lopez",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "M.",
+      "family": "Zimmermann",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "P. J.",
+      "family": "Jacques",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        23
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "1902_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "82",
+      "DOI": "10.1016/j.msea.2017.08.019",
+      "volume": "704",
+      "author": "N Yurchenko",
+      "year": "2017",
+      "unstructured": "N. Yurchenko, N.D. Stepanov, S.V. Zherebtsov, M.A. Tikhonovsky and G.A. Salishchev, Structure and Mechanical Properties of B2 Ordered Refractory AlNbTiVZr x (x = 0-1.5) High-Entropy Alloys, Mater. Sci. Eng. A, 2017, 704, p 82-90. https://doi.org/10.1016/j.msea.2017.08.019",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1902_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "435",
+      "DOI": "10.1016/j.actamat.2019.12.015",
+      "volume": "188",
+      "author": "EP George",
+      "year": "2020",
+      "unstructured": "E.P. George, W.A. Curtin and C.C. Tasan, High Entropy Alloys: A Focused Review of Mechanical Properties and Deformation Mechanisms, Acta Mater., 2020, 188, p 435-474. https://doi.org/10.1016/j.actamat.2019.12.015",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "1902_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "15",
+      "DOI": "10.1016/j.jallcom.2018.05.067",
+      "volume": "760",
+      "author": "J Chen",
+      "year": "2018",
+      "unstructured": "J. Chen, X. Zhou, W. Wang, B. Liu, Y. Lv, W. Yang, D. Xu and Y. Liu, A Review on Fundamental of High Entropy Alloys with Promising High-Temperature Properties, J. Alloys Compd., 2018, 760, p 15-30. https://doi.org/10.1016/j.jallcom.2018.05.067",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "1902_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "379",
+      "DOI": "10.1016/j.jallcom.2015.09.042",
+      "volume": "653",
+      "author": "Y-J Chang",
+      "year": "2015",
+      "unstructured": "Y.-J. Chang and A.-C. Yeh, The Evolution of Microstructures and High Temperature Properties of AlxCo1.5CrFeNi1.5Tiy High Entropy Alloys, J. Alloys Compd., 2015, 653, p 379-385. https://doi.org/10.1016/j.jallcom.2015.09.042",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "issue": "10",
+      "key": "1902_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "2271",
+      "DOI": "10.1007/s11837-015-1484-7",
+      "volume": "67",
+      "author": "HM Daoud",
+      "year": "2015",
+      "unstructured": "H.M. Daoud, A.M. Manzoni, N. Wanderka and U. Glatzel, High-Temperature Tensile Strength of Al10Co25Cr8Fe15Ni36Ti6 Compositionally Complex Alloy (High-Entropy Alloy), JOM, 2015, 67(10), p 2271-2277. https://doi.org/10.1007/s11837-015-1484-7",
+      "journal-title": "JOM"
+    },
+    {
+      "issue": "6",
+      "key": "1902_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "2002",
+      "DOI": "10.1007/s12598-021-01953-4",
+      "volume": "41",
+      "author": "J-X Hou",
+      "year": "2022",
+      "unstructured": "J.-X. Hou, B.-X. Cao, B. Xiao, Z.-B. Jiao and T. Yang, Compositionally Complex Coherent Precipitation-Strengthened High-Entropy Alloys: A Critical Review, Rare Met., 2022, 41(6), p 2002-2015. https://doi.org/10.1007/s12598-021-01953-4",
+      "journal-title": "Rare Met."
+    },
+    {
+      "key": "1902_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "142620",
+      "DOI": "10.1016/j.msea.2022.142620",
+      "volume": "835",
+      "author": "J Joseph",
+      "year": "2022",
+      "unstructured": "J. Joseph, M. Annasamy, S.R. Kada, P.D. Hodgson, M.R. Barnett and D.M. Fabijanic, Optimising the Al and Ti Compositional Window for the Design of γ’ (L12)-Strengthened Al-Co-Cr-Fe-Ni-Ti High Entropy Alloys, Mater. Sci. Eng. A, 2022, 835, p 142620. https://doi.org/10.1016/j.msea.2022.142620",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1902_CR8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s44210-023-00023-x",
+      "author": "J Kaspar",
+      "year": "2023",
+      "unstructured": "J. Kaspar, A. Hilhorst, L. Gerdt, M. Müller, M. Heidowitzsch, M. Kuczyk, A.M. Bettanini, P.J. Jacques, M. Zimmermann and C. Leyens, Combinatorial Alloy Design and Microstructure Evolution in Laser-Cladded Al-Co-Cr-Fe-Ni-Ti Compositionally Complex Alloys, High Entropy Alloys Mater., 2023 https://doi.org/10.1007/s44210-023-00023-x",
+      "journal-title": "High Entropy Alloys Mater."
+    },
+    {
+      "key": "1902_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "100905",
+      "DOI": "10.1016/j.mtla.2020.100905",
+      "volume": "14",
+      "author": "T Rieger",
+      "year": "2020",
+      "unstructured": "T. Rieger, J.-M. Joubert, M. Laurent-Brocq, L. Perrière, I. Guillot and J.-P. Couzinié, Study of the FCC+L12 Two-Phase Region in Complex Concentrated Alloys Based on the Al-Co-Cr-Fe-Ni-Ti System, Materialia., 2020, 14, p 100905. https://doi.org/10.1016/j.mtla.2020.100905",
+      "journal-title": "Materialia."
+    },
+    {
+      "key": "1902_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "171711",
+      "DOI": "10.1016/j.jallcom.2023.171711",
+      "volume": "967",
+      "author": "T Rieger",
+      "year": "2023",
+      "unstructured": "T. Rieger, J.-M. Joubert, R. Poulain, X. Sauvage, E. Paccou, L. Perrière, I. Guillot, G. Dirras, G. Laplanche, M. Laurent-Brocq and J.-P. Couzinié, Influence of Chemical Composition on Coarsening Kinetics of Coherent L12 Precipitates in FCC Complex Concentrated Alloys, J. Alloys Compds., 2023, 967, p 171711. https://doi.org/10.1016/j.jallcom.2023.171711",
+      "journal-title": "J. Alloys Compds."
+    },
+    {
+      "key": "1902_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "109989",
+      "DOI": "10.1016/j.matchar.2019.109989",
+      "volume": "159",
+      "author": "Z Li",
+      "year": "2020",
+      "unstructured": "Z. Li, L. Fu, J. Peng, H. Zheng, X. Ji, Y. Sun, S. Ma and A. Shan, Improving Mechanical Properties of an FCC High-Entropy Alloy by γ′ and B2 Precipitates Strengthening, Mater Charact, 2020, 159, p 109989. https://doi.org/10.1016/j.matchar.2019.109989",
+      "journal-title": "Mater Charact"
+    },
+    {
+      "key": "1902_CR12",
+      "doi-asserted-by": "publisher",
+      "first-page": "885",
+      "DOI": "10.1016/j.jallcom.2017.08.067",
+      "volume": "726",
+      "author": "J Joseph",
+      "year": "2017",
+      "unstructured": "J. Joseph, N. Stanford, P. Hodgson and D.M. Fabijanic, Understanding the Mechanical Behaviour and the Large Strength/Ductility Differences Between FCC and BCC AlxCoCrFeNi High Entropy Alloys, J. Alloys Compd., 2017, 726, p 885-895. https://doi.org/10.1016/j.jallcom.2017.08.067",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "issue": "1",
+      "key": "1902_CR13",
+      "doi-asserted-by": "publisher",
+      "first-page": "12006",
+      "DOI": "10.2351/7.0000788",
+      "volume": "35",
+      "author": "M Müller",
+      "year": "2023",
+      "unstructured": "M. Müller, C.C. Labisch, L. Gerdt, L. Bach, M. Riede, J. Kaspar, E. López, F. Brueckner, M. Zimmermann and C. Leyens, Multimaterial Direct Energy Deposition: From Three-Dimensionally Graded Components to Rapid Alloy Development for Advanced Materials, J. Laser Appl., 2023, 35(1), p 12006. https://doi.org/10.2351/7.0000788",
+      "journal-title": "J. Laser Appl."
+    },
+    {
+      "issue": "6",
+      "key": "1902_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "1564",
+      "DOI": "10.1557/JMR.1992.1564",
+      "volume": "7",
+      "author": "WC Oliver",
+      "year": "1992",
+      "unstructured": "W.C. Oliver and G.M. Pharr, An Improved Technique for Determining Hardness and Elastic Modulus Using Load and Displacement Sensing Indentation Experiments, J. Mater. Res., 1992, 7(6), p 1564-1583. https://doi.org/10.1557/JMR.1992.1564",
+      "journal-title": "J. Mater. Res."
+    },
+    {
+      "key": "1902_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "113826",
+      "DOI": "10.1016/j.scriptamat.2021.113826",
+      "volume": "199",
+      "author": "BX Cao",
+      "year": "2021",
+      "unstructured": "B.X. Cao, H.J. Kong, Z.Y. Ding, S.W. Wu, J.H. Luan, Z.B. Jiao, J. Lu, C.T. Liu and T. Yang, A Novel L12-Strengthened Multicomponent Co-Rich High-Entropy Alloy with Both High γ′-Solvus Temperature and Superior High-Temperature Strength, Script. Mater., 2021, 199, p 113826. https://doi.org/10.1016/j.scriptamat.2021.113826",
+      "journal-title": "Script. Mater."
+    },
+    {
+      "issue": "2",
+      "key": "1902_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "176",
+      "DOI": "10.1557/s43577-022-00267-9",
+      "volume": "47",
+      "author": "B Gludovatz",
+      "year": "2022",
+      "unstructured": "B. Gludovatz and R.O. Ritchie, Fracture Properties of High-Entropy Alloys, MRS Bull., 2022, 47(2), p 176-185. https://doi.org/10.1557/s43577-022-00267-9",
+      "journal-title": "MRS Bull."
+    },
+    {
+      "key": "1902_CR17",
+      "doi-asserted-by": "publisher",
+      "first-page": "2664",
+      "DOI": "10.1016/j.dib.2018.11.111",
+      "volume": "21",
+      "author": "S Gorsse",
+      "year": "2018",
+      "unstructured": "S. Gorsse, M.H. Nguyen, O.N. Senkov and D.B. Miracle, Database on the Mechanical Properties of High Entropy Alloys and Complex Concentrated Alloys, Data Brief, 2018, 21, p 2664-2678. https://doi.org/10.1016/j.dib.2018.11.111",
+      "journal-title": "Data Brief"
+    },
+    {
+      "issue": "1",
+      "key": "1902_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "248",
+      "DOI": "10.1038/s41529-021-00163-8",
+      "volume": "5",
+      "author": "N Birbilis",
+      "year": "2021",
+      "unstructured": "N. Birbilis, S. Choudhary, J.R. Scully and M.L. Taheri, A Perspective on Corrosion Of Multi-Principal Element Alloys, NPJ Mater. Degradat., 2021, 5(1), p 248. https://doi.org/10.1038/s41529-021-00163-8",
+      "journal-title": "NPJ Mater. Degradat."
+    },
+    {
+      "key": "1902_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "145413",
+      "DOI": "10.1016/j.msea.2023.145413",
+      "volume": "882",
+      "author": "L Liu",
+      "year": "2023",
+      "unstructured": "L. Liu, Y. Zhang, Z. Zhang, Z. Wang and L. Sun, Achieving Exceptional Strength-Ductility Synergy in a Dual-Phase High Entropy Alloy Via Architected Complex Microstructures, Mater. Sci. Eng. A, 2023, 882, p 145413. https://doi.org/10.1016/j.msea.2023.145413",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "1902_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "238",
+      "DOI": "10.3389/fmats.2020.00287",
+      "volume": "7",
+      "author": "U Hecht",
+      "year": "2020",
+      "unstructured": "U. Hecht, S. Gein, O. Stryzhyboroda, E. Eshed and S. Osovski, The BCC-FCC Phase Transformation Pathways and Crystal Orientation Relationships in Dual Phase Materials from Al-(Co)-Cr-Fe-Ni Alloys, Front. Mater., 2020, 7, p 238. https://doi.org/10.3389/fmats.2020.00287",
+      "journal-title": "Front. Mater."
+    },
+    {
+      "issue": "19",
+      "key": "1902_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "2983",
+      "DOI": "10.1557/jmr.2018.186",
+      "volume": "33",
+      "author": "T Yang",
+      "year": "2018",
+      "unstructured": "T. Yang, Y. Zhao, W. Liu, J. Kai and C. Liu, L1 2-Strengthened High-Entropy Alloys for Advanced Structural Applications, J. Mater. Res., 2018, 33(19), p 2983-2997. https://doi.org/10.1557/jmr.2018.186",
+      "journal-title": "J. Mater. Res."
+    },
+    {
+      "issue": "1",
+      "key": "1902_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "1600475",
+      "DOI": "10.1002/adem.201600475",
+      "volume": "19",
+      "author": "T-K Tsao",
+      "year": "2017",
+      "unstructured": "T.-K. Tsao, A.-C. Yeh, C.-M. Kuo and H. Murakami, On the Superior High Temperature Hardness of Precipitation Strengthened High Entropy Ni-Based Alloys, Adv. Eng. Mater., 2017, 19(1), p 1600475. https://doi.org/10.1002/adem.201600475",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "issue": "3",
+      "key": "1902_CR23",
+      "doi-asserted-by": "publisher",
+      "first-page": "321",
+      "DOI": "10.3390/met10030321",
+      "volume": "10",
+      "author": "D Hausmann",
+      "year": "2020",
+      "unstructured": "D. Hausmann, C. Solís, L.P. Freund, N. Volz, A. Heinemann, M. Göken, R. Gilles and S. Neumeier, Enhancing the High-Temperature Strength of a Co-Base Superalloy by Optimizing the γ/γ′ Microstructure, Metals., 2020, 10(3), p 321. https://doi.org/10.3390/met10030321",
+      "journal-title": "Metals."
+    }
+  ],
+  "container-title": [
+    "Journal of Thermal Spray Technology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s11666-024-01902-4.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://link.springer.com/article/10.1007/s11666-024-01902-4/fulltext.html",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/s11666-024-01902-4.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        3,
+        27
+      ]
+    ],
+    "date-time": "2025-03-27T04:51:52Z",
+    "timestamp": 1743051112000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://link.springer.com/10.1007/s11666-024-01902-4"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        23
+      ]
+    ]
+  },
+  "references-count": 23,
+  "journal-issue": {
+    "issue": "2-3",
+    "published-print": {
+      "date-parts": [
+        [
+          2025,
+          3
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "1902"
+  ],
+  "URL": "https://doi.org/10.1007/s11666-024-01902-4",
+  "relation": {},
+  "ISSN": [
+    "1059-9630",
+    "1544-1016"
+  ],
+  "issn-type": [
+    {
+      "value": "1059-9630",
+      "type": "print"
+    },
+    {
+      "value": "1544-1016",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        23
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "20 June 2024",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "21 October 2024",
+      "order": 2,
+      "name": "revised",
+      "label": "Revised",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "21 November 2024",
+      "order": 3,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "23 December 2024",
+      "order": 4,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    }
+  ]
+}
