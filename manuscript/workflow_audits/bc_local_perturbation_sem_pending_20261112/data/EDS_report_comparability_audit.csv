@@ -1,0 +1,14 @@
+﻿report,element_count,sum_all_raw_wt,six_metal_sum_raw_wt,includes_carbon,field_notes
+A1-M1,7,100.00999999999999,91.44,True,map 500 µm field; 7-element normalization includes C
+A1-X,7,100.0,94.82000000000001,True,line ~12 µm across etched cellular relief; includes C
+A1-X2,7,99.99,91.49,True,"line ~470 µm crossing sharp Fe/Co/Ni step; includes C; likely transition, site unproven"
+B2-M1,6,100.0,100.0,False,"map 100 µm field, polished/flat surface"
+B2-M2,6,100.0,100.0,False,"map 25 µm field, etched relief with pits"
+B2-X,6,100.01,100.01,False,"line ~2300 µm, comparatively smooth"
+B2-X2,6,100.0,100.0,False,"line ~3.6 µm, across local etched contrast"
+C2-M1,6,100.0,100.0,False,"map 10 µm field, etched surface with deep dark grooves"
+C2-X1,6,100.0,100.0,False,"line ~2300 µm, comparatively smooth"
+C2-X2,6,100.01,100.01,False,"line ~19 µm, across etched dark grooves"
+D2-M1,6,100.0,100.0,False,"map 10 µm field, faint directional relief"
+D2-X1,6,100.0,100.0,False,"line ~2300 µm, comparatively smooth"
+D2-X2,6,100.0,100.0,False,"line ~22 µm, over directional marks"
