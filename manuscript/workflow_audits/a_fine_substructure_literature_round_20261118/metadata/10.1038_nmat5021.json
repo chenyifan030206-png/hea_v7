@@ -1,0 +1,1169 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        17
+      ]
+    ],
+    "date-time": "2026-11-17T15:31:45Z",
+    "timestamp": 1794929505188,
+    "version": "4.9.1"
+  },
+  "reference-count": 67,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2017,
+            10,
+            30
+          ]
+        ],
+        "date-time": "2017-10-30T00:00:00Z",
+        "timestamp": 1509321600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springer.com/tdm"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2017,
+            10,
+            30
+          ]
+        ],
+        "date-time": "2017-10-30T00:00:00Z",
+        "timestamp": 1509321600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springer.com/tdm"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Nature Mater"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2018,
+        1,
+        1
+      ]
+    ]
+  },
+  "DOI": "10.1038/nmat5021",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2017,
+        10,
+        30
+      ]
+    ],
+    "date-time": "2017-10-30T12:01:39Z",
+    "timestamp": 1509364899000
+  },
+  "page": "63-71",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 2606,
+  "title": [
+    "Additively manufactured hierarchical stainless steels with high strength and ductility"
+  ],
+  "prefix": "10.1038",
+  "volume": "17",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-7161-2034",
+      "authenticated-orcid": false,
+      "given": "Y. Morris",
+      "family": "Wang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Thomas",
+      "family": "Voisin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Joseph T.",
+      "family": "McKeown",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jianchao",
+      "family": "Ye",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Nicholas P.",
+      "family": "Calta",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zan",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zhi",
+      "family": "Zeng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-9194-2233",
+      "authenticated-orcid": false,
+      "given": "Yin",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wen",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Tien Tran",
+      "family": "Roehling",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ryan T.",
+      "family": "Ott",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Melissa K.",
+      "family": "Santala",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Philip J.",
+      "family": "Depond",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Manyalibo J.",
+      "family": "Matthews",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Alex V.",
+      "family": "Hamza",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ting",
+      "family": "Zhu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2017,
+        10,
+        30
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "BFnmat5021_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "227",
+      "DOI": "10.1038/nature17981",
+      "volume": "534",
+      "author": "Z Li",
+      "year": "2016",
+      "unstructured": "Li, Z., Pradeep, K. G., Deng, Y., Raabe, D. & Tasan, C. C. Metastable high-entropy dual-phase alloys overcome the strength–ductility trade-off. Nature 534, 227–230 (2016).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "BFnmat5021_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "1057",
+      "DOI": "10.1126/science.1156084",
+      "volume": "320",
+      "author": "Y Kimura",
+      "year": "2008",
+      "unstructured": "Kimura, Y., Inoue, T., Yin, F. & Tsuzaki, K. Inverse temperature dependence of toughness in an ultrafine grain-structure steel. Science 320, 1057–1060 (2008).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "BFnmat5021_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "433",
+      "DOI": "10.1126/science.1137711",
+      "volume": "316",
+      "author": "Y Yamamoto",
+      "year": "2007",
+      "unstructured": "Yamamoto, Y. et al. Creep-resistant, Al2O3-forming austenitic stainless steels. Science 316, 433–436 (2007).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "BFnmat5021_CR4",
+      "doi-asserted-by": "publisher",
+      "first-page": "1055",
+      "DOI": "10.1126/science.aal2766",
+      "volume": "355",
+      "author": "M Eoyama",
+      "year": "2017",
+      "unstructured": "Eoyama, M. et al. Bone-like crack resistance in hierarchical metastable nanolaminate steels. Science 355, 1055–1057 (2017).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "BFnmat5021_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "1153",
+      "DOI": "10.1126/science.1254581",
+      "volume": "345",
+      "author": "B Gludovatz",
+      "year": "2014",
+      "unstructured": "Gludovatz, B. et al. A fracture-resistant high-entropy alloy for cryogenic applications. Science 345, 1153–1158 (2014).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "BFnmat5021_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "1085",
+      "DOI": "10.1038/nature06598",
+      "volume": "451",
+      "author": "DC Hofmann",
+      "year": "2008",
+      "unstructured": "Hofmann, D. C. et al. Designing metallic glass matrix composites with high toughness and tensile ductility. Nature 451, 1085–1089 (2008).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "BFnmat5021_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "77",
+      "DOI": "10.1038/nature14144",
+      "volume": "518",
+      "author": "S-H Kim",
+      "year": "2015",
+      "unstructured": "Kim, S.-H., Kim, H. & Kim, N. J. Brittle intermetallic compound makes ultrastrong low-density steel with large ductility. Nature 518, 77–79 (2015).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "BFnmat5021_CR8",
+      "doi-asserted-by": "publisher",
+      "first-page": "460",
+      "DOI": "10.1038/nature22032",
+      "volume": "544",
+      "author": "S Jiang",
+      "year": "2017",
+      "unstructured": "Jiang, S. et al. Ultrastrong steel via minimal lattice misfit and high-density nanoprecipitation. Nature 544, 460–464 (2017).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "BFnmat5021_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "912",
+      "DOI": "10.1038/nature01133",
+      "volume": "419",
+      "author": "YM Wang",
+      "year": "2002",
+      "unstructured": "Wang, Y. M., Chen, M. W., Zhou, F. H. & Ma, E. High tensile ductility in a nanostructured metal. Nature 419, 912–915 (2002).",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "BFnmat5021_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "1587",
+      "DOI": "10.1126/science.1200177",
+      "volume": "331",
+      "author": "TH Fang",
+      "year": "2011",
+      "unstructured": "Fang, T. H., Li, W. L., Tao, N. R. & Lu, K. Revealing extraordinary intrinsic tensile plasticity in gradient nano-grained copper. Science 331, 1587–1590 (2011).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "BFnmat5021_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "1059",
+      "DOI": "10.1016/j.actamat.2011.11.009",
+      "volume": "60",
+      "author": "FK Yan",
+      "year": "2012",
+      "unstructured": "Yan, F. K., Liu, G. Z., Tao, N. R. & Lu, K. Strength and ductility of 316L austenitic stainless steel strengthened by nano-scale twin bundles. Acta Mater. 60, 1059–1071 (2012).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR12",
+      "doi-asserted-by": "publisher",
+      "first-page": "3580",
+      "DOI": "10.1038/ncomms4580",
+      "volume": "5",
+      "author": "Y Wei",
+      "year": "2014",
+      "unstructured": "Wei, Y. et al. Evading the strength- ductility trade-off dilemma in steel through gradient hierarchical nanotwins. Nat. Commun. 5, 3580 (2014).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "BFnmat5021_CR13",
+      "doi-asserted-by": "publisher",
+      "first-page": "14501",
+      "DOI": "10.1073/pnas.1517193112",
+      "volume": "112",
+      "author": "XL Wu",
+      "year": "2015",
+      "unstructured": "Wu, X. L. et al. Heterogeneous lamella structure unites ultrafine-grain strength with coarse-grain ductility. Proc. Natl Acad. Sci. USA 112, 14501–14505 (2015).",
+      "journal-title": "Proc. Natl Acad. Sci. USA"
+    },
+    {
+      "key": "BFnmat5021_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "371",
+      "DOI": "10.1016/j.actamat.2016.07.019",
+      "volume": "117",
+      "author": "D Herzog",
+      "year": "2016",
+      "unstructured": "Herzog, D., Seyda, V., Wycisk, E. & Emmelmann, C. Additive manufacturing of metals. Acta Mater. 117, 371–392 (2016).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "1512",
+      "DOI": "10.1126/science.aaf2093",
+      "volume": "353",
+      "author": "E MacDonald",
+      "year": "2016",
+      "unstructured": "MacDonald, E. & Wicker, R. Multiprocess 3D printing for increasing component functionality. Science 353, 1512 (2016).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "BFnmat5021_CR16",
+      "doi-asserted-by": "publisher",
+      "first-page": "36",
+      "DOI": "10.1016/j.actamat.2016.02.014",
+      "volume": "108",
+      "author": "SA Khairallah",
+      "year": "2016",
+      "unstructured": "Khairallah, S. A., Anderson, A. T., Rubenchik, A. & King, W. E. Laser powder-bed fusion additive manufacturing: physics of complex melt flow and formation mechanisms of pores, spatter, and denudation zones. Acta Mater. 108, 36–45 (2016).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR17",
+      "doi-asserted-by": "publisher",
+      "first-page": "65",
+      "DOI": "10.1007/s00170-014-5954-9",
+      "volume": "74",
+      "author": "C Kamath",
+      "year": "2014",
+      "unstructured": "Kamath, C., El-dasher, B., Gallegos, G. F., King, W. E. & Sisto, A. Density of additively-manufactured, 316L SS parts using laser powder-bed fusion at powers up to 400 W. Int. J. Adv. Manuf. Technol. 74, 65–78 (2014).",
+      "journal-title": "Int. J. Adv. Manuf. Technol."
+    },
+    {
+      "key": "BFnmat5021_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "850",
+      "DOI": "10.1007/s11837-016-1822-4",
+      "volume": "68",
+      "author": "JR Trelewicz",
+      "year": "2016",
+      "unstructured": "Trelewicz, J. R., Halada, G. P., Donaldson, O. K. & Manogharan, G. Microstructure and corrosion resistance of laser additively manufactured 316L stainless steel. J. Miner. Metals Mater. Soc. 68, 850–859 (2016).",
+      "journal-title": "J. Miner. Metals Mater. Soc."
+    },
+    {
+      "key": "BFnmat5021_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "27",
+      "DOI": "10.1016/j.jallcom.2016.12.209",
+      "volume": "707",
+      "author": "KG Prashanth",
+      "year": "2017",
+      "unstructured": "Prashanth, K. G. & Eckert, J. Formation of metastable cellular microstructures in selective laser melted alloys. J. Alloys Compd 707, 27–34 (2017).",
+      "journal-title": "J. Alloys Compd"
+    },
+    {
+      "key": "BFnmat5021_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "1539",
+      "DOI": "10.1016/0956-7151(92)90097-X",
+      "volume": "40",
+      "author": "JC Ion",
+      "year": "1992",
+      "unstructured": "Ion, J. C., Shercliff, H. R. & Ashby, M. F. Diagrams for laser materials processing. Acta Metall. Mater. 40, 1539–1551 (1992).",
+      "journal-title": "Acta Metall. Mater."
+    },
+    {
+      "key": "BFnmat5021_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "26",
+      "DOI": "10.1016/j.actamat.2016.02.025",
+      "volume": "108",
+      "author": "M Thomas",
+      "year": "2016",
+      "unstructured": "Thomas, M., Baxter, G. J. & Todd, I. Normalised model-based processing diagrams for additive layer manufacture of engineering alloys. Acta Mater. 108, 26–35 (2016).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "125",
+      "DOI": "10.1179/pom.1996.39.2.125",
+      "volume": "39",
+      "author": "J Rawers",
+      "year": "1996",
+      "unstructured": "Rawers, J., Croydon, F., Krabbe, R. & Duttlinger, N. Tensile characteristics of nitrogen enhanced powder injection moulded 316L stainless steel. Powder Metall. 39, 125–129 (1996).",
+      "journal-title": "Powder Metall."
+    },
+    {
+      "key": "BFnmat5021_CR23",
+      "doi-asserted-by": "publisher",
+      "first-page": "91",
+      "DOI": "10.1016/S0921-5093(98)00578-4",
+      "volume": "249",
+      "author": "W Zieliński",
+      "year": "1998",
+      "unstructured": "Zieliński, W., Abduluyahed, A. A. & Kurzydłowski, K. J. TEM studies of dislocation substructure in 316 austenitic stainless steel strained after annealing in various environments. Mater. Sci. Eng. A 249, 91–96 (1998).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "BFnmat5021_CR24",
+      "doi-asserted-by": "publisher",
+      "first-page": "186",
+      "DOI": "10.1016/j.msea.2007.01.024",
+      "volume": "460–461",
+      "author": "T Nakanishi",
+      "year": "2007",
+      "unstructured": "Nakanishi, T., Tsuchiyama, T., Mitsuyasu, H., Iwamoto, Y. & Takaki, S. Effect of partial solution nitriding on mechanical properties and corrosion resistance in a type 316L austenitic stainless steel plate. Mater. Sci. Eng. A 460–461, 186–194 (2007).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "BFnmat5021_CR25",
+      "doi-asserted-by": "publisher",
+      "first-page": "289",
+      "DOI": "10.1016/S1005-0302(10)60048-5",
+      "volume": "26",
+      "author": "GZ Liu",
+      "year": "2010",
+      "unstructured": "Liu, G. Z., Tao, N. R. & Lu, K. 316L austenite stainless steels strengthened by means of nano-scale twins. J. Mater. Sci. Technol. 26, 289–292 (2010).",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "BFnmat5021_CR26",
+      "doi-asserted-by": "publisher",
+      "first-page": "2209",
+      "DOI": "10.1016/j.msea.2010.11.034",
+      "volume": "528",
+      "author": "B Ravi Kumar",
+      "year": "2011",
+      "unstructured": "Ravi Kumar, B., Sharma, S. & Mahato, B. Formation of ultrafine grained microstructure in the austenitic stainless steel and its impact on tensile properties. Mater. Sci. Eng. A 528, 2209–2216 (2011).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "BFnmat5021_CR27",
+      "doi-asserted-by": "publisher",
+      "first-page": "7060",
+      "DOI": "10.1016/j.actamat.2011.07.061",
+      "volume": "59",
+      "author": "H Ueno",
+      "year": "2011",
+      "unstructured": "Ueno, H., Kakihata, K., Kaneko, Y., Hashimoto, S. & Vinogradov, A. Enhanced fatigue properties of nanostructured austenitic SUS 316L stainless steel. Acta Mater. 59, 7060–7069 (2011).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR28",
+      "doi-asserted-by": "publisher",
+      "first-page": "878",
+      "DOI": "10.1016/j.scriptamat.2011.12.044",
+      "volume": "66",
+      "author": "K Lu",
+      "year": "2012",
+      "unstructured": "Lu, K., Yan, F. K., Wang, H. T. & Tao, N. R. Strengthening austenitic steels by using nanotwinned austenitic grains. Scr. Mater. 66, 878–883 (2012).",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "BFnmat5021_CR29",
+      "doi-asserted-by": "publisher",
+      "first-page": "20130197",
+      "DOI": "10.1098/rsta.2013.0197",
+      "volume": "372",
+      "author": "C Albertini",
+      "year": "2014",
+      "unstructured": "Albertini, C., Cadoni, E. & Solomos, G. Advances in the Hopkinson bar testing of irradiated/non-irradiated nuclear materials and large specimens. Phil. Trans. R. Soc. A 372, 20130197 (2014).",
+      "journal-title": "Phil. Trans. R. Soc. A"
+    },
+    {
+      "key": "BFnmat5021_CR30",
+      "doi-asserted-by": "publisher",
+      "first-page": "198",
+      "DOI": "10.1016/j.msea.2015.10.068",
+      "volume": "651",
+      "author": "TM Mower",
+      "year": "2016",
+      "unstructured": "Mower, T. M. & Long, M. J. Mechanical behavior of additive manufactured, powder-bed laser-fused materials. Mater. Sci. Eng. A 651, 198–213 (2016).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "BFnmat5021_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "1039",
+      "DOI": "10.1016/j.scriptamat.2005.01.023",
+      "volume": "52",
+      "author": "XH Chen",
+      "year": "2005",
+      "unstructured": "Chen, X. H., Lu, J., Lu, L. & Lu, K. Tensile properties of a nanocrystalline 316L austenitic stainless steel. Scr. Mater. 52, 1039–1044 (2005).",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "BFnmat5021_CR32",
+      "doi-asserted-by": "publisher",
+      "first-page": "2209",
+      "DOI": "10.1016/j.msea.2010.11.034",
+      "volume": "528",
+      "author": "BR Kumar",
+      "year": "2011",
+      "unstructured": "Kumar, B. R., Sharma, S. & Mahato, B. Formation of ultrafine grained microstructure in the austenitic stainless steel and its impact on tensile properties. Mater. Sci. Eng. A 528, 2209–2216 (2011).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "BFnmat5021_CR33",
+      "doi-asserted-by": "publisher",
+      "first-page": "526",
+      "DOI": "10.1016/j.matdes.2013.10.016",
+      "volume": "55",
+      "author": "MS Fernandes de Lima",
+      "year": "2014",
+      "unstructured": "Fernandes de Lima, M. S. & Sankare, S. Microstructure and mechanical behavior of laser additive manufactured AISI 316 stainless steel stringers. Mater. Des. 55, 526–532 (2014).",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "BFnmat5021_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "221",
+      "DOI": "10.1016/j.msea.2014.12.018",
+      "volume": "625",
+      "author": "K Saeidi",
+      "year": "2015",
+      "unstructured": "Saeidi, K., Gao, X., Zhong, Y. & Shen, Z. J. Hardened austenite steel with columnar sub-grain structure formed by laser melting. Mater. Sci. Eng. A 625, 221–229 (2015).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "BFnmat5021_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "291",
+      "DOI": "10.1016/j.matdes.2016.03.111",
+      "volume": "100",
+      "author": "D Wang",
+      "year": "2016",
+      "unstructured": "Wang, D., Song, C. H., Yang, Y. Q. & Bai, Y. C. Investigation of crystal growth mechanism during selective laser melting and mechanical property characterization of 316L stainless steel parts. Mater. Des. 100, 291–299 (2016).",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "BFnmat5021_CR36",
+      "doi-asserted-by": "publisher",
+      "first-page": "104",
+      "DOI": "10.1016/j.matdes.2013.09.006",
+      "volume": "55",
+      "author": "K Zhang",
+      "year": "2014",
+      "unstructured": "Zhang, K., Wang, S., Liu, W. & Shang, X. Characterization of stainless steel parts by laser metal deposition shaping. Mater. Des. 55, 104–119 (2014).",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "BFnmat5021_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "184",
+      "DOI": "10.1179/1743290114Y.0000000092",
+      "volume": "57",
+      "author": "A Mertens",
+      "year": "2014",
+      "unstructured": "Mertens, A. et al. Mechanical properties of alloy Ti–6Al–4V and of stainless steel 316L processed by selective laser melting: influence of out-of-equilibrium microstructures. Powder Metall. 57, 184–189 (2014).",
+      "journal-title": "Powder Metall."
+    },
+    {
+      "key": "BFnmat5021_CR38",
+      "doi-asserted-by": "publisher",
+      "first-page": "2229",
+      "DOI": "10.1016/j.actamat.2011.12.032",
+      "volume": "60",
+      "author": "KN Amato",
+      "year": "2012",
+      "unstructured": "Amato, K. N. et al. Microstructures and mechanical behavior of Inconel 718 fabricated by selective laser melting. Acta Mater. 60, 2229–2239 (2012).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR39",
+      "doi-asserted-by": "publisher",
+      "first-page": "3849",
+      "DOI": "10.1016/j.actamat.2012.04.006",
+      "volume": "60",
+      "author": "D Gu",
+      "year": "2012",
+      "unstructured": "Gu, D. et al. Densification behavior, microstructure evolution, and wear performance of selective laser melting processed commercially pure titanium. Acta Mater. 60, 3849–3860 (2012).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR40",
+      "doi-asserted-by": "publisher",
+      "first-page": "150",
+      "DOI": "10.1016/j.actamat.2014.01.018",
+      "volume": "68",
+      "author": "B Vrancken",
+      "year": "2014",
+      "unstructured": "Vrancken, B., Thijs, L., Kruth, J. P. & Van Humbeeck, J. Microstructure and mechanical properties of a novel beta titanium metallic composite by selective laser melting. Acta Mater. 68, 150–158 (2014).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR41",
+      "doi-asserted-by": "publisher",
+      "first-page": "20747",
+      "DOI": "10.1039/C4RA16721J",
+      "volume": "5",
+      "author": "K Saeidi",
+      "year": "2015",
+      "unstructured": "Saeidi, K., Kvetkova, L., Lofajc, F. & Shen, Z. Austenitic stainless steel strengthened by the in situ formation of oxide nanoinclusions. Rsc Adv. 5, 20747–20750 (2015).",
+      "journal-title": "Rsc Adv."
+    },
+    {
+      "key": "BFnmat5021_CR42",
+      "doi-asserted-by": "publisher",
+      "first-page": "639",
+      "DOI": "10.1007/s00170-010-2631-5",
+      "volume": "51",
+      "author": "I Tolosa",
+      "year": "2010",
+      "unstructured": "Tolosa, I., Garciandia, F., Zubiri, F., Zapirain, F. & Esnaola, A. Study of mechanical properties of AISI 316 stainless steel processed by ‘selective laser melting’, following different manufacturing strategies. Int. J. Adv. Manuf. Technol. 51, 639–647 (2010).",
+      "journal-title": "Int. J. Adv. Manuf. Technol."
+    },
+    {
+      "key": "BFnmat5021_CR43",
+      "doi-asserted-by": "publisher",
+      "first-page": "197",
+      "DOI": "10.1016/j.matdes.2016.05.035",
+      "volume": "104",
+      "author": "Z Sun",
+      "year": "2016",
+      "unstructured": "Sun, Z., Tan, X., Tor, S. B. & Yeong, W. Y. Selective laser melting of stainless steel 316L with low porosity and high build rates. Mater. Des. 104, 197–204 (2016).",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "BFnmat5021_CR44",
+      "doi-asserted-by": "publisher",
+      "first-page": "170",
+      "DOI": "10.1016/j.jnucmat.2015.12.034",
+      "volume": "470",
+      "author": "Y Zhong",
+      "year": "2016",
+      "unstructured": "Zhong, Y., Liu, L. F., Wikman, S., Cui, D. Q. & Shen, Z. J. Intragranular cellular segregation network structure strengthening 316L stainless steel prepared by selective laser melting. J. Nucl. Mater. 470, 170–178 (2016).",
+      "journal-title": "J. Nucl. Mater."
+    },
+    {
+      "key": "BFnmat5021_CR45",
+      "doi-asserted-by": "publisher",
+      "first-page": "1",
+      "DOI": "10.1016/S1005-0302(12)60016-4",
+      "volume": "28",
+      "author": "LE Murr",
+      "year": "2012",
+      "unstructured": "Murr, L. E. et al. Metal fabrication by additive manufacturing using laser and electron beam melting technologies. J. Mater. Sci. Technol. 28, 1–14 (2012).",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "BFnmat5021_CR46",
+      "doi-asserted-by": "publisher",
+      "first-page": "311",
+      "DOI": "10.1016/j.actamat.2016.07.012",
+      "volume": "117",
+      "author": "J Wu",
+      "year": "2016",
+      "unstructured": "Wu, J., Wang, X. Q., Wang, W., Attallah, M. M. & Loretto, M. H. Microstructure and strength of selectively laser melted AlSi10Mg. Acta Mater. 117, 311–320 (2016).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR47",
+      "doi-asserted-by": "publisher",
+      "first-page": "805",
+      "DOI": "10.1016/S1359-6454(02)00472-X",
+      "volume": "51",
+      "author": "Y Tomota",
+      "year": "2003",
+      "unstructured": "Tomota, Y., Lukas, P., Neov, D., Harjo, S. & Abe, Y. R. In situ neutron diffraction during tensile deformation of a ferrite-cementite steel. Acta Mater. 51, 805–817 (2003).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR48",
+      "doi-asserted-by": "publisher",
+      "first-page": "3087",
+      "DOI": "10.1016/S1359-6454(98)00014-7",
+      "volume": "46",
+      "author": "B Clausen",
+      "year": "1998",
+      "unstructured": "Clausen, B., Lorentzen, T. & Leffers, T. Self-consistent modelling of the plastic deformation of FCC polycrystals and its implications for diffraction measurements of internal stresses. Acta Mater. 46, 3087–3098 (1998).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "BFnmat5021_CR49",
+      "doi-asserted-by": "publisher",
+      "first-page": "246",
+      "DOI": "10.1016/j.scriptamat.2009.11.008",
+      "volume": "62",
+      "author": "K Yan",
+      "year": "2010",
+      "unstructured": "Yan, K., Carr, D. G., Callaghan, M. D., Liss, K.-D. & Li, H. Deformation mechanisms of twinning-induced plasticity steels: in situ synchrotron characterization and modeling. Scr. Mater. 62, 246–249 (2010).",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "BFnmat5021_CR50",
+      "doi-asserted-by": "publisher",
+      "first-page": "4037",
+      "DOI": "10.1080/14786430500509054",
+      "volume": "86",
+      "author": "H Mughrabi",
+      "year": "2006",
+      "unstructured": "Mughrabi, H. Deformation-induced long-range internal stresses and lattice plane misorientations and the role of geometrically necessary dislocations. Philos. Mag. 86, 4037–4054 (2006).",
+      "journal-title": "Philos. Mag."
+    },
+    {
+      "key": "BFnmat5021_CR51",
+      "doi-asserted-by": "publisher",
+      "first-page": "014101",
+      "DOI": "10.1103/PhysRevB.85.014101",
+      "volume": "85",
+      "author": "YM Wang",
+      "year": "2012",
+      "unstructured": "Wang, Y. M. et al. Controlling factors in tensile deformation of nanocrystalline cobalt and nickel. Phys. Rev. B 85, 014101 (2012).",
+      "journal-title": "Phys. Rev. B"
+    },
+    {
+      "key": "BFnmat5021_CR52",
+      "doi-asserted-by": "publisher",
+      "first-page": "697",
+      "DOI": "10.1038/nmat3646",
+      "volume": "12",
+      "author": "YM Wang",
+      "year": "2013",
+      "unstructured": "Wang, Y. M. et al. Defective twin boundaries in nanotwinned metals. Nat. Mater. 12, 697–702 (2013).",
+      "journal-title": "Nat. Mater."
+    },
+    {
+      "key": "BFnmat5021_CR53",
+      "doi-asserted-by": "publisher",
+      "first-page": "2915",
+      "DOI": "10.1016/j.jmatprotec.2014.06.005",
+      "volume": "214",
+      "author": "WE King",
+      "year": "2014",
+      "unstructured": "King, W. E. et al. Observation of keyhole-mode laser melting in laser powder-bed fusion additive manufacturing. J. Mater. Process. Technol. 214, 2915–2925 (2014).",
+      "journal-title": "J. Mater. Process. Technol."
+    },
+    {
+      "key": "BFnmat5021_CR54",
+      "doi-asserted-by": "publisher",
+      "first-page": "213",
+      "DOI": "10.1016/j.eml.2015.12.005",
+      "volume": "8",
+      "author": "Z Zeng",
+      "year": "2016",
+      "unstructured": "Zeng, Z. et al. Gradient plasticity in graident nano-grained metals. Extreme Mech. Lett. 8, 213–219 (2016).",
+      "journal-title": "Extreme Mech. Lett."
+    },
+    {
+      "key": "BFnmat5021_CR55",
+      "doi-asserted-by": "publisher",
+      "first-page": "433",
+      "DOI": "10.1016/0022-5096(71)90010-X",
+      "volume": "19",
+      "author": "JR Rice",
+      "year": "1971",
+      "unstructured": "Rice, J. R. Inelastic constitutive relations for solids: an internal-variable theory and its application to metal plasticity. J. Mech. Phys. Solids 19, 433–455 (1971).",
+      "journal-title": "J. Mech. Phys. Solids"
+    },
+    {
+      "key": "BFnmat5021_CR56",
+      "doi-asserted-by": "publisher",
+      "first-page": "309",
+      "DOI": "10.1016/0022-5096(77)90001-1",
+      "volume": "25",
+      "author": "RJ Asaro",
+      "year": "1977",
+      "unstructured": "Asaro, R. J. & Rice, J. R. Strain localization in ductile single crystals. J. Mech. Phys. Solids 25, 309–338 (1977).",
+      "journal-title": "J. Mech. Phys. Solids"
+    },
+    {
+      "key": "BFnmat5021_CR57",
+      "doi-asserted-by": "publisher",
+      "first-page": "537",
+      "DOI": "10.1016/0022-5096(92)80003-9",
+      "volume": "40",
+      "author": "SR Kalidindi",
+      "year": "1992",
+      "unstructured": "Kalidindi, S. R., Bronkhorst, C. A. & Anand, L. Crystallographic texture evolution in bulk deformation processing of FCC metals. J. Mech. Phys. Solids 40, 537–569 (1992).",
+      "journal-title": "J. Mech. Phys. Solids"
+    },
+    {
+      "key": "BFnmat5021_CR58",
+      "doi-asserted-by": "publisher",
+      "first-page": "083504",
+      "DOI": "10.1063/1.2187417",
+      "volume": "99",
+      "author": "D Jang",
+      "year": "2006",
+      "unstructured": "Jang, D. & Atzmon, M. Grain-boundary relaxation and its effect on plasticity in nanocrystalline Fe. J. Appl. Phys. 99, 083504 (2006).",
+      "journal-title": "J. Appl. Phys."
+    },
+    {
+      "key": "BFnmat5021_CR59",
+      "doi-asserted-by": "publisher",
+      "first-page": "325",
+      "DOI": "10.1016/j.msea.2007.10.041",
+      "volume": "485",
+      "author": "R Rodrguez-Baracaldo",
+      "year": "2008",
+      "unstructured": "Rodrguez-Baracaldo, R., Benito, J. A., Caro, J., Cabrera, J. M. & Prado, J. M. Strain rate sensitivity of nanocrystalline and ultrafine-grained steel obtained by mechanical attrition. Mater. Sci. Eng. A 485, 325–333 (2008).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "BFnmat5021_CR60",
+      "doi-asserted-by": "publisher",
+      "first-page": "3971",
+      "DOI": "10.1016/0956-7151(95)00110-H",
+      "volume": "43",
+      "author": "BP Kashyap",
+      "year": "1995",
+      "unstructured": "Kashyap, B. P. & Tangri, K. On the Hall–Petch relationship and substructural evolution in type 316L stainless steel. Acta Metall. Mater. 43, 3971–3981 (1995).",
+      "journal-title": "Acta Metall. Mater."
+    },
+    {
+      "key": "BFnmat5021_CR61",
+      "doi-asserted-by": "publisher",
+      "first-page": "1729",
+      "DOI": "10.1016/j.cma.2011.01.002",
+      "volume": "200",
+      "author": "R Quey",
+      "year": "2011",
+      "unstructured": "Quey, R., Dawson, P. R. & Barbe, F. Large-scale 3D random polycrystals for the finite element method: generation, meshing and remeshing. Comput. Methods Appl. Mech. Eng. 200, 1729–1745 (2011).",
+      "journal-title": "Comput. Methods Appl. Mech. Eng."
+    },
+    {
+      "key": "BFnmat5021_CR62",
+      "doi-asserted-by": "publisher",
+      "first-page": "326",
+      "DOI": "10.1002/(SICI)1096-987X(199602)17:3<326::AID-JCC7>3.0.CO;2-X",
+      "volume": "17",
+      "author": "S Plimpton",
+      "year": "1996",
+      "unstructured": "Plimpton, S. & Hendrickson, B. A new parallel method for molecular dynamics simulation of macromolecular systems. J. Comput. Chem. 17, 326–337 (1996).",
+      "journal-title": "J. Comput. Chem."
+    },
+    {
+      "key": "BFnmat5021_CR63",
+      "volume-title": "Discrete-Element Modeling of Granular Materials",
+      "author": "F Radjaï",
+      "year": "2011",
+      "unstructured": "Radjaï, F. & Dubois, F. Discrete-Element Modeling of Granular Materials (Wiley-ISTE, 2011)."
+    },
+    {
+      "key": "BFnmat5021_CR64",
+      "doi-asserted-by": "publisher",
+      "first-page": "5382",
+      "DOI": "10.1103/PhysRevE.53.5382",
+      "volume": "53",
+      "author": "NV Brilliantov",
+      "year": "1996",
+      "unstructured": "Brilliantov, N. V., Spahn, F., Hertzsch, J.-M. & Pöschel, T. Model for collisions in granular gases. Phys. Rev. E 53, 5382–5392 (1996).",
+      "journal-title": "Phys. Rev. E"
+    },
+    {
+      "key": "BFnmat5021_CR65",
+      "doi-asserted-by": "publisher",
+      "first-page": "051302",
+      "DOI": "10.1103/PhysRevE.64.051302",
+      "volume": "64",
+      "author": "LE Silbert",
+      "year": "2001",
+      "unstructured": "Silbert, L. E. et al. Granular flow down an inclined plane: Bagnold scaling and rheology. Phys. Rev. E 64, 051302 (2001).",
+      "journal-title": "Phys. Rev. E"
+    },
+    {
+      "key": "BFnmat5021_CR66",
+      "doi-asserted-by": "publisher",
+      "first-page": "011301",
+      "DOI": "10.1103/PhysRevE.72.011301",
+      "volume": "72",
+      "author": "HP Zhang",
+      "year": "2005",
+      "unstructured": "Zhang, H. P. & Makse, H. A. Jamming transition in emulsions and granular materials. Phys. Rev. E 72, 011301 (2005).",
+      "journal-title": "Phys. Rev. E"
+    },
+    {
+      "key": "BFnmat5021_CR67",
+      "unstructured": "Abaqus, Abaqus 6.13 Documentation (Dassault Systèmes, 2013)."
+    }
+  ],
+  "container-title": [
+    "Nature Materials"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.nature.com/articles/nmat5021.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/nmat5021",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "http://www.nature.com/doifinder/10.1038/nmat5021",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    },
+    {
+      "URL": "https://www.nature.com/articles/nmat5021.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2022,
+        7,
+        6
+      ]
+    ],
+    "date-time": "2022-07-06T15:24:22Z",
+    "timestamp": 1657121062000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.nature.com/articles/nmat5021"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2017,
+        10,
+        30
+      ]
+    ]
+  },
+  "references-count": 67,
+  "journal-issue": {
+    "issue": "1",
+    "published-print": {
+      "date-parts": [
+        [
+          2018,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "BFnmat5021"
+  ],
+  "URL": "https://doi.org/10.1038/nmat5021",
+  "relation": {},
+  "ISSN": [
+    "1476-1122",
+    "1476-4660"
+  ],
+  "issn-type": [
+    {
+      "value": "1476-1122",
+      "type": "print"
+    },
+    {
+      "value": "1476-4660",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2017,
+        10,
+        30
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2 May 2017",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "29 September 2017",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "30 October 2017",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "The authors declare no competing financial interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Competing interests"
+      }
+    }
+  ]
+}

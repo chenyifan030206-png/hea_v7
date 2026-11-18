@@ -1,0 +1,777 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        4
+      ]
+    ],
+    "date-time": "2026-11-04T13:08:09Z",
+    "timestamp": 1793797689452,
+    "version": "4.6.1"
+  },
+  "reference-count": 27,
+  "publisher": "MDPI AG",
+  "issue": "4",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2020,
+            4,
+            9
+          ]
+        ],
+        "date-time": "2020-04-09T00:00:00Z",
+        "timestamp": 1586390400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100012166",
+      "name": "National Key Research and Development Program of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2016YFB1100103"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2016YFB1100103"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100012166",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "name": "Program of Study Abroad for Young Scholar sponsored by CSC (China Scholarship Council)",
+      "award": [
+        "201906565024"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "201906565024"
+          ]
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "51301021"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "51301021"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001809",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012226",
+      "name": "Fundamental Research Funds for the Central Universities",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "300102318205"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "300102318205"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100012226",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012226",
+      "name": "Fundamental Research Funds for the Central Universities",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "310831161020"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "310831161020"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100012226",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012226",
+      "name": "Fundamental Research Funds for the Central Universities",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "310831163401"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "310831163401"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100012226",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012226",
+      "name": "Fundamental Research Funds for the Central Universities",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "300102319304"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "300102319304"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100012226",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012226",
+      "name": "Fundamental Research Funds for the Central Universities",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "300102310108"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "300102310108"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100012226",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "name": "Innovation and Entrepreneurship Training Program of Chang’ an University",
+      "award": [
+        "201910710144"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "201910710144"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Key projects of Shaanxi Natural Science Foundation",
+      "award": [
+        "2019JZ-27"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2019JZ-27"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shaanxi Natural Science Basic Research Program-Shaanxi Coal",
+      "award": [
+        "2019JLM-47"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2019JLM-47"
+          ]
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Coatings"
+  ],
+  "abstract": "<jats:p>High-entropy alloy (HEA) coatings of CoCrFeNiTiAlx (x = 0, 0.5, 1, 1.5, 2) were prepared on the surface of AISI1045 steel by laser cladding. The effects of the Al content on the microstructure, composition, phase constitution, and wear and corrosion resistance of the coatings were investigated. The results showed that when increasing the Al element content from 0 to 0.5, the phase constitution of the CoCrFeNiTiAlx coating changed from a single Face-centered cubic (FCC) phase to Body-centered cubic 1 (BCC1) and Body-centered cubic 2 (BCC2) phases, with a small amount of Laves phase, which obviously improved the friction and corrosion resistance of the coating. With further enhancing of the Al content, the amount of BCC1 phase increased, while the BCC2 phase and the Laves phase decreased. The CoCrFeNiTiAl2 HEA coating transformed into a single BCC1 phase, with retrogressive wear and corrosion resistance. It was found that the Al0.5 alloy coating exhibits excellent wear resistance, high hardness, and corrosion resistance in a 3.5 wt.% NaCl solution. Furthermore, the effect of the Al content on the microstructure, phase, and the relating properties of the CoCrFeNiTiAlx HEA coatings is also discussed.</jats:p>",
+  "DOI": "10.3390/coatings10040373",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2020,
+        4,
+        9
+      ]
+    ],
+    "date-time": "2020-04-09T14:42:03Z",
+    "timestamp": 1586443323000
+  },
+  "page": "373",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 45,
+  "title": [
+    "Microstructure Evolution and Properties of Laser Cladding CoCrFeNiTiAlx High-Entropy Alloy Coatings"
+  ],
+  "prefix": "10.3390",
+  "volume": "10",
+  "author": [
+    {
+      "given": "Yiku",
+      "family": "Xu",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "School of Material Science and Engineering, Chang’an University, Xi’an 710064, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zhiyuan",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Material Science and Engineering, Chang’an University, Xi’an 710064, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jianru",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Material Science and Engineering, Chang’an University, Xi’an 710064, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yongnan",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Material Science and Engineering, Chang’an University, Xi’an 710064, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Fengying",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Material Science and Engineering, Chang’an University, Xi’an 710064, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lei",
+      "family": "Wu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Material Science and Engineering, Chang’an University, Xi’an 710064, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jianmin",
+      "family": "Hao",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Material Science and Engineering, Chang’an University, Xi’an 710064, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lin",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "State Key Laboratory of Solidification and Processing, Northwestern Polytechnical University, Xi’an 710072, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "1968",
+  "published-online": {
+    "date-parts": [
+      [
+        2020,
+        4,
+        9
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "ref_1",
+      "doi-asserted-by": "crossref",
+      "first-page": "299",
+      "DOI": "10.1002/adem.200300567",
+      "article-title": "Nanostructured high-entropy alloys with multiple principal elements: Novel alloy design concepts and outcomes",
+      "volume": "6",
+      "author": "Yeh",
+      "year": "2004",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "ref_2",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.pmatsci.2013.10.001",
+      "article-title": "Microstructures and properties of high-entropy alloys",
+      "volume": "61",
+      "author": "Zhang",
+      "year": "2014",
+      "journal-title": "Prog. Mater. Sci."
+    },
+    {
+      "key": "ref_3",
+      "doi-asserted-by": "crossref",
+      "first-page": "534",
+      "DOI": "10.1002/adem.200700240",
+      "article-title": "Solid-solution phase formation rules for multi-component alloys",
+      "volume": "10",
+      "author": "Zhang",
+      "year": "2008",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "ref_4",
+      "doi-asserted-by": "crossref",
+      "first-page": "752",
+      "DOI": "10.1016/j.jallcom.2008.07.124",
+      "article-title": "Effect of alloying elements on microstructure and properties of multiprincipal elements high-entropy alloys",
+      "volume": "475",
+      "author": "Li",
+      "year": "2009",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "ref_5",
+      "doi-asserted-by": "crossref",
+      "first-page": "6308",
+      "DOI": "10.1016/j.actamat.2011.06.041",
+      "article-title": "Microstructure and wear behavior of AlxCo1.5CrFeNi1.5Tiy high-entropy alloys",
+      "volume": "59",
+      "author": "Chuang",
+      "year": "2011",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "ref_6",
+      "doi-asserted-by": "crossref",
+      "first-page": "36",
+      "DOI": "10.1016/j.surfin.2017.06.012",
+      "article-title": "High-entropy alloy coatings with excellent mechanical, corrosion resistance and magnetic properties prepared by mechanical alloying and hot pressing sintering",
+      "volume": "9",
+      "author": "Shang",
+      "year": "2017",
+      "journal-title": "Surf. Interfaces"
+    },
+    {
+      "key": "ref_7",
+      "doi-asserted-by": "crossref",
+      "first-page": "137",
+      "DOI": "10.1016/j.msea.2018.12.005",
+      "article-title": "Microstructure and enhanced strength of laser aided additive manufactured CoCrFeNiMn high entropy alloy",
+      "volume": "744",
+      "author": "Chew",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "ref_8",
+      "doi-asserted-by": "crossref",
+      "first-page": "93",
+      "DOI": "10.1016/j.intermet.2017.11.019",
+      "article-title": "Microstructure and mechanical properties of Al0.7CoCrFeNi high-entropy-alloy prepared by directional solidification",
+      "volume": "93",
+      "author": "Liu",
+      "year": "2018",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "ref_9",
+      "doi-asserted-by": "crossref",
+      "first-page": "398",
+      "DOI": "10.1016/j.jallcom.2013.07.109",
+      "article-title": "Microstructural characteristics of high-velocity oxygen-fuel (HVOF) sprayed nickel-based alloy coating",
+      "volume": "581",
+      "author": "Hong",
+      "year": "2013",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "ref_10",
+      "doi-asserted-by": "crossref",
+      "first-page": "108040",
+      "DOI": "10.1016/j.matdes.2019.108040",
+      "article-title": "Phase evolution and solidification cracking sensibility in laser remelting treatment of the plasma-sprayed CrMnFeCoNi high entropy alloy coating",
+      "volume": "182",
+      "author": "Wang",
+      "year": "2019",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "ref_11",
+      "doi-asserted-by": "crossref",
+      "first-page": "144117",
+      "DOI": "10.1016/j.apsusc.2019.144117",
+      "article-title": "Understanding the microstructural evolution of high entropy alloy coatings manufactured by atmospheric plasma spray processing",
+      "volume": "505",
+      "author": "Anupam",
+      "year": "2019",
+      "journal-title": "Appl. Surf. Sci."
+    },
+    {
+      "key": "ref_12",
+      "doi-asserted-by": "crossref",
+      "first-page": "63",
+      "DOI": "10.1016/j.surfcoat.2019.01.044",
+      "article-title": "Microstructural characterization and corrosion behaviour of AlCoCrFeNiTix high-entropy alloy coatings fabricated by laser cladding",
+      "volume": "361",
+      "author": "Liu",
+      "year": "2019",
+      "journal-title": "Surf. Coat. Technol."
+    },
+    {
+      "key": "ref_13",
+      "doi-asserted-by": "crossref",
+      "first-page": "23",
+      "DOI": "10.1016/j.optlastec.2016.04.011",
+      "article-title": "Laser surface alloying of FeCoCrAlNi high-entropy alloy on 304 stainless steel to enhance corrosion and cavitation erosion resistance",
+      "volume": "84",
+      "author": "Zhang",
+      "year": "2016",
+      "journal-title": "Opt. Laser Technol."
+    },
+    {
+      "key": "ref_14",
+      "doi-asserted-by": "crossref",
+      "first-page": "317",
+      "DOI": "10.1016/j.phpro.2014.08.177",
+      "article-title": "Characterization of process efficiency improvement in laser additive manufacturing",
+      "volume": "56",
+      "author": "Matilainen",
+      "year": "2014",
+      "journal-title": "Phys. Procedia"
+    },
+    {
+      "key": "ref_15",
+      "doi-asserted-by": "crossref",
+      "first-page": "1810",
+      "DOI": "10.1007/s11837-016-1888-z",
+      "article-title": "Additive Manufacturing of High-Entropy Alloys by Laser Processing",
+      "volume": "68",
+      "author": "Janssen",
+      "year": "2016",
+      "journal-title": "JOM"
+    },
+    {
+      "key": "ref_16",
+      "doi-asserted-by": "crossref",
+      "first-page": "108837",
+      "DOI": "10.1016/j.vacuum.2019.108837",
+      "article-title": "Effect of Al content on high temperature oxidation resistance of AlxCoCrCuFeNi high entropy alloys (x = 0, 0.5, 1, 1.5, 2)",
+      "volume": "169",
+      "author": "Liu",
+      "year": "2019",
+      "journal-title": "Vacuum"
+    },
+    {
+      "key": "ref_17",
+      "doi-asserted-by": "crossref",
+      "first-page": "24",
+      "DOI": "10.1016/j.intermet.2011.10.010",
+      "article-title": "Effects of annealing treatment on phase composition and microstructure of CoCrFeNiTiAlx high-entropy alloys",
+      "volume": "22",
+      "author": "Zhang",
+      "year": "2012",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "ref_18",
+      "doi-asserted-by": "crossref",
+      "first-page": "143",
+      "DOI": "10.1016/j.vacuum.2018.12.009",
+      "article-title": "The effect of Al content on microstructures and comprehensive properties in AlxCoCrCuFeNi high entropy alloys",
+      "volume": "161",
+      "author": "Liu",
+      "year": "2019",
+      "journal-title": "Vacuum"
+    },
+    {
+      "key": "ref_19",
+      "doi-asserted-by": "crossref",
+      "first-page": "826",
+      "DOI": "10.1016/j.jallcom.2018.01.247",
+      "article-title": "Studies on the microstructure and properties of AlxCoCrFeNiTi1−x high entropy alloys",
+      "volume": "741",
+      "author": "Jiang",
+      "year": "2018",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "ref_20",
+      "doi-asserted-by": "crossref",
+      "first-page": "1026",
+      "DOI": "10.1016/j.corsci.2009.11.028",
+      "article-title": "Electrochemical passive properties of AlxCoCrFeNi (x = 0, 0.25, 0.50, 1.00) alloys in sulfuric acids",
+      "volume": "52",
+      "author": "Kao",
+      "year": "2010",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "key": "ref_21",
+      "doi-asserted-by": "crossref",
+      "first-page": "433",
+      "DOI": "10.1016/S1002-0071(12)60080-X",
+      "article-title": "Phase stability in high entropy alloys: Formation of solid-solution phase or amorphous phase",
+      "volume": "21",
+      "author": "Guo",
+      "year": "2011",
+      "journal-title": "Prog. Nat. Sci. Mater. Int."
+    },
+    {
+      "key": "ref_22",
+      "doi-asserted-by": "crossref",
+      "first-page": "981",
+      "DOI": "10.1063/1.1721448",
+      "article-title": "Contact and Rubbing of Flat Surfaces",
+      "volume": "24",
+      "author": "Archard",
+      "year": "1953",
+      "journal-title": "J. Appl. Phys."
+    },
+    {
+      "key": "ref_23",
+      "doi-asserted-by": "crossref",
+      "first-page": "121",
+      "DOI": "10.1063/1.2938690",
+      "article-title": "Phase transformation induced by lattice distortion in multiprincipal component CoCrFeNiCuXAl1−x solid-solution alloys",
+      "volume": "92",
+      "author": "Zhou",
+      "year": "2008",
+      "journal-title": "Appl. Physics. Lett."
+    },
+    {
+      "key": "ref_24",
+      "unstructured": "Courtney, T. (1990). Mechanical Behavior of Materials, McGraw-Hill."
+    },
+    {
+      "key": "ref_25",
+      "doi-asserted-by": "crossref",
+      "first-page": "1263",
+      "DOI": "10.1007/s11661-005-0218-9",
+      "article-title": "Mechanical performance of the AlxCoCrCuFeNi high-entropy alloy system with multiprincipal elements",
+      "volume": "36",
+      "author": "Tong",
+      "year": "2005",
+      "journal-title": "Metall. Mater. Trans. A"
+    },
+    {
+      "key": "ref_26",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Sha, M., Jia, C., Qiao, J., Feng, W., Ai, X., Jing, Y.-A., Shen, M., and Li, S. (2019). Microstructure and Properties of High-Entropy AlxCoCrFe2.7MoNi Alloy Coatings Prepared by Laser Cladding. Metals, 9.",
+      "DOI": "10.3390/met9121243"
+    },
+    {
+      "key": "ref_27",
+      "doi-asserted-by": "crossref",
+      "first-page": "109178",
+      "DOI": "10.1016/j.vacuum.2020.109178",
+      "article-title": "Microbeam plasma arc remanufacturing: Effects of Al on microstructure, wear resistance, corrosion resistance and high temperature oxidation resistance of AlxCoCrFeMnNi high-entropy alloy cladding layer",
+      "volume": "174",
+      "author": "Ye",
+      "year": "2020",
+      "journal-title": "Vacuum"
+    }
+  ],
+  "container-title": [
+    "Coatings"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.mdpi.com/2079-6412/10/4/373/pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        11
+      ]
+    ],
+    "date-time": "2025-10-11T09:16:54Z",
+    "timestamp": 1760174214000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.mdpi.com/2079-6412/10/4/373"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2020,
+        4,
+        9
+      ]
+    ]
+  },
+  "references-count": 27,
+  "journal-issue": {
+    "issue": "4",
+    "published-online": {
+      "date-parts": [
+        [
+          2020,
+          4
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "coatings10040373"
+  ],
+  "URL": "https://doi.org/10.3390/coatings10040373",
+  "relation": {},
+  "ISSN": [
+    "2079-6412"
+  ],
+  "issn-type": [
+    {
+      "value": "2079-6412",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2020,
+        4,
+        9
+      ]
+    ]
+  }
+}

@@ -1,0 +1,977 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        17
+      ]
+    ],
+    "date-time": "2026-11-17T14:07:47Z",
+    "timestamp": 1794924467669,
+    "version": "4.9.1"
+  },
+  "reference-count": 58,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2024-12-01T00:00:00Z",
+        "timestamp": 1733011200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2024-12-01T00:00:00Z",
+        "timestamp": 1733011200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2024-12-01T00:00:00Z",
+        "timestamp": 1733011200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2024-12-01T00:00:00Z",
+        "timestamp": 1733011200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2024-12-01T00:00:00Z",
+        "timestamp": 1733011200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2024-12-01T00:00:00Z",
+        "timestamp": 1733011200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2024-12-01T00:00:00Z",
+        "timestamp": 1733011200000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100001381",
+      "name": "National Research Foundation Singapore",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100001381",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Materials Today"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2024,
+        12
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.mattod.2024.10.004",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        10,
+        30
+      ]
+    ],
+    "date-time": "2024-10-30T11:24:23Z",
+    "timestamp": 1730287463000
+  },
+  "page": "36-46",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 35,
+  "special_numbering": "C",
+  "title": [
+    "Pulsed-wave laser additive manufacturing of CrCoNi medium-entropy alloys with high strength and ductility"
+  ],
+  "prefix": "10.1016",
+  "volume": "81",
+  "author": [
+    {
+      "given": "Shubo",
+      "family": "Gao",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Weiming",
+      "family": "Ji",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Qi",
+      "family": "Zhu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Asker",
+      "family": "Jarlöv",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xiaojun",
+      "family": "Shen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Xueyu",
+      "family": "Bai",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Chenyang",
+      "family": "Zhu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yung Zhen",
+      "family": "Lek",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zhongmin",
+      "family": "Xiao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kun",
+      "family": "Zhou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "issue": "8",
+      "key": "10.1016/j.mattod.2024.10.004_b0005",
+      "doi-asserted-by": "crossref",
+      "first-page": "515",
+      "DOI": "10.1038/s41578-019-0121-4",
+      "volume": "4",
+      "author": "George",
+      "year": "2019",
+      "journal-title": "Nat. Rev. Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "448",
+      "DOI": "10.1016/j.actamat.2016.08.081",
+      "volume": "122",
+      "author": "Miracle",
+      "year": "2017",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "213",
+      "DOI": "10.1016/j.msea.2003.10.257",
+      "volume": "375–377",
+      "author": "Cantor",
+      "year": "2004",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "issue": "6201",
+      "key": "10.1016/j.mattod.2024.10.004_b0020",
+      "doi-asserted-by": "crossref",
+      "first-page": "1153",
+      "DOI": "10.1126/science.1254581",
+      "volume": "345",
+      "author": "Gludovatz",
+      "year": "2014",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "428",
+      "DOI": "10.1016/j.actamat.2014.08.026",
+      "volume": "81",
+      "author": "Wu",
+      "year": "2014",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.mattod.2024.10.004_b0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "10602",
+      "DOI": "10.1038/ncomms10602",
+      "volume": "7",
+      "author": "Gludovatz",
+      "year": "2016",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "292",
+      "DOI": "10.1016/j.actamat.2017.02.036",
+      "volume": "128",
+      "author": "Laplanche",
+      "year": "2017",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0040",
+      "doi-asserted-by": "crossref",
+      "first-page": "187",
+      "DOI": "10.1016/j.actamat.2015.08.076",
+      "volume": "102",
+      "author": "He",
+      "year": "2016",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0045",
+      "doi-asserted-by": "crossref",
+      "first-page": "202",
+      "DOI": "10.1016/j.scriptamat.2020.06.022",
+      "volume": "187",
+      "author": "Lu",
+      "year": "2020",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0050",
+      "doi-asserted-by": "crossref",
+      "first-page": "496",
+      "DOI": "10.1016/j.actamat.2018.12.015",
+      "volume": "165",
+      "author": "Slone",
+      "year": "2019",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "28",
+      "key": "10.1016/j.mattod.2024.10.004_b0055",
+      "doi-asserted-by": "crossref",
+      "first-page": "7224",
+      "DOI": "10.1073/pnas.1807817115",
+      "volume": "115",
+      "author": "Yang",
+      "year": "2018",
+      "journal-title": "Proc. Natl. Acad. Sci."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0060",
+      "doi-asserted-by": "crossref",
+      "first-page": "112",
+      "DOI": "10.1016/j.pmatsci.2017.10.001",
+      "volume": "92",
+      "author": "DebRoy",
+      "year": "2018",
+      "journal-title": "Prog. Mater Sci."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.mattod.2024.10.004_b0065",
+      "doi-asserted-by": "crossref",
+      "first-page": "63",
+      "DOI": "10.1038/nmat5021",
+      "volume": "17",
+      "author": "Wang",
+      "year": "2018",
+      "journal-title": "Nat. Mater."
+    },
+    {
+      "issue": "7921",
+      "key": "10.1016/j.mattod.2024.10.004_b0070",
+      "doi-asserted-by": "crossref",
+      "first-page": "62",
+      "DOI": "10.1038/s41586-022-04914-8",
+      "volume": "608",
+      "author": "Ren",
+      "year": "2022",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0075",
+      "volume": "34",
+      "author": "Weng",
+      "year": "2020",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0080",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2021.141545",
+      "volume": "820",
+      "author": "Han",
+      "year": "2021",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0085",
+      "first-page": "639",
+      "volume": "24",
+      "author": "Biffi",
+      "year": "2018",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0090",
+      "doi-asserted-by": "crossref",
+      "first-page": "45",
+      "DOI": "10.1016/j.jmst.2021.03.006",
+      "volume": "90",
+      "author": "Guo",
+      "year": "2021",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "issue": "19",
+      "key": "10.1016/j.mattod.2024.10.004_b0095",
+      "doi-asserted-by": "crossref",
+      "first-page": "3301",
+      "DOI": "10.1557/jmr.2018.247",
+      "volume": "33",
+      "author": "Wu",
+      "year": "2018",
+      "journal-title": "J. Mater. Res."
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.mattod.2024.10.004_b0100",
+      "doi-asserted-by": "crossref",
+      "first-page": "1720",
+      "DOI": "10.1016/j.ultramic.2011.08.002",
+      "volume": "111",
+      "author": "Bachmann",
+      "year": "2011",
+      "journal-title": "Ultramicroscopy"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0105",
+      "doi-asserted-by": "crossref",
+      "first-page": "352",
+      "DOI": "10.1016/j.actamat.2020.08.044",
+      "volume": "199",
+      "author": "Jian",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0110",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ijmecsci.2022.107406",
+      "volume": "226",
+      "author": "Ji",
+      "year": "2022",
+      "journal-title": "Int. J. Mech. Sci."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.mattod.2024.10.004_b0115",
+      "doi-asserted-by": "crossref",
+      "first-page": "3563",
+      "DOI": "10.1038/s41467-019-11464-7",
+      "volume": "10",
+      "author": "Li",
+      "year": "2019",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.mattod.2024.10.004_b0120",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1006/jcph.1995.1039",
+      "volume": "117",
+      "author": "Plimpton",
+      "year": "1995",
+      "journal-title": "J. Comput. Phys."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.mattod.2024.10.004_b0125",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1088/0965-0393/18/1/015012",
+      "volume": "18",
+      "author": "Stukowski",
+      "year": "2010",
+      "journal-title": "Model. Simul. Mater. Sci. Eng."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0130",
+      "doi-asserted-by": "crossref",
+      "first-page": "90",
+      "DOI": "10.1016/j.mattod.2021.11.019",
+      "volume": "52",
+      "author": "Zhu",
+      "year": "2022",
+      "journal-title": "Mater. Today"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0135",
+      "volume": "38",
+      "author": "Sofinowski",
+      "year": "2021",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0140",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2021.116876",
+      "volume": "212",
+      "author": "Gokcekaya",
+      "year": "2021",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.mattod.2024.10.004_b0145",
+      "doi-asserted-by": "crossref",
+      "first-page": "7990",
+      "DOI": "10.1038/s41467-023-43563-x",
+      "volume": "14",
+      "author": "Ren",
+      "year": "2023",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0150",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1007/978-3-031-04721-3",
+      "volume": "66",
+      "author": "Zhou",
+      "year": "2023",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0155",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.matdes.2022.110774",
+      "volume": "219",
+      "author": "Ge",
+      "year": "2022",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0160",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2023.119249",
+      "volume": "258",
+      "author": "Kumar",
+      "year": "2023",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0165",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.scriptamat.2022.115016",
+      "volume": "222",
+      "author": "Zheng",
+      "year": "2023",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0170",
+      "volume": "169",
+      "author": "Chen",
+      "year": "2023",
+      "journal-title": "Int. J. Plast"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0175",
+      "doi-asserted-by": "crossref",
+      "first-page": "33",
+      "DOI": "10.1016/j.scriptamat.2017.02.042",
+      "volume": "134",
+      "author": "Yoshida",
+      "year": "2017",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0180",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2023.118699",
+      "volume": "246",
+      "author": "Woo",
+      "year": "2023",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0185",
+      "doi-asserted-by": "crossref",
+      "first-page": "72",
+      "DOI": "10.1016/j.actamat.2017.07.029",
+      "volume": "138",
+      "author": "Zhao",
+      "year": "2017",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0190",
+      "volume": "848",
+      "author": "Hu",
+      "year": "2022",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0195",
+      "doi-asserted-by": "crossref",
+      "first-page": "366",
+      "DOI": "10.1016/j.actamat.2020.09.015",
+      "volume": "200",
+      "author": "Gao",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0200",
+      "doi-asserted-by": "crossref",
+      "first-page": "19",
+      "DOI": "10.1016/j.actamat.2020.07.063",
+      "volume": "199",
+      "author": "Bertsch",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0205",
+      "volume": "61",
+      "author": "Jung",
+      "year": "2023",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0210",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2021.117426",
+      "volume": "221",
+      "author": "Park",
+      "year": "2021",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.mattod.2024.10.004_b0215",
+      "doi-asserted-by": "crossref",
+      "first-page": "6752",
+      "DOI": "10.1038/s41467-023-42326-y",
+      "volume": "14",
+      "author": "Gao",
+      "year": "2023",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0220",
+      "doi-asserted-by": "crossref",
+      "first-page": "38",
+      "DOI": "10.1016/j.actamat.2018.07.028",
+      "volume": "158",
+      "author": "Slone",
+      "year": "2018",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.mattod.2024.10.004_b0225",
+      "doi-asserted-by": "crossref",
+      "first-page": "354",
+      "DOI": "10.1016/j.mattod.2017.11.004",
+      "volume": "21",
+      "author": "Liu",
+      "year": "2018",
+      "journal-title": "Mater. Today"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0230",
+      "volume": "766",
+      "author": "Wang",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "issue": "36",
+      "key": "10.1016/j.mattod.2024.10.004_b0235",
+      "doi-asserted-by": "crossref",
+      "first-page": "8919",
+      "DOI": "10.1073/pnas.1808660115",
+      "volume": "115",
+      "author": "Ding",
+      "year": "2018",
+      "journal-title": "Proc. Natl. Acad. Sci."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0240",
+      "doi-asserted-by": "crossref",
+      "first-page": "35",
+      "DOI": "10.1016/j.actamat.2017.04.033",
+      "volume": "132",
+      "author": "Miao",
+      "year": "2017",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0245",
+      "doi-asserted-by": "crossref",
+      "first-page": "388",
+      "DOI": "10.1016/j.actamat.2018.02.037",
+      "volume": "149",
+      "author": "Huang",
+      "year": "2018",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.mattod.2024.10.004_b0250",
+      "doi-asserted-by": "crossref",
+      "first-page": "14390",
+      "DOI": "10.1038/ncomms14390",
+      "volume": "8",
+      "author": "Zhang",
+      "year": "2017",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0255",
+      "doi-asserted-by": "crossref",
+      "first-page": "397",
+      "DOI": "10.1016/j.actamat.2018.01.047",
+      "volume": "149",
+      "author": "Liu",
+      "year": "2018",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "6667",
+      "key": "10.1016/j.mattod.2024.10.004_b0260",
+      "doi-asserted-by": "crossref",
+      "first-page": "185",
+      "DOI": "10.1126/science.adj3974",
+      "volume": "382",
+      "author": "Pan",
+      "year": "2023",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0265",
+      "doi-asserted-by": "crossref",
+      "first-page": "237",
+      "DOI": "10.1016/j.ijplas.2015.07.002",
+      "volume": "79",
+      "author": "Chowdhury",
+      "year": "2016",
+      "journal-title": "Int. J. Plast"
+    },
+    {
+      "issue": "6566",
+      "key": "10.1016/j.mattod.2024.10.004_b0270",
+      "doi-asserted-by": "crossref",
+      "first-page": "478",
+      "DOI": "10.1126/science.abj3770",
+      "volume": "374",
+      "author": "Zhang",
+      "year": "2021",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0275",
+      "volume": "36",
+      "author": "Han",
+      "year": "2020",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.mattod.2024.10.004_b0280",
+      "doi-asserted-by": "crossref",
+      "first-page": "1021",
+      "DOI": "10.1016/S0142-1123(02)00022-1",
+      "volume": "24",
+      "author": "Montross",
+      "year": "2002",
+      "journal-title": "Int. J. Fatigue"
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0285",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ijmachtools.2019.103475",
+      "volume": "148",
+      "author": "Lu",
+      "year": "2020",
+      "journal-title": "Int J Mach Tool Manuf."
+    },
+    {
+      "key": "10.1016/j.mattod.2024.10.004_b0290",
+      "doi-asserted-by": "crossref",
+      "first-page": "350",
+      "DOI": "10.1016/j.matdes.2017.05.083",
+      "volume": "130",
+      "author": "Kalentics",
+      "year": "2017",
+      "journal-title": "Mater. Des."
+    }
+  ],
+  "container-title": [
+    "Materials Today"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1369702124002281?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1369702124002281?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2024,
+        12,
+        9
+      ]
+    ],
+    "date-time": "2024-12-09T19:54:23Z",
+    "timestamp": 1733774063000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1369702124002281"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        12
+      ]
+    ]
+  },
+  "references-count": 58,
+  "alternative-id": [
+    "S1369702124002281"
+  ],
+  "URL": "https://doi.org/10.1016/j.mattod.2024.10.004",
+  "relation": {},
+  "ISSN": [
+    "1369-7021"
+  ],
+  "issn-type": [
+    {
+      "value": "1369-7021",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        12
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Pulsed-wave laser additive manufacturing of CrCoNi medium-entropy alloys with high strength and ductility",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Materials Today",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.mattod.2024.10.004",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2024 Published by Elsevier Ltd.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

@@ -1,0 +1,1107 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        21
+      ]
+    ],
+    "date-time": "2026-08-21T05:24:34Z",
+    "timestamp": 1787289874503,
+    "version": "build-2736575974"
+  },
+  "reference-count": 66,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            1
+          ]
+        ],
+        "date-time": "2026-05-01T00:00:00Z",
+        "timestamp": 1777593600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            1
+          ]
+        ],
+        "date-time": "2026-05-01T00:00:00Z",
+        "timestamp": 1777593600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            23
+          ]
+        ],
+        "date-time": "2026-04-23T00:00:00Z",
+        "timestamp": 1776902400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "U23A2065"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "U23A2065"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001809",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100022814",
+      "name": "Songshan Lake Materials Laboratory",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2023SLABFN07"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2023SLABFN07"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100022814",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012166",
+      "name": "National Key Research and Development Program of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2024YFB3411500"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2024YFB3411500"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100012166",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100003399",
+      "name": "Science and Technology Commission of Shanghai Municipality",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "25CL2902300"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "25CL2902300"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100003399",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100012659",
+      "name": "Foundation for Innovative Research Groups of the National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100012659",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100003395",
+      "name": "Shanghai Municipal Education Commission",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2021-01-07-00-09-E00114"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2021-01-07-00-09-E00114"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100003395",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Journal of Materials Research and Technology"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2026,
+        5
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.jmrt.2026.04.207",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        4,
+        25
+      ]
+    ],
+    "date-time": "2026-04-25T15:46:54Z",
+    "timestamp": 1777132014000
+  },
+  "page": "6261-6270",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "special_numbering": "C",
+  "title": [
+    "Quantitative neutron characterization of dislocation-nanoprecipitate synergistic strengthening in additively manufactured FeCoNiAlTi high-entropy alloy with ultrahigh yield strength"
+  ],
+  "prefix": "10.1016",
+  "volume": "42",
+  "author": [
+    {
+      "given": "Jinqiang",
+      "family": "Shi",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jiazheng",
+      "family": "Hao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Huaile",
+      "family": "Lu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sihao",
+      "family": "Deng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zhijian",
+      "family": "Tan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Feiran",
+      "family": "Shen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Lunhua",
+      "family": "He",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Gang",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib1",
+      "doi-asserted-by": "crossref",
+      "first-page": "299",
+      "DOI": "10.1002/adem.200300567",
+      "article-title": "Nanostructured high-entropy alloys with multiple principal elements: novel alloy design concepts and outcomes",
+      "volume": "6",
+      "author": "Yeh",
+      "year": "2004",
+      "journal-title": "Adv Eng Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib2",
+      "first-page": "227",
+      "article-title": "Recent progress in high-entropy alloys",
+      "volume": "631–632",
+      "author": "Zhang",
+      "year": "2013",
+      "journal-title": "Adv Mater Res"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib3",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.pmatsci.2013.10.001",
+      "article-title": "Microstructures and properties of high-entropy alloys",
+      "volume": "61",
+      "author": "Zhang",
+      "year": "2014",
+      "journal-title": "Prog Mater Sci"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib4",
+      "doi-asserted-by": "crossref",
+      "first-page": "448",
+      "DOI": "10.1016/j.actamat.2016.08.081",
+      "article-title": "A critical review of high entropy alloys and related concepts",
+      "volume": "122",
+      "author": "Miracle",
+      "year": "2017",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib5",
+      "doi-asserted-by": "crossref",
+      "first-page": "62",
+      "DOI": "10.1038/s41586-022-04914-8",
+      "article-title": "Strong yet ductile nanolamellar high-entropy alloys by additive manufacturing",
+      "volume": "608",
+      "author": "Ren",
+      "year": "2022",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib6",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2023.119179",
+      "article-title": "Deformation mechanisms in an additively manufactured dual-phase eutectic high-entropy alloy",
+      "volume": "257",
+      "author": "Ren",
+      "year": "2023",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib7",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.corsci.2023.110969",
+      "article-title": "Tuning the microstructure to improve corrosion resistance of additive manufacturing high-entropy alloy in proton exchange membrane fuel cells environment",
+      "volume": "213",
+      "author": "Cheng",
+      "year": "2023",
+      "journal-title": "Corros Sci"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib8",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1038/ncomms13564",
+      "article-title": "Enhancing radiation tolerance by controlling defect mobility and migration pathways in multicomponent single-phase alloys",
+      "volume": "7",
+      "author": "Lu",
+      "year": "2016",
+      "journal-title": "Nat Commun"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib9",
+      "doi-asserted-by": "crossref",
+      "first-page": "526",
+      "DOI": "10.1016/j.scriptamat.2012.12.002",
+      "article-title": "Grain growth and the hall–petch relationship in a high-entropy FeCrNiCoMn alloy",
+      "volume": "68",
+      "author": "Liu",
+      "year": "2013",
+      "journal-title": "Scr Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib10",
+      "doi-asserted-by": "crossref",
+      "first-page": "428",
+      "DOI": "10.1016/j.actamat.2014.08.026",
+      "article-title": "Temperature dependence of the mechanical properties of equiatomic solid solution alloys with face-centered cubic crystal structures",
+      "volume": "81",
+      "author": "Wu",
+      "year": "2014",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib11",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2024.146422",
+      "article-title": "A mortise-and-tenon structure inspired high strength-ductility 3D printed high-entropy alloys with mechanically interlocked network",
+      "volume": "899",
+      "author": "Wu",
+      "year": "2024",
+      "journal-title": "Mater Sci Eng"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib12",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.matchar.2022.112365",
+      "article-title": "Strain hardening and strengthening mechanism of laser melting deposition (LMD) additively manufactured FeCoCrNiAI(0.5) high-entropy alloy",
+      "volume": "194",
+      "author": "Zhu",
+      "year": "2022",
+      "journal-title": "Mater Charact"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib13",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1038/s41467-023-38111-6",
+      "article-title": "Theory-guided design of high-entropy alloys with enhanced strength-ductility synergy",
+      "volume": "14",
+      "author": "Pei",
+      "year": "2023",
+      "journal-title": "Nat Commun"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib14",
+      "doi-asserted-by": "crossref",
+      "first-page": "72",
+      "DOI": "10.1016/j.actamat.2017.07.029",
+      "article-title": "Heterogeneous precipitation behavior and stacking-fault-mediated deformation in a CoCrNi-based medium-entropy alloy",
+      "volume": "138",
+      "author": "Zhao",
+      "year": "2017",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib15",
+      "doi-asserted-by": "crossref",
+      "first-page": "187",
+      "DOI": "10.1016/j.actamat.2015.08.076",
+      "article-title": "A precipitation-hardened high-entropy alloy with outstanding tensile properties",
+      "volume": "102",
+      "author": "He",
+      "year": "2016",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib16",
+      "doi-asserted-by": "crossref",
+      "first-page": "933",
+      "DOI": "10.1126/science.aas8815",
+      "article-title": "Multicomponent intermetallic nanoparticles and superb mechanical behaviors of complex alloys",
+      "volume": "362",
+      "author": "Yang",
+      "year": "2018",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib17",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2022.118142",
+      "article-title": "Ultrastrong and ductile additively manufactured precipitation-hardening medium-entropy alloy at ambient and cryogenic temperatures",
+      "volume": "236",
+      "author": "Yao",
+      "year": "2022",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib18",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2023.119249",
+      "article-title": "On the strength and fracture toughness of an additive manufactured CrCoNi medium-entropy alloy",
+      "volume": "258",
+      "author": "Kumar",
+      "year": "2023",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib19",
+      "doi-asserted-by": "crossref",
+      "first-page": "354",
+      "DOI": "10.1016/j.mattod.2017.11.004",
+      "article-title": "Dislocation network in additive manufactured steel breaks strength-ductility trade-off",
+      "volume": "21",
+      "author": "Liu",
+      "year": "2018",
+      "journal-title": "Mater Today"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib20",
+      "doi-asserted-by": "crossref",
+      "first-page": "79",
+      "DOI": "10.1016/j.mattod.2021.06.002",
+      "article-title": "Enhanced strengthening and hardening via self-stabilized dislocation network in additively manufactured metals",
+      "volume": "50",
+      "author": "Li",
+      "year": "2021",
+      "journal-title": "Mater Today"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib21",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ijplas.2024.104081",
+      "article-title": "In-situ neutron diffraction study of the strengthening mechanism and deformation behavior of cellular structure in high-entropy alloys by additive manufacturing",
+      "volume": "181",
+      "author": "Shi",
+      "year": "2024",
+      "journal-title": "Int J Plast"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib22",
+      "series-title": "Post-processing of parts and components fabricated by fused deposition modeling: techniques and advancements",
+      "author": "Malik",
+      "year": "2024"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib23",
+      "series-title": "Post-processing of parts and components fabricated by fused deposition modeling: techniques and advancements",
+      "article-title": "A study on additive manufacturing processes, standards and mechanical properties",
+      "author": "Adin",
+      "year": "2024"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib24",
+      "doi-asserted-by": "crossref",
+      "first-page": "385",
+      "DOI": "10.1038/s41586-025-09458-1",
+      "article-title": "Dual-scale chemical ordering for cryogenic properties in CoNiV-based alloys",
+      "volume": "645",
+      "author": "Lu",
+      "year": "2025",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib25",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2025.120955",
+      "article-title": "Discontinuous precipitation enables an exceptional cryogenic strength-strain hardening synergy in a heterostructured medium entropy alloy",
+      "volume": "290",
+      "author": "Xie",
+      "year": "2025",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib26",
+      "doi-asserted-by": "crossref",
+      "first-page": "186",
+      "DOI": "10.1016/j.jmst.2025.03.075",
+      "article-title": "Microstructural origin of high strength in (CoCrNi)94Al3Ti3 medium-entropy alloy investigated by synergistic small- and wide-angle neutron scattering techniques",
+      "volume": "242",
+      "author": "Lu",
+      "year": "2026",
+      "journal-title": "J Mater Sci Technol"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib27",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ijplas.2023.103769",
+      "article-title": "Exploring structural origins responsible for the exceptional mechanical property of additively manufactured 316L stainless steel via in-situ and comparative investigations",
+      "volume": "170",
+      "author": "An",
+      "year": "2023",
+      "journal-title": "Int J Plast"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib28",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2023.119193",
+      "article-title": "A precipitation strengthened high entropy alloy with high (al plus Ti) content for laser powder bed fusion: synergizing in trinsic hot cracking resistance and ultrahigh strength",
+      "volume": "258",
+      "author": "Wu",
+      "year": "2023",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib29",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2022.143956",
+      "article-title": "In-situ neutron diffraction study on a dislocation density in a correlation with strain hardening in Al–Mg alloys",
+      "volume": "855",
+      "author": "Thirathipviwat",
+      "year": "2022",
+      "journal-title": "Mater Sci Eng"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib30",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1038/s41586-025-09458-1",
+      "article-title": "Dual-scale chemical ordering for cryogenic properties in CoNiV-based alloys",
+      "author": "Lu",
+      "year": "2025",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib31",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2021.117446",
+      "article-title": "Ultra-small-angle neutron scattering study on temperature-dependent precipitate evolution in CoCrFeNiMo0.3 high entropy alloy",
+      "volume": "222",
+      "author": "Wu",
+      "year": "2022",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib32",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2022.117975",
+      "article-title": "A high-entropy alloy with dislocation-precipitate skeleton for ultrastrength and ductility",
+      "volume": "232",
+      "author": "Mu",
+      "year": "2022",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib33",
+      "article-title": "Unveiling the unique bifunctionality of L12-structured nanoprecipitates in a FeCoNiAlTi-type high-entropy alloy",
+      "volume": "2",
+      "author": "Zhang",
+      "year": "2023",
+      "journal-title": "Adv Powder Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib34",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ijplas.2022.103439",
+      "article-title": "Atomic origins of the plastic deformation micro-mechanisms of γ/γ’ FeCoNiAlTi high-entropy alloys",
+      "volume": "158",
+      "author": "Xu",
+      "year": "2022",
+      "journal-title": "Int J Plast"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib35",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.matdes.2022.111326",
+      "article-title": "Microstructural evolution of (FeCoNi)85.84Al7.07Ti7.09 high-entropy alloy fabricated by an optimized selective laser melting process",
+      "volume": "224",
+      "author": "Ji",
+      "year": "2022",
+      "journal-title": "Mater Des"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib36",
+      "first-page": "249",
+      "article-title": "Effects of artificial hydrothermal aging on crush boxes made from glass",
+      "volume": "18",
+      "author": "Erkek",
+      "year": "2026",
+      "journal-title": "Carbon and Aramid Fiber-Reinforced Hybrid Composites"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib37",
+      "doi-asserted-by": "crossref",
+      "first-page": "12217",
+      "DOI": "10.1007/s11665-026-13330-2",
+      "article-title": "3D printed PLA plus and PLA-CF using friction stir spot welding: novel solution to additive manufacturing of dissimilar materials",
+      "volume": "35",
+      "author": "Baysal",
+      "year": "2026",
+      "journal-title": "J Mater Eng Perform"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib38",
+      "doi-asserted-by": "crossref",
+      "first-page": "90",
+      "DOI": "10.1016/j.jmst.2022.09.068",
+      "article-title": "Dual precipitate simultaneous enhancement of tensile and fatigue strength in (FeCoNi)86Al7Ti7 high-entropy alloy fabricated using selective laser melting",
+      "volume": "148",
+      "author": "Xu",
+      "year": "2023",
+      "journal-title": "J Mater Sci Technol"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib39",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.scriptamat.2022.115189",
+      "article-title": "Multiscale crack deflection overcomes intermediate-temperature brittleness via hierarchical fiber-like structure in a dual nanoprecipitation-strengthened high-entropy alloy fabricated by selective laser melting",
+      "volume": "225",
+      "author": "Xu",
+      "year": "2023",
+      "journal-title": "Scr Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib40",
+      "doi-asserted-by": "crossref",
+      "first-page": "380",
+      "DOI": "10.1107/S1600576724000815",
+      "article-title": "The multi-slit very small angle neutron scattering instrument at the China spallation neutron source",
+      "volume": "57",
+      "author": "Zuo",
+      "year": "2024",
+      "journal-title": "J Appl Crystallogr"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib41",
+      "doi-asserted-by": "crossref",
+      "first-page": "370",
+      "DOI": "10.1016/j.physb.2017.11.005",
+      "article-title": "The general purpose powder diffractometer at CSNS",
+      "volume": "551",
+      "author": "Chen",
+      "year": "2018",
+      "journal-title": "Phys B Condens Matter"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib42",
+      "first-page": "1054",
+      "article-title": "The performance of general purpose powder diffractometer at CSNS",
+      "author": "He",
+      "year": "2023",
+      "journal-title": "Nucl Instrum Methods Phys Res Sect A Accel Spectrom Detect Assoc Equip"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib43",
+      "series-title": "General structure analysis system - GSAS/EXPGUI",
+      "author": "Larson",
+      "year": "1994"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib44",
+      "doi-asserted-by": "crossref",
+      "first-page": "1499",
+      "DOI": "10.1016/j.jmst.2019.03.003",
+      "article-title": "Mechanical properties and corrosion behavior of selective laser melted 316L stainless steel after different heat treatment processes",
+      "volume": "35",
+      "author": "Kong",
+      "year": "2019",
+      "journal-title": "J Mater Sci Technol"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib45",
+      "doi-asserted-by": "crossref",
+      "first-page": "245",
+      "DOI": "10.1038/s41586-021-03607-y",
+      "article-title": "Bifunctional nanoprecipitates strengthen and ductilize a medium-entropy alloy",
+      "volume": "595",
+      "author": "Yang",
+      "year": "2021",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib46",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.compositesb.2022.110322",
+      "article-title": "Multi-type dislocation substructure evolution in a high-strength and ductile duplex high-entropy nanocomposites",
+      "volume": "247",
+      "author": "Mu",
+      "year": "2022",
+      "journal-title": "Compos B Eng"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib47",
+      "first-page": "960",
+      "article-title": "Electron beam melting of (FeCoNi)86Al7Ti7 high-entropy alloy",
+      "author": "Peng",
+      "year": "2023",
+      "journal-title": "J Alloys Compd"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib48",
+      "doi-asserted-by": "crossref",
+      "first-page": "6313",
+      "DOI": "10.1016/j.jmrt.2023.07.074",
+      "article-title": "Microstructural evolution and mechanical properties of (FeCoNi)85.84Al7.07Ti7.09 high-entropy alloy by selective laser melting with aging treatment",
+      "volume": "25",
+      "author": "Ji",
+      "year": "2023",
+      "journal-title": "Journal of Materials Research and Technology-Jmr&T"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib49",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.jallcom.2022.166730",
+      "article-title": "Dual effects of pre-strain on continuous and discontinuous precipitation of L12-strengthened high-entropy alloys",
+      "volume": "925",
+      "author": "Fang",
+      "year": "2022",
+      "journal-title": "J Alloys Compd"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib50",
+      "doi-asserted-by": "crossref",
+      "first-page": "251",
+      "DOI": "10.1016/j.jmst.2022.04.055",
+      "article-title": "Strengthening of high-entropy alloys via modulation of cryo-pre-straining-induced defects",
+      "volume": "129",
+      "author": "Wei",
+      "year": "2022",
+      "journal-title": "J Mater Sci Technol"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib51",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ijplas.2022.103417",
+      "article-title": "Mechanical behaviors of equiatomic and near-equiatomic face-centered-cubic phase high-entropy alloys probed using in situ neutron diffraction",
+      "volume": "158",
+      "author": "Wei",
+      "year": "2022",
+      "journal-title": "Int J Plast"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib52",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2023.118699",
+      "article-title": "Competitive strengthening between dislocation slip and twinning in cast-wrought and additively manufactured CrCoNi medium entropy alloys",
+      "volume": "246",
+      "author": "Woo",
+      "year": "2023",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib53",
+      "doi-asserted-by": "crossref",
+      "first-page": "359",
+      "DOI": "10.1002/pssa.19700020224",
+      "article-title": "The determination of density and distribution of dislocations in deformed single crystals from broadened X-ray diffraction profiles",
+      "volume": "2",
+      "author": "Wilkens",
+      "year": "1970",
+      "journal-title": "Phys Status Solidi"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib54",
+      "doi-asserted-by": "crossref",
+      "first-page": "1347",
+      "DOI": "10.1126/science.aba9413",
+      "article-title": "Making ultrastrong steel tough by grain-boundary delamination",
+      "volume": "368",
+      "author": "Liu",
+      "year": "2020",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib55",
+      "doi-asserted-by": "crossref",
+      "first-page": "3173",
+      "DOI": "10.1063/1.117951",
+      "article-title": "The effect of dislocation contrast on x‐ray line broadening: a new approach to line profile analysis",
+      "volume": "69",
+      "author": "Ungar",
+      "year": "1996",
+      "journal-title": "Appl Phys Lett"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib56",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.matchar.2021.111379",
+      "article-title": "Synchrotron diffraction characterization of dislocation density in additively manufactured IN 718 superalloy",
+      "volume": "179",
+      "author": "Prasad",
+      "year": "2021",
+      "journal-title": "Mater Charact"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib57",
+      "doi-asserted-by": "crossref",
+      "first-page": "992",
+      "DOI": "10.1107/S0021889899009334",
+      "article-title": "The contrast factors of dislocations in cubic crystals: the dislocation model of strain anisotropy in practice",
+      "volume": "32",
+      "author": "Ungar",
+      "year": "1999",
+      "journal-title": "J Appl Crystallogr"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib58",
+      "doi-asserted-by": "crossref",
+      "first-page": "343",
+      "DOI": "10.1016/j.msea.2004.01.089",
+      "article-title": "Correlation between strength and microstructure of ball-milled Al-Mg alloys determined by X-ray diffraction",
+      "volume": "387",
+      "author": "Ribarik",
+      "year": "2004",
+      "journal-title": "Mater Sci Eng A Struct Mater Prop Microstruct Process"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib59",
+      "doi-asserted-by": "crossref",
+      "first-page": "21",
+      "DOI": "10.1016/j.scriptamat.2020.07.004",
+      "article-title": "Extremely high dislocation density and deformation pathway of CrMnFeCoNi high entropy alloy at ultralow temperature",
+      "volume": "188",
+      "author": "Naeem",
+      "year": "2020",
+      "journal-title": "Scr Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib60",
+      "doi-asserted-by": "crossref",
+      "first-page": "1508",
+      "DOI": "10.1016/j.jmst.2019.01.014",
+      "article-title": "Global optimum of microstructure parameters in the CMWP line-profile-analysis method by combining marquardt-levenberg and Monte-Carlo procedures",
+      "volume": "35",
+      "author": "Ribarik",
+      "year": "2019",
+      "journal-title": "J Mater Sci Technol"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib61",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.3390/cryst10070623",
+      "article-title": "The convolutional multiple whole profile (CMWP) fitting method, a global optimization procedure for microstructure determination",
+      "volume": "10",
+      "author": "Ribarik",
+      "year": "2020",
+      "journal-title": "Crystals"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib62",
+      "doi-asserted-by": "crossref",
+      "first-page": "247",
+      "DOI": "10.1016/j.jmst.2024.02.077",
+      "article-title": "An additively manufactured precipitation hardening medium entropy alloy with excellent strength-ductility synergy over a wide temperature range",
+      "volume": "197",
+      "author": "Huang",
+      "year": "2024",
+      "journal-title": "J Mater Sci Technol"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib63",
+      "doi-asserted-by": "crossref",
+      "first-page": "383",
+      "DOI": "10.1016/j.actamat.2014.10.010",
+      "article-title": "Stress–strain behavior of ferrite and bainite with nano-precipitation in low carbon steels",
+      "volume": "83",
+      "author": "Kamikawa",
+      "year": "2015",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib64",
+      "doi-asserted-by": "crossref",
+      "first-page": "14",
+      "DOI": "10.1016/j.actamat.2014.11.014",
+      "article-title": "Modelling solid solution hardening in high entropy alloys",
+      "volume": "85",
+      "author": "Toda-Caraballo",
+      "year": "2015",
+      "journal-title": "Acta Mater"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib65",
+      "doi-asserted-by": "crossref",
+      "first-page": "54",
+      "DOI": "10.1016/j.jmst.2021.07.054",
+      "article-title": "A quasi-in-situ EBSD study of the thermal stability and grain growth mechanisms of CoCrNi medium entropy alloy with gradient-nanograined structure",
+      "volume": "109",
+      "author": "Zhao",
+      "year": "2022",
+      "journal-title": "J Mater Sci Technol"
+    },
+    {
+      "key": "10.1016/j.jmrt.2026.04.207_bib66",
+      "doi-asserted-by": "crossref",
+      "first-page": "485",
+      "DOI": "10.1080/14786436008238300",
+      "article-title": "The dislocation distribution, flow stress, and stored energy in cold-worked polycrystalline silver",
+      "volume": "5",
+      "author": "Bailey",
+      "year": "1960",
+      "journal-title": "Philos Mag: A Journal of Theoretical Experimental and Applied Physics"
+    }
+  ],
+  "container-title": [
+    "Journal of Materials Research and Technology"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2238785426009932?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S2238785426009932?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        8,
+        21
+      ]
+    ],
+    "date-time": "2026-08-21T04:45:17Z",
+    "timestamp": 1787287517000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2238785426009932"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        5
+      ]
+    ]
+  },
+  "references-count": 66,
+  "alternative-id": [
+    "S2238785426009932"
+  ],
+  "URL": "https://doi.org/10.1016/j.jmrt.2026.04.207",
+  "relation": {},
+  "ISSN": [
+    "2238-7854"
+  ],
+  "issn-type": [
+    {
+      "value": "2238-7854",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        5
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Quantitative neutron characterization of dislocation-nanoprecipitate synergistic strengthening in additively manufactured FeCoNiAlTi high-entropy alloy with ultrahigh yield strength",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Journal of Materials Research and Technology",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.jmrt.2026.04.207",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2026 Published by Elsevier B.V.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

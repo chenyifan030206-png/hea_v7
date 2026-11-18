@@ -1,0 +1,1098 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        17
+      ]
+    ],
+    "date-time": "2026-11-17T23:38:57Z",
+    "timestamp": 1794958737678,
+    "version": "4.9.1"
+  },
+  "reference-count": 70,
+  "publisher": "Springer Science and Business Media LLC",
+  "issue": "1",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2023-12-02T00:00:00Z",
+        "timestamp": 1701475200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            2
+          ]
+        ],
+        "date-time": "2023-12-02T00:00:00Z",
+        "timestamp": 1701475200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "52074182"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "52074182"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001809",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100007219",
+      "name": "Natural Science Foundation of Shanghai",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "22ZR1430700"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "22ZR1430700"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100007219",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "name": "Startup Fund for Young Faculty at SJTU"
+    },
+    {
+      "DOI": "10.13039/501100000266",
+      "name": "RCUK | Engineering and Physical Sciences Research Council",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "EP/S000828/2"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "EP/S000828/2"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100000266",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Nat Commun"
+  ],
+  "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Solute transport during rapid and repeated thermal cycle in additive manufacturing (AM) leading to non-equilibrium, non-uniform microstructure remains to be studied. Here, a fully-coupled fluid dynamics and microstructure modelling is developed to rationalise the dynamic solute transport process and elemental segregation in AM, and to gain better understanding of non-equilibrium nature of intercellular solute segregation and cellular structures at sub-grain scale during the melting-solidification of the laser powder bed fusion process. It reveals the solute transport induced by melt convection dilutes the partitioned solute at the solidification front and promotes solute trapping, and elucidates the mechanisms of the subsequent microstructural morphology transitions to ultra-fine cells and then to coarse cells. These suggest solute trapping effect could be made used for reducing crack susceptibility by accelerating the solidification process. The rapid solidification characteristics exhibit promising potential of additive manufacturing for hard-to-print superalloys and aid in alloy design for better printability.</jats:p>",
+  "DOI": "10.1038/s41467-023-43563-x",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2023,
+        12,
+        2
+      ]
+    ],
+    "date-time": "2023-12-02T09:02:04Z",
+    "timestamp": 1701507724000
+  },
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 222,
+  "title": [
+    "Solute trapping and non-equilibrium microstructure during rapid solidification of additive manufacturing"
+  ],
+  "prefix": "10.1038",
+  "volume": "14",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-5085-3541",
+      "authenticated-orcid": false,
+      "given": "Neng",
+      "family": "Ren",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4915-0336",
+      "authenticated-orcid": false,
+      "given": "Jun",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ruiyao",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2141-5865",
+      "authenticated-orcid": false,
+      "given": "Chinnapat",
+      "family": "Panwisawas",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mingxu",
+      "family": "Xia",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hongbiao",
+      "family": "Dong",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jianguo",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2023,
+        12,
+        2
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "43563_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "1026",
+      "DOI": "10.1038/s41563-019-0408-2",
+      "volume": "18",
+      "author": "T DebRoy",
+      "year": "2019",
+      "unstructured": "DebRoy, T. et al. Scientific, technological and economic issues in metal printing and their solutions. Nat. Mater. 18, 1026–1032 (2019).",
+      "journal-title": "Nat. Mater."
+    },
+    {
+      "key": "43563_CR2",
+      "doi-asserted-by": "publisher",
+      "first-page": "809",
+      "DOI": "10.1038/nmat4709",
+      "volume": "15",
+      "author": "TM Pollock",
+      "year": "2016",
+      "unstructured": "Pollock, T. M. Alloy design for aircraft engines. Nat. Mater. 15, 809–815 (2016).",
+      "journal-title": "Nat. Mater."
+    },
+    {
+      "key": "43563_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "48",
+      "DOI": "10.1038/s41578-020-00236-1",
+      "volume": "6",
+      "author": "T DebRoy",
+      "year": "2021",
+      "unstructured": "DebRoy, T., Mukherjee, T., Wei, H. L., Elmer, J. W. & Milewski, J. O. Metallurgy, mechanistic models and machine learning in metal printing. Nat. Rev. Mater. 6, 48–68 (2021).",
+      "journal-title": "Nat. Rev. Mater."
+    },
+    {
+      "key": "43563_CR4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-020-16188-7",
+      "volume": "11",
+      "author": "C Panwisawas",
+      "year": "2020",
+      "unstructured": "Panwisawas, C., Tang, Y. T. & Reed, R. C. Metal 3D printing as a disruptive technology for superalloys. Nat. Commun. 11, 2327 (2020).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "43563_CR5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-022-28694-x",
+      "volume": "13",
+      "author": "Y Huang",
+      "year": "2022",
+      "unstructured": "Huang, Y. et al. Keyhole fluctuation and pore formation mechanisms during laser powder bed fusion additive manufacturing. Nat. Commun. 13, 1170 (2022).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "43563_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "251",
+      "DOI": "10.1016/j.actamat.2016.12.062",
+      "volume": "126",
+      "author": "C Panwisawas",
+      "year": "2017",
+      "unstructured": "Panwisawas, C. et al. Keyhole formation and thermal fluid flow-induced porosity during laser fusion welding in titanium alloys: Experimental and modelling. Acta Mater. 126, 251–263 (2017).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-021-22704-0",
+      "volume": "12",
+      "author": "Z Gan",
+      "year": "2021",
+      "unstructured": "Gan, Z. et al. Universal scaling laws of keyhole stability and porosity in 3D printing of metals. Nat. Commun. 12, 2379 (2021).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "43563_CR8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-018-03734-7",
+      "volume": "9",
+      "author": "CLA Leung",
+      "year": "2018",
+      "unstructured": "Leung, C. L. A. et al. In situ X-ray imaging of defect and molten pool dynamics in laser additive manufacturing. Nat. Commun. 9, 1355 (2018).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "43563_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "371",
+      "DOI": "10.1016/j.actamat.2016.07.019",
+      "volume": "117",
+      "author": "D Herzog",
+      "year": "2016",
+      "unstructured": "Herzog, D., Seyda, V., Wycisk, E. & Emmelmann, C. Additive manufacturing of metals. Acta Mater. 117, 371–392 (2016).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "82",
+      "DOI": "10.1016/j.actamat.2017.09.047",
+      "volume": "142",
+      "author": "E Chauvet",
+      "year": "2018",
+      "unstructured": "Chauvet, E. et al. Hot cracking mechanism affecting a non-weldable Ni-based superalloy produced by selective electron Beam Melting. Acta Mater. 142, 82–94 (2018).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "657",
+      "DOI": "10.1179/1743284715Y.0000000108",
+      "volume": "32",
+      "author": "LN Carter",
+      "year": "2016",
+      "unstructured": "Carter, L. N. et al. Process optimisation of selective laser melting using energy density model for nickel based superalloys. Mater. Sci. Technol. 32, 657–661 (2016).",
+      "journal-title": "Mater. Sci. Technol."
+    },
+    {
+      "key": "43563_CR12",
+      "doi-asserted-by": "publisher",
+      "first-page": "770",
+      "DOI": "10.1016/j.matdes.2015.10.027",
+      "volume": "89",
+      "author": "M Cloots",
+      "year": "2016",
+      "unstructured": "Cloots, M., Uggowitzer, P. J. & Wegener, K. Investigations on the microstructure and crack formation of IN738LC samples processed by selective laser melting using Gaussian and doughnut profiles. Mater. Des. 89, 770–784 (2016).",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "43563_CR13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-022-31969-y",
+      "volume": "13",
+      "author": "Z Sun",
+      "year": "2022",
+      "unstructured": "Sun, Z. et al. Thermodynamics-guided alloy and process design for additive manufacturing. Nat. Commun. 13, 4361 (2022).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "43563_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "118307",
+      "DOI": "10.1016/j.actamat.2022.118307",
+      "volume": "240",
+      "author": "J Xu",
+      "year": "2022",
+      "unstructured": "Xu, J., Kontis, P., Peng, R. L. & Moverare, J. Modelling of additive manufacturability of nickel-based superalloys for laser powder bed fusion. Acta Mater. 240, 118307 (2022).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "103804",
+      "DOI": "10.1016/j.ijmachtools.2021.103804",
+      "volume": "170",
+      "author": "C Tan",
+      "year": "2021",
+      "unstructured": "Tan, C., Weng, F., Sui, S., Chew, Y. & Bi, G. Progress and perspectives in laser additive manufacturing of key aeroengine materials. Int. J. Mach. Tools Manuf. 170, 103804 (2021).",
+      "journal-title": "Int. J. Mach. Tools Manuf."
+    },
+    {
+      "key": "43563_CR16",
+      "first-page": "101443",
+      "volume": "36",
+      "author": "S Griffiths",
+      "year": "2020",
+      "unstructured": "Griffiths, S. et al. Combining alloy and process modification for micro-crack mitigation in an additively manufactured Ni-base superalloy. Addit. Manuf. 36, 101443 (2020).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR17",
+      "first-page": "65",
+      "volume": "16",
+      "author": "D Tomus",
+      "year": "2017",
+      "unstructured": "Tomus, D., Rometsch, P. A., Heilmaier, M. & Wu, X. Effect of minor alloying elements on crack-formation characteristics of Hastelloy-X manufactured by selective laser melting. Addit. Manuf. 16, 65–72 (2017).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "59",
+      "DOI": "10.1016/j.actamat.2015.04.035",
+      "volume": "94",
+      "author": "NJ Harrison",
+      "year": "2015",
+      "unstructured": "Harrison, N. J., Todd, I. & Mumtaz, K. Reduction of micro-cracking in nickel superalloys processed by Selective Laser Melting: A fundamental alloy design approach. Acta Mater. 94, 59–68 (2015).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "417",
+      "DOI": "10.1016/j.actamat.2020.09.023",
+      "volume": "202",
+      "author": "YT Tang",
+      "year": "2021",
+      "unstructured": "Tang, Y. T. et al. Alloys-by-design: Application to new superalloys for additive manufacturing. Acta Mater. 202, 417–436 (2021).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR20",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-020-18775-0",
+      "volume": "11",
+      "author": "SP Murray",
+      "year": "2020",
+      "unstructured": "Murray, S. P. et al. A defect-resistant Co–Ni superalloy for 3D printing. Nat. Commun. 11, 4975 (2020).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "43563_CR21",
+      "first-page": "102832",
+      "volume": "55",
+      "author": "Y Yu",
+      "year": "2022",
+      "unstructured": "Yu, Y. et al. Impact of fluid flow on the dendrite growth and the formation of new grains in additive manufacturing. Addit. Manuf. 55, 102832 (2022).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "56",
+      "DOI": "10.1038/s41524-021-00524-6",
+      "volume": "7",
+      "author": "M Yang",
+      "year": "2021",
+      "unstructured": "Yang, M., Wang, L. & Yan, W. Phase-field modeling of grain evolutions in additive manufacturing from nucleation, growth, to coarsening. npj Comput. Mater. 7, 56 (2021).",
+      "journal-title": "npj Comput. Mater."
+    },
+    {
+      "key": "43563_CR23",
+      "doi-asserted-by": "publisher",
+      "first-page": "107672",
+      "DOI": "10.1016/j.matdes.2019.107672",
+      "volume": "169",
+      "author": "Y Lian",
+      "year": "2019",
+      "unstructured": "Lian, Y. et al. A cellular automaton finite volume method for microstructure evolution during additive manufacturing. Mater. Des. 169, 107672 (2019).",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "43563_CR24",
+      "first-page": "101649",
+      "volume": "37",
+      "author": "S Sunny",
+      "year": "2021",
+      "unstructured": "Sunny, S., Yu, H., Mathews, R., Malik, A. & Li, W. Improved grain structure prediction in metal additive manufacturing using a Dynamic Kinetic Monte Carlo framework. Addit. Manuf. 37, 101649 (2021).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR25",
+      "doi-asserted-by": "publisher",
+      "first-page": "1",
+      "DOI": "10.1016/j.actamat.2019.10.044",
+      "volume": "184",
+      "author": "T Pinomaa",
+      "year": "2020",
+      "unstructured": "Pinomaa, T., Lindroos, M., Walbrühl, M., Provatas, N. & Laukkanen, A. The significance of spatial length scales and solute segregation in strengthening rapid solidification microstructures of 316 L stainless steel. Acta Mater. 184, 1–16 (2020).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR26",
+      "doi-asserted-by": "publisher",
+      "first-page": "100703",
+      "DOI": "10.1016/j.pmatsci.2020.100703",
+      "volume": "116",
+      "author": "HL Wei",
+      "year": "2021",
+      "unstructured": "Wei, H. L. et al. Mechanistic models for additive manufacturing of metallic components. Prog. Mater. Sci. 116, 100703 (2021).",
+      "journal-title": "Prog. Mater. Sci."
+    },
+    {
+      "key": "43563_CR27",
+      "first-page": "102278",
+      "volume": "47",
+      "author": "M Bayat",
+      "year": "2021",
+      "unstructured": "Bayat, M., Dong, W., Thorborg, J., To, A. C. & Hattel, J. H. A review of multi-scale and multi-physics simulations of metal additive manufacturing processes with focus on modeling strategies. Addit. Manuf. 47, 102278 (2021).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1038/s41467-018-07900-9",
+      "volume": "9",
+      "author": "L Aucott",
+      "year": "2018",
+      "unstructured": "Aucott, L. et al. Revealing internal flow behaviour in arc welding and additive manufacturing of metals. Nat. Commun. 9, 5414 (2018).",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "43563_CR29",
+      "doi-asserted-by": "publisher",
+      "first-page": "1080",
+      "DOI": "10.1126/science.abd1587",
+      "volume": "370",
+      "author": "C Zhao",
+      "year": "2020",
+      "unstructured": "Zhao, C. et al. Critical instability at moving keyhole tip generates porosity in laser melting. Science 370, 1080–1086 (2020).",
+      "journal-title": "Science"
+    },
+    {
+      "key": "43563_CR30",
+      "doi-asserted-by": "publisher",
+      "first-page": "116825",
+      "DOI": "10.1016/j.actamat.2021.116825",
+      "volume": "210",
+      "author": "J Shinjo",
+      "year": "2021",
+      "unstructured": "Shinjo, J. & Panwisawas, C. Digital materials design by thermal-fluid science for multi-metal additive manufacturing. Acta Mater. 210, 116825 (2021).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "36",
+      "DOI": "10.1016/j.actamat.2016.02.014",
+      "volume": "108",
+      "author": "SA Khairallah",
+      "year": "2016",
+      "unstructured": "Khairallah, S. A., Anderson, A. T., Rubenchik, A. & King, W. E. Laser powder-bed fusion additive manufacturing: Physics of complex melt flow and formation mechanisms of pores, spatter, and denudation zones. Acta Mater. 108, 36–45 (2016).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR32",
+      "first-page": "102429",
+      "volume": "48",
+      "author": "N Lu",
+      "year": "2021",
+      "unstructured": "Lu, N., Lei, Z., Yu, X., Bi, J. & Chen, Y. Effects of melt convection on stray grain formation in single crystal superalloys during directed energy deposition. Addit. Manuf. 48, 102429 (2021).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR33",
+      "doi-asserted-by": "publisher",
+      "first-page": "1263",
+      "DOI": "10.1007/s11663-020-01808-w",
+      "volume": "51",
+      "author": "AS Sabau",
+      "year": "2020",
+      "unstructured": "Sabau, A. S. et al. Fluid Dynamics Effects on Microstructure Prediction in Single-Laser Tracks for Additive Manufacturing of IN625. Metall. Mater. Trans. B 51, 1263–1281 (2020).",
+      "journal-title": "Metall. Mater. Trans. B"
+    },
+    {
+      "key": "43563_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "117538",
+      "DOI": "10.1016/j.jmatprotec.2022.117538",
+      "volume": "303",
+      "author": "F Xiong",
+      "year": "2022",
+      "unstructured": "Xiong, F., Gan, Z., Chen, J. & Lian, Y. Evaluate the effect of melt pool convection on grain structure of IN625 in laser melting process using experimentally validated process-structure modeling. J. Mater. Process. Technol. 303, 117538 (2022).",
+      "journal-title": "J. Mater. Process. Technol."
+    },
+    {
+      "key": "43563_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "284",
+      "DOI": "10.1016/j.actamat.2019.11.053",
+      "volume": "184",
+      "author": "R Shi",
+      "year": "2020",
+      "unstructured": "Shi, R. et al. Microstructural control in metal laser powder bed fusion additive manufacturing using laser beam shaping strategy. Acta Mater. 184, 284–305 (2020).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR36",
+      "doi-asserted-by": "publisher",
+      "first-page": "479",
+      "DOI": "10.1016/j.commatsci.2016.10.011",
+      "volume": "126",
+      "author": "C Panwisawas",
+      "year": "2017",
+      "unstructured": "Panwisawas, C. et al. Mesoscale modelling of selective laser melting: Thermal fluid dynamics and microstructural evolution. Comput. Mater. Sci. 126, 479–490 (2017).",
+      "journal-title": "Comput. Mater. Sci."
+    },
+    {
+      "key": "43563_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "85",
+      "DOI": "10.1016/j.actamat.2014.05.039",
+      "volume": "77",
+      "author": "P Nie",
+      "year": "2014",
+      "unstructured": "Nie, P., Ojo, O. A. & Li, Z. Numerical modeling of microstructure evolution during laser additive manufacturing of a nickel-based superalloy. Acta Mater. 77, 85–95 (2014).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR38",
+      "doi-asserted-by": "publisher",
+      "first-page": "2573",
+      "DOI": "10.1016/j.commatsci.2011.03.044",
+      "volume": "50",
+      "author": "W Tan",
+      "year": "2011",
+      "unstructured": "Tan, W., Bailey, N. S. & Shin, Y. C. A novel integrated model combining Cellular Automata and Phase Field methods for microstructure evolution during solidification of multi-component and multi-phase alloys. Comput. Mater. Sci. 50, 2573–2585 (2011).",
+      "journal-title": "Comput. Mater. Sci."
+    },
+    {
+      "key": "43563_CR39",
+      "doi-asserted-by": "publisher",
+      "first-page": "1158",
+      "DOI": "10.1063/1.329867",
+      "volume": "53",
+      "author": "MJ Aziz",
+      "year": "1982",
+      "unstructured": "Aziz, M. J. Model for solute redistribution during rapid solidification. J. Appl. Phys. 53, 1158–1168 (1982).",
+      "journal-title": "J. Appl. Phys."
+    },
+    {
+      "key": "43563_CR40",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kurz, W. F. D. J. Fundemental of Solidification (Trans Tech Publication, 1998).",
+      "DOI": "10.4028/www.scientific.net/RC.35"
+    },
+    {
+      "key": "43563_CR41",
+      "doi-asserted-by": "publisher",
+      "first-page": "527",
+      "DOI": "10.1016/0956-7151(94)90507-X",
+      "volume": "42",
+      "author": "MJ Aziz",
+      "year": "1994",
+      "unstructured": "Aziz, M. J. & Boettinger, W. J. On the transition from short-range diffusion-limited to collision-limited growth in alloy solidification. Acta Metall. Mater. 42, 527–537 (1994).",
+      "journal-title": "Acta Metall. Mater."
+    },
+    {
+      "key": "43563_CR42",
+      "doi-asserted-by": "publisher",
+      "first-page": "432",
+      "DOI": "10.1016/j.actamat.2018.07.002",
+      "volume": "156",
+      "author": "MJ Anderson",
+      "year": "2018",
+      "unstructured": "Anderson, M. J. et al. Mean-field modelling of the intermetallic precipitate phases during heat treatment and additive manufacture of Inconel 718. Acta Mater. 156, 432–445 (2018).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR43",
+      "first-page": "103363",
+      "volume": "61",
+      "author": "R Wang",
+      "year": "2023",
+      "unstructured": "Wang, R. et al. Microstructure characteristics of a René N5 Ni-based single-crystal superalloy prepared by laser-directed energy deposition. Addit. Manuf. 61, 103363 (2023).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR44",
+      "first-page": "102339",
+      "volume": "47",
+      "author": "C Panwisawas",
+      "year": "2021",
+      "unstructured": "Panwisawas, C., Gong, Y., Tang, Y. T., Reed, R. C. & Shinjo, J. Additive manufacturability of superalloys: Process-induced porosity, cooling rate and metal vapour. Addit. Manuf. 47, 102339 (2021).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR45",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Tang, Y. T. et al. Multi-length-scale study on the heat treatment response to supersaturated nickel-based superalloys: Precipitation reactions and incipient recrystallisation. Addit. Manuf. https://doi.org/10.1016/j.addma.2023.103389 (2023).",
+      "DOI": "10.1016/j.addma.2023.103389"
+    },
+    {
+      "key": "43563_CR46",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Reed, C. R. The Superalloys: Fundamentals and Applications (Cambridge University Press, 2006).",
+      "DOI": "10.1017/CBO9780511541285"
+    },
+    {
+      "key": "43563_CR47",
+      "doi-asserted-by": "publisher",
+      "first-page": "962",
+      "DOI": "10.1007/s11661-021-06568-z",
+      "volume": "53",
+      "author": "JN Ghoussoub",
+      "year": "2022",
+      "unstructured": "Ghoussoub, J. N. et al. On the influence of alloy composition on the additive manufacturability of Ni-based superalloys. Metall. Mater. Trans. A 53, 962–983 (2022).",
+      "journal-title": "Metall. Mater. Trans. A"
+    },
+    {
+      "key": "43563_CR48",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Vilanova, M. et al. Influence of minor alloying element additions on the crack susceptibility of a nickel based superalloy manufactured by LPBF. Materials 14 (2021).",
+      "DOI": "10.3390/ma14195702"
+    },
+    {
+      "key": "43563_CR49",
+      "first-page": "102347",
+      "volume": "47",
+      "author": "A Piglione",
+      "year": "2021",
+      "unstructured": "Piglione, A. et al. On the constitutive relationship between solidification cells and the fatigue behaviour of IN718 fabricated by laser powder bed fusion. Addit. Manuf. 47, 102347 (2021).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR50",
+      "first-page": "101584",
+      "volume": "36",
+      "author": "M Jin",
+      "year": "2020",
+      "unstructured": "Jin, M. et al. Cyclic plasticity and fatigue damage of CrMnFeCoNi high entropy alloy fabricated by laser powder-bed fusion. Addit. Manuf. 36, 101584 (2020).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR51",
+      "doi-asserted-by": "publisher",
+      "first-page": "108845",
+      "DOI": "10.1016/j.matdes.2020.108845",
+      "volume": "194",
+      "author": "B Dovgyy",
+      "year": "2020",
+      "unstructured": "Dovgyy, B., Piglione, A., Hooper, P. A. & Pham, M.-S. Comprehensive assessment of the printability of CoNiCrFeMn in Laser Powder Bed Fusion. Mater. Des. 194, 108845 (2020).",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "43563_CR52",
+      "doi-asserted-by": "publisher",
+      "first-page": "102",
+      "DOI": "10.1016/j.msea.2017.07.082",
+      "volume": "704",
+      "author": "MS Pham",
+      "year": "2017",
+      "unstructured": "Pham, M. S., Dovgyy, B. & Hooper, P. A. Twinning induced plasticity in austenitic stainless steel 316 L made by additive manufacturing. Mater. Sci. Eng. A 704, 102–111 (2017).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "43563_CR53",
+      "doi-asserted-by": "publisher",
+      "first-page": "213",
+      "DOI": "10.1016/j.jmatprotec.2018.05.033",
+      "volume": "261",
+      "author": "AV Gusarov",
+      "year": "2018",
+      "unstructured": "Gusarov, A. V. et al. On productivity of laser additive manufacturing. J. Mater. Process. Technol. 261, 213–232 (2018).",
+      "journal-title": "J. Mater. Process. Technol."
+    },
+    {
+      "key": "43563_CR54",
+      "doi-asserted-by": "publisher",
+      "first-page": "142053",
+      "DOI": "10.1016/j.msea.2021.142053",
+      "volume": "827",
+      "author": "SE Atabay",
+      "year": "2021",
+      "unstructured": "Atabay, S. E., Sanchez-Mata, O., Muñiz-Lerma, J. A. & Brochu, M. Microstructure and mechanical properties of difficult to weld Rene 77 superalloy produced by laser powder bed fusion. Mater. Sci. Eng. A 827, 142053 (2021).",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "43563_CR55",
+      "first-page": "100874",
+      "volume": "30",
+      "author": "I Lopez-Galilea",
+      "year": "2019",
+      "unstructured": "Lopez-Galilea, I. et al. Additive manufacturing of CMSX-4 Ni-base superalloy by selective laser melting: Influence of processing parameters and heat treatment. Addit. Manuf. 30, 100874 (2019).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR56",
+      "doi-asserted-by": "publisher",
+      "first-page": "1455",
+      "DOI": "10.1016/j.actamat.2009.10.053",
+      "volume": "58",
+      "author": "H Yin",
+      "year": "2010",
+      "unstructured": "Yin, H. & Felicelli, S. D. Dendrite growth simulation during solidification in the LENS process. Acta Mater. 58, 1455–1465 (2010).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR57",
+      "doi-asserted-by": "publisher",
+      "first-page": "543",
+      "DOI": "10.1007/s00466-017-1535-8",
+      "volume": "61",
+      "author": "Y Lian",
+      "year": "2018",
+      "unstructured": "Lian, Y., Lin, S., Yan, W., Liu, W. K. & Wagner, G. J. A parallelized three-dimensional cellular automaton model for grain growth during additive manufacturing. Comput. Mech. 61, 543–558 (2018).",
+      "journal-title": "Comput. Mech."
+    },
+    {
+      "key": "43563_CR58",
+      "first-page": "102284",
+      "volume": "47",
+      "author": "Y Yu",
+      "year": "2021",
+      "unstructured": "Yu, Y., Li, Y., Lin, F. & Yan, W. A multi-grid Cellular Automaton model for simulating dendrite growth and its application in additive manufacturing. Addit. Manuf. 47, 102284 (2021).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR59",
+      "first-page": "101726",
+      "volume": "36",
+      "author": "MS Mohebbi",
+      "year": "2020",
+      "unstructured": "Mohebbi, M. S. & Ploshikhin, V. Implementation of nucleation in cellular automaton simulation of microstructural evolution during additive manufacturing of Al alloys. Addit. Manuf. 36, 101726 (2020).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR60",
+      "doi-asserted-by": "publisher",
+      "first-page": "64051",
+      "DOI": "10.1103/PhysRevApplied.15.064051",
+      "volume": "15",
+      "author": "L Wang",
+      "year": "2021",
+      "unstructured": "Wang, L. & Yan, W. Thermoelectric Magnetohydrodynamic Model for Laser-Based Metal Additive Manufacturing. Phys. Rev. Appl. 15, 64051 (2021).",
+      "journal-title": "Phys. Rev. Appl."
+    },
+    {
+      "key": "43563_CR61",
+      "doi-asserted-by": "publisher",
+      "first-page": "957",
+      "DOI": "10.1016/j.ijheatmasstransfer.2018.06.073",
+      "volume": "126",
+      "author": "C Tang",
+      "year": "2018",
+      "unstructured": "Tang, C., Tan, J. L. & Wong, C. H. A numerical investigation on the physical mechanisms of single track defects in selective laser melting. Int. J. Heat. Mass Transf. 126, 957–968 (2018).",
+      "journal-title": "Int. J. Heat. Mass Transf."
+    },
+    {
+      "key": "43563_CR62",
+      "doi-asserted-by": "publisher",
+      "first-page": "197",
+      "DOI": "10.1016/j.actamat.2017.02.025",
+      "volume": "128",
+      "author": "TT Roehling",
+      "year": "2017",
+      "unstructured": "Roehling, T. T. et al. Modulating laser intensity profile ellipticity for microstructural control during metal additive manufacturing. Acta Mater. 128, 197–206 (2017).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR63",
+      "doi-asserted-by": "publisher",
+      "first-page": "175502",
+      "DOI": "10.1088/0022-3727/42/17/175502",
+      "volume": "42",
+      "author": "J-H Cho",
+      "year": "2009",
+      "unstructured": "Cho, J.-H., Farson, D. F., Milewski, J. O. & Hollis, K. J. Weld pool flows during initial stages of keyhole formation in laser welding. J. Phys. D: Appl. Phys. 42, 175502 (2009).",
+      "journal-title": "J. Phys. D: Appl. Phys."
+    },
+    {
+      "key": "43563_CR64",
+      "doi-asserted-by": "publisher",
+      "first-page": "2233",
+      "DOI": "10.1016/0956-7151(94)90302-6",
+      "volume": "42",
+      "author": "CA Gandin",
+      "year": "1994",
+      "unstructured": "Gandin, C. A. & Rappaz, M. A coupled finite element-cellular automaton model for the prediction of dendritic grain structures in solidification processes. Acta Metall. Mater. 42, 2233–2246 (1994).",
+      "journal-title": "Acta Metall. Mater."
+    },
+    {
+      "key": "43563_CR65",
+      "doi-asserted-by": "publisher",
+      "first-page": "2971",
+      "DOI": "10.1016/S1359-6454(03)00110-1",
+      "volume": "51",
+      "author": "W Wang",
+      "year": "2003",
+      "unstructured": "Wang, W., Lee, P. D. & McLean, M. A model of solidification microstructures in nickel-based superalloys: predicting primary dendrite spacing selection. Acta Mater. 51, 2971–2987 (2003).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR66",
+      "doi-asserted-by": "publisher",
+      "first-page": "659",
+      "DOI": "10.1016/j.actamat.2004.10.019",
+      "volume": "53",
+      "author": "HB Dong",
+      "year": "2005",
+      "unstructured": "Dong, H. B. & Lee, P. D. Simulation of the columnar-to-equiaxed transition in directionally solidified Al-Cu alloys. Acta Mater. 53, 659–668 (2005).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR67",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Ren, N. et al. Solute enrichment induced dendritic fragmentation in directional solidification of nickel-based superalloys. Acta Mater. (2021).",
+      "DOI": "10.1016/j.actamat.2021.117043"
+    },
+    {
+      "key": "43563_CR68",
+      "first-page": "178",
+      "volume": "12",
+      "author": "YS Lee",
+      "year": "2016",
+      "unstructured": "Lee, Y. S. & Zhang, W. Modeling of heat transfer, fluid flow and solidification microstructure of nickel-base superalloy fabricated by laser powder bed fusion. Addit. Manuf. 12, 178–188 (2016).",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "43563_CR69",
+      "doi-asserted-by": "publisher",
+      "first-page": "2229",
+      "DOI": "10.1016/j.actamat.2011.12.032",
+      "volume": "60",
+      "author": "KN Amato",
+      "year": "2012",
+      "unstructured": "Amato, K. N. et al. Microstructures and mechanical behavior of Inconel 718 fabricated by selective laser melting. Acta Mater. 60, 2229–2239 (2012).",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "43563_CR70",
+      "doi-asserted-by": "publisher",
+      "first-page": "109259",
+      "DOI": "10.1016/j.matdes.2020.109259",
+      "volume": "197",
+      "author": "J Yi",
+      "year": "2021",
+      "unstructured": "Yi, J. et al. Microstructure and mechanical behavior of bright crescent areas in Inconel 718 sample fabricated by selective laser melting. Mater. Des. 197, 109259 (2021).",
+      "journal-title": "Mater. Des."
+    }
+  ],
+  "container-title": [
+    "Nature Communications"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.nature.com/articles/s41467-023-43563-x.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41467-023-43563-x",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://www.nature.com/articles/s41467-023-43563-x.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        12,
+        2
+      ]
+    ],
+    "date-time": "2023-12-02T10:03:08Z",
+    "timestamp": 1701511388000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.nature.com/articles/s41467-023-43563-x"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        12,
+        2
+      ]
+    ]
+  },
+  "references-count": 70,
+  "journal-issue": {
+    "issue": "1",
+    "published-online": {
+      "date-parts": [
+        [
+          2023,
+          12
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "43563"
+  ],
+  "URL": "https://doi.org/10.1038/s41467-023-43563-x",
+  "relation": {},
+  "ISSN": [
+    "2041-1723"
+  ],
+  "issn-type": [
+    {
+      "value": "2041-1723",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        12,
+        2
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "17 February 2023",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "10 November 2023",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "2 December 2023",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ArticleHistory",
+        "label": "Article History"
+      }
+    },
+    {
+      "value": "All the authors declare that they have no known competing financial/non-financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+        "name": "EthicsHeading",
+        "label": "Competing interests"
+      }
+    }
+  ],
+  "article-number": "7990"
+}

@@ -1,0 +1,750 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        2
+      ]
+    ],
+    "date-time": "2026-11-02T00:51:54Z",
+    "timestamp": 1793580714744,
+    "version": "4.5.0"
+  },
+  "reference-count": 34,
+  "publisher": "MDPI AG",
+  "issue": "8",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            17
+          ]
+        ],
+        "date-time": "2024-04-17T00:00:00Z",
+        "timestamp": 1713312000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "name": "Grant-in-Aid for Transformative Research Areas “Creation of Materials by Super Thermal Field” Research",
+      "award": [
+        "21H05194"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "21H05194"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grant-in-Aid for Transformative Research Areas “Creation of Materials by Super Thermal Field” Research",
+      "award": [
+        "21H05196"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "21H05196"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grant-in-Aid for Transformative Research Areas “Creation of Materials by Super Thermal Field” Research",
+      "award": [
+        "24H00991"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "24H00991"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grant-in-Aid for Transformative Research Areas “Creation of Materials by Super Thermal Field” Research",
+      "award": [
+        "JPMJCR2194"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "JPMJCR2194"
+          ]
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100002241",
+      "name": "JST-CREST(Nanomechanics)",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "21H05194"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "21H05194"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100002241",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100002241",
+      "name": "JST-CREST(Nanomechanics)",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "21H05196"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "21H05196"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100002241",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100002241",
+      "name": "JST-CREST(Nanomechanics)",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "24H00991"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "24H00991"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100002241",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100002241",
+      "name": "JST-CREST(Nanomechanics)",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "JPMJCR2194"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "JPMJCR2194"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100002241",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Materials"
+  ],
+  "abstract": "<jats:p>Sub-micro dislocation cellular structures formed during rapid solidification break the strength–ductility trade-off in laser powder bed fusion (LPBF)-processed 316L stainless steel through high-density dislocations and segregated elements or precipitates at the cellular boundaries. The high-density dislocation entangled at the cellular boundary accommodates solidification strains among the cellular structures and cooling stresses through elastoplastic deformation. Columnar grains with cellular structures typically form along the direction of thermal flux. However, the ultra-low misorientations between the adjacent cellular structures and their interactions with the cellular boundary formation remain unclear. In this study, we revealed the ultra-low misorientations between the cellular structures in LPBF-processed 316L stainless steel using conventional electron backscatter diffraction (EBSD), transmission Kikuchi diffraction (TKD), and transmission electron microscopy (TEM). The conventional EBSD and TKD analysis results could provide misorientation angles smaller than 2°, while the resolution mainly depends on the specimen quality and scanning step size, and so on. A TEM technique with higher spatial resolution provides accurate information between adjacent dislocation cells with misorientation angles smaller than 1°. This study presents evidence that the TEM method is the better and more precise analytical method for the misorientation measurement of the cellular structures and provides insights into measuring the small misorientation angles between adjacent dislocation cells and nanograins in nanostructured metals and alloys with ultrafine-grained microstructures.</jats:p>",
+  "DOI": "10.3390/ma17081851",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        4,
+        17
+      ]
+    ],
+    "date-time": "2024-04-17T09:15:20Z",
+    "timestamp": 1713345320000
+  },
+  "page": "1851",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 17,
+  "title": [
+    "Delineating the Ultra-Low Misorientation between the Dislocation Cellular Structures in Additively Manufactured 316L Stainless Steel"
+  ],
+  "prefix": "10.3390",
+  "volume": "17",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-0990-9558",
+      "authenticated-orcid": false,
+      "given": "Fei",
+      "family": "Sun",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Material Design Innovation Engineering, Nagoya University, Furo-cho, Chikusa-ku, Nagoya 464-8603, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2190-1399",
+      "authenticated-orcid": false,
+      "given": "Yoshitaka",
+      "family": "Adachi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Material Design Innovation Engineering, Nagoya University, Furo-cho, Chikusa-ku, Nagoya 464-8603, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9078-2541",
+      "authenticated-orcid": false,
+      "given": "Kazuhisa",
+      "family": "Sato",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Research Center for Ultra-High Voltage Electron Microscopy, Osaka University, 7-1 Mihogaoka, Ibaraki 567-0047, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0081-0591",
+      "authenticated-orcid": false,
+      "given": "Takuya",
+      "family": "Ishimoto",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Aluminium Research Center, University of Toyama, 3190, Gofuku, Toyama 930-8555, Japan"
+        },
+        {
+          "name": "Division of Materials and Manufacturing Science, Graduate School of Engineering, Osaka University, 2-1 Yamadaoka, Suita 565-0871, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8052-1698",
+      "authenticated-orcid": false,
+      "given": "Takayoshi",
+      "family": "Nakano",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Materials and Manufacturing Science, Graduate School of Engineering, Osaka University, 2-1 Yamadaoka, Suita 565-0871, Japan"
+        },
+        {
+          "name": "Anisotropic Design and Additive Manufacturing Research Center, Osaka University, 2-1 Yamadaoka, Suita 565-0871, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7061-7135",
+      "authenticated-orcid": false,
+      "given": "Yuichiro",
+      "family": "Koizumi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Division of Materials and Manufacturing Science, Graduate School of Engineering, Osaka University, 2-1 Yamadaoka, Suita 565-0871, Japan"
+        },
+        {
+          "name": "Anisotropic Design and Additive Manufacturing Research Center, Osaka University, 2-1 Yamadaoka, Suita 565-0871, Japan"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "1968",
+  "published-online": {
+    "date-parts": [
+      [
+        2024,
+        4,
+        17
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "ref_1",
+      "unstructured": "Argon, A. (2012). Strengthening Mechanisms in Crystal Plasticity, Oxford University Press."
+    },
+    {
+      "key": "ref_2",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Meyers, M.A., and Chawla, K.K. (2008). Mechanical Behavior of Materials, Cambridge University Press.",
+      "DOI": "10.1017/CBO9780511810947"
+    },
+    {
+      "key": "ref_3",
+      "doi-asserted-by": "crossref",
+      "first-page": "79",
+      "DOI": "10.1016/0025-5416(82)90086-6",
+      "article-title": "Theory of dislocation cell sizes in deformed metals",
+      "volume": "55",
+      "year": "1982",
+      "journal-title": "Mater. Sci. Eng."
+    },
+    {
+      "key": "ref_4",
+      "unstructured": "Kuhlmann-Wilsdorf, D. (1968). Work Hardening, Gordon and Breach."
+    },
+    {
+      "key": "ref_5",
+      "unstructured": "Hirsch, P.B. (1958). Internal Stresses and Fatigue in Metals, Elsevier."
+    },
+    {
+      "key": "ref_6",
+      "unstructured": "Swann, P.R. (1963). Electron Microscopy and Strength of Crystals, Interscience."
+    },
+    {
+      "key": "ref_7",
+      "doi-asserted-by": "crossref",
+      "first-page": "3197",
+      "DOI": "10.1063/1.1659399",
+      "article-title": "Dislocation cell formation in metals",
+      "volume": "41",
+      "author": "Holt",
+      "year": "1970",
+      "journal-title": "J. Appl. Phys."
+    },
+    {
+      "key": "ref_8",
+      "doi-asserted-by": "crossref",
+      "first-page": "4603",
+      "DOI": "10.1016/S1359-6454(02)00310-5",
+      "article-title": "An investigation of surface nanocrystallization mechanism in Fe induced by surface mechanical attrition treatment",
+      "volume": "50",
+      "author": "Tao",
+      "year": "2002",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "ref_9",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/0921-5093(89)90290-6",
+      "article-title": "Theory of plastic deformation: -Properties of low energy dislocation structures",
+      "volume": "113",
+      "year": "1989",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "ref_10",
+      "doi-asserted-by": "crossref",
+      "first-page": "63",
+      "DOI": "10.1038/nmat5021",
+      "article-title": "Additively manufactured hierarchical stainless steels with high strength and ductility",
+      "volume": "17",
+      "author": "Wang",
+      "year": "2018",
+      "journal-title": "Nat. Mater."
+    },
+    {
+      "key": "ref_11",
+      "doi-asserted-by": "crossref",
+      "first-page": "354",
+      "DOI": "10.1016/j.mattod.2017.11.004",
+      "article-title": "Dislocation network in additive manufactured steel breaks strength–ductility trade-off",
+      "volume": "21",
+      "author": "Liu",
+      "year": "2018",
+      "journal-title": "Mater. Today"
+    },
+    {
+      "key": "ref_12",
+      "doi-asserted-by": "crossref",
+      "first-page": "20",
+      "DOI": "10.1016/j.scriptamat.2018.05.015",
+      "article-title": "Hierarchical microstructure and strengthening mechanisms of a CoCrFeNiMn high entropy alloy additively manufactured by selective laser melting",
+      "volume": "154",
+      "author": "Zhu",
+      "year": "2018",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "ref_13",
+      "doi-asserted-by": "crossref",
+      "first-page": "609",
+      "DOI": "10.1016/j.actamat.2020.07.006",
+      "article-title": "Effect of cyclic rapid thermal loadings on the microstructural evolution of a CrMnFeCoNi high-entropy alloy manufactured by selective laser melting",
+      "volume": "196",
+      "author": "Wang",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "ref_14",
+      "first-page": "100977",
+      "article-title": "Knowledge of process-structure-property relationships to engineer better heat treatments for laser powder bed fusion additive manufactured Inconel 718",
+      "volume": "31",
+      "author": "Gallmeyer",
+      "year": "2020",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "ref_15",
+      "doi-asserted-by": "crossref",
+      "first-page": "19",
+      "DOI": "10.1016/j.actamat.2020.07.063",
+      "article-title": "Origin of dislocation structures in an additively manufactured austenitic stainless steel 316L",
+      "volume": "199",
+      "author": "Bertsch",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "ref_16",
+      "doi-asserted-by": "crossref",
+      "first-page": "127",
+      "DOI": "10.1038/s41427-018-0018-5",
+      "article-title": "Simultaneously enhanced strength and ductility for 3D-printed stainless steel 316L by selective laser melting",
+      "volume": "10",
+      "author": "Sun",
+      "year": "2018",
+      "journal-title": "NPG Asia Mater."
+    },
+    {
+      "key": "ref_17",
+      "doi-asserted-by": "crossref",
+      "first-page": "1143",
+      "DOI": "10.2320/matertrans.MT-ME2022004",
+      "article-title": "Modulated structure formation in dislocation cells in 316L stainless steel fabricated by laser powder bed fusion",
+      "volume": "64",
+      "author": "Sun",
+      "year": "2023",
+      "journal-title": "Mater. Trans."
+    },
+    {
+      "key": "ref_18",
+      "doi-asserted-by": "crossref",
+      "first-page": "1760",
+      "DOI": "10.1007/s11837-021-04966-7",
+      "article-title": "Control of Anisotropic Crystallographic Texture in Powder Bed Fusion Additive Manufacturing of Metals and Ceramics—A Review",
+      "volume": "74",
+      "author": "Hagihara",
+      "year": "2022",
+      "journal-title": "JOM"
+    },
+    {
+      "key": "ref_19",
+      "doi-asserted-by": "crossref",
+      "first-page": "116876",
+      "DOI": "10.1016/j.actamat.2021.116876",
+      "article-title": "Unique crystallographic texture formation in Inconel 718 by laser powder bed fusion and its effect on mechanical anisotropy",
+      "volume": "212",
+      "author": "Gokcekaya",
+      "year": "2021",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "ref_20",
+      "doi-asserted-by": "crossref",
+      "first-page": "89",
+      "DOI": "10.1016/j.scriptamat.2018.09.017",
+      "article-title": "Excellent mechanical and corrosion properties of austenitic stainless steel with a unique crystallographic lamellar microstructure via selective laser melting",
+      "volume": "159",
+      "author": "Sun",
+      "year": "2019",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "ref_21",
+      "doi-asserted-by": "crossref",
+      "first-page": "749",
+      "DOI": "10.1038/s41467-020-14453-3",
+      "article-title": "The role of side-branching in microstructure development in laser powder-bed fusion",
+      "volume": "11",
+      "author": "Pham",
+      "year": "2020",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "ref_22",
+      "doi-asserted-by": "crossref",
+      "first-page": "3011",
+      "DOI": "10.1007/s11661-018-4607-2",
+      "article-title": "High strength and ductility of additively manufactured 316l stainless steel explained",
+      "volume": "49",
+      "author": "Shamsujjoha",
+      "year": "2018",
+      "journal-title": "Metall. Mater. Trans. A"
+    },
+    {
+      "key": "ref_23",
+      "doi-asserted-by": "crossref",
+      "first-page": "112673",
+      "DOI": "10.1016/j.matchar.2023.112673",
+      "article-title": "Dislocation cells in additively manufactured metallic alloys characterized by electron backscatter diffraction pattern sharpness",
+      "volume": "197",
+      "author": "Wang",
+      "year": "2023",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "ref_24",
+      "doi-asserted-by": "crossref",
+      "first-page": "114989",
+      "DOI": "10.1016/j.scriptamat.2022.114989",
+      "article-title": "Surface heterostructuring of laser-clad 316L stainless steel through texture-driven deformation twinning",
+      "volume": "221",
+      "author": "Kim",
+      "year": "2022",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "ref_25",
+      "doi-asserted-by": "crossref",
+      "first-page": "108852",
+      "DOI": "10.1016/j.matdes.2020.108852",
+      "article-title": "The effect of laser scanning strategies on texture, mechanical properties, and site-specific grain orientation in selective laser melted 316L SS",
+      "volume": "193",
+      "author": "Marattukalam",
+      "year": "2020",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "ref_26",
+      "doi-asserted-by": "crossref",
+      "first-page": "88",
+      "DOI": "10.1016/j.matdes.2018.04.058",
+      "article-title": "Bio-functional and anti-corrosive 3D printing 316L stainless steel fabricated by selective laser melting",
+      "volume": "152",
+      "author": "Kong",
+      "year": "2018",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "ref_27",
+      "doi-asserted-by": "crossref",
+      "first-page": "115715",
+      "DOI": "10.1016/j.scriptamat.2023.115715",
+      "article-title": "Cell boundary engineering of ferrous medium-entropy alloy fabricated by laser powder bed fusion",
+      "volume": "237",
+      "author": "Park",
+      "year": "2023",
+      "journal-title": "Scripta Mater."
+    },
+    {
+      "key": "ref_28",
+      "doi-asserted-by": "crossref",
+      "first-page": "245",
+      "DOI": "10.1111/j.1365-2818.2011.03566.x",
+      "article-title": "Transmission EBSD from 10 nm domains in a scanning electron microscope",
+      "volume": "245",
+      "author": "Keller",
+      "year": "2012",
+      "journal-title": "J. Microsc."
+    },
+    {
+      "key": "ref_29",
+      "doi-asserted-by": "crossref",
+      "first-page": "63",
+      "DOI": "10.1016/j.pnsc.2020.11.003",
+      "article-title": "Integrated TEM/transmission-EBS for recrystallization analysis in nickel-based disc superalloy",
+      "volume": "31",
+      "author": "Sun",
+      "year": "2021",
+      "journal-title": "Prog. Nat. Sci. Mater."
+    },
+    {
+      "key": "ref_30",
+      "doi-asserted-by": "crossref",
+      "first-page": "1758",
+      "DOI": "10.2355/isijinternational.ISIJINT-2019-744",
+      "article-title": "Crystallographic orientation control of 316L austenitic stainless steel via selective laser melting",
+      "volume": "60",
+      "author": "Ishimoto",
+      "year": "2020",
+      "journal-title": "ISIJ Int."
+    },
+    {
+      "key": "ref_31",
+      "doi-asserted-by": "crossref",
+      "first-page": "10",
+      "DOI": "10.1107/S0021889899010894",
+      "article-title": "New developments of computer-aided crystallographic analysis in transmission electron microscopy",
+      "volume": "33",
+      "author": "Zaefferer",
+      "year": "2000",
+      "journal-title": "J. Appl. Crystallogr."
+    },
+    {
+      "key": "ref_32",
+      "first-page": "102263",
+      "article-title": "Dislocation microstructure and its influence on corrosion behavior in laser additively manufactured 316L stainless steel",
+      "volume": "47",
+      "author": "Sprouster",
+      "year": "2021",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "ref_33",
+      "doi-asserted-by": "crossref",
+      "first-page": "201",
+      "DOI": "10.1108/13552541211218117",
+      "article-title": "Factor analysis of selective laser melting process parameters and geometrical characteristics of synthesized single tracks",
+      "volume": "18",
+      "author": "Yadroitsev",
+      "year": "2012",
+      "journal-title": "Rapid Prototyp. J."
+    },
+    {
+      "key": "ref_34",
+      "doi-asserted-by": "crossref",
+      "first-page": "7415",
+      "DOI": "10.1007/s10853-017-0975-z",
+      "article-title": "Grain growth during selective laser melting of a Co-Cr-Mo alloy",
+      "volume": "52",
+      "author": "Chen",
+      "year": "2017",
+      "journal-title": "J. Mater. Sci."
+    }
+  ],
+  "container-title": [
+    "Materials"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.mdpi.com/1996-1944/17/8/1851/pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        10
+      ]
+    ],
+    "date-time": "2025-10-10T14:29:24Z",
+    "timestamp": 1760106564000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.mdpi.com/1996-1944/17/8/1851"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        4,
+        17
+      ]
+    ]
+  },
+  "references-count": 34,
+  "journal-issue": {
+    "issue": "8",
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          4
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "ma17081851"
+  ],
+  "URL": "https://doi.org/10.3390/ma17081851",
+  "relation": {},
+  "ISSN": [
+    "1996-1944"
+  ],
+  "issn-type": [
+    {
+      "value": "1996-1944",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        4,
+        17
+      ]
+    ]
+  }
+}
