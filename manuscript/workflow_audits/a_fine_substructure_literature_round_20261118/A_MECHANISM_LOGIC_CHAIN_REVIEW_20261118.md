@@ -39,7 +39,7 @@ P6 **与筛选和 D/B/C 合并**：A 作为延性安全＋相兼容方向代表�
 
 [R7] Chen L et al., Journal of Alloys and Compounds 2025, 1011, 178461; 10.1016/j.jallcom.2025.178461 — LDED CoCrNi 多元素合金，3B 样品 YS689.3、UTS1004.3、EL30.2%，胞界 B2 的局部形成可能造成应力集中和解理，具体化学与 A 不同；出版社摘要核验，图号未验。
 
-[R8] Gerdt L et al., Journal of Thermal Spray Technology 2025, 34, 920–927; 10.1007/s11666-024-01902-4 — LDED Al–Co–Cr–Fe–Ni–Ti，同系 FCC/B2 竞争相、拉伸强延变化；出版社正文支持 B2 含量高时延性下降。
+[R8] Gerdt L et al., Journal of Thermal Spray Technology 2025, 34, 920–927; 10.1007/s11666-024-01902-4 — LDED 并经两步热处理的 Al–Co–Cr–Fe–Ni–Ti，同系 FCC/B2 竞争相、拉伸强延变化（热处理状态与本项目沉积态有别）；出版社正文支持 B2 含量高时延性下降。
 
 **备选不抢主线：** Xiong et al., Metals 2026, 16, 183, DOI10.3390/met16020183：as-built 细胞组织与 500–900°C 时效后纳米相要分开表述；需要解释沉积态/时效态差异时插入。Sun et al., Materials 2024, 17,1851 DOI10.3390/ma17081851：胞间低角度不能当一般晶粒尺寸强化；适合 SI 或审稿答复。
 
