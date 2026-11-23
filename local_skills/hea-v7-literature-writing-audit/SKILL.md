@@ -5,6 +5,8 @@ description: HEA_v7 manuscript literature verification, claim-boundary audit, se
 
 # HEA_v7 Literature & Writing Audit Skill
 
+> **S4.5 delegated to canonical skill (2026-11-23):** For A–D composition-to-structure-to-mechanism-to-property discussions, Chinese wording, SEM/EDS/XRD/fracture and in-paragraph citations, the **sole governing** standard is `local_skills/hea-v7-s45-composition-mechanism/SKILL.md` (and latest handoff). This general-purpose skill remains a supporting tool and must not override that standard, including historic L1_2/coherent nanoprecipitation assumptions.
+
 ## Core workflow
 
 1. **Verify material pool before writing** — no prose before facts are confirmed.
