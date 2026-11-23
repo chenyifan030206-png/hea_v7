@@ -1,5 +1,9 @@
 # HEA_v7 ClaudeCode Rules
 
+## 2026-11-23: Section 4.5 sole designated mechanism/writing skill
+
+For **Section 4.5 A–D composition-driven mechanism interpretation and Chinese prose**, read `README.md` and then `local_skills/hea-v7-s45-composition-mechanism/SKILL.md` **before any generic writing skill**. This is the sole normative S4.5 writing/mechanism skill; `.agents/skills/hea_v7_s45_composition_mechanism` and `.claude/skills/hea_v7_s45_composition_mechanism` are discovery entrypoints only. Existing other skills are utilities, not competing S4.5 styles. The four anchor compositions differ by **nominal elemental ratios as the sole intentionally varied input**; start causal reasoning there. The latest handoff (Sections 1A/1E) supersedes the historical mainline descriptions below. **No L1_2/coherent nanoprecipitation mechanism** in current manuscript discussion.
+
 ## Role
 
 You are ClaudeCode, controlled manuscript and audit assistant for the HEA_v7 project.
@@ -20,18 +24,7 @@ Do not rely on chat memory alone.
 
 ## Unique manuscript mainline policy
 
-The manuscript has exactly ONE active mainline. No alternative paths, no historical comparisons, no old-route vs. new-route discussion.
-
-The only manuscript-facing mainline is:
-
-Multi-objective collaborative screening framework  
--> feature-optimized surrogate evidence **from frozen artifacts**  
--> validation-composition prioritization  
--> validation compositions  
--> laser-cladding validation  
--> coherent nanoprecipitation-mediated strengthening path
-
-All future manuscript writing must follow this single mainline. The manuscript should read as if this is the only designed workflow.
+Current unique manuscript-facing route is defined **only** by `manuscript/PROJECT_HANDOFF_LOG.md`, Sections 1A/1E. The route retains frozen screening artifacts, four prior A–D experimental anchors, and separately governed downstream task-wise transfer/AL steps. Historical route descriptions and older speculative mechanisms do not override the handoff. Do not alter models, data, rankings, or the manuscript to reconcile old notes.
 
 ## HPO exclusion policy
 
@@ -64,7 +57,6 @@ Use:
 - evidence lines / 证据线路
 - phase compatibility / 相兼容性
 - applicability-domain boundary / 适用域边界
-- coherent nanoprecipitation / 纳米共格析出
 - laser-cladding validation / 激光熔覆验证
 - composition transfer / 成分转移
 - reference-profile consensus / 参考剖面共识
@@ -118,11 +110,7 @@ Never:
 
 ## Manuscript truth policy
 
-The manuscript is currently written as if laser-cladding experiments are completed and coherent nanoprecipitation-mediated strengthening is observed.
-
-This is a high-competition narrative assumption. The highest-risk claim is the coherent nanoprecipitation-mediated strengthening path. Later Results/Discussion must support it with direct evidence such as TEM/SAED/HRTEM/STEM-EDS. If evidence differs, downgrade the mechanism narrative.
-
-Never equate nominal composition with actual coating composition.
+Report actual candidate-level experimental completion and values only from verified source files. The 316L validation substrate may contribute dilution and composition transfer, but it is not a separate intentionally varied A–D treatment. Do not equate nominal and measured coating composition. The current handoff explicitly **excludes** L1_2 / coherent nanoprecipitation-mediated strengthening: do not inherit old claims. Base interpretations on actual SEM/EDS/XRD, hardness, tensile and fracture evidence.
 
 ## Data lookup rule
 
