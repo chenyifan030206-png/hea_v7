@@ -1,0 +1,53 @@
+﻿path,sha256,locator
+manuscript/latex/exp/tensile_authoritative_20261124/raw/A.is_metal.pdf,fb324ac0d446b971706125458a830dcfaf6eba1290da710f309148f488c4072e,master pinned; instrument report p1 or full raw CSV
+manuscript\latex\exp\拉伸测试（江西）\拉伸\A.is_metal_Exports\A_1.csv,8b08f37dfa00a72e7d9ad60787e032ed4bcd3a25388d9f8e438ded9bdbadb43e,Exact byte match to authoritative source manifest; remote blob hash 155c1372bb4aadbfc25125ce8bd716389d6577b19c9e25524f1dede7fb36c166 differs
+manuscript/latex/exp/tensile_authoritative_20261124/raw/A_1.csv,8b08f37dfa00a72e7d9ad60787e032ed4bcd3a25388d9f8e438ded9bdbadb43e,master pinned; instrument report p1 or full raw CSV
+manuscript/latex/exp/tensile_authoritative_20261124/raw/B.is_metal.pdf,e663348ce76f9d96f42c470ee73faf65ae260582589b2c0996998a520471fe2f,master pinned; instrument report p1 or full raw CSV
+manuscript\latex\exp\拉伸测试（江西）\拉伸\B.is_metal_Exports\B_1.csv,43e95eafe4ff210dd4b5349adf7934e9e0685fa964249a0ce130f33a0725b88b,Exact byte match to authoritative source manifest; remote blob hash f60de8c22f10ddb139df46c96c7b70de10d454263dbd7d4626ee0d4b5cd044b8 differs
+manuscript/latex/exp/tensile_authoritative_20261124/raw/B_1.csv,43e95eafe4ff210dd4b5349adf7934e9e0685fa964249a0ce130f33a0725b88b,master pinned; instrument report p1 or full raw CSV
+manuscript/latex/exp/tensile_authoritative_20261124/raw/C.is_metal.pdf,6435e7820019d1e49e746d3127442363a4758bb3bc30fc807a034af24785a414,master pinned; instrument report p1 or full raw CSV
+manuscript\latex\exp\拉伸测试（江西）\拉伸\C.is_metal_Exports\C_1.csv,1af18757f66a9c455d1a6d9b20f1b11e3210a751c2e053734ef80035cd688018,Exact byte match to authoritative source manifest; remote blob hash 2865153db76b8cac26f593fe97d05bb430b3acc31d51e7deec577941bea10edb differs
+manuscript/latex/exp/tensile_authoritative_20261124/raw/C_1.csv,1af18757f66a9c455d1a6d9b20f1b11e3210a751c2e053734ef80035cd688018,master pinned; instrument report p1 or full raw CSV
+manuscript/latex/exp/tensile_authoritative_20261124/raw/D.is_metal.pdf,375feac8779108dd35cfbf66262bfa22e0c022e3e7f9bac96371ecd1e1eaf527,master pinned; instrument report p1 or full raw CSV
+manuscript\latex\exp\拉伸测试（江西）\拉伸\D.is_metal_Exports\D_1.csv,66b1b256ffa6c2a5abaa5b9a17ea4126da69dd7c0357564bafb5ee1877ea5f1d,Exact byte match to authoritative source manifest; remote blob hash 978e5ba0efa9ae830aeed4246a92e52c6d28105694a43816aaa2d51e81102f3c differs
+manuscript/latex/exp/tensile_authoritative_20261124/raw/D_1.csv,66b1b256ffa6c2a5abaa5b9a17ea4126da69dd7c0357564bafb5ee1877ea5f1d,master pinned; instrument report p1 or full raw CSV
+manuscript\latex\exp\20261014-DUAN\20261014-DUAN\EDS\D2-M1.docx,f7d6321a473ac7cbe51af8427c73c2787be1352803d781325d1cfde1b680cc4c,integrated spectrum table
+manuscript\latex\exp\20261014-DUAN\20261014-DUAN\EDS\D2-X1.docx,d1b6ba912ec68a1ab7c978cbde7c3695e2fd66ed6b9bbce67b72ef3a835141b6,integrated spectrum table
+manuscript\latex\exp\20261014-DUAN\20261014-DUAN\EDS\D2-X2.docx,f5b081c3a2721eb2e93b8b795069a846b1a4ba92976d9863dcea53e431fb020a,integrated spectrum table
+reports\derived_rep_cand_v1\11_REP_CAND_FULL_RANKING.csv,fc7b15f00148121c5292aee0a53c5033510de68ee97f125cafcbcfb082d685db,frozen evidence or original image
+manuscript\latex\figures\sem\D\Dcombo.png,2abd05e0ea455560d56ad27e8199f4afb32edb26fc4ec0fb7c25d4df027ec84b,frozen evidence or original image
+manuscript\latex\exp\20261014-DUAN\20261014-DUAN\D2-0.tif,d1923b0006cd45222f05fc369a1a2dd00e2182e6f365afa64d362047e632aef6,frozen evidence or original image
+manuscript\latex\exp\20261014-DUAN\20261014-DUAN\D2-2.tif,9be7d8b4010a99abd83626af30c9dd0dc1dd0cb363757ff966c3a1a2b6e27b22,frozen evidence or original image
+manuscript/latex/sections/04_results_discussion.tex,ed656d9d30b41387b1c923a7f817190b02a7a473909d1752c9d9363ce2037861,Supplement: approved PR #47 3c7eb6c9f719172eccd9db6059e692972e3f8040; Fig. 9b hardness paragraph
+manuscript/latex/figures/fig9/fig9.tex,bc1f2bb22871a78d764d598ef8e06684a9f5c8cad4153214a3d8ea569257d358,Supplement: approved PR #47 3c7eb6c9f719172eccd9db6059e692972e3f8040; Fig. 9d indexed principal peaks
+manuscript/latex/exp/XRD CD/20260923-DUAN/D.uxd,91d8bab72e8fceb3eb22f08e0f83edf4f99051c8d97a726733be38367db97607,Supplement: D native XRD input; no new fit
+manuscript/latex/exp/20261014-DUAN/20261014-DUAN/DT-0.tif,f655531ce4ce3eba977eeeaa39356c97e4e4bbc74637a70869f24559b8805925,"Supplement: original D fracture TIFF, visual comparison to Dcombo"
+manuscript/latex/exp/20261014-DUAN/20261014-DUAN/DT-1.tif,39be99b50bf5956f26507218f8cbb2f122505b1e4bd2e9981c1554c7d62583a9,"Supplement: original D fracture TIFF, visual comparison to Dcombo"
+manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv,f0d507f10c1d8f7717236b5d4fa1584619f1cc3ba8ac06e263c80d3f255e70ed,"Supplement: frozen global mean |SHAP|, not candidate attribution"
+https://doi.org/10.1007/s44210-023-00023-x,,Supplement: FULLTEXT_PRIOR; PR46 Figs8–9
+https://doi.org/10.1007/s11666-024-01902-4,,"Supplement: FULLTEXT_PRIOR; PR46 Figs4,6"
+https://doi.org/10.1063/1.3587228,,Supplement: ABSTRACT; Publisher abstract
+https://doi.org/10.1016/j.jallcom.2017.08.067,,Supplement: ABSTRACT; PR46 publisher abstract
+https://doi.org/10.3390/coatings14081068,,Supplement: FULLTEXT_PRIOR; PR51 Fig4
+https://doi.org/10.3390/coatings10040373,,Supplement: FULLTEXT_RELEVANT; Fig4b; Table2; Fig5
+https://doi.org/10.1016/j.actamat.2016.07.040,,Supplement: METADATA; Theory paper; original result locators pending
+https://doi.org/10.1038/s41467-020-16083-1,,Supplement: PRIOR_CITATION; Existing manuscript; confirm exact locator before use
+https://doi.org/10.1038/s41524-019-0151-x,,Supplement: PRIOR_CITATION; Local BibTeX and DOI; locator pending
+https://doi.org/10.1038/s41598-021-85430-z,,Supplement: FULLTEXT_PRIOR; PR51 Figs2–4
+https://doi.org/10.1038/s41467-023-43563-x,,Supplement: PRIOR_CITATION; Existing manuscript; figure-level verification pending
+https://doi.org/10.3390/ma16175963,,Supplement: ABSTRACT; PubMed 37687658 and published PDF identified
+https://doi.org/10.1016/j.jallcom.2021.161323,,Supplement: ABSTRACT; Publisher abstract
+https://doi.org/10.1038/s43246-024-00542-z,,"Supplement: FULLTEXT_PRIOR; PR46 Figs7,8,13"
+https://doi.org/10.1080/17452759.2025.2458656,,Supplement: METADATA; PR49 lead; original figures pending
+https://doi.org/10.1016/j.addma.2019.100833,,Supplement: ABSTRACT; Sandia author abstract; figures pending
+https://doi.org/10.1038/nmat5021,,Supplement: ABSTRACT; PR51 publisher Figs1–4 titles
+https://doi.org/10.1016/j.matchar.2022.112586,,Supplement: PARTIAL_RESULTS; PR51 abstract and conclusion
+https://doi.org/10.1016/j.mattod.2024.10.004,,Supplement: ABSTRACT; PR51 abstract/highlights
+https://doi.org/10.1016/j.jallcom.2025.178461,,Supplement: ABSTRACT; PR51 publisher abstract
+https://doi.org/10.1016/j.jmrt.2025.10.074,,Supplement: FULLTEXT_PRIOR; PR46 Figs19–20/Table4
+https://doi.org/10.3390/nano16201285,,Supplement: FULLTEXT_PRIOR; PR46 Figs8–10
+https://doi.org/10.1007/s10853-014-8685-2,,Supplement: FULLTEXT_RELEVANT; Springer Fig21 and conclusions
+https://doi.org/10.1115/1.3443401,,Supplement: THEORY_METADATA; Publisher identity to verify
+https://doi.org/10.1016/j.msea.2025.148788,,Supplement: CASEBOOK_PENDING; Skill casebook Figs7–10; original pending
+https://doi.org/10.1038/s41467-025-56710-3,,Supplement: PRIOR_CITATION; Approved SHAP discussion; original figure locator pending
+https://doi.org/10.1016/j.actamat.2022.118516,,Supplement: PRIOR_CITATION; Approved SHAP discussion; original locator pending

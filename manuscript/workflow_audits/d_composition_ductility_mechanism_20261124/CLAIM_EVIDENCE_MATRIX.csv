@@ -1,0 +1,8 @@
+id,observation,interpretation,paper_or_source,property_target,status
+C1,D nominal Ni34 Ti2 plus EDS Ni32.38–32.66 and Ti1.90–2.05 at.%,Combined composition favors FCC background but does not isolate Ti,Kaspar Fig8 DOI 10.1007/s44210-023-00023-x,FCC main reflections,PASS_BOUNDED
+C2,D2-0 and D2-2 directional etched contours,Local chemical differentiation can coexist with same diffraction structure,Schneiderman Figs2–4 DOI 10.1038/s41598-021-85430-z,Microstructural bridge,PASS_ANALOGY
+C3,D2-X2 normalized 0–6.96 um window,Uncalibrated channel changes are not local at.% or phase identity,Newbury Fig21 DOI 10.1007/s10853-014-8685-2,EDS credibility,PENDING_ROI
+C4,D has lowest HV and yield,Consistent with lower initial resistance; individual solute contributions not identified,Frozen SHAP and Varvenne DOI 10.1016/j.actamat.2016.07.040,HV and Rp0.2,PENDING_FROZEN_FEATURE_ROWS
+C5,D raw peak at35.3408 percent and report EL42.83 percent,Low initial resistance can coexist with continued engineering load carrying,Instrument PDFs and manifest-matched CSVs,UTS and EL,PASS_OBSERVATION
+C6,DT-0 neck-like shape and DT-1 dimples/ridges,Consistent with void-mediated ductile fracture; not pore source,Melia DOI 10.1016/j.addma.2019.100833 abstract analogy,Failure,PASS_BOUNDED
+C7,D highest T3 and EL with T5=.35,Ranking correspondence for these four anchors not absolute model accuracy,Frozen ranks and reports,T3 vs EL,PASS_BOUNDED

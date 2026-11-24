@@ -1,0 +1,124 @@
+﻿sample,field,value,tier,source
+A,Rp02_MPa,665.19,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/A.is_metal.pdf
+A,UTS_MPa,1040.35,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/A.is_metal.pdf
+A,EL_pct,26.61,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/A.is_metal.pdf
+B,Rp02_MPa,646.16,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/B.is_metal.pdf
+B,UTS_MPa,740.93,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/B.is_metal.pdf
+B,EL_pct,0.6,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/B.is_metal.pdf
+C,Rp02_MPa,578.1,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/C.is_metal.pdf
+C,UTS_MPa,896.69,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/C.is_metal.pdf
+C,EL_pct,8.69,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/C.is_metal.pdf
+D,Rp02_MPa,384.23,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/D.is_metal.pdf
+D,UTS_MPa,717.86,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/D.is_metal.pdf
+D,EL_pct,42.83,instrument PDF p1,manuscript/latex/exp/tensile_authoritative_20261124/raw/D.is_metal.pdf
+D2-M1,Al,1.89,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Ti,1.78,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Cr,23.0,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Fe,22.65,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Co,15.84,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Ni,34.84,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Fe_at_pct,22.315228894908962,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Co_at_pct,14.788108656280434,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Ni_at_pct,32.65925795963106,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Cr_at_pct,24.337417958437555,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Al_at_pct,3.854007267659299,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Ti_at_pct,2.045979263082683,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,Al+Ti_at_pct,5.899986530741982,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-M1,VEC,8.039778352680402,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D2-X1,Al,1.93,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Ti,1.78,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Cr,22.54,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Fe,22.87,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Co,16.3,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Ni,34.58,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Fe_at_pct,22.53258718129238,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Co_at_pct,15.21797323633296,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Ni_at_pct,32.416409621747086,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Cr_at_pct,23.851315221685933,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Al_at_pct,3.935680092504967,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Ti_at_pct,2.0460346464366697,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,Al+Ti_at_pct,5.981714738941637,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X1,VEC,8.044856229881837,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D2-X2,Al,1.82,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Ti,1.65,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Cr,22.74,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Fe,23.28,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Co,16.0,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Ni,34.51,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Fe_at_pct,22.960385361197638,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Co_at_pct,14.953418761984741,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Ni_at_pct,32.38442447646586,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Cr_at_pct,24.087968922610465,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Al_at_pct,3.715225427497355,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Ti_at_pct,1.898577050243935,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,Al+Ti_at_pct,5.61380247774129,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D2-X2,VEC,8.05375894531233,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+A,Fe,22.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,Co,21.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,Ni,32.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,Cr,16.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,Al,4.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,Ti,5.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,pareto_front_rank,0.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,O1_hardness_benefit,0.5407590432891876,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,O2_strength_threshold,0.4569974303221981,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,O3_ductility_safety,0.7510311655794953,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,O4_phase_safety,0.9786716742439218,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+A,O5_applicability_boundary,0.35,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,Fe,25.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,Co,19.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,Ni,23.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,Cr,23.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,Al,4.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,Ti,6.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,pareto_front_rank,0.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,O1_hardness_benefit,0.8441622191473941,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,O2_strength_threshold,0.945031956249588,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,O3_ductility_safety,0.3486064439612572,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,O4_phase_safety,0.9786716742439218,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+B,O5_applicability_boundary,0.75,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,Fe,24.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,Co,20.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,Ni,23.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,Cr,23.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,Al,4.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,Ti,6.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,pareto_front_rank,0.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,O1_hardness_benefit,0.7115569611912762,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,O2_strength_threshold,0.9556137576596164,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,O3_ductility_safety,0.3959544046913092,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,O4_phase_safety,0.9786716742439218,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+C,O5_applicability_boundary,0.75,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,Fe,20.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,Co,16.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,Ni,34.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,Cr,24.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,Al,4.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,Ti,2.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,pareto_front_rank,0.0,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,O1_hardness_benefit,0.4344205047110759,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,O2_strength_threshold,0.2921987217500165,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,O3_ductility_safety,0.9713052645450352,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,O4_phase_safety,0.9329182315345588,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D,O5_applicability_boundary,0.35,frozen nominal at.% or score,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv
+D / Fig. 9,HV0.2_mean,311.58,approved aggregate; raw ten-point replay pending,manuscript/latex/sections/04_results_discussion.tex
+D / Fig. 9,HV0.2_SD,16.82,approved aggregate; raw ten-point replay pending,manuscript/latex/sections/04_results_discussion.tex
+D / Fig. 9,principal_XRD_reflections,"FCC (111), (200), (220)",figure indexing; not absence of minor phases,manuscript/latex/figures/fig9/fig9.tex
+global SHAP HV-high,metallic_radius_weighted_std,0.026943714816516216,"global mean |SHAP|, rank 3 (metallic radius std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP HV-high,valence_electrons_weighted_mean,0.018534877768466088,"global mean |SHAP|, rank 5 (VEC mean); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP HV-high,shear_modulus_GPa_weighted_std,0.017226086082306594,"global mean |SHAP|, rank 6 (shear modulus std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP HV-high,atomic_radius_weighted_std,0.01640089129146059,"global mean |SHAP|, rank 8 (atomic radius std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP YS-high,atomic_radius_weighted_std,0.029429570846615665,"global mean |SHAP|, rank 1 (atomic radius std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP YS-high,melting_point_K_weighted_std,0.0185535463357515,"global mean |SHAP|, rank 3 (melting point std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP YS-high,shear_modulus_GPa_weighted_std,0.01800205547692477,"global mean |SHAP|, rank 4 (shear modulus std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP YS-high,valence_electrons_weighted_mean,0.011194335582715743,"global mean |SHAP|, rank 6 (VEC mean); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP UTS-high,atomic_radius_weighted_std,0.02736316410700655,"global mean |SHAP|, rank 1 (atomic radius std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP UTS-high,valence_electrons_weighted_mean,0.02508515871265683,"global mean |SHAP|, rank 2 (VEC mean); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP UTS-high,shear_modulus_GPa_weighted_std,0.01990097634308188,"global mean |SHAP|, rank 3 (shear modulus std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP UTS-high,melting_point_K_weighted_std,0.012586336931769568,"global mean |SHAP|, rank 7 (melting point std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP EL-good,atomic_radius_weighted_std,0.02518823634475902,"global mean |SHAP|, rank 1 (atomic radius std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP EL-good,melting_point_K_weighted_std,0.024630998668921322,"global mean |SHAP|, rank 2 (melting point std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP EL-good,melting_point_K_range,0.02338482241167043,"global mean |SHAP|, rank 3 (melting point range); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP EL-good,metallic_radius_weighted_std,0.021547043437841522,"global mean |SHAP|, rank 4 (metallic radius std.); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+global SHAP phase-risk,valence_electrons_weighted_mean,0.007764678285394639,"global mean |SHAP|, rank 1 (VEC mean); no sign",manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv
+D / descriptors,frozen_candidate_descriptor_row,pending,not located; candidate-specific attribution or response region not asserted,manuscript/workflow_audits/s4_3_shap_formal_final_v4_20260609/final_display_feature_table.csv

@@ -1,0 +1,28 @@
+doi	stream	tier	material_process	locator	finding	transfer_limit
+10.1007/s44210-023-00023-x	S1	FULLTEXT_PRIOR	Al-Co-Cr-Fe-Ni-Ti LDED as-built/homogenized/aged	PR46 Figs8–9	Al/Ti variations shift competition and as-built hardness; high-Ti cases ~450–550 HV0.1	No tensile series; not a universal Al+Ti threshold
+10.1007/s11666-024-01902-4	S1	FULLTEXT_PRIOR	Co2CrFeNi2-Al-Ti LDED homogenized and aged	PR46 Figs4,6	EL 4.6/3.9/1.8%; FCC vs BCC/P3 nanoindentation 5.9 vs 8.2 GPa	Heat-treated; not as-clad D
+10.1063/1.3587228	S1	ABSTRACT	Multi-component alloys; empirical VEC screening	Publisher abstract	FCC favored at higher average VEC	Not phase quantification
+10.1016/j.jallcom.2017.08.067	S1	ABSTRACT	AlxCoCrFeNi direct laser fabrication	PR46 publisher abstract	x=.3 FCC; .6 FCC/BCC/B2; .85 BCC/B2	No Ti; original conditions pending
+10.3390/coatings14081068	S1	FULLTEXT_PRIOR	Fe20Co25Ni31Cr8Al9Ti7 multilayer laser cladding	PR51 Fig4	EBSD ~96.4% FCC, 3.6% BCC in that sample	No transfer of fractions to D
+10.3390/coatings10040373	S3	FULLTEXT_RELEVANT	CoCrFeNiTiAlx coatings; 2100 W/9 mm/s	Fig4b; Table2; Fig5	Al0.5 DR Ni/Al and ID Fe/Cr signal; ~880 HV at reported maximum	Different chemistry; no tensile inference
+10.1016/j.actamat.2016.07.040	S2	METADATA	FCC random alloys	Theory paper; original result locators pending	Compare solute-misfit/elastic interaction framework	Do not substitute radius dispersion for misfit volumes
+10.1038/s41467-020-16083-1	S2	PRIOR_CITATION	NiCoCr and related FCC solid solutions	Existing manuscript; confirm exact locator before use	Composition-specific apparent volume and misfit matter	Does not isolate Ti effect in D
+10.1038/s41524-019-0151-x	S2	PRIOR_CITATION	FCC RhIrPdPtNiCu	Local BibTeX and DOI; locator pending	First-principles misfit-based prediction of yield strength	Do not fit D with no constituent misfit data
+10.1038/s41598-021-85430-z	S3	FULLTEXT_PRIOR	Mn35Fe5Co20Ni20Cu20 laser remelt	PR51 Figs2–4	FCC dendrite and interdendrite compositions; shoulder emerges near 16 ms	No D thermal rate or partition direction transfer
+10.1038/s41467-023-43563-x	S3	PRIOR_CITATION	Rapid solidification during AM	Existing manuscript; figure-level verification pending	Non-equilibrium solidification can redistribute solute	No D measured cooling rate
+10.3390/ma16175963	S4	ABSTRACT	FeCoCrNi laser melting deposition, wall versus bulk	PubMed 37687658 and published PDF identified	Orientation and build geometry associated with differing mechanical responses	No D orientation or slip transfer measured
+10.1016/j.jallcom.2021.161323	S4	ABSTRACT	FeCoCrNi laser melting deposition	Publisher abstract	Grain boundaries identified as weaker regions in tensile study	Useful counterexample; D interfaces not identified as crack origin
+10.1038/s43246-024-00542-z	S4	FULLTEXT_PRIOR	AlCrFe2Ni2 LPBF/LDED	PR46 Figs7,8,13	LDED slower scan gave higher EL (2.2 to 10.3%); FCC crack deflection/strain accommodation	Different chemistry, no D slip/phase fractions inferred
+10.1080/17452759.2025.2458656	S1	METADATA	Laser-deposited Al0.5Mn0.5CoCrFeNi; heat-treatment comparison	PR49 lead; original figures pending	Phase/process association to be verified	Not for a definitive D claim
+10.1016/j.addma.2019.100833	S5	ABSTRACT	Equiatomic CoCrFeMnNi laser DED as-built vs annealed	Sandia author abstract; figures pending	YS424 vs232 MPa; as-built had lower hardening rate; dimples observed across conditions	No D dislocation density or void initiation mechanism inferred
+10.1038/nmat5021	S5	ABSTRACT	LPBF 316L	PR51 publisher Figs1–4 titles	Layered microstructural features accompany strength/ductility	316L not coating D
+10.1016/j.matchar.2022.112586	S3	PARTIAL_RESULTS	LPBF CoCrFeMnNi wall and cube	PR51 abstract and conclusion	Chemical/dislocation cells overlap, respond differently to cycling	No cell mechanism directly shown for D
+10.1016/j.mattod.2024.10.004	S5	ABSTRACT	Pulsed-wave LPBF CrCoNi	PR51 abstract/highlights	Extra cycling linked to dislocation distribution and hardening	Twinning not inferred in D
+10.1016/j.jallcom.2025.178461	S6	ABSTRACT	Dual-feed CoCrNi-based LDED	PR51 publisher abstract	70/30 powder mix: 689.3 MPa YS, 1004.3 MPa UTS, 30.2% EL	Do not infer D boundary B2 or cleavage
+10.1016/j.jmrt.2025.10.074	S5	FULLTEXT_PRIOR	LDED AlCoCrFeNi2.1 with energy-density variation	PR46 Figs19–20/Table4	Max UTS and max EL at distinct inputs	No changed process parameter assigned to D
+10.3390/nano16201285	S5	FULLTEXT_PRIOR	LDED AlCoCrFeNi2.1 at 1400/1600/1800W	PR46 Figs8–10	1400W YS737/UTS1185 MPa/EL15%; 1800W 703/1145/12%	Do not transfer residual stress from KAM
+10.1007/s10853-014-8685-2	S7	FULLTEXT_RELEVANT	SEM/SDD-EDS quantitative methods examples	Springer Fig21 and conclusions	Specimen inclination/relief biases quantitative totals and normalized concentrations	Signal map or cps is not corrected at.%
+10.1115/1.3443401	S6	THEORY_METADATA	Gurson porous ductile constitutive framework	Publisher identity to verify	Mechanics lead for void growth/localization	Not direct fractography evidence
+10.1016/j.msea.2025.148788	S6	CASEBOOK_PENDING	HEA laser cladding	Skill casebook Figs7–10; original pending	Lead for paired SEM/EDS/tension/fractography	Do not call D pore origin or cleavage
+10.1038/s41467-025-56710-3	S5	PRIOR_CITATION	Medium entropy alloy with segregation/dislocation structures	Approved SHAP discussion; original figure locator pending	Chemical and dislocation structure can alter ductility	No D dislocation density or dynamic recovery asserted
+10.1016/j.actamat.2022.118516	S5	PRIOR_CITATION	Heterogeneous HEA, multiple hardening mechanisms	Approved SHAP discussion; original locator pending	Post-yield response is a separate quantity from yield	No actual hardening rate inferred from simple stress difference
