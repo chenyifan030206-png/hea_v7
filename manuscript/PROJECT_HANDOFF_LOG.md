@@ -467,6 +467,8 @@ Future prompts to CC must include the exact handoff path, the target section, an
 
 ## 14. Recent action log
 
+- 2026-11-24: Alloy A Section 4.5 research dossier collected from the pinned author handoff, PR #54, PR #53/#51 and original literature/experiment sources. Registered 27 unique DOIs (14 full text, 6 partial, 7 abstract), replayed manifest-matching tensile data and separated November area EDS from July scans. Acombo upload hash, Fig. 11(d) source/axis, and spatial registration remain open. Research only; no formal manuscript, BibTeX, PDF, image, raw data or frozen result changed. Audit: manuscript/workflow_audits/a_strength_ductility_mechanism_20261124/.
+
 - 2026-09-14: GitHub repository synchronization completed for the current workspace snapshot. The detached worktree was secured on `sync/current-workspace-20260914`; repository policy was normalized to exclude local environments, root-level bulk data/generated outputs, model binaries, PSD working files, LaTeX intermediates, build copies, and external-skill staging material. `manuscript/latex/main_elsevier.pdf` was published through Git LFS. Remote `master` was advanced without force-push, and `backup-remote-before-sync-20260914` preserves the preceding remote state. Scientific source files and current user edits were preserved; no datasets, models, candidate artifacts, rankings, SHAP artifacts, figure content, experimental source files, or manuscript claims were modified. Audit: `manuscript/workflow_audits/_github_repository_sync_20260914/`.
 
 ### Unique mainline governance update (2026-09-07)
