@@ -1,0 +1,5 @@
+alloy,n_rows,raw_peak_stress_MPa,raw_strain_at_peak_pct,raw_peak_minus_report_UTS_MPa,raw_max_strain_pct,raw_last_strain_pct,raw_last_stress_MPa,nearest_report_EL_raw_strain_pct,nearest_report_EL_raw_stress_MPa,specimen_area_mm2,median_force_over_stress_area_mm2
+A,10646,1040.3462,24.3221,-0.0038,26.672,26.672,507.2484,26.6061,858.9594,2.8886,2.8885989
+B,1291,740.9272,0.5981,-0.0028,0.6052,0.6052,441.6828,0.6001,740.8303,2.9252,2.9251973
+C,4908,896.9286,8.4979,0.2386,8.7082,8.7082,534.4977,8.6912,892.8383,3.3327,3.3326997
+D,16658,718.1187,35.3408,0.2587,42.874,42.874,296.6053,42.8271,501.2555,3.2886,3.2885987

@@ -1,0 +1,5 @@
+alloy,Rp02_MPa,UTS_MPa,EL_pct,specimen_count,thickness_mm,width_mm,reported_auto_Young_MPa,reported_fracture_extension_mm,UTS_minus_Rp02_MPa,relative_engineering_stress_increase_pct,UTS_times_EL_GPa_pct
+A,665.19,1040.35,26.61,1,1.43,2.02,247457.55,1.452,375.16,56.3989,27.68371
+B,646.16,740.93,0.6,1,1.42,2.06,158314.67,0.036,94.77,14.6666,0.44456
+C,578.1,896.69,8.69,1,1.61,2.07,341864.59,0.507,318.59,55.1098,7.79224
+D,384.23,717.86,42.83,1,1.62,2.03,478838.75,2.576,333.63,86.8308,30.74594
