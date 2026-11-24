@@ -1,0 +1,4 @@
+doi,original_or_ambiguous_label,verified_identity_or_date,primary_identity_source,action
+10.1016/j.jallcom.2025.181630,Initial pool Li2025 first_author Li,First author Wei Yang; JAC1036(2025)181630,https://api.crossref.org/works/10.1016/j.jallcom.2025.181630,Use Yang2025 in verified pool; retain original seed file as historical input
+10.1007/s11666-024-01902-4,Online publication2024 versus requested Gerdt2025,Published online23Dec2024; issue34(2-3)920-927 in2025,https://link.springer.com/article/10.1007/s11666-024-01902-4,Record both dates; no formal bibliography modification
+10.1016/j.matchar.2025.115889,DOI contains2025 and some discovery pages date2025,First author Li Liang; Materials Characterization231 article115889 issue2026,https://api.crossref.org/works/10.1016/j.matchar.2025.115889,Use Liang2026 for issue-based draft citation; retain online date distinction

@@ -1,0 +1,25 @@
+date,service,query_or_action,scope_or_result,decision
+2026-11-11,web search,"10.1016/j.jallcom.2017.08.067",Joseph seed identity and publisher abstract,Retain qualitative evidence; original figures pending
+2026-11-11,web search,"10.1038/s43246-024-00542-z",Mooraj seed and primary Nature full text,Relevant methods and Figs7/8/13 inspected
+2026-11-11,web search,"10.1007/s11666-024-01902-4",Gerdt primary publisher and German national-library PDF,Relevant fulltext acquired and read
+2026-11-11,web search,"10.1126/sciadv.adq0083",Qi publisher/PMC/EuropePMC source,Relevant fulltext read; source composition-caption anomaly flagged
+2026-11-11,web search,high entropy alloy laser directed energy deposition hardness tensile FCC B2 Al Co Cr Fe Ni strength ductility,Directed experimental recall rather than model-only papers,Novel DED and LPBF candidates screened separately
+2026-11-11,web search,AlCoCrFeNi2.1 laser directed energy deposition tensile hardness eutectic 2023 2024,Direct neighboring laser alloy systems,No preprints or review articles adopted as primary result evidence
+2026-11-11,web search,"10.1016/j.jallcom.2025.181630",Publisher record and abstract,Initial Li2025 is actually first-author Wei Yang
+2026-11-11,web search,"10.1038/s41467-021-23689-6",Feng primary full text and published PDF,Counterexample with non-laser processing explicitly retained
+2026-11-11,web search,Laser directed energy deposited eutectic high entropy alloy with tailored lamella structure DOI,He2024 Additive Manufacturing and university research report,Original article figures not yet acquired
+2026-11-11,web search,Investigation of strengthening and deformation mechanisms Al0.5CoCrFeNi DOI,Liang paper identified and publisher excerpt inspected,Online2025 versus issue2026 distinguished
+2026-11-11,web search,Microstructure mechanical properties corrosion resistance AlCu0.25CoCrFeNi2.1 DOI,Liu2024 DED annealing study,Abstract and Fig3 excerpt only
+2026-11-11,web search,Tailored microstructure and mechanical properties 10.074,Gao2025 primary indexed full text,Methods2 and Results3.4 Fig19/20 Table4 inspected
+2026-11-11,web search,Understanding the mechanical behaviour Joseph pdf 2017 AlxCoCrFeNi,Closed-source fulltext search plus institutional locator,No author-submitted PDF obtained; no fabricated figure locator
+2026-11-11,web search,s44210-023-00023-x pdf,Kaspar official Springer PDF,State-dependent phase/hardness and Methods HV0.1 checked
+2026-11-11,web search,10.1016/j.jmrt.2025.10.074 pdf,Additional OA acquisition attempt,DOI redirect timed out; indexed publisher fulltext evidence retained with channel stated
+2026-11-11,web search,S0925838817327950 Fig,Joseph original-figure locator attempt,Publisher abstract only; fulltext gate remains open
+2026-11-11,web search,S0925838825031913 Fig,Yang original-figure locator attempt,Publisher abstract only; fulltext gate remains open
+2026-11-11,Crossref,DOI identity queries for seven seeds plus six additions,13 publisher identities verified,No formal BibTeX edits
+2026-11-11,OpenAlex,Single-work DOI and OA-location queries for all13,13 successful work records with access/reference metadata,Reference discovery is not claim verification
+2026-11-11,Crossref,Deposited backward-reference graph for all13,686 DOI-bearing reference edges,Not686 verified papers; only13 reviewed identities
+2026-11-11,Semantic Scholar,Mooraj DOI with references and citations fields,HTTP200 response obtained,Discovery graph only not added papers or fulltext evidence
+2026-11-11,public acquisition,Gerdt DNB PDF; Kaspar Springer PDF; Feng Nature PDF; Qi EuropePMC XML; Qin PMC HTML,Five cached primary full texts,Private local cache excluded from commit
+2026-11-11,public acquisition,Mooraj Max Planck repository; Gao DOI redirect,Network/SSL or timeout failures,Publisher fulltext read via web tool; do not claim local PDF acquisition
+2026-11-11,public acquisition,Joseph Figshare API and Deakin repository,HTTP403,Keep publisher abstract level and log unresolved acquisition

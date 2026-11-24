@@ -1,0 +1,26 @@
+{
+  "required_outputs": [
+    "CODEX_VERIFIED_LITERATURE_POOL.csv",
+    "CODEX_CLAIM_FIGURE_EVIDENCE.md",
+    "CODEX_DEDUP_AND_T4_SOURCE_AUDIT.md",
+    "CODEX_451_PARAGRAPH_GATE.md",
+    "CODEX_OPEN_ISSUES.md"
+  ],
+  "reviewed_unique_dois": 13,
+  "new_candidates": 6,
+  "relevant_fulltext": 7,
+  "not_fulltext": 6,
+  "preserved_original_pool_files": [
+    "CLAIM_EVIDENCE_MAP.md",
+    "CODEX_CONTINUE.md",
+    "FIG9_EVIDENCE_AND_PARAGRAPH_CHAIN.md",
+    "LITERATURE_POOL.csv"
+  ],
+  "skill_branch": "docs/cn-materials-writing-skill-20261111",
+  "skill_head_at_validation": "7bffa664f4054aa97f40350cd3088c95b1cdf978",
+  "root_scientific_files_unchanged": true,
+  "formal_compile": "NOT_RUN_AS_REQUESTED_RESEARCH_ONLY",
+  "fulltext_cache_uploaded": false,
+  "official_bib_changed": false,
+  "review_gate": "INDEPENDENT_REVIEW_REQUIRED_NOT_FORMAL_ADOPTION"
+}

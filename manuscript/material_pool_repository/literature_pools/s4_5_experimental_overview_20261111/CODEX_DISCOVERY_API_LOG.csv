@@ -1,0 +1,15 @@
+doi,service,status,oa_status,fulltext_locator,reference_count
+10.1007/s11666-024-01902-4,OpenAlex,200,hybrid,https://link.springer.com/content/pdf/10.1007/s11666-024-01902-4.pdf,23
+10.1007/s44210-023-00023-x,OpenAlex,200,hybrid,https://link.springer.com/content/pdf/10.1007/s44210-023-00023-x.pdf,68
+10.1016/j.addma.2024.104471,OpenAlex,200,closed,,87
+10.1016/j.jallcom.2017.08.067,OpenAlex,200,green,https://figshare.com/articles/journal_contribution/Understanding_the_mechanical_behaviour_and_the_large_strength_ductility_differences_between_FCC_and_BCC_AlxCoCrFeNi_high_entropy_alloys/20832655,53
+10.1016/j.jallcom.2025.181630,OpenAlex,200,closed,,61
+10.1016/j.jmrt.2025.10.074,OpenAlex,200,gold,https://doi.org/10.1016/j.jmrt.2025.10.074,58
+10.1016/j.matchar.2024.114035,OpenAlex,200,closed,,46
+10.1016/j.matchar.2025.115889,OpenAlex,200,closed,,54
+10.1016/j.optlastec.2023.109396,OpenAlex,200,closed,,41
+10.1038/s41467-021-23689-6,OpenAlex,200,gold,https://www.nature.com/articles/s41467-021-23689-6.pdf,61
+10.1038/s43246-024-00542-z,OpenAlex,200,gold,https://doi.org/10.1038/s43246-024-00542-z,60
+10.1126/sciadv.adq0083,OpenAlex,200,gold,https://doi.org/10.1126/sciadv.adq0083,77
+10.3390/nano16201285,OpenAlex,200,gold,https://doi.org/10.3390/nano16201285,40
+10.1038/s43246-024-00542-z,SemanticScholar,200,,,

@@ -1,0 +1,13 @@
+alloy,path,sha256,window_degrees,raw_max_2theta,raw_intensity,n_raw_points,boundary
+A,manuscript/latex/exp/XRD(1)/XRD/A.uxd,612744f4f1b0c6c450171d091a662ba1ad1c099b6dac76f93dab3ce7e205b77e,40-46,43.80136,12544.0,4114,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+A,manuscript/latex/exp/XRD(1)/XRD/A.uxd,612744f4f1b0c6c450171d091a662ba1ad1c099b6dac76f93dab3ce7e205b77e,48-54,50.919462,3740.0,4114,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+A,manuscript/latex/exp/XRD(1)/XRD/A.uxd,612744f4f1b0c6c450171d091a662ba1ad1c099b6dac76f93dab3ce7e205b77e,70-80,74.763159,722.0,4114,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+B,manuscript/latex/exp/XRD(1)/XRD/B.uxd,80db5cbe6a738c2c3d5745421f0535748241148456f98520d3e75d8c06fa64d8,40-46,43.626325,16687.0,4114,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+B,manuscript/latex/exp/XRD(1)/XRD/B.uxd,80db5cbe6a738c2c3d5745421f0535748241148456f98520d3e75d8c06fa64d8,48-54,50.802772,3574.0,4114,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+B,manuscript/latex/exp/XRD(1)/XRD/B.uxd,80db5cbe6a738c2c3d5745421f0535748241148456f98520d3e75d8c06fa64d8,70-80,74.627021,758.0,4114,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+C,manuscript/latex/exp/XRD CD/20260923-DUAN/C.uxd,5b10993c849d7e4c4b8330f5cfd00c7cd3da1ddabe065cbe52a069ae1f548ec3,40-46,43.80136,909.0,4115,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+C,manuscript/latex/exp/XRD CD/20260923-DUAN/C.uxd,5b10993c849d7e4c4b8330f5cfd00c7cd3da1ddabe065cbe52a069ae1f548ec3,48-54,50.997256,997.0,4115,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+C,manuscript/latex/exp/XRD CD/20260923-DUAN/C.uxd,5b10993c849d7e4c4b8330f5cfd00c7cd3da1ddabe065cbe52a069ae1f548ec3,70-80,70.620657,354.0,4115,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+D,manuscript/latex/exp/XRD CD/20260923-DUAN/D.uxd,91d8bab72e8fceb3eb22f08e0f83edf4f99051c8d97a726733be38367db97607,40-46,43.645773,4509.0,4115,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+D,manuscript/latex/exp/XRD CD/20260923-DUAN/D.uxd,91d8bab72e8fceb3eb22f08e0f83edf4f99051c8d97a726733be38367db97607,48-54,50.724979,353.0,4115,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."
+D,manuscript/latex/exp/XRD CD/20260923-DUAN/D.uxd,91d8bab72e8fceb3eb22f08e0f83edf4f99051c8d97a726733be38367db97607,70-80,74.627021,681.0,4115,"Window maximum only; no fitting, phase fraction, detection limit or B2 exclusion."

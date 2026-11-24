@@ -1,0 +1,8 @@
+doi,requested_url,status,error,final_url,format,bytes,sha256,private_cache_only
+10.1038/s43246-024-00542-z,https://pure.mpg.de/rest/items/item_3614790_4/component/file_3614791/content,FAILED,"HTTPSConnectionPool(host='pure.mpg.de', port=443): Max retries exceeded with url: /rest/items/item_3614790_4/component/file_3614791/content (Caused by ConnectTimeoutError(<HTTPSCon",,,,,
+10.1007/s11666-024-01902-4,https://d-nb.info/1367940753/34,200,,https://d-nb.info/1367940753/34,pdf,2567576,5ae11e8328de29d0339e9296166c932dfee47ccb70160314eecc0f34ccbc61c3,True
+10.1007/s44210-023-00023-x,https://link.springer.com/content/pdf/10.1007/s44210-023-00023-x.pdf,200,,https://link.springer.com/content/pdf/10.1007/s44210-023-00023-x.pdf,pdf,3068651,501f22cc8057e294b36d66737103c05efd2b8fc6a96e45a210bdbbb37621c941,True
+10.1126/sciadv.adq0083,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11616710/fullTextXML,200,,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11616710/fullTextXML,html,206440,490af1d3f8a65a809081cf7317bcf722005ac4279955e6e254d429a7a30d6514,True
+10.1038/s41467-021-23689-6,https://www.nature.com/articles/s41467-021-23689-6.pdf,200,,https://www.nature.com/articles/s41467-021-23689-6.pdf,pdf,4627977,ddfa6f79223e1918e2e7d2e7ced3ff21d01e0817997a6b720e908e754733105e,True
+10.1016/j.jmrt.2025.10.074,https://doi.org/10.1016/j.jmrt.2025.10.074,FAILED,"HTTPSConnectionPool(host='doi.org', port=443): Read timed out. (read timeout=55)",,,,,
+10.3390/nano16201285,https://pmc.ncbi.nlm.nih.gov/articles/PMC13707639/,200,,https://pmc.ncbi.nlm.nih.gov/articles/PMC13707639/,html,232737,16f66da77f32cb6a9ee99ec146107000a8ee6e1f33fc160c4a7dcdd0bf526504,True
