@@ -1,0 +1,11 @@
+# Alloy A research dossier | 2026-11-24
+
+Research only. Author handoff commit 943ef8829c6038e6e295b0249f66de21abe2f8aa, blob b9c504d41ce11435c26d88a36b3f218c4c2657eb. Formal baseline PR #54 commit 0d24d5a1ed81a925b6c3daf97646a4abdcd5d62a, Sections 4.3–4.5, Table 5 and Figs. 7/9; PR #53 and its D1–D7 mapping, PR #51 local dossier, active bibliography, root rules, literature/claim verification and work-logging rules, 4.5 composition mechanism skill and casebook at a970362cd80de5a70f08e9a8a4c5cd331f541863.
+
+27 unique Crossref journal-article DOIs: 14 full-text source checks, 6 partial full text/figure-caption checks, 7 abstract-level only. Stream memberships overlap: S1 6, S2 7, S3 7, S4 11, S5 6. S4/S5 exceed suggested per-stream counts because several papers cover both deformation and fracture. Each stream contains a figure/table-level entry. FULLTEXT denotes access to and consultation of relevant original text and figure/table evidence, not digitizing every panel or a mechanism verdict. The pool records per-paper links, locations, article facts, cited keys and previous-pool matches. No subscription files redistributed.
+
+A maps to frozen CAND_28842, D to CAND_13154; individual task feature rows not located. Eight local Jiangxi report/CSV files match the authoritative SHA-256 manifest. A report Rp0.2/UTS/EL 665.19 MPa / 1040.35 MPa / 26.61%, n=1; raw peak strain 24.3221%, report EL minus peak strain 2.2879 percentage points, engineering stress gain 375.16 MPa, engineering work to report EL 246.3416 MJ/m³. A minus D UTS 322.49 MPa = yield difference 280.96 MPa + gain difference 41.53 MPa. Stress gain is not hardening rate; work density is not fracture toughness. No true stress/hardening calculation performed. New and historical EDS reports are kept separate.
+
+Open: exact author-upload montage bytes, Fig. 11(d) producing code/arrays and axis definition, local scan-to-map registration, native fracture panel file IDs and specimen linkage, frozen task-specific A/D descriptor rows, and unresolved paper full texts. The evidence matrix is for ChatGPT review; no final mechanism selection or A/B/C prose.
+
+No LaTeX build. DOI uniqueness and protected source hashes checked programmatically; targeted source hash ledger covers 34 inputs. No formal TeX, BibTeX, PDF, figure, experimental input, model, score, rank or attribution changed.

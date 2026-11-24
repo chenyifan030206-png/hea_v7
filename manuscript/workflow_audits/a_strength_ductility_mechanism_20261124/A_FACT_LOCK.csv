@@ -1,0 +1,90 @@
+﻿specimen,metric,value,unit,source,status,locator
+A,Fe,22.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,Co,21.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,Ni,32.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,Cr,16.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,Al,4.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,Ti,5.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,pareto_front_rank,0,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,OOD_warning,out_of_domain,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,O1_hardness_benefit,0.5407590432891876,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,O2_strength_threshold,0.4569974303221981,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,O3_ductility_safety,0.7510311655794953,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,O4_phase_safety,0.9786716742439218,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,O5_applicability_boundary,0.35,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_28842
+A,nominal_VEC,8.13,e/atom,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,DERIVED,CAND_28842
+D,Fe,20.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,Co,16.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,Ni,34.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,Cr,24.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,Al,4.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,Ti,2.0,at.% nominal,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,pareto_front_rank,0,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,OOD_warning,out_of_domain,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,O1_hardness_benefit,0.4344205047110759,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,O2_strength_threshold,0.2921987217500165,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,O3_ductility_safety,0.9713052645450352,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,O4_phase_safety,0.9329182315345588,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,O5_applicability_boundary,0.35,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,FROZEN,CAND_13154
+D,nominal_VEC,8.08,e/atom,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,DERIVED,CAND_13154
+A1-M1,Fe,26.47,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,REPORT_NATIVE,Integrated spectrum
+A1-M1,Fe,28.685711973219203,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,DERIVED,Six-metal renormalized excluding C
+A1-M1,Co,17.63,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,REPORT_NATIVE,Integrated spectrum
+A1-M1,Co,18.104574425506094,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,DERIVED,Six-metal renormalized excluding C
+A1-M1,Ni,28.21,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,REPORT_NATIVE,Integrated spectrum
+A1-M1,Ni,29.08772833456781,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,DERIVED,Six-metal renormalized excluding C
+A1-M1,Cr,14.29,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,REPORT_NATIVE,Integrated spectrum
+A1-M1,Cr,16.632496697455334,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,DERIVED,Six-metal renormalized excluding C
+A1-M1,Al,1.4,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,REPORT_NATIVE,Integrated spectrum
+A1-M1,Al,3.1402000297942294,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,DERIVED,Six-metal renormalized excluding C
+A1-M1,Ti,3.44,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,REPORT_NATIVE,Integrated spectrum
+A1-M1,Ti,4.349288539457304,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,DERIVED,Six-metal renormalized excluding C
+A1-M1,Al+Ti,7.489488569251534,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,DERIVED,
+A1-M1,VEC,8.099168833929305,e/atom,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx,DERIVED,
+A1-X,Fe,28.09,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,REPORT_NATIVE,Integrated spectrum
+A1-X,Fe,29.356420341017937,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,DERIVED,Six-metal renormalized excluding C
+A1-X,Co,17.35,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,REPORT_NATIVE,Integrated spectrum
+A1-X,Co,17.182056925738067,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,DERIVED,Six-metal renormalized excluding C
+A1-X,Ni,29.52,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,REPORT_NATIVE,Integrated spectrum
+A1-X,Ni,29.353692381858902,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,DERIVED,Six-metal renormalized excluding C
+A1-X,Cr,14.75,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,REPORT_NATIVE,Integrated spectrum
+A1-X,Cr,16.556056643643736,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,DERIVED,Six-metal renormalized excluding C
+A1-X,Al,1.4,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,REPORT_NATIVE,Integrated spectrum
+A1-X,Al,3.0282866330564047,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,DERIVED,Six-metal renormalized excluding C
+A1-X,Ti,3.71,wt.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,REPORT_NATIVE,Integrated spectrum
+A1-X,Ti,4.523487074684938,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,DERIVED,Six-metal renormalized excluding C
+A1-X,Al+Ti,7.551773707741342,at.%,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,DERIVED,
+A1-X,VEC,8.095419469381465,e/atom,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx,DERIVED,
+Area387 Live Map1,Fe,33.35,at.%,manuscript/latex/figures/sem/A/Element.docx,REPORT_NATIVE,2026-11-23 report p. 8
+Area387 Live Map1,Co,14.86,at.%,manuscript/latex/figures/sem/A/Element.docx,REPORT_NATIVE,2026-11-23 report p. 8
+Area387 Live Map1,Ni,27.38,at.%,manuscript/latex/figures/sem/A/Element.docx,REPORT_NATIVE,2026-11-23 report p. 8
+Area387 Live Map1,Cr,16.86,at.%,manuscript/latex/figures/sem/A/Element.docx,REPORT_NATIVE,2026-11-23 report p. 8
+Area387 Live Map1,Al,3.74,at.%,manuscript/latex/figures/sem/A/Element.docx,REPORT_NATIVE,2026-11-23 report p. 8
+Area387 Live Map1,Ti,3.82,at.%,manuscript/latex/figures/sem/A/Element.docx,REPORT_NATIVE,2026-11-23 report p. 8
+Area387 Live Map1,Al+Ti,7.5600000000000005,at.%,manuscript/latex/figures/sem/A/Element.docx,DERIVED_FROM_REPORT_P8,
+Area387 Live Map1,VEC,8.019198080191982,e/atom,manuscript/latex/figures/sem/A/Element.docx,DERIVED_FROM_REPORT_P8,
+A,Rp0.2,665.19,MPa,manuscript/latex/exp/拉伸测试（江西）/拉伸/A.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+A,UTS,1040.35,MPa,manuscript/latex/exp/拉伸测试（江西）/拉伸/A.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+A,EL,26.61,%,manuscript/latex/exp/拉伸测试（江西）/拉伸/A.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+B,Rp0.2,646.16,MPa,manuscript/latex/exp/拉伸测试（江西）/拉伸/B.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+B,UTS,740.93,MPa,manuscript/latex/exp/拉伸测试（江西）/拉伸/B.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+B,EL,0.6,%,manuscript/latex/exp/拉伸测试（江西）/拉伸/B.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+C,Rp0.2,578.1,MPa,manuscript/latex/exp/拉伸测试（江西）/拉伸/C.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+C,UTS,896.69,MPa,manuscript/latex/exp/拉伸测试（江西）/拉伸/C.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+C,EL,8.69,%,manuscript/latex/exp/拉伸测试（江西）/拉伸/C.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+D,Rp0.2,384.23,MPa,manuscript/latex/exp/拉伸测试（江西）/拉伸/D.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+D,UTS,717.86,MPa,manuscript/latex/exp/拉伸测试（江西）/拉伸/D.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+D,EL,42.83,%,manuscript/latex/exp/拉伸测试（江西）/拉伸/D.is_metal.pdf,MANIFEST_MATCH_REPORT,Page 1
+A,hardness mean,376.77,HV0.2,manuscript/latex/figures/fig9/fig9.png,FORMAL_SUMMARY,Panel b
+A,hardness SD,8.98,HV0.2,manuscript/latex/figures/fig9/fig9.png,FORMAL_SUMMARY,Panel b
+A,task feature row,,,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,NOT_LOCATED,Score registry is not task-wise feature matrix
+A minus D,Fe,2.0,nominal at.% points,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,DERIVED,
+A minus D,Co,5.0,nominal at.% points,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,DERIVED,
+A minus D,Ni,-2.0,nominal at.% points,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,DERIVED,
+A minus D,Cr,-8.0,nominal at.% points,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,DERIVED,
+A minus D,Al,0.0,nominal at.% points,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,DERIVED,
+A minus D,Ti,3.0,nominal at.% points,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,DERIVED,
+A minus D,Rp02_MPa,280.96000000000004,MPa,A_TENSILE_CURVE_ANALYSIS.csv,DERIVED,
+A minus D,UTS_report_MPa,322.4899999999999,MPa,A_TENSILE_CURVE_ANALYSIS.csv,DERIVED,
+A minus D,EL_report_pct,-16.22,pp,A_TENSILE_CURVE_ANALYSIS.csv,DERIVED,
+A minus D,engineering_stress_gain_MPa,41.52999999999986,MPa,A_TENSILE_CURVE_ANALYSIS.csv,DERIVED,
