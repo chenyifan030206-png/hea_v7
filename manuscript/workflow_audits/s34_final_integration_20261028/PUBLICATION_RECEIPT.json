@@ -1,0 +1,17 @@
+{
+  "pr_url": "https://github.com/chenyifan030206-png/hea_v7/pull/1",
+  "number": 1,
+  "head_sha": "f6c3153094969d4859d69cebddd98aa5c43944d0",
+  "base": "master",
+  "draft": true,
+  "merged": false,
+  "repository_private": true,
+  "remote_pdf_lfs_oid": "4d8abecc95c412c55b715199b3e87bd0bc4628bc45a48b739292af7830063039",
+  "remote_pdf_size": 65597322,
+  "remote_git_blob_matches": true,
+  "remote_full_pdf_redownloaded": false,
+  "ci_check_runs": 0,
+  "ci_status": "No configured workflow/check run; local executed build checks passed",
+  "formal_local_pdf_pages": 21,
+  "exact_pr_pdf_pages": 20
+}

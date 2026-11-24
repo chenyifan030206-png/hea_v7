@@ -1,0 +1,10 @@
+item,source,verification_needed,scope
+"Initial element grid, 1 at.% and 75,884","configs/candidate_space.yaml;src/hea_v7/candidate_space.py","Read-only count audit and existing frozen output","3.4 source"
+"75,885 including one Fe25Co25Ni25Cr25 reference","configs/candidate_space.yaml;src/hea_v7/candidate_space.py;original candidate ranking","Verify two other baselines dedupe within grid","3.4 source"
+"Narrow review window 30,271","user-approved composition constraints;read-only integer enumeration","Confirm exact six-element sum and ratio tests","3.4 new user window"
+"T1--T5 and percentile tie method","manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/run_rep_cand_v1.py;rep_cand_utils.py","Reopen source; check columns and semantics","3.4 implementation"
+"Pareto 0,1,2,3 handling","same two source scripts","Verify only first 3 fronts separately extracted","3.4 implementation"
+"Profile weights, penalty, 379425 records","same source scripts;frozen report CSVs","Verify all numeric coefficients and records","3.4 implementation"
+"200 iterations seed 20260514 consensus formula","run_rep_cand_v1.py:sensitivity","Note sensitivity scoring differs from profile scalarization","3.4 implementation"
+"A--D nominal compositions and narrowed-window edge","manuscript/PROJECT_HANDOFF_LOG.md 1A;current author constraints","D Ni/AlTi=34/6 > 5.0; describe role","3.4 claim boundary"
+"New two method citations DOI","10.1016/j.matdes.2022.111186;10.1063/5.0109491","Verify publisher metadata/full text, check existing bib and chapters","3.4 literature"

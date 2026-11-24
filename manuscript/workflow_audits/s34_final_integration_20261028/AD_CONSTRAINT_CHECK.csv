@@ -1,0 +1,5 @@
+﻿alloy,composition,candidate_id,in_frozen_75885,in_review_30271,Al_plus_Ti,Al_over_Ti,Ni_over_AlTi,boundary
+A,"22,21,32,16,4,5",CAND_28842,True,True,9,0.8,3.5555555555555554,all narrow-window constraints satisfied
+B,"25,19,23,23,4,6",CAND_46825,True,True,10,0.6666666666666666,2.3,all narrow-window constraints satisfied
+C,"24,20,23,23,4,6",CAND_41073,True,True,10,0.6666666666666666,2.3,all narrow-window constraints satisfied
+D,"20,16,34,24,4,2",CAND_13154,True,False,6,2.0,5.666666666666667,Ni/(Al+Ti)>5.0

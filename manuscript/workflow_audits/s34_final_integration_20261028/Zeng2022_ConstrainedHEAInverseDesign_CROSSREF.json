@@ -1,0 +1,778 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        29
+      ]
+    ],
+    "date-time": "2026-09-29T21:12:56Z",
+    "timestamp": 1790716376587,
+    "version": "4.1.0"
+  },
+  "reference-count": 40,
+  "publisher": "AIP Publishing",
+  "issue": "10",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            10,
+            20
+          ]
+        ],
+        "date-time": "2022-10-20T00:00:00Z",
+        "timestamp": 1666224000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 19,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            10,
+            20
+          ]
+        ],
+        "date-time": "2022-10-20T00:00:00Z",
+        "timestamp": 1666224000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 19,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "pubs.aip.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2022,
+        10,
+        1
+      ]
+    ]
+  },
+  "abstract": "<jats:p>In this work, we develop an inverse design framework to search for single-phase high entropy alloys (HEAs) subjected to specified phase targets and constraints. This framework is based on the fast grid search in the composition–temperature space, enabled by a highly accurate and efficient machine learning model trained by a huge amount of data. Using the framework, we search through the entire quaternary, quinary, and senary alloy systems, formed by Al, Co, Cr, Cu, Fe, Mn, Ni, and Ti, to identify three types of HEAs: (1) the single-phase FCC HEA with the highest Al content; (2) the single-phase FCC HEA with lower equilibrium temperatures; and (3) single-phase BCC HEAs with Al as the principal element. For the first time, we reveal that the highest Al content in single-phase FCC HEAs is 0.15 in mole fraction, which is higher than the Al contents in all reported single-phase FCC HEAs. The identified HEAs for the quaternary, quinary, and senary groups are Al0.15Co0.34Cr0.16Ni0.35, Al0.15Co0.35Cr0.1Fe0.05Ni0.35, and Al0.15Co0.36Cr0.06Fe0.06Mn0.01Ni0.36, respectively. All the designed HEAs are verified by the equilibrium calculations with Thermo-Calc software and the TCHEA3 database. We further conduct Scheil–Gulliver calculations and experimental fabrications and characterizations for the designed HEAs, to verify the formation of the targeted phases at non-equilibrium conditions. This work demonstrates a viable approach to design HEAs with specified phase targets and constraints.</jats:p>",
+  "DOI": "10.1063/5.0109491",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2022,
+        10,
+        20
+      ]
+    ],
+    "date-time": "2022-10-20T13:08:00Z",
+    "timestamp": 1666271280000
+  },
+  "update-policy": "https://doi.org/10.1063/aip-crossmark-policy-page",
+  "source": "Crossref",
+  "is-referenced-by-count": 28,
+  "title": [
+    "Machine learning-based inverse design for single-phase high entropy alloys"
+  ],
+  "prefix": "10.1063",
+  "volume": "10",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0001-5849-9519",
+      "authenticated-orcid": false,
+      "given": "Yingzhi",
+      "family": "Zeng",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Institute of High Performance Computing, Agency for Science, Technology and Research, Singapore 1 , 1 Fusionopolis Way, No. 16-16 Connexis, Singapore 138632, Republic of Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-8983-2708",
+      "authenticated-orcid": false,
+      "given": "Mengren",
+      "family": "Man",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of High Performance Computing, Agency for Science, Technology and Research, Singapore 1 , 1 Fusionopolis Way, No. 16-16 Connexis, Singapore 138632, Republic of Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2044-5296",
+      "authenticated-orcid": false,
+      "given": "Chee Koon",
+      "family": "Ng",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Materials Research and Engineering, Agency for Science Technology and Research 2 , 2 Fusionopolis Way, No. 08-03 Innovis, Singapore 138634, Republic of Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-0669-9986",
+      "authenticated-orcid": false,
+      "given": "Delvin",
+      "family": "Wuu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Materials Research and Engineering, Agency for Science Technology and Research 2 , 2 Fusionopolis Way, No. 08-03 Innovis, Singapore 138634, Republic of Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4459-5769",
+      "authenticated-orcid": false,
+      "given": "Jing Jun",
+      "family": "Lee",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Materials Research and Engineering, Agency for Science Technology and Research 2 , 2 Fusionopolis Way, No. 08-03 Innovis, Singapore 138634, Republic of Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-2058-5056",
+      "authenticated-orcid": false,
+      "given": "Fengxia",
+      "family": "Wei",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Materials Research and Engineering, Agency for Science Technology and Research 2 , 2 Fusionopolis Way, No. 08-03 Innovis, Singapore 138634, Republic of Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0881-0871",
+      "authenticated-orcid": false,
+      "given": "Pei",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Materials Research and Engineering, Agency for Science Technology and Research 2 , 2 Fusionopolis Way, No. 08-03 Innovis, Singapore 138634, Republic of Singapore"
+        },
+        {
+          "name": "Engineering Cluster, Singapore Institute of Technology 3 , Singapore 519961, Republic of Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6596-675X",
+      "authenticated-orcid": false,
+      "given": "Kewu",
+      "family": "Bai",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of High Performance Computing, Agency for Science, Technology and Research, Singapore 1 , 1 Fusionopolis Way, No. 16-16 Connexis, Singapore 138632, Republic of Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5026-3608",
+      "authenticated-orcid": false,
+      "given": "Dennis Cheng",
+      "family": "Cheh Tan",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Materials Research and Engineering, Agency for Science Technology and Research 2 , 2 Fusionopolis Way, No. 08-03 Innovis, Singapore 138634, Republic of Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-7255-1678",
+      "authenticated-orcid": false,
+      "given": "Yong-Wei",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of High Performance Computing, Agency for Science, Technology and Research, Singapore 1 , 1 Fusionopolis Way, No. 16-16 Connexis, Singapore 138632, Republic of Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "317",
+  "published-online": {
+    "date-parts": [
+      [
+        2022,
+        10,
+        20
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "2023081005430340300_c1",
+      "doi-asserted-by": "publisher",
+      "first-page": "109532",
+      "DOI": "10.1016/j.matdes.2021.109532",
+      "article-title": "Revealing high-fidelity phase selection rules for high entropy alloys: A combined CALPHAD and machine learning study",
+      "volume": "202",
+      "year": "2021",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "2023081005430340300_c2",
+      "doi-asserted-by": "publisher",
+      "first-page": "109260",
+      "DOI": "10.1016/j.matdes.2020.109260",
+      "article-title": "Deep learning-based phase prediction of high-entropy alloys: Optimization, generation, and explanation",
+      "volume": "197",
+      "year": "2021",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "issue": "5",
+      "key": "2023081005430340300_c3",
+      "doi-asserted-by": "publisher",
+      "first-page": "299",
+      "DOI": "10.1002/adem.200300567",
+      "article-title": "Nanostructured high-entropy alloys with multiple principal elements: Novel alloy design concepts and outcomes",
+      "volume": "6",
+      "year": "2004",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "issue": "6",
+      "key": "2023081005430340300_c4",
+      "doi-asserted-by": "publisher",
+      "first-page": "534",
+      "DOI": "10.1002/adem.200700240",
+      "article-title": "Solid-solution phase formation rules for multi-component alloys",
+      "volume": "10",
+      "year": "2008",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "issue": "6",
+      "key": "2023081005430340300_c5",
+      "doi-asserted-by": "publisher",
+      "first-page": "433",
+      "DOI": "10.1016/s1002-0071(12)60080-x",
+      "article-title": "Phase stability in high entropy alloys: Formation of solid-solution phase or amorphous phase",
+      "volume": "21",
+      "year": "2011",
+      "journal-title": "Prog. Nat. Sci.: Mater. Int."
+    },
+    {
+      "key": "2023081005430340300_c6",
+      "doi-asserted-by": "publisher",
+      "first-page": "677",
+      "DOI": "10.1016/j.actamat.2019.01.023",
+      "article-title": "Phase selection motifs in High Entropy Alloys revealed through combinatorial methods: Large atomic size difference favors BCC over FCC",
+      "volume": "166",
+      "year": "2019",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "2023081005430340300_c7",
+      "doi-asserted-by": "publisher",
+      "first-page": "464",
+      "DOI": "10.1016/j.matchar.2018.06.019",
+      "article-title": "Ab initio phase stabilities and mechanical properties of multicomponent alloys: A comprehensive review for high entropy alloys and compositionally complex alloys",
+      "volume": "147",
+      "year": "2019",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "2023081005430340300_c8",
+      "doi-asserted-by": "publisher",
+      "first-page": "4504",
+      "DOI": "10.3390/e15104504",
+      "article-title": "Searching for next single-phase high-entropy alloy compositions",
+      "volume": "15",
+      "year": "2013",
+      "journal-title": "Entropy"
+    },
+    {
+      "key": "2023081005430340300_c9",
+      "doi-asserted-by": "publisher",
+      "first-page": "32",
+      "DOI": "10.1016/j.calphad.2015.04.009",
+      "article-title": "Accelerated exploration of multi-principal element alloys for structural applications",
+      "volume": "50",
+      "year": "2015",
+      "journal-title": "CALPHAD: Comput. Coupling Phase Diagrams Thermochem."
+    },
+    {
+      "key": "2023081005430340300_c10",
+      "doi-asserted-by": "publisher",
+      "first-page": "486",
+      "DOI": "10.1016/j.matdes.2016.11.049",
+      "article-title": "Designing high entropy alloys employing thermodynamics and Gaussian process statistical analysis",
+      "volume": "115",
+      "year": "2017",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "2023081005430340300_c11",
+      "doi-asserted-by": "publisher",
+      "first-page": "41",
+      "DOI": "10.1016/j.actamat.2018.04.012",
+      "article-title": "Efficient exploration of the high entropy alloy composition-phase space",
+      "volume": "152",
+      "year": "2018",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "2023081005430340300_c12",
+      "doi-asserted-by": "publisher",
+      "first-page": "6",
+      "DOI": "10.1016/j.commatsci.2020.109618",
+      "article-title": "Using machine learning and feature engineering to characterize limited material datasets of high-entropy alloys",
+      "volume": "175",
+      "year": "2020",
+      "journal-title": "Comput. Mater. Sci."
+    },
+    {
+      "key": "2023081005430340300_c13",
+      "doi-asserted-by": "publisher",
+      "first-page": "230",
+      "DOI": "10.1016/j.commatsci.2018.04.003",
+      "article-title": "Machine learning for phase selection in multi-principal element alloys",
+      "volume": "150",
+      "year": "2018",
+      "journal-title": "Comput. Mater. Sci."
+    },
+    {
+      "issue": "9",
+      "key": "2023081005430340300_c14",
+      "doi-asserted-by": "publisher",
+      "first-page": "095005",
+      "DOI": "10.1103/physrevmaterials.3.095005",
+      "article-title": "Machine-learning model for predicting phase formations of high-entropy alloys",
+      "volume": "3",
+      "year": "2019",
+      "journal-title": "Phys. Rev. Mater."
+    },
+    {
+      "key": "2023081005430340300_c15",
+      "doi-asserted-by": "publisher",
+      "first-page": "225",
+      "DOI": "10.1016/j.actamat.2019.03.012",
+      "article-title": "Machine-learning phase prediction of high-entropy alloys",
+      "volume": "169",
+      "year": "2019",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "1",
+      "key": "2023081005430340300_c16",
+      "doi-asserted-by": "publisher",
+      "first-page": "128",
+      "DOI": "10.1038/s41524-019-0265-1",
+      "article-title": "Machine learning guided appraisal and exploration of phase design for high entropy alloys",
+      "volume": "5",
+      "year": "2019",
+      "journal-title": "npj Comput. Mater."
+    },
+    {
+      "issue": "1",
+      "key": "2023081005430340300_c17",
+      "doi-asserted-by": "publisher",
+      "first-page": "50",
+      "DOI": "10.1038/s41524-020-0308-7",
+      "article-title": "Machine-learning informed prediction of high-entropy solid solution formation: Beyond the Hume-Rothery rules",
+      "volume": "6",
+      "year": "2020",
+      "journal-title": "npj Comput. Mater."
+    },
+    {
+      "key": "2023081005430340300_c18",
+      "doi-asserted-by": "publisher",
+      "first-page": "117865",
+      "DOI": "10.1016/j.actamat.2022.117865",
+      "article-title": "Explore the full temperature-composition space of 20 quinary CCAs for FCC and BCC single-phases by an iterative machine learning + CALPHAD method",
+      "volume": "231",
+      "year": "2022",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "4",
+      "key": "2023081005430340300_c19",
+      "doi-asserted-by": "publisher",
+      "first-page": "0121",
+      "DOI": "10.1038/s41570-018-0121",
+      "article-title": "Inverse design in search of materials with target functionalities",
+      "volume": "2",
+      "year": "2018",
+      "journal-title": "Nat. Rev. Chem."
+    },
+    {
+      "issue": "9",
+      "key": "2023081005430340300_c20",
+      "doi-asserted-by": "publisher",
+      "first-page": "771",
+      "DOI": "10.2320/matertrans1989.38.771",
+      "article-title": "A new method of alloy design using a genetic algorithm and molecular dynamics simulation and its application to nickel-based superalloys",
+      "volume": "38",
+      "year": "1997",
+      "journal-title": "Mater. Trans., JIM"
+    },
+    {
+      "issue": "5-6",
+      "key": "2023081005430340300_c21",
+      "doi-asserted-by": "publisher",
+      "first-page": "650",
+      "DOI": "10.1080/10426910701323607",
+      "article-title": "Genetic algorithms in optimization of strength and ductility of low-carbon steels",
+      "volume": "22",
+      "year": "2007",
+      "journal-title": "Mater. Manuf. Processes"
+    },
+    {
+      "issue": "2",
+      "key": "2023081005430340300_c22",
+      "doi-asserted-by": "publisher",
+      "first-page": "182",
+      "DOI": "10.1109/4235.996017",
+      "article-title": "A fast and elitist multiobjective genetic algorithm: NSGA-II",
+      "volume": "6",
+      "year": "2002",
+      "journal-title": "IEEE Trans. Evol. Comput."
+    },
+    {
+      "key": "2023081005430340300_c23",
+      "doi-asserted-by": "publisher",
+      "first-page": "331",
+      "DOI": "10.1016/j.commatsci.2018.09.003",
+      "article-title": "Two-way design of alloys for advanced ultra supercritical plants based on machine learning",
+      "volume": "155",
+      "year": "2018",
+      "journal-title": "Comput. Mater. Sci."
+    },
+    {
+      "key": "2023081005430340300_c24",
+      "doi-asserted-by": "publisher",
+      "first-page": "241711",
+      "DOI": "10.1063/1.5017661",
+      "article-title": "Constructing first-principles phase diagrams of amorphous LixSi using machine-learning-assisted sampling with an evolutionary algorithm",
+      "volume": "148",
+      "year": "2018",
+      "journal-title": "J. Chem. Phys."
+    },
+    {
+      "issue": "1",
+      "key": "2023081005430340300_c25",
+      "doi-asserted-by": "publisher",
+      "first-page": "11012",
+      "DOI": "10.1038/s41598-021-90237-z",
+      "article-title": "A machine-learning-based alloy design platform that enables both forward and inverse predictions for thermo-mechanically controlled processed (TMCP) steel alloys",
+      "volume": "11",
+      "year": "2021",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "2023081005430340300_c26",
+      "doi-asserted-by": "publisher",
+      "first-page": "101308",
+      "DOI": "10.1016/j.mtla.2021.101308",
+      "article-title": "Compositionally graded AlxCoCrFeNi high-entropy alloy manufactured by laser powder bed fusion",
+      "volume": "21",
+      "year": "2022",
+      "journal-title": "Materialia"
+    },
+    {
+      "issue": "6",
+      "key": "2023081005430340300_c27",
+      "doi-asserted-by": "publisher",
+      "first-page": "349",
+      "DOI": "10.1016/j.mattod.2015.11.026",
+      "article-title": "High-entropy alloy: Challenges and prospects",
+      "volume": "19",
+      "year": "2016",
+      "journal-title": "Mater. Today"
+    },
+    {
+      "issue": "2",
+      "key": "2023081005430340300_c28",
+      "doi-asserted-by": "publisher",
+      "first-page": "233",
+      "DOI": "10.1016/j.matchemphys.2011.11.021",
+      "article-title": "Prediction of high-entropy stabilized solid-solution in multi-component alloys",
+      "volume": "132",
+      "year": "2012",
+      "journal-title": "Mater. Chem. Phys."
+    },
+    {
+      "key": "2023081005430340300_c29",
+      "doi-asserted-by": "publisher",
+      "first-page": "448",
+      "DOI": "10.1016/j.actamat.2016.08.081",
+      "article-title": "A critical review of high entropy alloys and related concepts",
+      "volume": "122",
+      "year": "2017",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "2023081005430340300_c30",
+      "doi-asserted-by": "publisher",
+      "first-page": "152",
+      "DOI": "10.1016/j.actamat.2015.04.051",
+      "article-title": "A geometric model for intrinsic residual strain and phase stability in high entropy alloys",
+      "volume": "94",
+      "year": "2015",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "2023081005430340300_c31",
+      "doi-asserted-by": "publisher",
+      "first-page": "112",
+      "DOI": "10.1016/j.intermet.2014.04.019",
+      "article-title": "A geometrical parameter for the formation of disordered solid solutions in multi-component alloys",
+      "volume": "53",
+      "year": "2014",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "2023081005430340300_c32",
+      "doi-asserted-by": "publisher",
+      "first-page": "57",
+      "DOI": "10.1016/j.jallcom.2009.08.090",
+      "article-title": "Microstructure and mechanical property of as-cast, -homogenized, and -deformed AlxCoCrFeNi (0 ≤ x ≤ 2) high-entropy alloys",
+      "volume": "488",
+      "year": "2009",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "2023081005430340300_c33",
+      "doi-asserted-by": "publisher",
+      "first-page": "143",
+      "DOI": "10.1016/j.jallcom.2013.11.084",
+      "article-title": "Phases, microstructure and mechanical properties of AlxCoCrFeNi high-entropy alloys at elevated temperatures",
+      "volume": "589",
+      "year": "2014",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "2023081005430340300_c34",
+      "doi-asserted-by": "publisher",
+      "first-page": "2101529",
+      "DOI": "10.1002/adem.202101529",
+      "article-title": "Effect of Al addition on the microstructure and mechanical properties of AlxCrCoNi medium entropy alloys prepared via the magnetron Co-sputtering",
+      "volume": "24",
+      "year": "2022",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "issue": "2",
+      "key": "2023081005430340300_c35",
+      "doi-asserted-by": "publisher",
+      "first-page": "95",
+      "DOI": "10.1080/21663831.2014.985855",
+      "article-title": "A novel low-density, high-hardness, high-entropy alloy with close-packed single-phase nanocrystalline structures",
+      "volume": "3",
+      "year": "2015",
+      "journal-title": "Mater. Res. Lett."
+    },
+    {
+      "key": "2023081005430340300_c36",
+      "unstructured": "M. Capek, L. Jelinek, P. Kadlec, and M. Gustafsson, “Memetic scheme for inverse design using exact reanalysis of method-of-moments models--Part 1: Theory and implementation,” arXiv:2110.08044 (2021)."
+    },
+    {
+      "key": "2023081005430340300_c37",
+      "volume-title": "TCS High Entropy Alloys Database (TCHEA5)",
+      "author": "Thermo-Calc Software AB",
+      "year": "2022"
+    },
+    {
+      "key": "2023081005430340300_c38",
+      "doi-asserted-by": "publisher",
+      "first-page": "425",
+      "DOI": "10.1016/j.matdes.2016.07.073",
+      "article-title": "Understanding phase stability of Al-Co-Cr-Fe-Ni high entropy alloys",
+      "volume": "109",
+      "year": "2016",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "2023081005430340300_c39",
+      "first-page": "81",
+      "article-title": "The prediction of solid solubility of alloys: Developments and applications of Hume-Rothery’s rules",
+      "volume": "1",
+      "year": "2010",
+      "journal-title": "J. Cryst. Phys. Chem."
+    },
+    {
+      "key": "2023081005430340300_c40",
+      "unstructured": "Thermo-Calc Software AB, “High entropy alloys,” https://thermocalc.com/solutions/solutions-by-material/high-entropy-alloys/, 2022."
+    }
+  ],
+  "container-title": [
+    "APL Materials"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://pubs.aip.org/aip/apm/article-pdf/doi/10.1063/5.0109491/16491581/101104_1_online.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://pubs.aip.org/aip/apm/article-pdf/doi/10.1063/5.0109491/16491581/101104_1_online.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "syndication"
+    },
+    {
+      "URL": "https://pubs.aip.org/aip/apm/article-pdf/doi/10.1063/5.0109491/16491581/101104_1_online.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        5,
+        29
+      ]
+    ],
+    "date-time": "2025-05-29T19:29:57Z",
+    "timestamp": 1748546997000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://pubs.aip.org/apm/article/10/10/101104/2835057/Machine-learning-based-inverse-design-for-single"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        10,
+        1
+      ]
+    ]
+  },
+  "references-count": 40,
+  "journal-issue": {
+    "issue": "10",
+    "published-print": {
+      "date-parts": [
+        [
+          2022,
+          10,
+          1
+        ]
+      ]
+    }
+  },
+  "URL": "https://doi.org/10.1063/5.0109491",
+  "relation": {},
+  "ISSN": [
+    "2166-532X"
+  ],
+  "issn-type": [
+    {
+      "value": "2166-532X",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published-other": {
+    "date-parts": [
+      [
+        2022,
+        10
+      ]
+    ]
+  },
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        10,
+        1
+      ]
+    ]
+  },
+  "article-number": "101104"
+}

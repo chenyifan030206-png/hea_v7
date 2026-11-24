@@ -1,0 +1,22 @@
+[
+  {
+    "path": "manuscript/latex/drafts/ch03_s34_codex_handoff_20261028/CODEX_TASK_S34_FULL_WRITING.md",
+    "commit": "6a6fb47cec7831c617b3436f55c7f28ad6cbfa92",
+    "sha256": "9dc328cd0a0efba4b52e6808c1ca39cac878e0de51fb57d7143de18031f65829"
+  },
+  {
+    "path": "manuscript/latex/drafts/ch03_s34_codex_handoff_20261028/USER_APPROVED_BASELINE_3_4.tex",
+    "commit": "6a6fb47cec7831c617b3436f55c7f28ad6cbfa92",
+    "sha256": "26b75f2ba9f7c160db6e47ab07388028e00d2e974e68477e162008ad426fe48d"
+  },
+  {
+    "path": "manuscript/latex/drafts/ch03_s34_codex_handoff_20261028/README.md",
+    "commit": "6a6fb47cec7831c617b3436f55c7f28ad6cbfa92",
+    "sha256": "a274bc51658487648628db05717152def93589781f1434a9a24641c8827da8c9"
+  },
+  {
+    "path": "manuscript/latex/drafts/ch03_s34_codex_handoff_20261028/SOURCE_TRACE_MAP.csv",
+    "commit": "6a6fb47cec7831c617b3436f55c7f28ad6cbfa92",
+    "sha256": "dc1b5b63d0954bca589133f1f75cdbced54bed1d0d66bf981f5d955dbd716cdc"
+  }
+]

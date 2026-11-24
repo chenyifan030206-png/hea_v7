@@ -1,0 +1,34 @@
+978: Underfull \hbox (badness 5133) in paragraph at lines 10--11
+1000: Underfull \hbox (badness 1226) in paragraph at lines 249--250
+1005: Overfull \hbox (0.22649pt too wide) in paragraph at lines 249--250
+1020: LaTeX Warning: Text page 10 contains only floats.
+1023: Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+1027: LaTeX Warning: Text page 10 contains only floats.
+1030: Overfull \vbox (5.6866pt too high) has occurred while \output is active []
+1037: Underfull \hbox (badness 1681) in paragraph at lines 63--64
+1044: Underfull \hbox (badness 1082) in paragraph at lines 65--66
+1050: Underfull \hbox (badness 7925) in paragraph at lines 67--67
+1058: Underfull \hbox (badness 1389) in paragraph at lines 74--75
+1064: Underfull \hbox (badness 3954) in paragraph at lines 80--81
+1073: Underfull \hbox (badness 2126) in paragraph at lines 115--116
+1080: Underfull \hbox (badness 1430) in paragraph at lines 115--116
+1088: Package xeCJK Warning: Unknown CJK family `\CJKttdefault' is being ignored.
+1094: Underfull \hbox (badness 2772) in paragraph at lines 141--147
+1099: Underfull \hbox (badness 1939) in paragraph at lines 217--222
+1104: Underfull \hbox (badness 1394) in paragraph at lines 257--262
+1109: Underfull \hbox (badness 4036) in paragraph at lines 257--262
+1114: Underfull \hbox (badness 1072) in paragraph at lines 293--298
+1119: Underfull \hbox (badness 2042) in paragraph at lines 313--318
+1124: Underfull \hbox (badness 1303) in paragraph at lines 353--357
+1129: Underfull \hbox (badness 1852) in paragraph at lines 359--364
+1135: Underfull \hbox (badness 1478) in paragraph at lines 373--377
+1141: Underfull \hbox (badness 4279) in paragraph at lines 392--396
+1146: Underfull \hbox (badness 1622) in paragraph at lines 392--396
+1152: Underfull \hbox (badness 1092) in paragraph at lines 445--450
+1157: Underfull \hbox (badness 2818) in paragraph at lines 459--464
+1162: Underfull \hbox (badness 6910) in paragraph at lines 459--464
+1167: Underfull \hbox (badness 10000) in paragraph at lines 492--496
+1172: Underfull \hbox (badness 3460) in paragraph at lines 492--496
+1177: Underfull \hbox (badness 10000) in paragraph at lines 492--496
+1182: Underfull \hbox (badness 1048) in paragraph at lines 504--509
+1187: Underfull \hbox (badness 1028) in paragraph at lines 504--509
