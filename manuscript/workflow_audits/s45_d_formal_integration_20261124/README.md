@@ -1,5 +1,13 @@
 # Alloy D formal integration | 2026-11-24
 
+## Author-approved EDS correction
+
+- Source: `D_EDS_APPROVED_FINAL_20261124.md`, commit `183d60422c1bd3be8a0db73b774585909a91a063`, blob `93567a8dddbe16a3a8526e1f3fe6499b6048bdd9`; replaces the EDS text/caption decisions in the historical record below. Implemented after ChatGPT scientific review and author approval, with no new scientific or literature review.
+- Applied the exact approved paragraph 3 span, updated only Fig. 10(d)'s caption and deleted the two resolved comments. The original excerpt and decision below are retained for provenance. SEM lead-in, subsequent diffraction and mechanism text, seven paragraphs, D3 values/key, the full citation sequence, and A/B/C/synthesis placeholders are unchanged. See `D_EDS_CORRECTION.diff` for the exact source delta. Other build inputs matched PR #54, including `references.bib` and `Dcombo.png`.
+- Ran `latexmk -g -xelatex -interaction=nonstopmode -file-line-error -halt-on-error main_elsevier.tex`: exit 0, 23 physical pages; Fig. 10 remains on physical p. 19 (printed p. 17), new caption present in extracted text. 75 references; 0 fatal errors, undefined citations/references, duplicate labels, missing characters or overfull hboxes. 17 underfull hboxes and 2 existing overfull vboxes. No image, experimental data, frozen model, candidate scores, SHAP or ranking was modified.
+
+## Historical initial integration record
+
 - Source: `handoff/s45-d-final-20261124`, commit `6a6e0076ea3b92a32711a3df60e5b520709ca4cc`, blob `20c1f5ff7c8d2f9db60665a8211460559caa82e1`. Seven paragraphs, D1–D7 exactly once, complete figure caption. PR #53 supplied evidence, not substitute prose. The earlier intake blocker is resolved.
 - Scope: append only after the Fig. 9 overview in active `manuscript/latex/sections/04_results_discussion.tex`; retain all original bytes before the append. All seven paragraphs are represented; one original sentence is commented and reproduced in `SEALED_BODY.md`. Add four entries to `bib/references.bib` and reuse three existing keys. No new headings. A had no existing mechanism prose in this version; A, B, C and synthesis are reserved with LaTeX comments only.
 - Fig. 10: user-approved `figures/sem/D/Dcombo.png`, SHA-256 `2857f9fbaabc81c6e2c2de3ed09a9884b5469d021b93e194e872802e8b7a4ade`. Single two-column float; (a/a1) section SEM, (b/b1) fracture, (c) SEM/EDS maps, (d) normalized-position, within-channel robust deviation heatmap. The complete author caption is retained. The panel itself does not show a scan-trajectory overlay. Map-to-line registration has not been established image by image; do not use the heatmap to claim pointwise concentrations.

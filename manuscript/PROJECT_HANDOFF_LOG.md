@@ -491,6 +491,8 @@ Future prompts to CC must include the exact handoff path, the target section, an
 
 ## 14. Recent action log
 
+- 2026-11-24: Applied the author-approved Alloy D EDS correction following ChatGPT scientific review, from commit `183d60422c1bd3be8a0db73b774585909a91a063` (blob `93567a8dddbe16a3a8526e1f3fe6499b6048bdd9`). Replaced only the designated span in paragraph 3 and Fig. 10(d) caption; removed two resolved source comments. XeLaTeX/BibTeX passed (23 pages, 75 references). No bibliography, other prose, images, experiment data, models or frozen results changed. Audit: `manuscript/workflow_audits/s45_d_formal_integration_20261124/`.
+
 - 2026-11-24: Section 4.5 Alloy D backfilled after Fig. 9 from pinned author handoff `6a6e0076ea3b92a32711a3df60e5b520709ca4cc`; all seven paragraphs represented, with one conflicting Ni/Co line-scan sentence retained in a source comment for author review. Fig. 10 uses the existing Dcombo unchanged. XeLaTeX/BibTeX build passed (23 PDF pages; Fig. 10 physical p. 19). A/B/C remain source-only positions. No other section, data, frozen model, scores, rankings, SHAP or existing figures changed. Audit: `manuscript/workflow_audits/s45_d_formal_integration_20261124/`.
 
 - 2026-11-24: Section 4.5 D integration awaits the seven author-approved paragraphs; the supplied attachment contained only instructions and the figure caption, not the approved paragraphs. The PR #53 research draft was not substituted. No manuscript, figure or protected data changed. Intake: manuscript/workflow_audits/s45_d_formal_intake_20261124/.
