@@ -709,3 +709,7 @@ Additional relevant folders found:
 - `manuscript/workflow_audits/_ml_manuscript_data_package_v1/`
 
 No requested source file/folder was not found.
+
+## D composition and ductility research - 2026-11-24
+
+- Research only: authoritative tensile PDFs and manifest-matching CSV bytes, D EDS and SEM/fracture review, literature evidence and Chinese working draft. See `manuscript/workflow_audits/d_composition_ductility_mechanism_20261124/`. Unresolved items remain under review. No formal text, reference, image, raw data, model or ranking changes.

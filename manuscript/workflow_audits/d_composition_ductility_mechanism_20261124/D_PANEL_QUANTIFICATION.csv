@@ -1,0 +1,7 @@
+panel,source,scale_or_range,observation,unresolved
+a,D2-0.tif,200x / 50 um,Elongated aligned regions across view,No direction angle or spacing reported; direction not crystallographic index
+a1,D2-2.tif,1000x / 10 um,Elongated DR and etched ID contours,Dashed zoom box not geometrically registered
+b,DT-0.tif,50x / 200 um,Overall section with neck-like contraction,No original-to-final cross section or reduction of area
+b1,DT-1.tif,200x / 50 um,Dimple-like depressions and tearing ridges with larger round depressions,No pore origin or exact magnification-box registration; no dimple-size distribution
+c,D2-M1.docx,6 element channels,SEM context and Cr Fe Ti Ni Al Co map signals,No calibrated regional concentration or native spectrum image confirmed
+d,Dcombo.png / D2-X2,0–6.96 um shown of ~22 um complete scan,Channel-wise robust deviations; Ti bright at early portion and other signals fluctuate,No concentration ratio and no conclusions from full-scan terminal segment
