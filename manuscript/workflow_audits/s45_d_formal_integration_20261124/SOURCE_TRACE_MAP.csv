@@ -1,0 +1,11 @@
+claim,source,locator,status
+D identity and ranking,manuscript/latex/sections/04_results_discussion.tex,Table 5 and 4.4,A–D latest mapping; D rank 0 and ductility-safe
+D nominal chemistry,manuscript/workflow_audits/d_composition_ductility_mechanism_20261124/D_COMPOSITION_FACT_LOCK.csv,latest candidate and composition records,Fe20Co16Ni34Cr24Al4Ti2; not measured coating chemistry
+EDS and VEC,manuscript/workflow_audits/d_composition_ductility_mechanism_20261124/D_COMPOSITION_FACT_LOCK.csv,D2-M1 D2-X1 D2-X2 six-metal records,Fe 22.32–22.96 Ni 32.38–32.66 Ti 1.90–2.05 Al+Ti 5.61–5.98 at.%; VEC 8.040–8.054
+Formal tensile values,manuscript/latex/exp/tensile_authoritative_20261124/raw/D.is_metal.pdf,report p. 1,D 384.23 / 717.86 MPa and 42.83%; one formal specimen
+D curve,manuscript/latex/exp/tensile_authoritative_20261124/raw/D_1.csv,10–30 percent checkpoints and peak,Approximately 543 / 648 / 708 MPa and 35.3408% at raw peak
+D work and engineering stress gain,manuscript/workflow_audits/d_composition_ductility_mechanism_20261124/D_TENSILE_CURVE_ANALYSIS.csv,D raw acquisition order and official report alignment,265.6 MJ/m3; 333.63 MPa and 86.83%; engineering quantities not true hardening or fracture toughness
+Hardness and dominant diffraction,manuscript/latex/figures/fig9/fig9.png,Fig. 9(b)/(d),311.58 ± 16.82 HV0.2 and dominant FCC; no minor-phase exclusion; D individual indentation records unresolved
+Attribution,manuscript/latex/figures/fig7/fig7.png,Fig. 7(d)/(e) and existing 4.3,YS-high and EL-good trends are task-level SHAP dependence; no causality or D-local SHAP inferred
+D visual evidence,manuscript/latex/figures/sem/D/Dcombo.png,Fig. 10(a/a1/b/b1/c/d),D rightmost Ni/Co positives conflict with sealed sentence; original preserved in source comment and audit
+D1–D7,CITATION_MAP.csv,seven matching records,Mechanism references not substitutes for direct D evidence
