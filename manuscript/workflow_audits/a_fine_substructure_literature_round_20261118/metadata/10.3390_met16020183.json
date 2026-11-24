@@ -1,0 +1,620 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        5
+      ]
+    ],
+    "date-time": "2026-02-05T19:40:43Z",
+    "timestamp": 1770320443934,
+    "version": "3.49.0"
+  },
+  "reference-count": 29,
+  "publisher": "MDPI AG",
+  "issue": "2",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            3
+          ]
+        ],
+        "date-time": "2026-02-03T00:00:00Z",
+        "timestamp": 1770076800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "crossref",
+      "award": [
+        "52301148"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "52301148"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001809",
+          "id-type": "DOI",
+          "asserted-by": "crossref"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/100017130",
+      "name": "Ji Hua Laboratory",
+      "doi-asserted-by": "crossref",
+      "award": [
+        "X200171TM200"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "X200171TM200"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/100017130",
+          "id-type": "DOI",
+          "asserted-by": "crossref"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Metals"
+  ],
+  "abstract": "<jats:p>A CoCrNi-AlTi medium-entropy alloy was fabricated via laser powder bed fusion (L-PBF), and its microstructural evolution and mechanical response during aging at 500–900 °C for 1 h were systematically investigated. The as-built alloy exhibits a hierarchical microstructure consisting of elongated columnar grains and dislocation-rich cellular substructures, which is associated with an excellent strength–ductility combination (YS: 848 MPa, UTS: 1136 MPa, EF: 32.6%). Upon aging, a pronounced precipitation-hardening response is observed, with a peak hardness of 501 ± 7 HV and an ultimate tensile strength of 1429 MPa achieved at 800 °C. TEM and STEM-EDS analyses indicate that Ti preferentially segregates along dislocation networks and grain boundaries at early aging stages, promoting the heterogeneous nucleation of nanoscale Ni–Al–Ti–rich precipitates that effectively impede dislocation motion. At elevated aging temperatures, additional Cr-enriched regions with diffuse compositional partitioning are observed within the FCC matrix, occurring concurrently with the peak mechanical performance. Further aging at 900 °C leads to strength degradation, which is attributed to precipitate coarsening and recovery-induced dislocation annihilation. These results highlight the critical role of L-PBF-induced defect structures in governing precipitation behavior and the resulting strength–ductility trade-off during post-build heat treatment of CoCrNi-AlTi medium-entropy alloys.</jats:p>",
+  "DOI": "10.3390/met16020183",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        3
+      ]
+    ],
+    "date-time": "2026-02-03T16:46:28Z",
+    "timestamp": 1770137188000
+  },
+  "page": "183",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+    "The Effect of Post-Heat Treatments on Microstructure and Mechanical Properties of a L-PBF CoCrNi–AlTi Medium-Entropy Alloy"
+  ],
+  "prefix": "10.3390",
+  "volume": "16",
+  "author": [
+    {
+      "given": "Xiaojing",
+      "family": "Xiong",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Institute of Advanced Additive Manufacturing, Ji Hua Laboratory, Foshan 528200, China"
+        },
+        {
+          "name": "School of Materials Science and Engineering, Southeast University, Nanjing 211100, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Xiaodong",
+      "family": "Nong",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Advanced Additive Manufacturing, Ji Hua Laboratory, Foshan 528200, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Libin",
+      "family": "Yu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Advanced Additive Manufacturing, Ji Hua Laboratory, Foshan 528200, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Xianzhao",
+      "family": "Meng",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Advanced Additive Manufacturing, Ji Hua Laboratory, Foshan 528200, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Chunjia",
+      "family": "Mo",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Advanced Additive Manufacturing, Ji Hua Laboratory, Foshan 528200, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Yunjie",
+      "family": "Bi",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Institute of Advanced Additive Manufacturing, Ji Hua Laboratory, Foshan 528200, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    },
+    {
+      "given": "Hui",
+      "family": "Ding",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "School of Materials Science and Engineering, Southeast University, Nanjing 211100, China"
+        }
+      ],
+      "role": [
+        {
+          "role": "author",
+          "vocabulary": "crossref"
+        }
+      ]
+    }
+  ],
+  "member": "1968",
+  "published-online": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        3
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "ref_1",
+      "doi-asserted-by": "crossref",
+      "first-page": "564",
+      "DOI": "10.1038/s41586-023-06785-z",
+      "article-title": "Three-dimensional atomic structure and local chemical order of medium-and high-entropy nanoalloys",
+      "volume": "624",
+      "author": "Moniri",
+      "year": "2023",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "ref_2",
+      "doi-asserted-by": "crossref",
+      "first-page": "6275",
+      "DOI": "10.1016/j.jmrt.2023.10.266",
+      "article-title": "Review on the preparation methods and strengthening mechanisms of medium-entropy alloys with CoCrNi as the main focus",
+      "volume": "27",
+      "author": "He",
+      "year": "2023",
+      "journal-title": "J. Mater. Res. Technol."
+    },
+    {
+      "key": "ref_3",
+      "doi-asserted-by": "crossref",
+      "first-page": "140516",
+      "DOI": "10.1016/j.msea.2020.140516",
+      "article-title": "Enhancement of strength and ductility in non-equiatomic CoCrNi medium-entropy alloy at room temperature via transformation-induced plasticity",
+      "volume": "804",
+      "author": "Deng",
+      "year": "2021",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "ref_4",
+      "doi-asserted-by": "crossref",
+      "first-page": "144880",
+      "DOI": "10.1016/j.msea.2023.144880",
+      "article-title": "Untra-fine-grained equiatomic CoCrNi medium entropy alloys with high density stacking faults and strengthening mechanisms",
+      "volume": "870",
+      "author": "Yang",
+      "year": "2023",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "ref_5",
+      "first-page": "2022001",
+      "article-title": "A critical review of the mechanical properties of CoCrNi-based medium-entropy alloys",
+      "volume": "2",
+      "author": "Xu",
+      "year": "2022",
+      "journal-title": "Microstructures"
+    },
+    {
+      "key": "ref_6",
+      "doi-asserted-by": "crossref",
+      "first-page": "19",
+      "DOI": "10.1016/j.scriptamat.2020.02.002",
+      "article-title": "Superior strength-ductility CoCrNi medium-entropy alloy wire",
+      "volume": "181",
+      "author": "Liu",
+      "year": "2020",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "ref_7",
+      "doi-asserted-by": "crossref",
+      "first-page": "110774",
+      "DOI": "10.1016/j.matdes.2022.110774",
+      "article-title": "Strength-ductility synergy of CoCrNi medium-entropy alloy processed with laser powder bed fusion",
+      "volume": "219",
+      "author": "Ge",
+      "year": "2022",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "ref_8",
+      "doi-asserted-by": "crossref",
+      "first-page": "78",
+      "DOI": "10.1007/s40195-023-01641-5",
+      "article-title": "Enhancing strength-ductility synergy of CoCrNi-based medium-entropy alloy through coherent L12 Nanoprecipitates and grain boundary precipitates",
+      "volume": "37",
+      "author": "Li",
+      "year": "2024",
+      "journal-title": "Acta Metall. Sin. (Engl. Lett.)"
+    },
+    {
+      "key": "ref_9",
+      "doi-asserted-by": "crossref",
+      "first-page": "119328",
+      "DOI": "10.1016/j.actamat.2023.119328",
+      "article-title": "The influence of L12 ordered precipitates on hydrogen embrittlement behavior in CoCrNi-based medium entropy alloys",
+      "volume": "260",
+      "author": "Cheng",
+      "year": "2023",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "ref_10",
+      "doi-asserted-by": "crossref",
+      "first-page": "118142",
+      "DOI": "10.1016/j.actamat.2022.118142",
+      "article-title": "Ultrastrong and ductile additively manufactured precipitation-hardening medium-entropy alloy at ambient and cryogenic temperatures",
+      "volume": "236",
+      "author": "Yao",
+      "year": "2022",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "ref_11",
+      "doi-asserted-by": "crossref",
+      "first-page": "1258",
+      "DOI": "10.1038/s41563-022-01359-2",
+      "article-title": "Ultrastrong nanotwinned titanium alloys through additive manufacturing",
+      "volume": "21",
+      "author": "Zhu",
+      "year": "2022",
+      "journal-title": "Nat. Mater."
+    },
+    {
+      "key": "ref_12",
+      "doi-asserted-by": "crossref",
+      "first-page": "eabg1487",
+      "DOI": "10.1126/science.abg1487",
+      "article-title": "Material-structure-performance integrated laser-metal additive manufacturing",
+      "volume": "372",
+      "author": "Gu",
+      "year": "2021",
+      "journal-title": "Science"
+    },
+    {
+      "key": "ref_13",
+      "first-page": "103971",
+      "article-title": "Laser-directed energy deposition of a high performance additively manufactured (CoCrNi) 94 (TiAl) 6 medium-entropy alloy with a novel core-shell structured strengthening phase",
+      "volume": "80",
+      "author": "Bi",
+      "year": "2024",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "ref_14",
+      "doi-asserted-by": "crossref",
+      "first-page": "142",
+      "DOI": "10.1016/j.jmst.2022.07.012",
+      "article-title": "Effects of post annealing on the microstructure, precipitation behavior, and mechanical property of a (CoCrNi) 94Al3Ti3 medium-entropy alloy fabricated by laser powder bed fusion",
+      "volume": "135",
+      "author": "Li",
+      "year": "2023",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "ref_15",
+      "doi-asserted-by": "crossref",
+      "first-page": "111570",
+      "DOI": "10.1016/j.compositesb.2024.111570",
+      "article-title": "Compositional regulation in additive manufacturing of precipitation-hardening (CoCrNi) 94Ti3Al3 medium-entropy superalloy: Cellular structure stabilization and strength enhancement",
+      "volume": "281",
+      "author": "Wang",
+      "year": "2024",
+      "journal-title": "Compos. Part B Eng."
+    },
+    {
+      "key": "ref_16",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Yuan, Z., Li, R., Bi, X., Zhao, S., and Cheng, J. (2025). Effects of Ti and Al doping methods on microstructure and properties of laser-directed energy deposited CrCoNi medium-entropy alloys. Mater. Des., 114416.",
+      "DOI": "10.1016/j.matdes.2025.114416"
+    },
+    {
+      "key": "ref_17",
+      "doi-asserted-by": "crossref",
+      "first-page": "102412",
+      "DOI": "10.1016/j.apmt.2024.102412",
+      "article-title": "Achieving superior high-temperature strength in an additively manufactured high-entropy alloy by controlled heat treatment",
+      "volume": "40",
+      "author": "Ji",
+      "year": "2024",
+      "journal-title": "Appl. Mater. Today"
+    },
+    {
+      "key": "ref_18",
+      "doi-asserted-by": "crossref",
+      "first-page": "2201917",
+      "DOI": "10.1002/adem.202201917",
+      "article-title": "Epitaxial growth and stray grain control toward single-crystal metallic materials by additive manufacturing: A review",
+      "volume": "25",
+      "author": "Liu",
+      "year": "2023",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "ref_19",
+      "first-page": "104104",
+      "article-title": "Multi-scale microstructure manipulation of an additively manufactured CoCrNi medium entropy alloy for superior mechanical properties and tunable mechanical anisotropy",
+      "volume": "84",
+      "author": "Li",
+      "year": "2024",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "ref_20",
+      "doi-asserted-by": "crossref",
+      "first-page": "e2551867",
+      "DOI": "10.1080/17452759.2025.2551867",
+      "article-title": "Additively manufactured Co–Cr–Ni multi-principal element alloys with excellent strength and ductility at room and cryogenic temperatures",
+      "volume": "20",
+      "author": "Chandraker",
+      "year": "2025",
+      "journal-title": "Virtual Phys. Prototyp."
+    },
+    {
+      "key": "ref_21",
+      "doi-asserted-by": "crossref",
+      "first-page": "491",
+      "DOI": "10.1016/j.jmrt.2024.12.263",
+      "article-title": "Effect of high-temperature heat treatment on mechanical properties and microstructure of CoCrNi medium-entropy alloy formed by laser powder bed fusion",
+      "volume": "35",
+      "author": "Yang",
+      "year": "2025",
+      "journal-title": "J. Mater. Res. Technol."
+    },
+    {
+      "key": "ref_22",
+      "doi-asserted-by": "crossref",
+      "first-page": "2390",
+      "DOI": "10.1038/s41467-020-16085-z",
+      "article-title": "Dual heterogeneous structures lead to ultrahigh strength and uniform ductility in a Co-Cr-Ni medium-entropy alloy",
+      "volume": "11",
+      "author": "Du",
+      "year": "2020",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "ref_23",
+      "doi-asserted-by": "crossref",
+      "first-page": "2300164",
+      "DOI": "10.1002/adem.202300164",
+      "article-title": "Spinodal decomposition of B2-phase and formation of Cr-rich nano-precipitates in AlCoCrFeNi2. 1 eutectic high-entropy alloy",
+      "volume": "25",
+      "author": "Charkhchian",
+      "year": "2023",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "ref_24",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.actamat.2019.07.052",
+      "article-title": "Segregation-driven grain boundary spinodal decomposition as a pathway for phase nucleation in a high-entropy alloy",
+      "volume": "178",
+      "author": "Li",
+      "year": "2019",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "ref_25",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Tang, S., Chen, G., Rui, T., Kou, Z., Yi, J., Feng, T., Zuhailawati, H., Wilde, G., and Lan, S. (2025). Enhancing Strength-Ductility Synergy in Lightweight Complex Concentrated Alloys via Nano-precipitate Tailored Heterostructures. Acta Mater., 121468.",
+      "DOI": "10.1016/j.actamat.2025.121468"
+    },
+    {
+      "key": "ref_26",
+      "doi-asserted-by": "crossref",
+      "first-page": "781",
+      "DOI": "10.1007/s11669-021-00919-4",
+      "article-title": "Phase stability and precipitation in L12-strengthened CoCrNi medium-entropy alloys at intermediate temperatures",
+      "volume": "42",
+      "author": "Fang",
+      "year": "2021",
+      "journal-title": "J. Phase Equilibria Diffus."
+    },
+    {
+      "key": "ref_27",
+      "doi-asserted-by": "crossref",
+      "first-page": "61",
+      "DOI": "10.1016/j.jmst.2022.03.024",
+      "article-title": "Exceptional strength-ductility synergy of additively manufactured CoCrNi medium-entropy alloy achieved by lattice defects in heterogeneous microstructures",
+      "volume": "127",
+      "author": "Wang",
+      "year": "2022",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "ref_28",
+      "doi-asserted-by": "crossref",
+      "first-page": "674",
+      "DOI": "10.1007/s12540-022-01265-x",
+      "article-title": "Effect of precipitation behavior on mechanical properties of a Nb-containing CoCrNi-based high-entropy alloy",
+      "volume": "29",
+      "author": "Zhou",
+      "year": "2023",
+      "journal-title": "Met. Mater. Int."
+    },
+    {
+      "key": "ref_29",
+      "doi-asserted-by": "crossref",
+      "first-page": "59",
+      "DOI": "10.1016/j.actamat.2017.07.041",
+      "article-title": "Microstructural origins of high strength and high ductility in an AlCoCrFeNi2. 1 eutectic high-entropy alloy",
+      "volume": "141",
+      "author": "Gao",
+      "year": "2017",
+      "journal-title": "Acta Mater."
+    }
+  ],
+  "container-title": [
+    "Metals"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.mdpi.com/2075-4701/16/2/183/pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        5
+      ]
+    ],
+    "date-time": "2026-02-05T05:24:25Z",
+    "timestamp": 1770269065000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.mdpi.com/2075-4701/16/2/183"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        3
+      ]
+    ]
+  },
+  "references-count": 29,
+  "journal-issue": {
+    "issue": "2",
+    "published-online": {
+      "date-parts": [
+        [
+          2026,
+          2
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "met16020183"
+  ],
+  "URL": "https://doi.org/10.3390/met16020183",
+  "relation": {},
+  "ISSN": [
+    "2075-4701"
+  ],
+  "issn-type": [
+    {
+      "value": "2075-4701",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2026,
+        2,
+        3
+      ]
+    ]
+  }
+}

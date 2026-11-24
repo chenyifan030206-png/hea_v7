@@ -1,0 +1,31 @@
+﻿task,rank,feature,display,mean_abs_shap
+YS-high,1,atomic_radius_weighted_std,atomic radius std.,0.0294295708466156
+YS-high,2,atomic_radius_weighted_mean,atomic radius mean,0.0194176176019048
+YS-high,3,melting_point_K_weighted_std,melting point std.,0.0185535463357515
+YS-high,4,shear_modulus_GPa_weighted_std,shear modulus std.,0.0180020554769247
+YS-high,5,bulk_modulus_GPa_weighted_std,bulk modulus std.,0.0124048549066962
+YS-high,6,valence_electrons_weighted_mean,VEC mean,0.0111943355827157
+YS-high,7,atomic_radius_range,atomic radius range,0.0106062534041498
+YS-high,8,max_fraction,maximum elemental fraction,0.0095606937067905
+YS-high,9,shear_modulus_GPa_range,shear modulus range,0.0089669967772153
+YS-high,10,electronegativity_pauling_weighted_mean,electronegativity mean,0.0082797244458589
+UTS-high,1,atomic_radius_weighted_std,atomic radius std.,0.0273631641070065
+UTS-high,2,valence_electrons_weighted_mean,VEC mean,0.0250851587126568
+UTS-high,3,shear_modulus_GPa_weighted_std,shear modulus std.,0.0199009763430818
+UTS-high,4,FeCoNi_sum,Fe+Co+Ni sum,0.0167445332210463
+UTS-high,5,atomic_radius_weighted_mean,atomic radius mean,0.0132881529054685
+UTS-high,6,Al_plus_Ti,Al+Ti (at.%),0.0127360690051244
+UTS-high,7,melting_point_K_weighted_std,melting point std.,0.0125863369317695
+UTS-high,8,electronegativity_pauling_weighted_std,electronegativity std.,0.0115324215953555
+UTS-high,9,bulk_modulus_GPa_weighted_std,bulk modulus std.,0.0112301680170783
+UTS-high,10,shear_modulus_GPa_range,shear modulus range,0.009056914538291
+EL-good,1,atomic_radius_weighted_std,atomic radius std.,0.025188236344759
+EL-good,2,melting_point_K_weighted_std,melting point std.,0.0246309986689213
+EL-good,3,melting_point_K_range,melting point range,0.0233848224116704
+EL-good,4,metallic_radius_weighted_std,metallic radius std.,0.0215470434378415
+EL-good,5,melting_point_weighted_mean,weighted melting-point mean,0.0204274124138635
+EL-good,6,melting_point_K_weighted_mean,melting point mean,0.0202282327816108
+EL-good,7,electronegativity_pauling_weighted_mean,electronegativity mean,0.0191727705637106
+EL-good,8,metallic_radius_max,maximum metallic radius,0.0187598477232182
+EL-good,9,at_Al,Al (at.%),0.018262939026269
+EL-good,10,atomic_number_weighted_std,weighted atomic-number std.,0.0166439180370752

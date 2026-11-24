@@ -1,0 +1,1246 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        17
+      ]
+    ],
+    "date-time": "2026-09-17T10:06:34Z",
+    "timestamp": 1789639594348,
+    "version": "4.0.0"
+  },
+  "reference-count": 75,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2021-09-01T00:00:00Z",
+        "timestamp": 1630454400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2021-09-01T00:00:00Z",
+        "timestamp": 1630454400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2021-09-01T00:00:00Z",
+        "timestamp": 1630454400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2021-09-01T00:00:00Z",
+        "timestamp": 1630454400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2021-09-01T00:00:00Z",
+        "timestamp": 1630454400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2021-09-01T00:00:00Z",
+        "timestamp": 1630454400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2021-09-01T00:00:00Z",
+        "timestamp": 1630454400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100010021",
+      "name": "Postdoctoral Science Foundation of Central South University",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "140050030"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "140050030"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100010021",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100001809",
+      "name": "National Natural Science Foundation of China",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "51971248"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "51971248"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100001809",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Corrosion Science"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2021,
+        9
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.corsci.2021.109695",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2021,
+        7,
+        21
+      ]
+    ],
+    "date-time": "2021-07-21T13:39:51Z",
+    "timestamp": 1626874791000
+  },
+  "page": "109695",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 83,
+  "special_numbering": "C",
+  "title": [
+    "Improving the hydrogen embrittlement resistance of a selective laser melted high-entropy alloy via modifying the cellular structures"
+  ],
+  "prefix": "10.1016",
+  "volume": "190",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-7616-965X",
+      "authenticated-orcid": false,
+      "given": "Zhenghong",
+      "family": "Fu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Bangjian",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-5680-2094",
+      "authenticated-orcid": false,
+      "given": "Kefu",
+      "family": "Gan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dingshun",
+      "family": "Yan",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8170-5621",
+      "authenticated-orcid": false,
+      "given": "Zhiming",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Guoqing",
+      "family": "Gou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hui",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zhirui",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "issue": "1",
+      "key": "10.1016/j.corsci.2021.109695_bib0005",
+      "doi-asserted-by": "crossref",
+      "first-page": "2",
+      "DOI": "10.1007/s40843-017-9195-8",
+      "article-title": "Science and technology in high-entropy alloys",
+      "volume": "61",
+      "author": "Zhang",
+      "year": "2018",
+      "journal-title": "Sci. China Mater."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.corsci.2021.109695_bib0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "168",
+      "DOI": "10.1007/s11431-017-9137-4",
+      "article-title": "Fatigue behavior of high-entropy alloys: a review",
+      "volume": "61",
+      "author": "Chen",
+      "year": "2017",
+      "journal-title": "Sci. China Technol. Sci."
+    },
+    {
+      "issue": "6201",
+      "key": "10.1016/j.corsci.2021.109695_bib0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "1153",
+      "DOI": "10.1126/science.1254581",
+      "article-title": "A fracture-resistant high-entropy alloy for cryogenic applications",
+      "volume": "345",
+      "author": "Gludovatz",
+      "year": "2014",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0020",
+      "doi-asserted-by": "crossref",
+      "first-page": "54",
+      "DOI": "10.1016/j.scriptamat.2017.03.029",
+      "article-title": "Resistance of CoCrFeMnNi high-entropy alloy to gaseous hydrogen embrittlement",
+      "volume": "135",
+      "author": "Zhao",
+      "year": "2017",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "156",
+      "DOI": "10.1016/j.msea.2018.08.101",
+      "article-title": "Strong resistance to hydrogen embrittlement of high-entropy alloy",
+      "volume": "736",
+      "author": "Pu",
+      "year": "2018",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "74",
+      "DOI": "10.1016/j.scriptamat.2018.03.003",
+      "article-title": "Comparative study of hydrogen embrittlement in stable and metastable high-entropy alloys",
+      "volume": "150",
+      "author": "Ichii",
+      "year": "2018",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "932",
+      "DOI": "10.1016/j.actamat.2020.09.070",
+      "article-title": "First principles study of the effect of hydrogen in austenitic stainless steels and high entropy alloys",
+      "volume": "200",
+      "author": "Zhou",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "31",
+      "key": "10.1016/j.corsci.2021.109695_bib0040",
+      "doi-asserted-by": "crossref",
+      "first-page": "17163",
+      "DOI": "10.1016/j.ijhydene.2019.04.280",
+      "article-title": "Grain refinement effect on hydrogen embrittlement resistance of an equiatomic CoCrFeMnNi high-entropy alloy",
+      "volume": "44",
+      "author": "Koyama",
+      "year": "2019",
+      "journal-title": "Int. J. Hydrogen Energy"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.corsci.2021.109695_bib0045",
+      "doi-asserted-by": "crossref",
+      "first-page": "9892",
+      "DOI": "10.1038/s41598-017-10774-4",
+      "article-title": "Hydrogen enhances strength and ductility of an equiatomic high-entropy alloy",
+      "volume": "7",
+      "author": "Luo",
+      "year": "2017",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "issue": "7672",
+      "key": "10.1016/j.corsci.2021.109695_bib0050",
+      "doi-asserted-by": "crossref",
+      "first-page": "365",
+      "DOI": "10.1038/nature23894",
+      "article-title": "3D printing of high-strength aluminium alloys",
+      "volume": "549",
+      "author": "Martin",
+      "year": "2017",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0055",
+      "doi-asserted-by": "crossref",
+      "first-page": "25",
+      "DOI": "10.1016/j.ijfatigue.2017.02.005",
+      "article-title": "Characterization of bending vibration fatigue of SLM fabricated Ti-6Al-4V",
+      "volume": "99",
+      "author": "Ellyson",
+      "year": "2017",
+      "journal-title": "Int. J. Fatigue"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0060",
+      "first-page": "302",
+      "article-title": "Correlation of selective laser melting-melt pool events with the tensile properties of Ti-6Al-4V ELI processed by laser powder bed fusion",
+      "volume": "22",
+      "author": "Bisht",
+      "year": "2018",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0065",
+      "first-page": "465",
+      "article-title": "Microstructure evolution induced by inoculants during the selective laser melting of IN718",
+      "volume": "21",
+      "author": "Ho",
+      "year": "2018",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0070",
+      "doi-asserted-by": "crossref",
+      "first-page": "60",
+      "DOI": "10.1016/j.matdes.2016.05.083",
+      "article-title": "Fabrication of Co–Cr–Mo endoprosthetic ankle devices by means of Selective Laser Melting (SLM)",
+      "volume": "106",
+      "author": "Liverani",
+      "year": "2016",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0075",
+      "article-title": "Microstructural evolution and corrosion behaviors of Inconel 718 alloy produced by selective laser melting following different heat treatments",
+      "volume": "30",
+      "author": "Luo",
+      "year": "2019",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0080",
+      "doi-asserted-by": "crossref",
+      "first-page": "802",
+      "DOI": "10.1016/j.jallcom.2017.03.194",
+      "article-title": "In-situ high-resolution transmission electron microscopy investigation of grain boundary dislocation activities in a nanocrystalline CrMnFeCoNi high-entropy alloy",
+      "volume": "709",
+      "author": "Lin",
+      "year": "2017",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.corsci.2021.109695_bib0085",
+      "doi-asserted-by": "crossref",
+      "first-page": "584",
+      "DOI": "10.1080/14686996.2017.1361305",
+      "article-title": "Additive manufacturing of metals: a brief review of the characteristic microstructures and properties of steels, Ti-6Al-4V and high-entropy alloys",
+      "volume": "18",
+      "author": "Gorsse",
+      "year": "2017",
+      "journal-title": "Sci. Technol. Adv. Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0090",
+      "doi-asserted-by": "crossref",
+      "first-page": "209",
+      "DOI": "10.1016/j.jmst.2019.09.017",
+      "article-title": "On the origin of the high tensile strength and ductility of additively manufactured 316L stainless steel: multiscale investigation",
+      "volume": "41",
+      "author": "Barkia",
+      "year": "2020",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0095",
+      "doi-asserted-by": "crossref",
+      "first-page": "19",
+      "DOI": "10.1016/j.actamat.2020.07.063",
+      "article-title": "Origin of dislocation structures in an additively manufactured austenitic stainless steel 316L",
+      "volume": "199",
+      "author": "Bertsch",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0100",
+      "doi-asserted-by": "crossref",
+      "first-page": "170",
+      "DOI": "10.1016/j.jnucmat.2015.12.034",
+      "article-title": "Intragranular cellular segregation network structure strengthening 316L stainless steel prepared by selective laser melting",
+      "volume": "470",
+      "author": "Zhong",
+      "year": "2016",
+      "journal-title": "J. Nucl. Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0105",
+      "doi-asserted-by": "crossref",
+      "first-page": "444",
+      "DOI": "10.1016/j.msea.2018.03.127",
+      "article-title": "Identifying strain localization and dislocation processes in fatigued Inconel 718 manufactured from selective laser melting",
+      "volume": "724",
+      "author": "Yoo",
+      "year": "2018",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0110",
+      "doi-asserted-by": "crossref",
+      "first-page": "125",
+      "DOI": "10.1016/j.jallcom.2018.02.298",
+      "article-title": "Selective laser melting of an equiatomic CoCrFeMnNi high-entropy alloy: processability, non-equilibrium microstructure and mechanical property",
+      "volume": "746",
+      "author": "Li",
+      "year": "2018",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0115",
+      "doi-asserted-by": "crossref",
+      "first-page": "20",
+      "DOI": "10.1016/j.scriptamat.2018.05.015",
+      "article-title": "Hierarchical microstructure and strengthening mechanisms of a CoCrFeNiMn high entropy alloy additively manufactured by selective laser melting",
+      "volume": "154",
+      "author": "Zhu",
+      "year": "2018",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0120",
+      "first-page": "766",
+      "article-title": "Microstructure and nanoindentation creep behavior of CoCrFeMnNi high-entropy alloy fabricated by selective laser melting",
+      "volume": "28",
+      "author": "Xu",
+      "year": "2019",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0125",
+      "doi-asserted-by": "crossref",
+      "first-page": "680",
+      "DOI": "10.1016/j.jallcom.2019.07.106",
+      "article-title": "Selective laser melted equiatomic CoCrFeMnNi high-entropy alloy: microstructure, anisotropic mechanical response, and multiple strengthening mechanism",
+      "volume": "805",
+      "author": "Kim",
+      "year": "2019",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0130",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.optlastec.2020.106147",
+      "article-title": "Hot cracking, crystal orientation and compressive strength of an equimolar CoCrFeMnNi high-entropy alloy printed by selective laser melting",
+      "volume": "127",
+      "author": "Niu",
+      "year": "2020",
+      "journal-title": "Opt. Laser Technol."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0135",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.corsci.2019.108425",
+      "article-title": "Superior resistance to hydrogen damage for selective laser melted 316L stainless steel in a proton exchange membrane fuel cell environment",
+      "volume": "166",
+      "author": "Kong",
+      "year": "2020",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0140",
+      "doi-asserted-by": "crossref",
+      "first-page": "140499",
+      "DOI": "10.1016/j.msea.2020.140499",
+      "article-title": "Comparative study of hydrogen embrittlement resistance between additively and conventionally manufactured 304L austenitic stainless steels",
+      "volume": "803",
+      "author": "Lee",
+      "year": "2021",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0145",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.matchemphys.2020.123038",
+      "article-title": "Hydrogen permeation behavior and hydrogen-induced defects in 316L stainless steels manufactured by additive manufacturing",
+      "volume": "250",
+      "author": "Lin",
+      "year": "2020",
+      "journal-title": "Mater. Chem. Phys."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0150",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.corsci.2019.108337",
+      "article-title": "Hydrogen embrittlement behavior of SUS301L-MT stainless steel laser-arc hybrid welded joint localized zones",
+      "volume": "164",
+      "author": "Fu",
+      "year": "2020",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0155",
+      "doi-asserted-by": "crossref",
+      "first-page": "171",
+      "DOI": "10.1126/science.aaz0122",
+      "article-title": "Observation of hydrogen trapping at dislocations, grain boundaries, and precipitates",
+      "volume": "367",
+      "author": "Chen",
+      "year": "2020",
+      "journal-title": "Science"
+    },
+    {
+      "issue": "46",
+      "key": "10.1016/j.corsci.2021.109695_bib0160",
+      "doi-asserted-by": "crossref",
+      "first-page": "21603",
+      "DOI": "10.1016/j.ijhydene.2018.09.201",
+      "article-title": "Hydrogen embrittlement in different materials: a review",
+      "volume": "43",
+      "author": "Dwivedi",
+      "year": "2018",
+      "journal-title": "Int. J. Hydrogen Energy"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.corsci.2021.109695_bib0165",
+      "doi-asserted-by": "crossref",
+      "first-page": "1085",
+      "DOI": "10.1007/s11663-015-0325-y",
+      "article-title": "Hydrogen embrittlement understood",
+      "volume": "46",
+      "author": "Robertson",
+      "year": "2015",
+      "journal-title": "Metall. Mater. Trans. B"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0170",
+      "doi-asserted-by": "crossref",
+      "first-page": "366",
+      "DOI": "10.1016/j.actamat.2020.09.015",
+      "article-title": "Recrystallization-based grain boundary engineering of 316L stainless steel produced via selective laser melting",
+      "volume": "200",
+      "author": "Gao",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0175",
+      "first-page": "248",
+      "article-title": "Effect of heat treatment variations on the mechanical properties of Inconel 718 selective laser melted specimens",
+      "volume": "21",
+      "author": "Schneider",
+      "year": "2018",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0180",
+      "doi-asserted-by": "crossref",
+      "first-page": "307",
+      "DOI": "10.1016/j.msea.2017.10.002",
+      "article-title": "Effect of heat treatment on microstructure, mechanical and corrosion properties of austenitic stainless steel 316L using arc additive manufacturing",
+      "volume": "715",
+      "author": "Chen",
+      "year": "2018",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "issue": "644",
+      "key": "10.1016/j.corsci.2021.109695_bib0185",
+      "doi-asserted-by": "crossref",
+      "first-page": "171",
+      "DOI": "10.1016/j.msea.2015.07.056",
+      "article-title": "Effects of process time interval and heat treatment on the mechanical and microstructural properties of direct laser deposited 316L stainless steel",
+      "volume": "644",
+      "author": "Yadollahi",
+      "year": "2015",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0190",
+      "doi-asserted-by": "crossref",
+      "first-page": "331",
+      "DOI": "10.1016/j.matdes.2016.10.037",
+      "article-title": "On the limitations of Volumetric Energy Density as a design parameter for selective laser melting",
+      "volume": "113",
+      "author": "Scipioni Bertoli",
+      "year": "2017",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0195",
+      "doi-asserted-by": "crossref",
+      "first-page": "1144",
+      "DOI": "10.1016/j.jallcom.2019.01.213",
+      "article-title": "Laser additive manufacturing of FeCrCoMnNi high-entropy alloy: Effect of heat treatment on microstructure, residual stress and mechanical property",
+      "volume": "785",
+      "author": "Tong",
+      "year": "2019",
+      "journal-title": "J. Alloys. Compd."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0200",
+      "doi-asserted-by": "crossref",
+      "first-page": "106",
+      "DOI": "10.1016/j.scriptamat.2015.10.025",
+      "article-title": "Precipitation in the equiatomic high-entropy alloy CrMnFeCoNi",
+      "volume": "113",
+      "author": "Pickering",
+      "year": "2016",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0205",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.matlet.2016.08.088",
+      "article-title": "Second phase formation in the CoCrFeNiMn high entropy alloy after recrystallization annealing",
+      "volume": "185",
+      "author": "Stepanov",
+      "year": "2016",
+      "journal-title": "Mater. Lett."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0210",
+      "doi-asserted-by": "crossref",
+      "first-page": "40",
+      "DOI": "10.1016/j.actamat.2016.04.005",
+      "article-title": "Decomposition of the single-phase high-entropy alloy CrMnFeCoNi after prolonged anneals at intermediate temperatures",
+      "volume": "112",
+      "author": "Otto",
+      "year": "2016",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0215",
+      "doi-asserted-by": "crossref",
+      "first-page": "108",
+      "DOI": "10.1016/j.ijplas.2016.10.004",
+      "article-title": "Grain interaction mechanisms leading to intragranular orientation spread in tensile deformed bulk grains of interstitial-free steel",
+      "volume": "88",
+      "author": "Winther",
+      "year": "2017",
+      "journal-title": "Int. J. Plast."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0220",
+      "doi-asserted-by": "crossref",
+      "first-page": "301",
+      "DOI": "10.1016/j.actamat.2014.11.038",
+      "article-title": "Deformation-induced orientation spread in individual bulk grains of an interstitial-free steel",
+      "volume": "85",
+      "author": "Oddershede",
+      "year": "2015",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.corsci.2021.109695_bib0225",
+      "doi-asserted-by": "crossref",
+      "first-page": "6970",
+      "DOI": "10.1016/j.ijhydene.2020.11.154",
+      "article-title": "Effect of recrystallization annealing treatment on the hydrogen embrittlement behavior of equimolar CoCrFeMnNi high entropy alloy",
+      "volume": "46",
+      "author": "Fu",
+      "year": "2021",
+      "journal-title": "Int. J. Hydrogen Energy"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0230",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.corsci.2019.108191",
+      "article-title": "Study of hydrogen-induced delayed fracture in high-Mn TWIP/TRIP steels during in situ electrochemical hydrogen-charging: Role of microstructure and strain rate in crack initiation and propagation",
+      "volume": "162",
+      "author": "Fu",
+      "year": "2020",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0235",
+      "doi-asserted-by": "crossref",
+      "first-page": "619",
+      "DOI": "10.1016/j.engfracmech.2018.06.022",
+      "article-title": "Evaluation of fracture toughness test under hydrogenation condition and microstructural aspects using unloading compliance technique",
+      "volume": "199",
+      "author": "Lage",
+      "year": "2018",
+      "journal-title": "Eng. Fract. Mech."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0240",
+      "doi-asserted-by": "crossref",
+      "first-page": "116",
+      "DOI": "10.1016/j.engfracmech.2017.02.028",
+      "article-title": "Influence of hydrogen on plasticity around the crack tip in high strength steels",
+      "volume": "176",
+      "author": "de Assis",
+      "year": "2017",
+      "journal-title": "Eng. Fract. Mech."
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.corsci.2021.109695_bib0245",
+      "doi-asserted-by": "crossref",
+      "first-page": "821",
+      "DOI": "10.1007/BF02644079",
+      "article-title": "Hydrogen transport by dislocations",
+      "volume": "7",
+      "author": "Tien",
+      "year": "1976",
+      "journal-title": "Metall. Trans. A"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0250",
+      "doi-asserted-by": "crossref",
+      "first-page": "365",
+      "DOI": "10.1016/j.actamat.2017.02.059",
+      "article-title": "Hydrogen-assisted failure in Ni-based superalloy 718 studied under in situ hydrogen charging: the role of localized deformation in crack propagation",
+      "volume": "128",
+      "author": "Tarzimoghadam",
+      "year": "2017",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0255",
+      "doi-asserted-by": "crossref",
+      "first-page": "19717",
+      "DOI": "10.1038/srep19717",
+      "article-title": "Printability of alloys for additive manufacturing",
+      "volume": "6",
+      "author": "Mukherjee",
+      "year": "2016",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0260",
+      "doi-asserted-by": "crossref",
+      "first-page": "43",
+      "DOI": "10.1016/j.msea.2018.01.107",
+      "article-title": "Influence of pre-strain on the gaseous hydrogen embrittlement resistance of a high-entropy alloy",
+      "volume": "718",
+      "author": "Zhao",
+      "year": "2018",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0265",
+      "doi-asserted-by": "crossref",
+      "first-page": "181",
+      "DOI": "10.1016/j.actamat.2020.08.024",
+      "article-title": "Hydrogen, as an alloying element, enables a greater strength-ductility balance in an Fe-Cr-Ni-based, stable austenitic stainless steel",
+      "volume": "199",
+      "author": "Ogawa",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.corsci.2021.109695_bib0270",
+      "doi-asserted-by": "crossref",
+      "first-page": "4607",
+      "DOI": "10.1016/j.actamat.2013.04.030",
+      "article-title": "Hydrogen-assisted failure in a twinning-induced plasticity steel studied under in situ hydrogen charging by electron channeling contrast imaging",
+      "volume": "61",
+      "author": "Koyama",
+      "year": "2013",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0275",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.corsci.2019.108186",
+      "article-title": "Pronounced transition of crack initiation and propagation modes in the hydrogen-related failure of a Ni-based superalloy 718 under internal and external hydrogen conditions",
+      "volume": "161",
+      "author": "Ogawa",
+      "year": "2019",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.corsci.2021.109695_bib0280",
+      "doi-asserted-by": "crossref",
+      "first-page": "3680",
+      "DOI": "10.1016/j.actamat.2011.03.002",
+      "article-title": "Interpreting hydrogen-induced fracture surfaces in terms of deformation processes: a new approach",
+      "volume": "59",
+      "author": "Martin",
+      "year": "2011",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.corsci.2021.109695_bib0285",
+      "doi-asserted-by": "crossref",
+      "first-page": "1601",
+      "DOI": "10.1016/j.actamat.2010.11.024",
+      "article-title": "On the formation and nature of quasi-cleavage fracture surfaces in hydrogen embrittled steels",
+      "volume": "59",
+      "author": "Martin",
+      "year": "2011",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0290",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.corsci.2020.108814",
+      "article-title": "Hydrogen-assisted fatigue crack-propagation in a Ni-based superalloy 718, revealed via crack-path crystallography and deformation microstructures",
+      "volume": "174",
+      "author": "Ogawa",
+      "year": "2020",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0295",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ijfatigue.2020.105806",
+      "article-title": "Hydrogen-assisted, intergranular, fatigue crack-growth in ferritic iron: Influences of hydrogen-gas pressure and temperature variation",
+      "volume": "140",
+      "author": "Ogawa",
+      "year": "2020",
+      "journal-title": "Int. J. Fatigue"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0300",
+      "doi-asserted-by": "crossref",
+      "first-page": "686",
+      "DOI": "10.1016/j.actamat.2020.09.031",
+      "article-title": "Atomic-scale investigation of deep hydrogen trapping in NbC/α-Fe semi-coherent interfaces",
+      "volume": "200",
+      "author": "Shi",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0305",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2020.139763",
+      "article-title": "Effects of Ti alloying on resistance to hydrogen embrittlement in (Nb+Mo)-alloyed ultra-high-strength hot-stamping steels",
+      "volume": "791",
+      "author": "Yoo",
+      "year": "2020",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "issue": "26",
+      "key": "10.1016/j.corsci.2021.109695_bib0310",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1002/adma.201903855",
+      "article-title": "Recent advances on high-entropy alloys for 3D printing",
+      "volume": "32",
+      "author": "Han",
+      "year": "2020",
+      "journal-title": "Adv. Mater."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0315",
+      "doi-asserted-by": "crossref",
+      "first-page": "371",
+      "DOI": "10.1016/j.actamat.2016.07.019",
+      "article-title": "Additive manufacturing of metals",
+      "volume": "117",
+      "author": "Herzog",
+      "year": "2016",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "46",
+      "key": "10.1016/j.corsci.2021.109695_bib0320",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1126/sciadv.abb6152",
+      "article-title": "Hydrogen embrittlement through the formation of low-energy dislocation nanostructures in nanoprecipitation-strengthened steels",
+      "volume": "6",
+      "author": "Gong",
+      "year": "2020",
+      "journal-title": "Sci. Adv."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0325",
+      "doi-asserted-by": "crossref",
+      "first-page": "619",
+      "DOI": "10.1016/j.matchar.2018.09.029",
+      "article-title": "A superior combination of strength-ductility in CoCrFeNiMn high-entropy alloy induced by asymmetric rolling and subsequent annealing treatment",
+      "volume": "145",
+      "author": "Han",
+      "year": "2018",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0330",
+      "doi-asserted-by": "crossref",
+      "first-page": "141",
+      "DOI": "10.1016/j.msea.2018.05.054",
+      "article-title": "Microstructure and properties of bulk Al0.5CoCrFeNi high-entropy alloy by cold rolling and subsequent annealing",
+      "volume": "729",
+      "author": "Guo",
+      "year": "2018",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0335",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.corsci.2020.108510",
+      "article-title": "Hydrogen resistance of a 1 GPa strong equiatomic CoCrNi medium entropy alloy",
+      "volume": "167",
+      "author": "Soundararajan",
+      "year": "2020",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0340",
+      "doi-asserted-by": "crossref",
+      "first-page": "734",
+      "DOI": "10.1016/j.actamat.2018.12.014",
+      "article-title": "Enumeration of the hydrogen-enhanced localized plasticity mechanism for hydrogen embrittlement in structural materials",
+      "volume": "165",
+      "author": "Martin",
+      "year": "2019",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.corsci.2021.109695_bib0345",
+      "doi-asserted-by": "crossref",
+      "first-page": "1749",
+      "DOI": "10.1016/S1359-6454(97)00349-2",
+      "article-title": "Hydrogen effects on the interaction between dislocations",
+      "volume": "46",
+      "author": "Ferreira",
+      "year": "1998",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.corsci.2021.109695_bib0350",
+      "doi-asserted-by": "crossref",
+      "first-page": "671",
+      "DOI": "10.1016/S0013-7944(01)00011-X",
+      "article-title": "The effect of hydrogen on dislocation dynamics",
+      "volume": "68",
+      "author": "Robertson",
+      "year": "2001",
+      "journal-title": "Eng. Fract. Mech."
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0355",
+      "series-title": "Influence of Hydrogen on the Stacking-Fault Energy of an Austenitic Stainless Steel",
+      "first-page": "93",
+      "author": "Ferreira",
+      "year": "1996"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0360",
+      "doi-asserted-by": "crossref",
+      "first-page": "76",
+      "DOI": "10.1016/j.scriptamat.2019.04.025",
+      "article-title": "Influences of hydrogen charging method on the hydrogen distribution and nanomechanical properties of face-centered cubic high-entropy alloy: a comparative study",
+      "volume": "168",
+      "author": "Zhao",
+      "year": "2019",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "issue": "22",
+      "key": "10.1016/j.corsci.2021.109695_bib0365",
+      "doi-asserted-by": "crossref",
+      "first-page": "6651",
+      "DOI": "10.1016/j.electacta.2010.06.007",
+      "article-title": "Effect of Al content on the corrosion behavior of Mg–Al alloys in aqueous solutions of different pH",
+      "volume": "55",
+      "author": "Abady",
+      "year": "2010",
+      "journal-title": "Electrochim. Acta"
+    },
+    {
+      "issue": "44",
+      "key": "10.1016/j.corsci.2021.109695_bib0370",
+      "doi-asserted-by": "crossref",
+      "first-page": "27438",
+      "DOI": "10.1016/j.ijhydene.2017.08.212",
+      "article-title": "Diffusion coefficient of hydrogen interstitial atom in α-Fe, γ-Fe and ε-Fe crystals by first-principle calculations",
+      "volume": "42",
+      "author": "He",
+      "year": "2017",
+      "journal-title": "Int. J. Hydrogen Energy"
+    },
+    {
+      "key": "10.1016/j.corsci.2021.109695_bib0375",
+      "doi-asserted-by": "crossref",
+      "first-page": "15355",
+      "DOI": "10.1016/j.jallcom.2019.153555",
+      "article-title": "First-principles study of the insertion and diffusion of interstitial atoms (H, C, N and O) in nickel",
+      "volume": "822",
+      "author": "David",
+      "year": "2020",
+      "journal-title": "J. Alloys. Compd."
+    }
+  ],
+  "container-title": [
+    "Corrosion Science"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0010938X21004613?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0010938X21004613?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        11,
+        2
+      ]
+    ],
+    "date-time": "2025-11-02T22:07:03Z",
+    "timestamp": 1762121223000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0010938X21004613"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2021,
+        9
+      ]
+    ]
+  },
+  "references-count": 75,
+  "alternative-id": [
+    "S0010938X21004613"
+  ],
+  "URL": "https://doi.org/10.1016/j.corsci.2021.109695",
+  "relation": {},
+  "ISSN": [
+    "0010-938X"
+  ],
+  "issn-type": [
+    {
+      "value": "0010-938X",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2021,
+        9
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Improving the hydrogen embrittlement resistance of a selective laser melted high-entropy alloy via modifying the cellular structures",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Corrosion Science",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.corsci.2021.109695",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2021 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "109695"
+}

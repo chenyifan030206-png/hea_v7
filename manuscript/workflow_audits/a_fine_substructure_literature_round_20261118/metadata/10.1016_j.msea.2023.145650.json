@@ -1,0 +1,1023 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        29
+      ]
+    ],
+    "date-time": "2026-10-29T23:45:08Z",
+    "timestamp": 1793317508630,
+    "version": "4.5.0"
+  },
+  "reference-count": 58,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2023-10-01T00:00:00Z",
+        "timestamp": 1696118400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2023-10-01T00:00:00Z",
+        "timestamp": 1696118400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            5
+          ]
+        ],
+        "date-time": "2025-09-05T00:00:00Z",
+        "timestamp": 1757030400000
+      },
+      "content-version": "am",
+      "delay-in-days": 705,
+      "URL": "http://www.elsevier.com/open-access/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2023-10-01T00:00:00Z",
+        "timestamp": 1696118400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2023-10-01T00:00:00Z",
+        "timestamp": 1696118400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2023-10-01T00:00:00Z",
+        "timestamp": 1696118400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2023-10-01T00:00:00Z",
+        "timestamp": 1696118400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            10,
+            1
+          ]
+        ],
+        "date-time": "2023-10-01T00:00:00Z",
+        "timestamp": 1696118400000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Materials Science and Engineering: A"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2023,
+        10
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.msea.2023.145650",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2023,
+        9,
+        1
+      ]
+    ],
+    "date-time": "2023-09-01T03:21:00Z",
+    "timestamp": 1693538460000
+  },
+  "page": "145650",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 46,
+  "special_numbering": "C",
+  "title": [
+    "Exceptional thermal stability of additively manufactured CoCrFeMnNi high-entropy alloy with cellular dislocation structures"
+  ],
+  "prefix": "10.1016",
+  "volume": "885",
+  "author": [
+    {
+      "given": "Yanfang",
+      "family": "Liu",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jie",
+      "family": "Ren",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jian",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-9826-0019",
+      "authenticated-orcid": false,
+      "given": "Yang",
+      "family": "Cao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Wei",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-6234-6096",
+      "authenticated-orcid": false,
+      "given": "Tianyi",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Yuntian",
+      "family": "Zhu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-2048-1107",
+      "authenticated-orcid": false,
+      "given": "Wen",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "issue": "1",
+      "key": "10.1016/j.msea.2023.145650_bib1",
+      "doi-asserted-by": "crossref",
+      "first-page": "63",
+      "DOI": "10.1038/nmat5021",
+      "article-title": "Additively manufactured hierarchical stainless steels with high strength and ductility",
+      "volume": "17",
+      "author": "Wang",
+      "year": "2018",
+      "journal-title": "Nat. Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib2",
+      "doi-asserted-by": "crossref",
+      "first-page": "20",
+      "DOI": "10.1016/j.scriptamat.2018.05.015",
+      "article-title": "Hierarchical microstructure and strengthening mechanisms of a CoCrFeNiMn high entropy alloy additively manufactured by selective laser melting",
+      "volume": "154",
+      "author": "Zhu",
+      "year": "2018",
+      "journal-title": "Scripta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib3",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2020.11.018",
+      "article-title": "New insights on cellular structures strengthening mechanisms and thermal stability of an austenitic stainless steel fabricated by laser powder-bed-fusion",
+      "volume": "203",
+      "author": "Voisin",
+      "year": "2021",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib4",
+      "doi-asserted-by": "crossref",
+      "first-page": "609",
+      "DOI": "10.1016/j.actamat.2020.07.006",
+      "article-title": "Effect of cyclic rapid thermal loadings on the microstructural evolution of a CrMnFeCoNi high-entropy alloy manufactured by selective laser melting",
+      "volume": "196",
+      "author": "Wang",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.msea.2023.145650_bib5",
+      "doi-asserted-by": "crossref",
+      "first-page": "4338",
+      "DOI": "10.1038/s41467-019-12265-8",
+      "article-title": "Microscale residual stresses in additively manufactured stainless steel",
+      "volume": "10",
+      "author": "Chen",
+      "year": "2019",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib6",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2023.118884",
+      "article-title": "Microstructure and mechanical behavior of additively manufactured CoCrFeMnNi high-entropy alloys: laser directed energy deposition versus powder bed fusion*",
+      "volume": "250",
+      "author": "Liu",
+      "year": "2023",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib7",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.mser.2018.06.001",
+      "article-title": "Structural evolutions of metallic materials processed by severe plastic deformation",
+      "volume": "133",
+      "author": "Cao",
+      "year": "2018",
+      "journal-title": "Mater. Sci. Eng. R"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib8",
+      "doi-asserted-by": "crossref",
+      "first-page": "79",
+      "DOI": "10.1016/j.mattod.2021.06.002",
+      "article-title": "Enhanced strengthening and hardening via self-stabilized dislocation network in additively manufactured metals",
+      "volume": "50",
+      "author": "Li",
+      "year": "2021",
+      "journal-title": "Mater. Today"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.msea.2023.145650_bib9",
+      "doi-asserted-by": "crossref",
+      "first-page": "354",
+      "DOI": "10.1016/j.mattod.2017.11.004",
+      "article-title": "Dislocation network in additive manufactured steel breaks strength–ductility trade-off",
+      "volume": "21",
+      "author": "Liu",
+      "year": "2018",
+      "journal-title": "Mater. Today"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib10",
+      "doi-asserted-by": "crossref",
+      "first-page": "62",
+      "DOI": "10.1038/s41586-022-04914-8",
+      "article-title": "Strong yet ductile nanolamellar high-entropy alloys by additive manufacturing",
+      "volume": "608",
+      "author": "Ren",
+      "year": "2022",
+      "journal-title": "Nature"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib11",
+      "doi-asserted-by": "crossref",
+      "first-page": "116",
+      "DOI": "10.1016/j.msea.2016.03.088",
+      "article-title": "Effect of heat treatment on AlSi10Mg alloy fabricated by selective laser melting: microstructure evolution, mechanical properties and fracture mechanism",
+      "volume": "663",
+      "author": "Li",
+      "year": "2016",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib12",
+      "doi-asserted-by": "crossref",
+      "first-page": "113",
+      "DOI": "10.1016/j.scriptamat.2017.10.021",
+      "article-title": "Columnar to equiaxed transition in Al-Mg(-Sc)-Zr alloys produced by selective laser melting",
+      "volume": "145",
+      "author": "Yang",
+      "year": "2018",
+      "journal-title": "Scripta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib13",
+      "doi-asserted-by": "crossref",
+      "first-page": "334",
+      "DOI": "10.1016/j.matdes.2016.07.009",
+      "article-title": "The influence of processing parameters on aluminium alloy A357 manufactured by Selective Laser Melting",
+      "volume": "109",
+      "author": "Rao",
+      "year": "2016",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.msea.2023.145650_bib14",
+      "doi-asserted-by": "crossref",
+      "first-page": "4063",
+      "DOI": "10.1038/s41467-018-06600-8",
+      "article-title": "High-content ductile coherent nanoprecipitates achieve ultrastrong high-entropy alloys",
+      "volume": "9",
+      "author": "Liang",
+      "year": "2018",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "issue": "6201",
+      "key": "10.1016/j.msea.2023.145650_bib15",
+      "doi-asserted-by": "crossref",
+      "first-page": "1153",
+      "DOI": "10.1126/science.1254581",
+      "article-title": "A fracture-resistant high-entropy alloy for cryogenic applications",
+      "volume": "345",
+      "author": "Gludovatz",
+      "year": "2014",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib16",
+      "doi-asserted-by": "crossref",
+      "first-page": "116982",
+      "DOI": "10.1016/j.actamat.2021.116982",
+      "article-title": "Mechanical properties and deformation mechanisms of a Ni2Co1Fe1V0.5Mo0.2 medium-entropy alloy at elevated temperatures",
+      "volume": "213",
+      "author": "Jiang",
+      "year": "2021",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.msea.2023.145650_bib17",
+      "doi-asserted-by": "crossref",
+      "first-page": "4870",
+      "DOI": "10.1038/s41467-022-32620-6",
+      "article-title": "Achieving thermally stable nanoparticles in chemically complex alloys via controllable sluggish lattice diffusion",
+      "volume": "13",
+      "author": "Xiao",
+      "year": "2022",
+      "journal-title": "Nat. Commun."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.msea.2023.145650_bib18",
+      "doi-asserted-by": "crossref",
+      "first-page": "4",
+      "DOI": "10.20517/jmi.2022.41",
+      "article-title": "A review on high-throughput development of high-entropy alloys by combinatorial methods",
+      "volume": "3",
+      "author": "Shahryar",
+      "year": "2023",
+      "journal-title": "J. Mater. Inform."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib19",
+      "doi-asserted-by": "crossref",
+      "first-page": "294",
+      "DOI": "10.1016/j.msea.2016.08.118",
+      "article-title": "Effect of annealing on mechanical properties of a nanocrystalline CoCrFeNiMn high-entropy alloy processed by high-pressure torsion",
+      "volume": "676",
+      "author": "Shahmir",
+      "year": "2016",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib20",
+      "doi-asserted-by": "crossref",
+      "first-page": "139027",
+      "DOI": "10.1016/j.msea.2020.139027",
+      "article-title": "Tunable mechanical property and strain hardening behavior of a single-phase CoFeNi2V0.5Mo0.2 high entropy alloy",
+      "volume": "776",
+      "author": "Jiang",
+      "year": "2020",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.msea.2023.145650_bib21",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1126/sciadv.aay0639",
+      "article-title": "Grain boundary decohesion by nanoclustering Ni and Cr separately in CrMnFeCoNi high-entropy alloys",
+      "volume": "5",
+      "author": "Ming",
+      "year": "2019",
+      "journal-title": "Sci. Adv."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib22",
+      "article-title": "About metastable cellular structure in additively manufactured austenitic stainless steels",
+      "volume": "38",
+      "author": "Kong",
+      "year": "2021",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib23",
+      "doi-asserted-by": "crossref",
+      "first-page": "213",
+      "DOI": "10.1016/j.msea.2003.10.257",
+      "article-title": "Microstructural development in equiatomic multicomponent alloys",
+      "volume": "375–377",
+      "author": "Cantor",
+      "year": "2004",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib24",
+      "doi-asserted-by": "crossref",
+      "first-page": "152",
+      "DOI": "10.1016/j.actamat.2016.07.038",
+      "article-title": "Microstructure evolution and critical stress for twinning in the CrMnFeCoNi high-entropy alloy",
+      "volume": "118",
+      "author": "Laplanche",
+      "year": "2016",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.msea.2023.145650_bib25",
+      "doi-asserted-by": "crossref",
+      "first-page": "1029",
+      "DOI": "10.3390/met9101029",
+      "article-title": "Corrosion behavior of selectively laser melted CoCrFeMnNi high entropy alloy",
+      "volume": "9",
+      "author": "Ren",
+      "year": "2019",
+      "journal-title": "Metals"
+    },
+    {
+      "issue": "22",
+      "key": "10.1016/j.msea.2023.145650_bib26",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1063/5.0132137",
+      "article-title": "Formation of printing defects and their effects on mechanical properties of additively manufactured metal alloys",
+      "volume": "132",
+      "author": "Mooraj",
+      "year": "2022",
+      "journal-title": "J. Appl. Phys."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib27",
+      "doi-asserted-by": "crossref",
+      "first-page": "178",
+      "DOI": "10.1016/j.ijplas.2019.07.017",
+      "article-title": "Simultaneously enhancing strength and ductility of a high-entropy alloy via gradient hierarchical microstructures",
+      "volume": "123",
+      "author": "Hasan",
+      "year": "2019",
+      "journal-title": "Int. J. Plast."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib28",
+      "doi-asserted-by": "crossref",
+      "first-page": "680",
+      "DOI": "10.1016/j.jallcom.2019.07.106",
+      "article-title": "Selective laser melted equiatomic CoCrFeMnNi high-entropy alloy: microstructure, anisotropic mechanical response, and multiple strengthening mechanism",
+      "volume": "805",
+      "author": "Kim",
+      "year": "2019",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib29",
+      "doi-asserted-by": "crossref",
+      "first-page": "376",
+      "DOI": "10.1016/j.jmrt.2021.02.100",
+      "article-title": "Effects of nanostructural hierarchy on the hardness and thermal stability of an austenitic stainless steel",
+      "volume": "12",
+      "author": "Jiang",
+      "year": "2021",
+      "journal-title": "J. Mater. Res. Technol."
+    },
+    {
+      "issue": "5771",
+      "key": "10.1016/j.msea.2023.145650_bib30",
+      "doi-asserted-by": "crossref",
+      "first-page": "249",
+      "DOI": "10.1126/science.1124268",
+      "article-title": "Hardening by annealing and softening by deformation in nanostructured metals",
+      "volume": "312",
+      "author": "Huang",
+      "year": "2006",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib31",
+      "doi-asserted-by": "crossref",
+      "first-page": "39",
+      "DOI": "10.1016/j.intermet.2014.05.014",
+      "article-title": "Microstructural evolution after thermomechanical processing in an equiatomic, single-phase CoCrFeMnNi high-entropy alloy with special focus on twin boundaries",
+      "volume": "54",
+      "author": "Otto",
+      "year": "2014",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib32",
+      "doi-asserted-by": "crossref",
+      "first-page": "411",
+      "DOI": "10.1016/j.msea.2017.08.083",
+      "article-title": "Microstructure and properties of a CoCrFeNiMn high-entropy alloy processed by equal-channel angular pressing",
+      "volume": "705",
+      "author": "Shahmir",
+      "year": "2017",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib33",
+      "doi-asserted-by": "crossref",
+      "first-page": "345",
+      "DOI": "10.1016/j.scriptamat.2018.11.042",
+      "article-title": "Annealing-induced abnormal hardening in a cold rolled CrMnFeCoNi high entropy alloy",
+      "volume": "162",
+      "author": "Gu",
+      "year": "2019",
+      "journal-title": "Scripta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib34",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2022.143399",
+      "article-title": "High thermal stability of nanocrystalline FeNi2CoMo0.2V0.5 high-entropy alloy by twin boundary and sluggish diffusion",
+      "volume": "848",
+      "author": "Liang",
+      "year": "2022",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.msea.2023.145650_bib35",
+      "doi-asserted-by": "crossref",
+      "first-page": "22",
+      "DOI": "10.1016/0001-6160(53)90006-6",
+      "article-title": "X-ray line broadening from filed aluminium and wolfram",
+      "volume": "1",
+      "author": "Williamson",
+      "year": "1953",
+      "journal-title": "Acta Metall."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib36",
+      "doi-asserted-by": "crossref",
+      "first-page": "208",
+      "DOI": "10.1016/j.msea.2015.05.003",
+      "article-title": "An improved X-ray diffraction analysis method to characterize dislocation density in lath martensitic structures",
+      "volume": "639",
+      "author": "HajyAkbary",
+      "year": "2015",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib37",
+      "doi-asserted-by": "crossref",
+      "first-page": "21",
+      "DOI": "10.1016/j.scriptamat.2020.07.004",
+      "article-title": "Extremely high dislocation density and deformation pathway of CrMnFeCoNi high entropy alloy at ultralow temperature",
+      "volume": "188",
+      "author": "Naeem",
+      "year": "2020",
+      "journal-title": "Scripta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib38",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.intermet.2019.106486",
+      "article-title": "High-cycle fatigue and tensile deformation behaviors of coarse-grained equiatomic CoCrFeMnNi high entropy alloy and unexpected hardening behavior during cyclic loading",
+      "volume": "111",
+      "author": "Kim",
+      "year": "2019",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib39",
+      "series-title": "Recrystallization and Related Annealing Phenomena",
+      "first-page": "169",
+      "article-title": "Chapter 6 - recovery after deformation",
+      "author": "Humphreys",
+      "year": "2004"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib40",
+      "doi-asserted-by": "crossref",
+      "first-page": "40",
+      "DOI": "10.1016/j.actamat.2016.04.005",
+      "article-title": "Decomposition of the single-phase high-entropy alloy CrMnFeCoNi after prolonged anneals at intermediate temperatures",
+      "volume": "112",
+      "author": "Otto",
+      "year": "2016",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib41",
+      "doi-asserted-by": "crossref",
+      "first-page": "282",
+      "DOI": "10.1016/j.msea.2019.03.088",
+      "article-title": "Static recrystallization and grain growth behaviour of Al0.3CoCrFeNi high entropy alloy",
+      "volume": "754",
+      "author": "Annasamy",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib42",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2019.138056",
+      "article-title": "Additive manufacturing of fine-grained and dislocation-populated CrMnFeCoNi high entropy alloy by laser engineered net shaping",
+      "volume": "761",
+      "author": "Guan",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib43",
+      "doi-asserted-by": "crossref",
+      "first-page": "304",
+      "DOI": "10.1016/j.actamat.2020.05.009",
+      "article-title": "Grain boundary diffusion in CoCrFeMnNi high entropy alloy: kinetic hints towards a phase decomposition",
+      "volume": "195",
+      "author": "Glienke",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib44",
+      "series-title": "Recrystallization and Related Annealing Phenomena",
+      "author": "Humphreys",
+      "year": "2012"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.msea.2023.145650_bib45",
+      "doi-asserted-by": "crossref",
+      "first-page": "74",
+      "DOI": "10.1016/j.msea.2008.02.048",
+      "article-title": "Stored energy, vacancies and thermal stability of ultra-fine grained copper",
+      "volume": "492",
+      "author": "Cao",
+      "year": "2008",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.msea.2023.145650_bib46",
+      "doi-asserted-by": "crossref",
+      "first-page": "2371",
+      "DOI": "10.1007/s11661-005-0109-0",
+      "article-title": "Stored energy, microstructure, and flow stress of deformed metals",
+      "volume": "36",
+      "author": "Godfrey",
+      "year": "2005",
+      "journal-title": "Metall. Mater. Trans. A"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib47",
+      "series-title": "Recrystallization and Related Annealing Phenomena",
+      "first-page": "91",
+      "article-title": "Chapter 4 - the structure and energy of grain boundaries",
+      "author": "Humphreys",
+      "year": "2004"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib48",
+      "series-title": "Recrystallization and Related Annealing Phenomena",
+      "first-page": "11",
+      "article-title": "Chapter 2 - the deformed state",
+      "author": "Humphreys",
+      "year": "2004"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.msea.2023.145650_bib49",
+      "doi-asserted-by": "crossref",
+      "first-page": "1698",
+      "DOI": "10.1016/j.actamat.2009.11.012",
+      "article-title": "Thermal behavior of Ni (99.967% and 99.5% purity) deformed to an ultra-high strain by high pressure torsion",
+      "volume": "58",
+      "author": "Zhang",
+      "year": "2010",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib50",
+      "series-title": "Recrystallization and Related Annealing Phenomena",
+      "first-page": "215",
+      "article-title": "Chapter 7 - recrystallization of single-phase alloys",
+      "author": "Humphreys",
+      "year": "2004"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib51",
+      "doi-asserted-by": "crossref",
+      "first-page": "211",
+      "DOI": "10.1016/j.actamat.2017.12.052",
+      "article-title": "Bulk tracer diffusion in CoCrFeNi and CoCrFeMnNi high entropy alloys",
+      "volume": "146",
+      "author": "Vaidya",
+      "year": "2018",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.msea.2023.145650_bib52",
+      "doi-asserted-by": "crossref",
+      "first-page": "3229",
+      "DOI": "10.1016/j.actamat.2011.01.063",
+      "article-title": "Recrystallization kinetics and microstructure evolution during annealing of a cold-rolled Fe–Mn–C alloy",
+      "volume": "59",
+      "author": "Lü",
+      "year": "2011",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib53",
+      "doi-asserted-by": "crossref",
+      "first-page": "153",
+      "DOI": "10.4028/www.scientific.net/AMR.89-91.153",
+      "article-title": "Kinetics of recrystallization and grain growth of cold rolled TWIP steel",
+      "volume": "89",
+      "author": "Cuevas",
+      "year": "2010",
+      "journal-title": "Adv. Mater. Res."
+    },
+    {
+      "issue": "13",
+      "key": "10.1016/j.msea.2023.145650_bib54",
+      "doi-asserted-by": "crossref",
+      "first-page": "4887",
+      "DOI": "10.1016/j.actamat.2013.04.058",
+      "article-title": "Sluggish diffusion in Co–Cr–Fe–Mn–Ni high-entropy alloys",
+      "volume": "61",
+      "author": "Tsai",
+      "year": "2013",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib55",
+      "series-title": "Physical Metallurgy",
+      "first-page": "2291",
+      "article-title": "23 - recovery and recrystallization: phenomena, physics, models, simulation",
+      "author": "Raabe",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib56",
+      "doi-asserted-by": "crossref",
+      "first-page": "228",
+      "DOI": "10.1016/j.msea.2019.01.112",
+      "article-title": "Effect of second phase particles on mechanical properties and grain growth in a CoCrFeMnNi high entropy alloy",
+      "volume": "748",
+      "author": "Klimova",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "issue": "1–2",
+      "key": "10.1016/j.msea.2023.145650_bib57",
+      "doi-asserted-by": "crossref",
+      "first-page": "74",
+      "DOI": "10.1016/j.msea.2008.02.048",
+      "article-title": "Stored energy, vacancies and thermal stability of ultra-fine grained copper",
+      "volume": "492",
+      "author": "Cao",
+      "year": "2008",
+      "journal-title": "Mater. Sci. Eng., A"
+    },
+    {
+      "key": "10.1016/j.msea.2023.145650_bib58",
+      "doi-asserted-by": "crossref",
+      "first-page": "337",
+      "DOI": "10.1016/j.actamat.2016.04.045",
+      "article-title": "Combining gradient structure and TRIP effect to produce austenite stainless steel with high strength and ductility",
+      "volume": "112",
+      "author": "Wu",
+      "year": "2016",
+      "journal-title": "Acta Mater."
+    }
+  ],
+  "container-title": [
+    "Materials Science and Engineering: A"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0921509323010742?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0921509323010742?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        13
+      ]
+    ],
+    "date-time": "2025-10-13T00:39:33Z",
+    "timestamp": 1760315973000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0921509323010742"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        10
+      ]
+    ]
+  },
+  "references-count": 58,
+  "alternative-id": [
+    "S0921509323010742"
+  ],
+  "URL": "https://doi.org/10.1016/j.msea.2023.145650",
+  "relation": {},
+  "ISSN": [
+    "0921-5093"
+  ],
+  "issn-type": [
+    {
+      "value": "0921-5093",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        10
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Exceptional thermal stability of additively manufactured CoCrFeMnNi high-entropy alloy with cellular dislocation structures",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Materials Science and Engineering: A",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.msea.2023.145650",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2023 Elsevier B.V. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "145650"
+}

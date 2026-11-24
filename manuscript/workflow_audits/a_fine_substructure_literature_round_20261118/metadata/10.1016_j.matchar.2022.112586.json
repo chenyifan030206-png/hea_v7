@@ -1,0 +1,743 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        8
+      ]
+    ],
+    "date-time": "2026-11-08T11:47:16Z",
+    "timestamp": 1794138436278,
+    "version": "4.8.0"
+  },
+  "reference-count": 39,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            1
+          ]
+        ],
+        "date-time": "2023-02-01T00:00:00Z",
+        "timestamp": 1675209600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Materials Characterization"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2023,
+        2
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.matchar.2022.112586",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2022,
+        12,
+        12
+      ]
+    ],
+    "date-time": "2022-12-12T11:23:28Z",
+    "timestamp": 1670844208000
+  },
+  "page": "112586",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 29,
+  "special_numbering": "C",
+  "title": [
+    "On the origin and evolution of cellular structures in CoCrFeMnNi high entropy alloy fabricated by laser powder bed fusion"
+  ],
+  "prefix": "10.1016",
+  "volume": "196",
+  "author": [
+    {
+      "given": "Chengcheng",
+      "family": "Zhang",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kai",
+      "family": "Feng",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hiroyuki",
+      "family": "Kokawa",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Zhuguo",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "issue": "1",
+      "key": "10.1016/j.matchar.2022.112586_bb0005",
+      "doi-asserted-by": "crossref",
+      "first-page": "63",
+      "DOI": "10.1038/nmat5021",
+      "article-title": "Additively manufactured hierarchical stainless steels with high strength and ductility",
+      "volume": "17",
+      "author": "Wang",
+      "year": "2018",
+      "journal-title": "Nat. Mater."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.matchar.2022.112586_bb0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "354",
+      "DOI": "10.1016/j.mattod.2017.11.004",
+      "article-title": "Dislocation network in additive manufactured steel breaks strength–ductility trade-off",
+      "volume": "21",
+      "author": "Liu",
+      "year": "2018",
+      "journal-title": "Mater. Today"
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "20",
+      "DOI": "10.1016/j.scriptamat.2018.05.015",
+      "article-title": "Hierarchical microstructure and strengthening mechanisms of a CoCrFeNiMn high entropy alloy additively manufactured by selective laser melting",
+      "volume": "154",
+      "author": "Zhu",
+      "year": "2018",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0020",
+      "article-title": "Hybrid metal additive manufacturing: a state–of–the-art review",
+      "volume": "2",
+      "author": "Pragana",
+      "year": "2021",
+      "journal-title": "Adv. Ind. Manuf. Eng."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "77",
+      "DOI": "10.1016/j.matpr.2022.02.137",
+      "article-title": "Prospects of producing aluminum parts by wire arc additive manufacturing (WAAM)",
+      "volume": "62",
+      "author": "Çam",
+      "year": "2022",
+      "journal-title": "Mater. Today Proc."
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.matchar.2022.112586_bb0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "1917",
+      "DOI": "10.1007/s11665-014-0958-z",
+      "article-title": "Metal additive manufacturing: a review",
+      "volume": "23",
+      "author": "Frazier",
+      "year": "2014",
+      "journal-title": "J. Mater. Eng. Perform."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "112",
+      "DOI": "10.1016/j.pmatsci.2017.10.001",
+      "article-title": "Additive manufacturing of metallic components – process, structure and properties",
+      "volume": "92",
+      "author": "DebRoy",
+      "year": "2018",
+      "journal-title": "Prog. Mater. Sci."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0040",
+      "article-title": "A review of mechanical properties of additively manufactured Inconel 718",
+      "volume": "30",
+      "author": "Hosseini",
+      "year": "2019",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.matchar.2022.112586_bb0045",
+      "doi-asserted-by": "crossref",
+      "first-page": "3443",
+      "DOI": "10.1007/s11837-019-03715-1",
+      "article-title": "Selective laser melting of Al0.3CoCrFeNi high-entropy alloy: printability, microstructure, and mechanical properties",
+      "volume": "71",
+      "author": "Peyrouzet",
+      "year": "2019",
+      "journal-title": "JOM"
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0050",
+      "article-title": "About metastable cellular structure in additively manufactured austenitic stainless steels",
+      "volume": "38",
+      "author": "Kong",
+      "year": "2021",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0055",
+      "doi-asserted-by": "crossref",
+      "first-page": "245",
+      "DOI": "10.1016/j.scriptamat.2019.11.036",
+      "article-title": "Evolution of cellular dislocation structures and defects in additively manufactured austenitic stainless steel under ion irradiation",
+      "volume": "178",
+      "author": "Li",
+      "year": "2020",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "issue": "7",
+      "key": "10.1016/j.matchar.2022.112586_bb0060",
+      "doi-asserted-by": "crossref",
+      "first-page": "290",
+      "DOI": "10.1080/21663831.2019.1604442",
+      "article-title": "Response of solidification cellular structures in additively manufactured 316 stainless steel to heavy ion irradiation: anin situstudy",
+      "volume": "7",
+      "author": "Shang",
+      "year": "2019",
+      "journal-title": "Mater. Res. Lett."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0065",
+      "doi-asserted-by": "crossref",
+      "first-page": "87",
+      "DOI": "10.1016/j.scriptamat.2016.11.020",
+      "article-title": "Hydrogen embrittlement of 3-D printing manufactured austenitic stainless steel part for hydrogen service",
+      "volume": "130",
+      "author": "Baek",
+      "year": "2017",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.matchar.2022.112586_bb0070",
+      "doi-asserted-by": "crossref",
+      "first-page": "283",
+      "DOI": "10.1080/21663831.2020.1751739",
+      "article-title": "The origin of high-density dislocations in additively manufactured metals",
+      "volume": "8",
+      "author": "Wang",
+      "year": "2020",
+      "journal-title": "Mater. Res. Lett."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0075",
+      "article-title": "Intrinsic strain aging, Σ3 boundaries, and origins of cellular substructure in additively manufactured 316L",
+      "volume": "29",
+      "author": "Birnbaum",
+      "year": "2019",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0080",
+      "doi-asserted-by": "crossref",
+      "first-page": "19",
+      "DOI": "10.1016/j.actamat.2020.07.063",
+      "article-title": "Origin of dislocation structures in an additively manufactured austenitic stainless steel 316L",
+      "volume": "199",
+      "author": "Bertsch",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0085",
+      "doi-asserted-by": "crossref",
+      "first-page": "609",
+      "DOI": "10.1016/j.actamat.2020.07.006",
+      "article-title": "Effect of cyclic rapid thermal loadings on the microstructural evolution of a CrMnFeCoNi high-entropy alloy manufactured by selective laser melting",
+      "volume": "196",
+      "author": "Wang",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0090",
+      "doi-asserted-by": "crossref",
+      "first-page": "22",
+      "DOI": "10.1016/j.matlet.2018.04.052",
+      "article-title": "Printability and microstructure of the CoCrFeMnNi high-entropy alloy fabricated by laser powder bed fusion",
+      "volume": "224",
+      "author": "Piglione",
+      "year": "2018",
+      "journal-title": "Mater. Lett."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0095",
+      "doi-asserted-by": "crossref",
+      "first-page": "125",
+      "DOI": "10.1016/j.jallcom.2018.02.298",
+      "article-title": "Selective laser melting of an equiatomic CoCrFeMnNi high-entropy alloy: Processability, non-equilibrium microstructure and mechanical property",
+      "volume": "746",
+      "author": "Li",
+      "year": "2018",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0100",
+      "first-page": "204",
+      "article-title": "Selective laser melting of typical metallic materials: An effective process prediction model developed by energy absorption and consumption analysis",
+      "volume": "25",
+      "author": "Zhou",
+      "year": "2019",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0105",
+      "doi-asserted-by": "crossref",
+      "first-page": "148",
+      "DOI": "10.1016/j.msea.2018.10.083",
+      "article-title": "Role of melt pool boundary condition in determining the mechanical properties of selective laser melting AlSi10Mg alloy",
+      "volume": "740-741",
+      "author": "Xiong",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0110",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2021.141545",
+      "article-title": "Additively manufactured high strength and ductility CrCoNi medium entropy alloy with hierarchical microstructure",
+      "volume": "820",
+      "author": "Han",
+      "year": "2021",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.matchar.2022.112586_bb0115",
+      "doi-asserted-by": "crossref",
+      "first-page": "242",
+      "DOI": "10.1016/j.jmst.2018.09.002",
+      "article-title": "Progress in additive manufacturing on new materials: a review",
+      "volume": "35",
+      "author": "Li",
+      "year": "2019",
+      "journal-title": "J. Mater. Sci. Technol."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0120",
+      "doi-asserted-by": "crossref",
+      "first-page": "46",
+      "DOI": "10.1016/j.mtnano.2018.12.002",
+      "article-title": "Ultrahigh cryogenic strength and exceptional ductility in ultrafine-grained CoCrFeMnNi high-entropy alloy with fully recrystallized structure",
+      "volume": "4",
+      "author": "Sun",
+      "year": "2018",
+      "journal-title": "Mater. Today Nano"
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0125",
+      "doi-asserted-by": "crossref",
+      "first-page": "424",
+      "DOI": "10.1016/j.actamat.2018.03.040",
+      "article-title": "Adiabatic shear localization in the CrMnFeCoNi high-entropy alloy",
+      "volume": "151",
+      "author": "Li",
+      "year": "2018",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0130",
+      "doi-asserted-by": "crossref",
+      "first-page": "65",
+      "DOI": "10.1016/j.scriptamat.2016.03.030",
+      "article-title": "Effects of compositional complexity on the ion-irradiation induced swelling and hardening in Ni-containing equiatomic alloys",
+      "volume": "119",
+      "author": "Jin",
+      "year": "2016",
+      "journal-title": "Scr. Mater."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0135",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2022.143920",
+      "article-title": "Correlation between microstructural heterogeneity and anisotropy of mechanical properties of laser powder bed fused CoCrFeMnNi high entropy alloy",
+      "volume": "855",
+      "author": "Zhang",
+      "year": "2022",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0140",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2020.139672",
+      "article-title": "Cracking mechanism and mechanical properties of selective laser melted CoCrFeMnNi high entropy alloy using different scanning strategies",
+      "volume": "789",
+      "author": "Zhang",
+      "year": "2020",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0145",
+      "doi-asserted-by": "crossref",
+      "first-page": "297",
+      "DOI": "10.1016/j.actamat.2019.05.036",
+      "article-title": "On the measurement of dislocations and dislocation substructures using EBSD and HRSD techniques",
+      "volume": "175",
+      "author": "Muránsky",
+      "year": "2019",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0150",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.matlet.2020.128524",
+      "article-title": "Cellular size dependence on the strength of additively manufactured austenitic stainless steel",
+      "volume": "279",
+      "author": "Kong",
+      "year": "2020",
+      "journal-title": "Mater. Lett."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.matchar.2022.112586_bb0155",
+      "doi-asserted-by": "crossref",
+      "first-page": "606",
+      "DOI": "10.1016/j.jmatprotec.2012.11.014",
+      "article-title": "Energy input effect on morphology and microstructure of selective laser melting single track from metallic powder",
+      "volume": "213",
+      "author": "Yadroitsev",
+      "year": "2013",
+      "journal-title": "J. Mater. Process. Technol."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0160",
+      "doi-asserted-by": "crossref",
+      "first-page": "291",
+      "DOI": "10.1016/j.matdes.2016.03.111",
+      "article-title": "Investigation of crystal growth mechanism during selective laser melting and mechanical property characterization of 316L stainless steel parts",
+      "volume": "100",
+      "author": "Wang",
+      "year": "2016",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0165",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.actamat.2019.10.044",
+      "article-title": "The significance of spatial length scales and solute segregation in strengthening rapid solidification microstructures of 316L stainless steel",
+      "volume": "184",
+      "author": "Pinomaa",
+      "year": "2020",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0170",
+      "doi-asserted-by": "crossref",
+      "first-page": "153",
+      "DOI": "10.1016/j.matchar.2013.07.012",
+      "article-title": "Effect of build geometry on the β-grain structure and texture in additive manufacture of Ti6Al4V by selective electron beam melting",
+      "volume": "84",
+      "author": "Antonysamy",
+      "year": "2013",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.matchar.2022.112586_bb0175",
+      "doi-asserted-by": "crossref",
+      "first-page": "3602",
+      "DOI": "10.1038/s41598-017-03761-2",
+      "article-title": "Real-time monitoring of laser powder bed fusion process using high-speed X-ray imaging and diffraction",
+      "volume": "7",
+      "author": "Zhao",
+      "year": "2017",
+      "journal-title": "Sci. Rep."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0180",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.actamat.2021.116862",
+      "article-title": "The development of grain structure during additive manufacturing",
+      "volume": "211",
+      "author": "Chadwick",
+      "year": "2021",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0185",
+      "first-page": "1",
+      "article-title": "Effects of thermal cycles on the microstructure evolution of Inconel 718 during selective laser melting process",
+      "volume": "18",
+      "author": "Wang",
+      "year": "2017",
+      "journal-title": "Addit. Manuf."
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0190",
+      "doi-asserted-by": "crossref",
+      "first-page": "382",
+      "DOI": "10.1016/j.vacuum.2018.10.074",
+      "article-title": "The crystal growth, intercellular spacing and microsegregation of selective laser melted Inconel 718 superalloy",
+      "volume": "159",
+      "author": "Tao",
+      "year": "2019",
+      "journal-title": "Vacuum"
+    },
+    {
+      "key": "10.1016/j.matchar.2022.112586_bb0195",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.msea.2019.138056",
+      "article-title": "Additive manufacturing of fine-grained and dislocation-populated CrMnFeCoNi high entropy alloy by laser engineered net shaping",
+      "volume": "761",
+      "author": "Guan",
+      "year": "2019",
+      "journal-title": "Mater. Sci. Eng. A"
+    }
+  ],
+  "container-title": [
+    "Materials Characterization"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1044580322008683?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1044580322008683?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        20
+      ]
+    ],
+    "date-time": "2025-10-20T00:45:18Z",
+    "timestamp": 1760921118000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1044580322008683"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2023,
+        2
+      ]
+    ]
+  },
+  "references-count": 39,
+  "alternative-id": [
+    "S1044580322008683"
+  ],
+  "URL": "https://doi.org/10.1016/j.matchar.2022.112586",
+  "relation": {},
+  "ISSN": [
+    "1044-5803"
+  ],
+  "issn-type": [
+    {
+      "value": "1044-5803",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2023,
+        2
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "On the origin and evolution of cellular structures in CoCrFeMnNi high entropy alloy fabricated by laser powder bed fusion",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Materials Characterization",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.matchar.2022.112586",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2022 Elsevier Inc. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "112586"
+}

@@ -1,0 +1,1 @@
+Wrong sibling DOI 10.1016/j.jmst.2023.06.110 excluded as explicitly unverified, not substituted for JMRT seed. Seed13 has no DOI; remains pending rather than guessed. Metadata-only rows are candidates, not accepted claim evidence.

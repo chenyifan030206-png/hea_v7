@@ -1,0 +1,751 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        13
+      ]
+    ],
+    "date-time": "2026-09-13T17:54:53Z",
+    "timestamp": 1789322093471,
+    "version": "build-2803163510"
+  },
+  "reference-count": 36,
+  "publisher": "MDPI AG",
+  "issue": "8",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            8,
+            21
+          ]
+        ],
+        "date-time": "2024-08-21T00:00:00Z",
+        "timestamp": 1724198400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "name": "National Key Research and Development Program of China",
+      "award": [
+        "2022YFF0609002"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2022YFF0609002"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "National Key Research and Development Program of China",
+      "award": [
+        "2022M713210"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2022M713210"
+          ]
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100002858",
+      "name": "China Postdoctoral Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2022YFF0609002"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2022YFF0609002"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100002858",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "DOI": "10.13039/501100002858",
+      "name": "China Postdoctoral Science Foundation",
+      "doi-asserted-by": "publisher",
+      "award": [
+        "2022M713210"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2022M713210"
+          ]
+        }
+      ],
+      "id": [
+        {
+          "id": "10.13039/501100002858",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    },
+    {
+      "name": "Foundation of National Key Laboratory for Remanufacturing",
+      "award": [
+        "2022YFF0609002"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2022YFF0609002"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Foundation of National Key Laboratory for Remanufacturing",
+      "award": [
+        "2022M713210"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "2022M713210"
+          ]
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [
+    "Coatings"
+  ],
+  "abstract": "<jats:p>As a key step in intensive additive repair, the design of intensive repair materials immediately needs to be explored. In this work, an intensive additive repair study based on laser cladding technology was performed using a self-designed Fe20Co25Ni31Cr8Al9Ti7 high-entropy alloy (HEA) powder and three types of substrates widely used in field equipment (namely, Q235, 17CrNiMo6H, and 304 stainless steel). The results revealed that the HEA repair layer (HEA-RL) consists of a dominant FCC phase and a small amount of BCC phase, and the microstructure shows the columnar-to-equiaxed grain transition behavior. The metallurgical bonding between the HEA-RL and the three substrates has almost no defects. Compared with the three substrates, the HEA-RL has a much higher microhardness (~340 HV) and decent corrosion resistance. Therefore, the underlying mechanisms for the microstructure and performance of the HEA-RL were also discussed. This work provides a new idea for the design of intensive repair materials.</jats:p>",
+  "DOI": "10.3390/coatings14081068",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        8,
+        22
+      ]
+    ],
+    "date-time": "2024-08-22T03:07:38Z",
+    "timestamp": 1724296058000
+  },
+  "page": "1068",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+    "Microstructures and Properties of Laser-Cladded FeCoCrNiAlTi High-Entropy Alloy with Intensive Repair Potential"
+  ],
+  "prefix": "10.3390",
+  "volume": "14",
+  "author": [
+    {
+      "given": "Hao",
+      "family": "Yu",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Shenyang National Laboratory for Materials Science, Institute of Metal Research, CAS, Shenyang 110016, China"
+        },
+        {
+          "name": "School of Materials Science and Engineering, Changchun University of Science and Technology, Changchun 130022, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0002-8982-7735",
+      "authenticated-orcid": false,
+      "given": "Bo",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Shenyang National Laboratory for Materials Science, Institute of Metal Research, CAS, Shenyang 110016, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8598-2634",
+      "authenticated-orcid": false,
+      "given": "Debin",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Shenyang National Laboratory for Materials Science, Institute of Metal Research, CAS, Shenyang 110016, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Guofeng",
+      "family": "Han",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National Key Laboratory for Remanufacturing, Beijing 100072, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Dong",
+      "family": "Han",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Shenyang National Laboratory for Materials Science, Institute of Metal Research, CAS, Shenyang 110016, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Baijun",
+      "family": "Yang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Shenyang National Laboratory for Materials Science, Institute of Metal Research, CAS, Shenyang 110016, China"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "1968",
+  "published-online": {
+    "date-parts": [
+      [
+        2024,
+        8,
+        21
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "ref_1",
+      "doi-asserted-by": "crossref",
+      "first-page": "5746",
+      "DOI": "10.1016/j.jmrt.2021.10.109",
+      "article-title": "Intensive laser repair through additive manufacturing of high-strength martensitic stainless steel powders (I)–powder preparation, laser cladding and microstructures and properties of laser-cladded metals",
+      "volume": "15",
+      "author": "Ning",
+      "year": "2021",
+      "journal-title": "J. Mater. Res. Technol."
+    },
+    {
+      "key": "ref_2",
+      "first-page": "1",
+      "article-title": "Additive remanufacturing for ‘made in China 2025’",
+      "volume": "8",
+      "author": "Zhu",
+      "year": "2016",
+      "journal-title": "Therm. Spray Technol."
+    },
+    {
+      "key": "ref_3",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.pmatsci.2013.10.001",
+      "article-title": "Microstructures and properties of high-entropy alloys",
+      "volume": "61",
+      "author": "Zhang",
+      "year": "2014",
+      "journal-title": "Prog. Mater. Sci."
+    },
+    {
+      "key": "ref_4",
+      "doi-asserted-by": "crossref",
+      "first-page": "100777",
+      "DOI": "10.1016/j.pmatsci.2021.100777",
+      "article-title": "Mechanical behavior of high-entropy alloys",
+      "volume": "118",
+      "author": "Li",
+      "year": "2021",
+      "journal-title": "Prog. Mater Sci."
+    },
+    {
+      "key": "ref_5",
+      "doi-asserted-by": "crossref",
+      "first-page": "2301013",
+      "DOI": "10.1002/adem.202301013",
+      "article-title": "Effect of Al content on microstructure, mechanical, and corrosion properties of (Fe33Cr36Ni15Co15Ti1)100-xAlx High-Entropy Alloys",
+      "volume": "25",
+      "author": "Zheng",
+      "year": "2024",
+      "journal-title": "Adv. Eng. Mater."
+    },
+    {
+      "key": "ref_6",
+      "doi-asserted-by": "crossref",
+      "first-page": "111766",
+      "DOI": "10.1016/j.corsci.2023.111766",
+      "article-title": "Microstructure, corrosive-wear and immersion corrosion performances of laser cladded FeCoNiMo(Al,Ti) high-entropy alloy coatings",
+      "volume": "227",
+      "author": "Liu",
+      "year": "2024",
+      "journal-title": "Corros. Sci."
+    },
+    {
+      "key": "ref_7",
+      "doi-asserted-by": "crossref",
+      "first-page": "108291",
+      "DOI": "10.1016/j.engfailanal.2024.108291",
+      "article-title": "Repair of tungsten heavy alloy die casting molds with laser cladded CoCrFeNiWx high entropy alloy Coatings: Microstructure, wear properties and tempering stability",
+      "volume": "161",
+      "author": "Su",
+      "year": "2024",
+      "journal-title": "Eng. Fail. Anal."
+    },
+    {
+      "key": "ref_8",
+      "doi-asserted-by": "crossref",
+      "first-page": "5127",
+      "DOI": "10.1016/j.jmrt.2020.03.029",
+      "article-title": "Microstructure and mechanical properties of CoCrFeNiMo high-entropy alloy coatings",
+      "volume": "9",
+      "author": "Qiu",
+      "year": "2020",
+      "journal-title": "Mater. Res. Technol."
+    },
+    {
+      "key": "ref_9",
+      "doi-asserted-by": "crossref",
+      "first-page": "135960",
+      "DOI": "10.1016/j.matlet.2024.135960",
+      "article-title": "Enhancing performance and microstructure analysis in laser welded of R60702 zirconium alloy and 304 stainless steel with TA2/Q235 composite interlayer",
+      "volume": "359",
+      "author": "Yang",
+      "year": "2024",
+      "journal-title": "Mater. Lett."
+    },
+    {
+      "key": "ref_10",
+      "doi-asserted-by": "crossref",
+      "first-page": "106728",
+      "DOI": "10.1016/j.engfailanal.2022.106728",
+      "article-title": "Fracture analysis on involute spline of large tunnel boring machine",
+      "volume": "142",
+      "author": "Bian",
+      "year": "2022",
+      "journal-title": "Eng. Fail. Anal."
+    },
+    {
+      "key": "ref_11",
+      "doi-asserted-by": "crossref",
+      "first-page": "113750",
+      "DOI": "10.1016/j.matchar.2024.113750",
+      "article-title": "Columnar-to-equiaxed transition mechanism and remarkable strengthening effect in additive manufactured pure titanium induced by copper addition",
+      "volume": "209",
+      "author": "Wang",
+      "year": "2024",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "ref_12",
+      "doi-asserted-by": "crossref",
+      "first-page": "112538",
+      "DOI": "10.1016/j.matdes.2023.112538",
+      "article-title": "The columnar to equiaxed transition of CoCrNi medium-entropy alloy fabricated by laser directed energy deposition",
+      "volume": "237",
+      "author": "Zhao",
+      "year": "2024",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "ref_13",
+      "doi-asserted-by": "crossref",
+      "first-page": "185",
+      "DOI": "10.1016/S1468-6996(01)00047-X",
+      "article-title": "Columnar to equiaxed transition in solidification processing",
+      "volume": "2",
+      "author": "Kurz",
+      "year": "2001",
+      "journal-title": "Sci. Technol. Adv. Mater."
+    },
+    {
+      "key": "ref_14",
+      "doi-asserted-by": "crossref",
+      "first-page": "387",
+      "DOI": "10.1016/j.jallcom.2018.09.235",
+      "article-title": "Microstructures and mechanical properties of CrMnFeCoNi high entropy alloys fabricated using laser metal deposition technique",
+      "volume": "773",
+      "author": "Xiang",
+      "year": "2019",
+      "journal-title": "J. Alloy Compd."
+    },
+    {
+      "key": "ref_15",
+      "doi-asserted-by": "crossref",
+      "first-page": "128851",
+      "DOI": "10.1016/j.surfcoat.2022.128851",
+      "article-title": "Microstructure evolution, mechanical properties of FeCrNiMnAl high entropy alloy coatings fabricated by laser cladding",
+      "volume": "447",
+      "author": "He",
+      "year": "2022",
+      "journal-title": "Surf. Coat. Tech."
+    },
+    {
+      "key": "ref_16",
+      "doi-asserted-by": "crossref",
+      "first-page": "110875",
+      "DOI": "10.1016/j.matdes.2022.110875",
+      "article-title": "Additive manufactured high entropy alloys: A review of the microstructure and properties",
+      "volume": "220",
+      "author": "Zhang",
+      "year": "2022",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "ref_17",
+      "doi-asserted-by": "crossref",
+      "first-page": "131929",
+      "DOI": "10.1016/j.matlet.2022.131929",
+      "article-title": "Microstructure and sliding wear behavior of HVOF sprayed Al(1−x)CoCrFeNiTix high-entropy alloy coatings",
+      "volume": "314",
+      "author": "Zhou",
+      "year": "2022",
+      "journal-title": "Mater. Lett."
+    },
+    {
+      "key": "ref_18",
+      "doi-asserted-by": "crossref",
+      "first-page": "105681",
+      "DOI": "10.1016/j.mtcomm.2023.105681",
+      "article-title": "Design of Fe36.29Cr28.9Ni26.15Cu4.17Ti1.67V2.48C0.46 HEA using a new criterion based on VEC: Microstructural study and multiscale mechanical response",
+      "volume": "35",
+      "author": "Sanhueza",
+      "year": "2023",
+      "journal-title": "Mater. Today Commun."
+    },
+    {
+      "key": "ref_19",
+      "doi-asserted-by": "crossref",
+      "first-page": "143554",
+      "DOI": "10.1016/j.msea.2022.143554",
+      "article-title": "Development of MoNbVTax refractory high entropy alloy with high strength at elevated temperature",
+      "volume": "850",
+      "author": "Zheng",
+      "year": "2022",
+      "journal-title": "Mater. Sci. Eng. A"
+    },
+    {
+      "key": "ref_20",
+      "doi-asserted-by": "crossref",
+      "first-page": "106098",
+      "DOI": "10.1016/j.mtcomm.2023.106098",
+      "article-title": "Realizing excellent tribological properties of BCC/FCC gradient high -entropy alloy coating via an in-situ interface reaction",
+      "volume": "35",
+      "author": "Guan",
+      "year": "2023",
+      "journal-title": "Mater. Today Commun."
+    },
+    {
+      "key": "ref_21",
+      "doi-asserted-by": "crossref",
+      "first-page": "2817",
+      "DOI": "10.2320/matertrans.46.2817",
+      "article-title": "Classification of bulk metallic glasses by atomic size difference, heat of mixing and period of constituent elements and its ap-plication to characterization of the main alloying element",
+      "volume": "46",
+      "author": "Takeuchi",
+      "year": "2005",
+      "journal-title": "Mater. Trans."
+    },
+    {
+      "key": "ref_22",
+      "doi-asserted-by": "crossref",
+      "first-page": "112912",
+      "DOI": "10.1016/j.commatsci.2024.112912",
+      "article-title": "Chemical randomness, lattice distortion and the wide distributions in the atomic level properties in high entropy alloys",
+      "volume": "237",
+      "author": "Aidhy",
+      "year": "2024",
+      "journal-title": "Comp. Mater. Sci."
+    },
+    {
+      "key": "ref_23",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.jmrt.2024.01.107",
+      "article-title": "Friction-wear behaviors and microstructure of AlTiVCrNb lightweight refractory high-entropy alloy coating prepared by laser cladding on Ti-6Al-4V substrate",
+      "volume": "29",
+      "author": "Hao",
+      "year": "2024",
+      "journal-title": "J. Mater. Res. Technol."
+    },
+    {
+      "key": "ref_24",
+      "doi-asserted-by": "crossref",
+      "first-page": "171630",
+      "DOI": "10.1016/j.jallcom.2023.171630",
+      "article-title": "The CrFeNbTiMox refractory high-entropy alloy coatings prepared on the 40Cr by laser cladding",
+      "volume": "966",
+      "author": "Chen",
+      "year": "2023",
+      "journal-title": "J. Alloy Compd."
+    },
+    {
+      "key": "ref_25",
+      "doi-asserted-by": "crossref",
+      "first-page": "3835",
+      "DOI": "10.1016/j.jmrt.2024.01.002",
+      "article-title": "Effects of Nb content on the microstructure and properties of CoCrFeMnNiNbx high-entropy alloy coatings by laser cladding",
+      "volume": "28",
+      "author": "Feng",
+      "year": "2024",
+      "journal-title": "Mater. Res. Technol."
+    },
+    {
+      "key": "ref_26",
+      "doi-asserted-by": "crossref",
+      "first-page": "113949",
+      "DOI": "10.1016/j.matchar.2024.113949",
+      "article-title": "Effect of Cr content on microstructure, mechanical, and corrosion properties of CoCrxFeMnNi high-entropy alloys fabricated by selective laser melting",
+      "volume": "212",
+      "author": "Sun",
+      "year": "2024",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "ref_27",
+      "doi-asserted-by": "crossref",
+      "first-page": "111599",
+      "DOI": "10.1016/j.corsci.2023.111599",
+      "article-title": "Improved corrosion resistance of laser melting deposited CoCrFeNi series high-entropy alloys by Al addition",
+      "volume": "225",
+      "author": "Zhang",
+      "year": "2023",
+      "journal-title": "Corro. Sci."
+    },
+    {
+      "key": "ref_28",
+      "doi-asserted-by": "crossref",
+      "first-page": "107994",
+      "DOI": "10.1016/j.intermet.2023.107994",
+      "article-title": "Passive film and surface characterization of Alx(CoCrFeNi)100-x (x = 0, 5, 10, 15, 20) high entropy alloys",
+      "volume": "162",
+      "author": "Gu",
+      "year": "2023",
+      "journal-title": "Intermetallics"
+    },
+    {
+      "key": "ref_29",
+      "doi-asserted-by": "crossref",
+      "first-page": "171342",
+      "DOI": "10.1016/j.jallcom.2023.171342",
+      "article-title": "Assessment of the tribocorrosion performance of a (TiZrNbTaMo)C refractory high entropy alloy carbide coating in a marine environment",
+      "volume": "965",
+      "author": "Wang",
+      "year": "2023",
+      "journal-title": "J. Alloys Compd."
+    },
+    {
+      "key": "ref_30",
+      "doi-asserted-by": "crossref",
+      "first-page": "565",
+      "DOI": "10.1016/j.matdes.2017.11.021",
+      "article-title": "Anisotropy and heterogeneity of microstructure and mechanical properties in metal additive manufacturing: A critical review",
+      "volume": "139",
+      "author": "Koka",
+      "year": "2018",
+      "journal-title": "Mater. Des."
+    },
+    {
+      "key": "ref_31",
+      "doi-asserted-by": "crossref",
+      "first-page": "309",
+      "DOI": "10.1016/j.actamat.2014.12.054",
+      "article-title": "Anisotropic tensile behavior of Ti-6Al-4V components fabricated with directed energy deposition additive manufacturing",
+      "volume": "87",
+      "author": "Carroll",
+      "year": "2015",
+      "journal-title": "Acta Mater."
+    },
+    {
+      "key": "ref_32",
+      "doi-asserted-by": "crossref",
+      "first-page": "157",
+      "DOI": "10.1016/j.surfcoat.2019.05.001",
+      "article-title": "Microstructure and wear performance of Ni-10 wt.%Al coatings plasma sprayed on Ni-based superalloys with a sound field",
+      "volume": "370",
+      "author": "Wang",
+      "year": "2019",
+      "journal-title": "Surf. Coat. Tech."
+    },
+    {
+      "key": "ref_33",
+      "doi-asserted-by": "crossref",
+      "first-page": "111749",
+      "DOI": "10.1016/j.matchar.2022.111749",
+      "article-title": "Circular polarized light microscopy to investigate the crystal orientation of aluminium",
+      "volume": "185",
+      "author": "Safaie",
+      "year": "2022",
+      "journal-title": "Mater. Charact."
+    },
+    {
+      "key": "ref_34",
+      "doi-asserted-by": "crossref",
+      "first-page": "165772",
+      "DOI": "10.1016/j.jmmm.2019.165772",
+      "article-title": "On the correlation between magnetic domain and crystallographic grain orientation in grain oriented electrical steels",
+      "volume": "494",
+      "author": "Nadoum",
+      "year": "2020",
+      "journal-title": "Magn. Magn. Mater."
+    },
+    {
+      "key": "ref_35",
+      "doi-asserted-by": "crossref",
+      "first-page": "104126",
+      "DOI": "10.1016/j.isci.2022.104126",
+      "article-title": "Anisotropic porous designed polymer coatings for high-performance passive all-day radiative cooling",
+      "volume": "25",
+      "author": "Zhu",
+      "year": "2022",
+      "journal-title": "iScience"
+    },
+    {
+      "key": "ref_36",
+      "doi-asserted-by": "crossref",
+      "first-page": "297",
+      "DOI": "10.2528/PIER07041203",
+      "article-title": "Study of an electrically anisotropic cylinder excited magnetically by a straight strip line Electromagn",
+      "volume": "73",
+      "author": "Valagiannopoulos",
+      "year": "2007",
+      "journal-title": "Prog. Electromagn Res."
+    }
+  ],
+  "container-title": [
+    "Coatings"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://www.mdpi.com/2079-6412/14/8/1068/pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        10
+      ]
+    ],
+    "date-time": "2025-10-10T15:40:06Z",
+    "timestamp": 1760110806000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://www.mdpi.com/2079-6412/14/8/1068"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        8,
+        21
+      ]
+    ]
+  },
+  "references-count": 36,
+  "journal-issue": {
+    "issue": "8",
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          8
+        ]
+      ]
+    }
+  },
+  "alternative-id": [
+    "coatings14081068"
+  ],
+  "URL": "https://doi.org/10.3390/coatings14081068",
+  "relation": {},
+  "ISSN": [
+    "2079-6412"
+  ],
+  "issn-type": [
+    {
+      "value": "2079-6412",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        8,
+        21
+      ]
+    ]
+  }
+}
