@@ -1,0 +1,93 @@
+--- a/manuscript/latex/sections/04_results_discussion.tex
++++ b/manuscript/latex/sections/04_results_discussion.tex
+@@ -116,3 +116,31 @@
+ 除力学响应外，四组材料的相结构也表现出共同特征。图~\ref{fig:validation_evidence_heatmap}(d) 中，A--D 均呈现 FCC 型 (111)、(200) 和 (220) 主要衍射特征，其中 (111) 为主要衍射峰，未观察到能够独立识别的 BCC/B2 强衍射峰，与其较高的相兼容性筛选得分相对应。在 Al--Co--Cr--Fe--Ni 基激光沉积合金中，Al 等元素含量及凝固热史的变化能够促进 FCC 向 BCC/B2 相关组织转变 \cite{Huang2021_AlxCoCrFeNiLMD}。富集的 BCC/B2 组织通常具有较高的局部变形阻力，但当较硬的有序相大量形成或集中分布于相界、晶界时，容易加剧变形不协调，使合金在强度提高的同时出现延性损失 \cite{Gerdt2025_AlCoCrFeNiTiLDED}。在部分激光增材制造体系中，这类组织还表现出较高的固态开裂敏感性 \cite{Song2025_AlCoCrFeNiTiCracking}。相比之下，FCC 基体通常具有较好的室温塑性变形能力，有利于容纳局部应变并缓解裂纹尖端的应力集中 \cite{Mooraj2024_CrackMitigation}。
+ 
+ 基于上述相结构与力学性能的关系，本研究在多目标筛选中将 B2、Laves 和 \(\sigma\) 相的预测风险纳入 \(T_4\) 评价，以降低竞争相形成对强塑性匹配可能带来的不利影响。四组实验合金均呈现 FCC 型主要衍射特征，说明其实际相结构与筛选所侧重的相兼容性方向具有较好的一致性。四组合金的主要 FCC 衍射特征为后续强塑性分析提供了相近的晶体结构背景。在这一背景下，材料的总延伸率仍从 B 的 0.60\% 变化至 D 的 42.83\%，A 与 C 的屈服后承载能力也存在明显差异。已有研究表明，FCC 高熵合金能够通过成分调节、快速凝固组织细化及变形亚结构调控，在保持较好塑性的同时获得较高强度，即使主要晶体结构相同，其硬度、强度和延性仍具有较大的调节范围 \cite{Lin2020_SiFeCoCrNiSLM,Fan2021_StrengthHardnessHEA}。因此，四组材料的性能差异还需进一步联系实际凝固组织、局部成分分布和变形过程中的损伤行为进行分析。
++
++D 作为延性安全方向的代表成分，其名义配比为 Fe\(_{20}\)Co\(_{16}\)Ni\(_{34}\)Cr\(_{24}\)Al\(_{4}\)Ti\(_{2}\)。与偏向硬度和强度收益的 B、C 相比，D 具有较高的 Ni 含量和较低的 Ti 含量。四组的 Al 含量均为 4 at.\%，D 的 Al+Ti 总量仅为 6 at.\%，整体 Al/Ti 合金化水平较低。在多主元 FCC 固溶体中，组成元素的失配体积及弹性性质共同决定了位错与局部溶质环境的相互作用，进而影响材料的初始变形阻力~\cite{Varvenne2016_StrengtheningFCC}。同组元激光熔覆合金的研究进一步表明，在较低 Al+Ti 含量范围内，Ti 的固溶强化作用较为显著，而较高的 Al/Ti 合金化水平还会促进枝晶间 B2 组织的形成~\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}。D 的配比特征与前述 SHAP 分析所揭示的强度和延性响应差异相对应。原子半径离散度在 YS-high 和 EL-good 中均具有最高的全局重要性，但其贡献随取值变化的趋势存在差异，较大的尺寸差异对高屈服强度响应具有较高的正向贡献，而延性安全响应在较低的尺寸离散度范围内表现出更高的贡献。因此，D 的低 Ti、高 Ni 配比为降低初始滑移阻力并保持 FCC 基体的塑性变形能力提供了成分基础。
++
++激光熔覆过程中，基材与粉末的混合使实际成分相对于名义配比发生一定变化。D 的三个 EDS 测区经六种金属元素的原子分数归一化后，Fe 含量为 22.32--22.96 at.\%，较名义成分提高了 2.32--2.96 个百分点，Ni 和 Co 含量则有所降低，这一变化方向与 316L 基材参与熔池混合相符。经过成分转移后，Ni 含量仍保持在 32.38--32.66 at.\%，Ti 含量为 1.90--2.05 at.\%，Al+Ti 总量介于 5.61--5.98 at.\%，表明 D 较低的 Al/Ti 合金化水平在实际熔覆层中得以保留。由实测成分计算的 VEC 为 8.040--8.054，与 Fig.~\ref{fig:validation_evidence_heatmap}(d) 所呈现的 FCC 型 (111)、(200) 和 (220) 主峰特征相吻合。实际成分与衍射结果共同反映了 D 的 FCC 主导组织特征，而凝固过程中发生的局部元素分配进一步影响不同枝晶区域的变形条件。
++
++\begin{figure*}[!t]
++\centering
++\includegraphics[width=\textwidth,height=0.77\textheight,keepaspectratio]{figures/sem/D/Dcombo.png}
++\caption{Microstructural characteristics, tensile fracture morphology, and elemental distribution of laser-cladded alloy D: (a, a1) low- and high-magnification micrographs of the dendritic microstructure in the middle region of the deposited layer; (b, b1) macroscopic necking morphology and high-magnification SEM fractograph showing dimples and tearing ridges; (c) SEM micrograph and corresponding EDS elemental maps of Fe, Co, Ni, Cr, Al, and Ti; (d) EDS line-scan profiles along the indicated scanning path.}
++\label{fig:alloy_d_microstructure_fracture_eds}
++\end{figure*}
++
++Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(a) 显示 D 的中间层以定向延伸的柱状枝晶为主，不同区域内的枝晶群具有较为连续的排列特征，局部生长方向发生转变。高倍图 Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(a1) 中，枝晶主体呈宽阔、连续的延伸形貌，相邻主体之间形成狭长而曲折的枝晶间蚀刻轮廓。结合 Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(c) 中同视场的 SEM 与 EDS 面扫，可以进一步辨认枝晶主体与枝晶间的元素分布差异。Fe、Cr 在整个测区内保持广泛分布，Ni、Co 信号在枝晶主体内相对较高，而 Ti 沿图像中央由右上向左下延伸的枝晶间轮廓形成较明显的带状增强区。这种分布与柱状枝晶生长过程中固液界面两侧的溶质重新分配有关。随着初生枝晶向液相内部生长，不同元素在固液两相中的分配行为使剩余液相的化学组成逐渐偏离初生固溶体，最终在枝晶之间保留局部成分差异。低 Ti 的 CoCrFeNiTi\(_{0.1}\) 激光熔覆合金中，枝晶区与枝晶间的 Ti 含量分别为 0.96 at.\% 和 15.78 at.\%，同时 Fe、Cr 向枝晶主体分配，说明较低的整体 Ti 含量下仍可发生显著的枝晶间 Ti 富集~\cite{Wang2020_CoCrFeNiTiCladding}。D 的 EDS 线扫进一步呈现出与上述凝固分配规律相近的空间响应。Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(d) 中，Ti 信号在扫描起始位置相对增强，进入中间区域后发生回落并伴随多次局部起伏，在接近扫描末端时再次显著提高，而 Fe、Cr 在该位置同步降低。激光重熔多主元合金的原位衍射研究表明，初生枝晶与后续凝固的枝晶间区域可以在保持 FCC 晶体结构的同时形成不同的局部化学组成，凝固后的元素互扩散又会在一定程度上减弱这种差异~\cite{Schneiderman2021_InSituMnFeCoNiCu}。结合 D 较低的整体 Al+Ti 含量及其 FCC 主导衍射特征，当前组织中的 Ti 分布反映了快速凝固后保留的枝晶间溶质分异，使连续枝晶主体与局部富 Ti 区域形成不同的化学环境。这一现象也为理解前述 EL-good 对熔点离散度及熔点范围的敏感性提供了组织层面的参考，即组成元素的热物性差异与凝固过程中的溶质分配及局部变形条件密切相关。
++
++D 较低的整体 Ti 含量及 Ti 向部分枝晶间区域的分配，使大范围枝晶主体保持相对较低的 Ti 合金化水平，有利于减小位错通过 FCC 固溶体时所需克服的局部能量障碍。与此对应，D 的显微硬度和屈服强度分别为 311.58 \(\pm\) 16.82 HV0.2 和 384.23 MPa，均为四组最低。与此同时，枝晶间保留的局部成分差异使相邻凝固区域具有不同的潜在滑移阻力。塑性变形由滑移阻力较低的区域逐渐扩展时，不同区域之间的变形差异可引起局部应变梯度，材料通过位错增殖、相互作用及储存维持相邻区域的变形协调。局部化学障碍与位错结构之间的相互作用能够提高变形过程中位错的储存能力，为多主元 FCC 合金维持加工硬化提供物理条件~\cite{Guo2025_CellDislocation}。因此，D 中低合金化的连续枝晶主体有利于塑性变形的启动和扩展，枝晶间局部化学差异则为后续位错运动提供了潜在的约束条件。二者的共同作用可以解释 D 在较低初始变形阻力下仍能持续提高承载应力的力学特征。
++
++这一变形特征在 D 的拉伸曲线中得到进一步体现。如 Fig.~\ref{fig:validation_evidence_heatmap}(c) 所示，D 屈服后工程应力持续增加，在 10\%、20\% 和 30\% 工程应变处分别达到约 543、648 和 708 MPa，直至约 35.34\% 的工程应变才达到抗拉峰值。从屈服强度至抗拉强度，其工程应力增加了 333.63 MPa，相对于屈服强度的增幅达到 86.83\%，接近 A 的绝对屈服后工程应力增量（375.16 MPa），明显高于 B 的 94.77 MPa。材料的均匀塑性变形能力取决于加工硬化对截面积减小所引起的承载能力损失的补偿作用。当加工硬化逐渐难以维持这种平衡时，塑性变形便趋向局部集中。激光沉积 FCC 多主元合金中，初始强化状态及位错储存能力的差异能够显著改变屈服后的加工硬化响应~\cite{Zhao2024_LDEDCrCoNiHardening}。D 在较大应变范围内保持工程应力增长，表明其较低的初始强化水平与持续的屈服后承载能力相协调，这与连续 FCC 枝晶主体的塑性变形能力及局部化学分异所引入的变形约束相一致。
++
++随着拉伸变形进一步发展，D 在达到抗拉峰值后仍经历约 7.49 个百分点的工程应变，最终延伸率达到 42.83\%。这一阶段的局部变形集中反映在 Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(b) 的颈缩形貌中。高倍断口 Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(b1) 显示断面广泛分布细小韧窝，并在不同尺度的孔状凹陷之间形成不规则的撕裂棱。较大孔状开口周围仍保留大量细小韧窝，说明局部损伤的发展伴随着周围基体的进一步塑性变形。在微孔聚合型韧性断裂过程中，孔洞随塑性应变增加而逐渐长大，相邻孔洞之间的剩余承载韧带继续发生变形，最终通过局部失稳和韧带撕裂形成贯通的断裂表面~\cite{Pardoen2000_VoidCoalescence}。D 的颈缩形貌、韧窝及撕裂棱与其较长的屈服后承载过程相一致，反映出材料在最终失效之前具有较大的塑性应变容纳能力。根据原始工程应力--应变曲线积分得到的拉伸吸收功密度约为 265.6 MJ/m\(^3\)，亦为四组最高，进一步体现了 D 在较低强度水平下的塑性变形和能量吸收优势。
++
++由此，D 的高 Ni、低 Ti 配比通过实际合金化程度、FCC 主导相结构及凝固过程中的局部元素分配，形成了较低初始变形阻力与持续塑性承载相配合的力学响应。其最低硬度、屈服强度及最高延伸率分别与较低的硬度收益和最高的延性安全得分相对应，验证了筛选框架对延性优先成分方向的识别能力。D 的实验结果也为进一步理解其他合金的强塑性响应提供了组织和变形基准：在保留 FCC 基体塑性协调能力的基础上，如何通过实际化学组成和凝固亚结构提高初始强化水平，并维持屈服后的持续承载，是获得更高强度与较大延性组合的关键。
++
++% Pending author review (Fig. 10(d), sealed paragraph 3):
++% Al、Ni 和 Co 并未随末端 Ti 信号共同增强，与面扫中枝晶间 Ti 的选择性增强相对应。
++% TODO(S4.5-A): strength-ductility mechanism and figure.
++% TODO(S4.5-B): hardness, early failure, and figure.
++% TODO(S4.5-C): local composition perturbation and figure.
++% TODO(S4.5-summary): synthesis after A, B, and C.
+--- a/manuscript/latex/bib/references.bib
++++ b/manuscript/latex/bib/references.bib
+@@ -1387,3 +1387,46 @@
+   pages = {1461--1482},
+   doi = {10.1007/s40195-021-01252-y}
+ }
++
++@article{Wang2020_CoCrFeNiTiCladding,
++  author = {Xinyang Wang and Qian Liu and Yanbin Huang and Lu Xie and Quan Xu and Tianxiang Zhao},
++  title = {{Effect of Ti Content on the Microstructure and Corrosion Resistance of CoCrFeNiTi$_x$ High Entropy Alloys Prepared by Laser Cladding}},
++  journal = {Materials},
++  year = {2020},
++  volume = {13},
++  number = {10},
++  pages = {2209},
++  doi = {10.3390/ma13102209}
++}
++
++@article{Schneiderman2021_InSituMnFeCoNiCu,
++  author = {Benjamin Schneiderman and Andrew Chihpin Chuang and Peter Kenesei and Zhenzhen Yu},
++  title = {{In situ synchrotron diffraction and modeling of non-equilibrium solidification of a MnFeCoNiCu alloy}},
++  journal = {Scientific Reports},
++  year = {2021},
++  volume = {11},
++  pages = {5921},
++  doi = {10.1038/s41598-021-85430-z}
++}
++
++@article{Zhao2024_LDEDCrCoNiHardening,
++  author = {Wen-Jie Zhao and Chang-Yu Liu and Peng-Cheng Che and Zhi-Liang Ning and Hong-Bo Fan and Jian-Fei Sun and Yong-Jiang Huang and Alfonso H. W. Ngan},
++  title = {{Microstructures and mechanical properties of laser-directed energy deposited CrCoNi medium-entropy alloy}},
++  journal = {Rare Metals},
++  year = {2024},
++  volume = {43},
++  number = {7},
++  pages = {3286--3300},
++  doi = {10.1007/s12598-024-02628-6}
++}
++
++@article{Pardoen2000_VoidCoalescence,
++  author = {T. Pardoen and J. W. Hutchinson},
++  title = {{An extended model for void growth and coalescence}},
++  journal = {Journal of the Mechanics and Physics of Solids},
++  year = {2000},
++  volume = {48},
++  number = {12},
++  pages = {2467--2512},
++  doi = {10.1016/S0022-5096(00)00019-3}
++}
+--- a/manuscript/workflow_audits/s45_d_formal_intake_20261124/README.md
++++ b/manuscript/workflow_audits/s45_d_formal_intake_20261124/README.md
+@@ -5,3 +5,7 @@
+ Checked Git status, the attachment directory, local draft inventory and active LaTeX input. Section 4.5 ends after the Fig. 9 overview. Existing local changes were preserved. The requested Dcombo.png exists; its SHA-256 is 2857f9fbaabc81c6e2c2de3ed09a9884b5469d021b93e194e872802e8b7a4ade.
+ 
+ No formal edits, build, PDF QA or Git publication occurred. No formal source, bibliography, PDF, figure, experimental data or frozen result was changed.
++
++## Intake resolved
++
++Verified Git commit `6a6e0076ea3b92a32711a3df60e5b520709ca4cc`, blob `20c1f5ff7c8d2f9db60665a8211460559caa82e1`: seven nonempty paragraphs and exactly one each of D1--D7, complete Fig. 10 caption. Missing-text blocker cleared. See `../s45_d_formal_integration_20261124/README.md` for scientific exceptions and build state.
