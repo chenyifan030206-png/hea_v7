@@ -1,0 +1,3 @@
+# Mechanical text parity
+
+For each of the two complete PR #56 source files, independently reconstructed the expected result from the seven approved JSON replacements, in order. Each old span occurred exactly once at the approved baseline line; every new span occurs once. After CRLF normalization, both actual complete source files exactly equal their expected versions. Local byte replacement preserves existing newline bytes. The full A section and following TODOs match the pinned baseline; the Introduction was not written. The D discussion has only C06 and C07 differences. BibTeX was not written; cite-key multiplicities in both changed files match the baseline, including both C05 keys. No unauthorized prose changes.
