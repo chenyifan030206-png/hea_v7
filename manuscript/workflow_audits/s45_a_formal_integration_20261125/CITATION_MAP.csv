@@ -1,0 +1,9 @@
+marker,key,doi,pdf_number,action
+5,Varvenne2016_StrengtheningFCC,10.1016/j.actamat.2016.07.040,5,reused
+A1,Kaspar2023_LaserCladdedAlCoCrFeNiTi,10.1007/s44210-023-00023-x,12,reused
+A2,Yu2024_FeCoCrNiAlTiLaserCladding,10.3390/coatings14081068,76,added exact author entry
+A3,Liu2023_DED_PBF_Microstructure,10.1016/j.actamat.2023.118884,14,reused
+A5,Guo2025_CellDislocation,10.1038/s41467-025-56710-3,57,reused
+A6,Zhao2024_LDEDCrCoNiHardening,10.1007/s12598-024-02628-6,74,reused
+75,Pardoen2000_VoidCoalescence,10.1016/S0022-5096(00)00019-3,75,reused
+"A5, A6","Guo2025_CellDislocation,Zhao2024_LDEDCrCoNiHardening",,"57, 74",single cite
