@@ -1,0 +1,59 @@
+{
+  "status": "AUTHOR_APPROVED_CITATION_WORDING_ONLY",
+  "date": "2026-11-25",
+  "baseline_commit": "49f3fed26166d66001f93460cc894746036158f2",
+  "baseline_pr": 56,
+  "review_source_commit": "84bf38d09cc85ce7ed3118e1cf8b07991c9d350f",
+  "scope": "Exactly seven sentence-level replacements. C03 uses author's latest exact wording. C05 retains both original references as two adjacent statements at original location; do not relocate or delete Fan. Do not replace entire L34 paragraph. L61 pending citation-placement issue remains out of scope. Terminology dictionary not approved for implementation. No scientific audit by Codex.",
+  "patches": [
+    {
+      "id": "C01",
+      "path": "manuscript/latex/sections/03_materials_methods.tex",
+      "line": 34,
+      "old": "Dunn 等~\\cite{Dunn2020_Matbench}在材料性能预测研究中，将成分和结构信息转化为描述符，并结合特征筛选与模型训练建立预测流程。",
+      "new": "材料的成分与结构信息可以通过描述符转化为机器学习模型的输入，并结合特征筛选建立材料性能预测模型~\\cite{Dunn2020_Matbench}。"
+    },
+    {
+      "id": "C02",
+      "path": "manuscript/latex/sections/03_materials_methods.tex",
+      "line": 34,
+      "old": "Qi 等~\\cite{Qi2022_HEAIntermetallicML}结合相图和物理信息构建特征，对高熵合金中的固溶体及金属间相进行分类，并通过特征分析讨论相形成倾向。",
+      "new": "结合相图信息与元素物理性质构建的描述符，可用于高熵合金中固溶体及金属间化合物的分类与预测~\\cite{Qi2022_HEAIntermetallicML}。"
+    },
+    {
+      "id": "C03",
+      "path": "manuscript/latex/sections/03_materials_methods.tex",
+      "line": 34,
+      "old": "针对激光熔覆合金，Liu 等~\\cite{Liu2025_LaserCladPhaseML}将稀释率和碳当量纳入相预测特征，用于描述熔覆工艺和基板对相形成的影响。",
+      "new": "对于激光熔覆合金，稀释率和碳当量等激光熔覆相关参数也可作为相预测模型的输入特征，以引入熔覆工艺及基材成分的影响~\\cite{Liu2025_LaserCladPhaseML}。"
+    },
+    {
+      "id": "C04",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 53,
+      "old": "相关激光熔覆研究表明，Ti 合金化能够调节 AlCoCrFeNi 基涂层中 B2 相的形成与分布，较高 Ti 含量下还可出现 Laves 相~\\cite{Yue2025_TiSpinodalCladding}。",
+      "new": "在 AlCoCrFeNiTi$_x$ 激光熔覆合金中，Ti 含量的变化能够调节 B2 相的形成与分布，较高 Ti 含量下还可形成 Laves 相~\\cite{Yue2025_TiSpinodalCladding}。"
+    },
+    {
+      "id": "C05",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 118,
+      "old": "已有研究表明，FCC 高熵合金能够通过成分调节、快速凝固组织细化及变形亚结构调控，在保持较好塑性的同时获得较高强度，即使主要晶体结构相同，其硬度、强度和延性仍具有较大的调节范围 \\cite{Lin2020_SiFeCoCrNiSLM,Fan2021_StrengthHardnessHEA}。",
+      "new": "即使具有相近的 FCC 相结构，成分及凝固组织的差异仍可使合金表现出不同的强度和延性~\\cite{Lin2020_SiFeCoCrNiSLM}。高熵合金的强度与硬度之间存在关联，其关系还需结合具体材料状态分析~\\cite{Fan2021_StrengthHardnessHEA}。"
+    },
+    {
+      "id": "C06",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 120,
+      "old": "同组元激光熔覆合金的研究进一步表明，在较低 Al+Ti 含量范围内，Ti 的固溶强化作用较为显著，而较高的 Al/Ti 合金化水平还会促进枝晶间 B2 组织的形成~\\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}。",
+      "new": "在 Al--Co--Cr--Fe--Ni--Ti 激光熔覆体系中，较低 Al+Ti 含量范围内 Ti 的固溶强化作用较为显著，进一步提高 Al/Ti 合金化水平还会促进枝晶间 B2 组织的形成~\\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}。"
+    },
+    {
+      "id": "C07",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 131,
+      "old": "激光重熔多主元合金的原位衍射研究表明，初生枝晶与后续凝固的枝晶间区域可以在保持 FCC 晶体结构的同时形成不同的局部化学组成，凝固后的元素互扩散又会在一定程度上减弱这种差异~\\cite{Schneiderman2021_InSituMnFeCoNiCu}。",
+      "new": "MnFeCoNiCu 多主元合金的原位同步辐射衍射结果显示，初生枝晶及后续凝固的枝晶间区域均可保持 FCC 晶体结构，但具有不同的局部化学组成；凝固后的固态互扩散又会在一定程度上减弱这种成分差异~\\cite{Schneiderman2021_InSituMnFeCoNiCu}。"
+    }
+  ]
+}
