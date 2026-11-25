@@ -491,6 +491,8 @@ Future prompts to CC must include the exact handoff path, the target section, an
 
 ## 14. Recent action log
 
+- 2026-11-25: Applied only author-approved citation wording patches C01-C07 from 0d5762140035e5d75479c74d3b2661d7bc7f5f00 (blob d1f41eb1b6b6b9d68371cc19750158cbe6b9d352) after ChatGPT review. Exact parity against PR #56 plus seven replacements; no other prose, BibTeX, figure, experimental or frozen inputs changed. XeLaTeX/BibTeX passed (26 pages, 76 references). Audit: manuscript/workflow_audits/citation_style_revision_20261125/.
+
 - 2026-11-25: Backfilled the author-approved Alloy A eight paragraphs after D following ChatGPT scientific review (handoff 831b60ffd344fa64efc0d24c53a7f9159d719e4b, blob 36e1600ae0d4978929bed2aee28a25e35c18002d). Reverse-normalized text matched all eight paragraphs; Fig. 11 uses the specified Acombo unchanged, Yu reference appended only, and the XeLaTeX/BibTeX build passed (26 pages; Fig. 11 physical p. 21). D, other sections, B/C/summary placeholders, other figures, raw data and frozen artifacts protected. Audit: manuscript/workflow_audits/s45_a_formal_integration_20261125/.
 
 - 2026-11-24: Applied the author-approved Alloy D EDS correction following ChatGPT scientific review, from commit `183d60422c1bd3be8a0db73b774585909a91a063` (blob `93567a8dddbe16a3a8526e1f3fe6499b6048bdd9`). Replaced only the designated span in paragraph 3 and Fig. 10(d) caption; removed two resolved source comments. XeLaTeX/BibTeX passed (23 pages, 75 references). No bibliography, other prose, images, experiment data, models or frozen results changed. Audit: `manuscript/workflow_audits/s45_d_formal_integration_20261124/`.

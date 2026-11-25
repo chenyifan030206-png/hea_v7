@@ -31,7 +31,7 @@ phase-risk & 4,957 & Nine phase labels & Multilabel phase evidence & Phase-compa
 \subsection{Descriptor construction and feature subset optimization}
 \label{subsec:descriptor_feature}
 
-任务标签确定之后，还需要为不同任务构建能够反映材料物理信息的输入描述符。Fe、Co、Ni、Cr、Al 和 Ti 的原子分数确定了候选合金的成分配比，但仅凭元素含量难以同时反映相选择、晶格畸变、热力学稳定性以及加工和测试条件带来的差异。Dunn 等~\cite{Dunn2020_Matbench}在材料性能预测研究中，将成分和结构信息转化为描述符，并结合特征筛选与模型训练建立预测流程。对于 HEA/MPEA 体系，描述符设计还需要考虑多主元合金的相选择及金属间相形成问题。Qi 等~\cite{Qi2022_HEAIntermetallicML}结合相图和物理信息构建特征，对高熵合金中的固溶体及金属间相进行分类，并通过特征分析讨论相形成倾向。针对激光熔覆合金，Liu 等~\cite{Liu2025_LaserCladPhaseML}将稀释率和碳当量纳入相预测特征，用于描述熔覆工艺和基板对相形成的影响。
+任务标签确定之后，还需要为不同任务构建能够反映材料物理信息的输入描述符。Fe、Co、Ni、Cr、Al 和 Ti 的原子分数确定了候选合金的成分配比，但仅凭元素含量难以同时反映相选择、晶格畸变、热力学稳定性以及加工和测试条件带来的差异。材料的成分与结构信息可以通过描述符转化为机器学习模型的输入，并结合特征筛选建立材料性能预测模型~\cite{Dunn2020_Matbench}。对于 HEA/MPEA 体系，描述符设计还需要考虑多主元合金的相选择及金属间相形成问题。结合相图信息与元素物理性质构建的描述符，可用于高熵合金中固溶体及金属间化合物的分类与预测~\cite{Qi2022_HEAIntermetallicML}。对于激光熔覆合金，稀释率和碳当量等激光熔覆相关参数也可作为相预测模型的输入特征，以引入熔覆工艺及基材成分的影响~\cite{Liu2025_LaserCladPhaseML}。
 
 \input{figures/fig2/fig2_descriptor_feature}
 

@@ -1,0 +1,8 @@
+id,path,baseline_line,old_in_baseline,new_after,status
+C01,manuscript/latex/sections/03_materials_methods.tex,34,1,1,exact match
+C02,manuscript/latex/sections/03_materials_methods.tex,34,1,1,exact match
+C03,manuscript/latex/sections/03_materials_methods.tex,34,1,1,exact match
+C04,manuscript/latex/sections/04_results_discussion.tex,53,1,1,exact match
+C05,manuscript/latex/sections/04_results_discussion.tex,118,1,1,exact match
+C06,manuscript/latex/sections/04_results_discussion.tex,120,1,1,exact match
+C07,manuscript/latex/sections/04_results_discussion.tex,131,1,1,exact match
