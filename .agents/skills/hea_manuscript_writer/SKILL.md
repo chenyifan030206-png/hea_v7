@@ -30,3 +30,5 @@ Every section plan must include:
 - Check upstream/downstream sample counts and the latest handoff's A–D/active-learning boundaries. Do not conflate profile rows with candidate counts or audit outputs with the frozen mainline.
 - If a formula, threshold, weight, count or selection rule cannot be verified, flag the specific gap and deliver a marked draft; never invent it or silently rewrite existing frozen results.
 - This editorial update does not authorize changing active manuscript files, candidate artifacts, models or rankings.
+
+> **S4.5 delegated to canonical skill (2026-11-23):** For A–D composition-to-structure-to-mechanism-to-property discussions, Chinese wording, SEM/EDS/XRD/fracture and in-paragraph citations, the **sole governing** standard is `local_skills/hea-v7-s45-composition-mechanism/SKILL.md` (and latest handoff). This general-purpose skill remains a supporting tool and must not override that standard, including historic L1_2/coherent nanoprecipitation assumptions.

@@ -1,0 +1,7 @@
+claim_id,source,scope,verification,note
+S45_CN_CORPUS,/mnt/data/hea45_cn_audit/quantitative_summary.csv,Chinese thesis metrics,READ,6 theses; 88626 Han characters; 1343 sentence segments
+S45_CN_CITES,/mnt/data/hea45_cn_audit/citation_contexts.csv,Citation page-context,READ,238 introduction and 125 result markers; automatic detection
+S45_CN_SYNTAX,/mnt/data/hea45_cn_audit/citation_syntax_annotated.csv,Citation-position grammar,READ,automatic classes not human-certified
+S45_EN_CORPUS,/mnt/data/hea45_review/HEA_4_5_literature_language_metrics.csv,English article metrics,READ,13 unique articles; duplicate Gao 2024 PDF excluded
+S45_GOV,manuscript/PROJECT_HANDOFF_LOG.md,Unique current manuscript route and excluded mechanisms,READ_CURRENT_GITHUB,2026-09-07 active policy overrides old snapshot
+S45_PROTECTION,manuscript/REPOSITORY_MANAGEMENT.md,Audit and protected artifact rules,READ_CURRENT_GITHUB,governance-only skill branch
