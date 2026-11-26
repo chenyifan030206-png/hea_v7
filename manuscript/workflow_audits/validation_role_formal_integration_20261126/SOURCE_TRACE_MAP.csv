@@ -1,0 +1,5 @@
+item,source,locator
+approved changes,manuscript/workflow_audits/validation_role_harmonization_20261126/ROLE_WORDING_PATCHES.json,f00a63db5817152d9a31eaef89560bb4746ff43b blob 0835dfb8b3805dfce9fa5de355c3636098a1b36e
+author handoff,manuscript/workflow_audits/validation_role_harmonization_20261126/VALIDATION_ROLE_HARMONIZATION.md,f00a63db5817152d9a31eaef89560bb4746ff43b
+historical role source,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_ROLE_TABLE.csv,VC-4 and VC-1 and VC-5 and VC-6
+formal baseline,7aa24e5c41e1bc3d89275ef155e0b2880c7f78e6,PR 57
