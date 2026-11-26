@@ -491,6 +491,8 @@ Future prompts to CC must include the exact handoff path, the target section, an
 
 ## 14. Recent action log
 
+- 2026-11-26: Added dedicated Conclusions writing skill, source casebook and checklist, registered both READMEs, and staged evidence-based five-point draft for author review. PR #58 is the scientific baseline; B/C mechanisms pending, no formal text or build changes. All research artifacts protected. Audit: manuscript/workflow_audits/conclusions_writing_20261126/.
+
 - 2026-11-26: Applied author-approved validation role harmonization R01-R17 after ChatGPT review (handoff f00a63db5817152d9a31eaef89560bb4746ff43b; JSON blob 0835dfb8b3805dfce9fa5de355c3636098a1b36e). Exact parity against PR #57 plus 17 replacements. XeLaTeX/BibTeX passed (26 pages; Table 5 physical p. 16). Table fits; D opening composition-line overflow recorded without changing approved text. Bibliography, figures, research data and frozen results unchanged. Audit: manuscript/workflow_audits/validation_role_formal_integration_20261126/.
 
 - 2026-11-25: Applied only author-approved citation wording patches C01-C07 from 0d5762140035e5d75479c74d3b2661d7bc7f5f00 (blob d1f41eb1b6b6b9d68371cc19750158cbe6b9d352) after ChatGPT review. Exact parity against PR #56 plus seven replacements; no other prose, BibTeX, figure, experimental or frozen inputs changed. XeLaTeX/BibTeX passed (26 pages, 76 references). Audit: manuscript/workflow_audits/citation_style_revision_20261125/.
