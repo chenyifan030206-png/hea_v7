@@ -1,0 +1,11 @@
+sentence,claim,source_path,baseline,location,evidence_status
+1,"不同性能标签覆盖及多目标权衡",manuscript/latex/sections/01_introduction.tex,7179ae9fa61236004e87ce29e100e86e1c87eeff,L10-L14,active_manuscript
+2,"六项任务；180→50；OOF R² 0.811；四项力学性能分类 PR-AUC 0.852–0.943",manuscript/latex/sections/04_results_discussion.tex,7179ae9fa61236004e87ce29e100e86e1c87eeff,L26-L34,active_manuscript
+3,"原子半径离散度对YS-high及EL-good的不同SHAP贡献方向",manuscript/latex/sections/04_results_discussion.tex,7179ae9fa61236004e87ce29e100e86e1c87eeff,L55-L57,model_attribution
+4,"75885候选记录；四目标非支配排序；适用域辅助；四组rank0及实验",manuscript/latex/sections/04_results_discussion.tex,7179ae9fa61236004e87ce29e100e86e1c87eeff,L68-L99,active_manuscript
+4a,"75884六元+1四元参照；T1–T4与T5区别",manuscript/latex/sections/03_materials_methods.tex,7179ae9fa61236004e87ce29e100e86e1c87eeff,L172-L193,active_manuscript
+5,"硬度及EL排序一致；强度排序差异",manuscript/latex/sections/04_results_discussion.tex,7179ae9fa61236004e87ce29e100e86e1c87eeff,L110-L114,active_manuscript
+6,"B→C名义1 at.% Fe→Co；HV 472.60→402.54；EL 0.60→8.69%",manuscript/latex/sections/04_results_discussion.tex,7179ae9fa61236004e87ce29e100e86e1c87eeff,L91-L94;L110-L112;L156,active_manuscript
+7,"A Fe22Co21Ni32Cr16Al4Ti5；YS 665.19；UTS 1040.35；EL 26.61",manuscript/latex/sections/04_results_discussion.tex,7179ae9fa61236004e87ce29e100e86e1c87eeff,L91;L112;L141,active_manuscript
+8,"A/B YS 665.19/646.16；post-yield engineering stress increment 375.16/94.77 MPa",manuscript/latex/exp/tensile_authoritative_20261124/TENSILE_RESULTS.csv,7179ae9fa61236004e87ce29e100e86e1c87eeff,A/B,authoritative_summary
+9,"FCC主要衍射特征；A较D高实际Ti含量；枝晶间Ti相对富集和细尺度亚结构；持续塑性变形",manuscript/latex/sections/04_results_discussion.tex,7179ae9fa61236004e87ce29e100e86e1c87eeff,L116;L143;L152-L162,approved_interpretation

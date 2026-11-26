@@ -1,0 +1,3 @@
+# Mechanical abstract parity
+
+Exact draft blob aee05efdcc0b2b2bd93e9fcd17f6ad49082f02a9. Extracted the single paragraph below the Abstract heading, inserted it at the single placeholder, then read the active abstract back and reversed R superscript, composition subscripts and percent escaping. The result matches the complete approved Unicode paragraph. Prose, numbers, units and sentence order differences: 0; omitted sentences: 0; new citations: 0. The complete main file matches the PR #59 baseline with only the abstract placeholder replaced. Sections 1–5 hash-match; title, authors, Highlights, Keywords and Graphical Abstract unchanged.

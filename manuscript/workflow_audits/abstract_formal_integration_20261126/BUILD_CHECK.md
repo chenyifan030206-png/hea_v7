@@ -1,0 +1,5 @@
+# Build and layout
+
+Command in manuscript/latex: conda run --no-capture-output -n hea_v7 latexmk -g -xelatex -interaction=nonstopmode -file-line-error -halt-on-error -jobname=main_abstract_qa main_elsevier.tex. Exit 0; installed complete PDF as main_elsevier.pdf after QA. 27 physical pages, 76 bibliography labels. The first two physical pages are Graphical Abstract and Highlights; the first title/body page is physical page 3 and the full Abstract is on that page. Visually checked the Chinese single paragraph, R superscript, alloy subscripts, percentages, units and end of paragraph. No clipping or new overflow.
+
+Zero fatal errors, unresolved citations/references, multiply defined labels, missing glyphs and missing figures. Existing warnings: 17 underfull hboxes, two 5.6866 pt overfull vboxes, and one 24.67686 pt overfull hbox in D's composition line. Existing duplicate PDF page anchor notices remain. No new layout warning. No author-approved text or existing Section 4 layout was adjusted.
