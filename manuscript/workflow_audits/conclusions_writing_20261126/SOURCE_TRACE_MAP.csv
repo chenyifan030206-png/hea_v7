@@ -1,0 +1,10 @@
+claim_id,source_ref,source_path,location,verified_facts,status
+C01,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_results_discussion.tex,L26-L36,"180→50; R² .787→.811; AP .943/.866/.860/.852; micro .932; macro .752",CURRENT_TEXT
+C02,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_results_discussion.tex,L53-L61,"radius dispersion rank1 in YS-high UTS-high EL-good; YS contribution increases then levels; EL overall falls",CURRENT_TEXT
+C03,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/03_materials_methods.tex,L174,"75884 six-element compositions + 1 reference = 75885",CURRENT_TEXT
+C03,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_results_discussion.tex,L74-L95,"978 rank0; T1–T4 Pareto; T5 support; A B C D roles",CURRENT_TEXT
+C04,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_results_discussion.tex,L110-L114,"hardness order B>C>A>D; EL D>A>C>B; T2 differs; B and C hardness and tensile values",CURRENT_TEXT
+C04-C05,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/exp/tensile_authoritative_20261124/TENSILE_RESULTS.csv,A-D,"report YS/UTS/EL; one tensile test per alloy",DIRECT_RECORD
+C05,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_results_discussion.tex,L91-L94;L116;L131-L162,"A nominal composition; FCC principal peaks; A/D actual Al+Ti and microstructure; A/D fracture and tensile interpretation",CURRENT_TEXT
+PENDING,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_results_discussion.tex,B/C TODO,"B/C mechanisms and final integrated conclusion",PENDING
+C05,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_results_discussion.tex,L143-L156,"A actual Ti 3.82–4.52 at.%; dendritic Ti relative enrichment and fine-scale substructure",CURRENT_TEXT
