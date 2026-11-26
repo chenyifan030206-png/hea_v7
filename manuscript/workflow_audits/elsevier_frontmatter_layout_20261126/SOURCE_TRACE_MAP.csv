@@ -1,0 +1,5 @@
+item,source,verification
+Abstract V2,manuscript/workflow_audits/abstract_writing_20261126/ABSTRACT_APPROVED_20261126_ZH_V2.md,Exact reverse-format parity
+Chinese keywords,Author-approved layout request,Five terms and unchanged order
+Before PDF,Git LFS object 815c3a634a4a021168b23cf75872a933a8ec89005d4b6d76ff78e85929d592a8,Verified SHA-256 against PR 60 baseline
+Title template,c:/texlive/2026/texmf-dist/tex/latex/elsarticle/elsarticle.cls,Installed v3.5 checked read-only

@@ -78,6 +78,7 @@
 
 \input{styles/journal_macros}
 \input{styles/notation}
+\input{styles/elsevier_frontmatter_layout}
 
 %% The lineno packages adds line numbers. Start line numbering with
 %% \begin{linenumbers}, end it with \end{linenumbers}. Or switch it on
@@ -150,6 +151,7 @@
 \end{abstract}
 
 %%Graphical abstract
+\ifdefined\HEAEnableFrontmatterPrelims
 \begin{graphicalabstract}
 %\includegraphics{grabs}
 \end{graphicalabstract}
@@ -159,11 +161,12 @@
 \item \placeholder{Highlight 1}
 \item \placeholder{Highlight 2}
 \end{highlights}
+\fi
 
 %% Keywords
 \begin{keyword}
 %% keywords here, in the form: keyword \sep keyword
-high-entropy alloy \sep{} machine learning \sep{} laser cladding \sep{} multi-objective screening \sep{} 316L stainless steel
+高熵合金 \sep{} 机器学习 \sep{} 激光熔覆 \sep{} 多目标筛选 \sep{} 316L不锈钢
 
 %% PACS codes here, in the form: \PACS code \sep code
 
