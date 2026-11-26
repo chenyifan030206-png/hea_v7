@@ -22,3 +22,7 @@ The manuscript centers on a multi-objective collaborative screening framework fo
 
 ## Protection boundary
 This folder is for manuscript preparation only. Scientific artifacts remain read-only unless the user explicitly authorizes a separate scientific workflow.
+
+## Section 5 writing protocol
+
+For Conclusions, use [hea-v7-conclusions-writing](../local_skills/hea-v7-conclusions-writing/SKILL.md). Follow the evidence-lock, five-part result-oriented structure, Chinese/English style and final-review checks. The preceding discussion must support every claim; B/C mechanisms remain pending at PR #58. The [stage draft and trace](workflow_audits/conclusions_writing_20261126/README.md) are review material only. Author approval is required before formal LaTeX integration; Codex does not rewrite or add scientific conclusions.
