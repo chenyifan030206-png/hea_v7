@@ -26,3 +26,7 @@ This folder is for manuscript preparation only. Scientific artifacts remain read
 ## Conclusions writing skill
 
 For Section 5, use [hea-v7-conclusions-writing](../local_skills/hea-v7-conclusions-writing/SKILL.md) for evidence locking, the five-part structure, style and final-review checks. Section 4.5 retains its separate mechanism discussion rules. 作者已批准当前阶段正文回填，待B/C机制及4.5综合讨论完成后进行最终审核。The [stage draft and trace](workflow_audits/conclusions_writing_20261126/README.md) document provenance; any future formal revision requires author approval.
+
+## Abstract writing skill
+
+Use [hea-v7-abstract-writing](../local_skills/hea-v7-abstract-writing/SKILL.md) for the Abstract, including novelty and highlight selection, evidence tracing, a material-science-driven storyline, and Chinese/English style checks. See the [abstract review draft and audit](workflow_audits/abstract_writing_20261126/README.md). ChatGPT drafts and reviews scientific text; formal LaTeX integration requires author approval. Section 4.5 and Section 5 retain their own dedicated skills. Final review follows completion of B/C mechanisms.
