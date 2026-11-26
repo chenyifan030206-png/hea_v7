@@ -1,0 +1,175 @@
+{
+  "status": "USER_REQUESTED_ROLE_HARMONIZATION_EXECUTION_HANDOFF",
+  "baseline_pr": 57,
+  "baseline_commit": "7aa24e5c41e1bc3d89275ef155e0b2880c7f78e6",
+  "scope": "Role-related wording only. Exact old/new replacement; preserve all unrelated content and previous C01–C07. Previous 26 redundancy proposals are NOT authorized here. No new mechanisms, no figure changes, no upstream data edits.",
+  "roles": {
+    "A": {
+      "historical_selection": "Phase-conservative / low competing-phase risk direction; CAND_28842, REP rank 430",
+      "manuscript_zh": "兼顾相兼容性的强塑性平衡候选",
+      "manuscript_en": "Strength–ductility balance",
+      "purpose": "Compare a distinct combination of predicted strength/ductility and phase-risk response. Not the top balanced-weight profile or a new algorithmic selection."
+    },
+    "B": {
+      "historical_selection": "CAND_46825, REP rank 1",
+      "manuscript_zh": "主候选（综合排序最高）",
+      "manuscript_en": "Primary"
+    },
+    "C": {
+      "historical_selection": "CAND_41073, REP rank 7, 1 at.% Fe to Co",
+      "manuscript_zh": "局部成分扰动候选",
+      "manuscript_en": "Local composition perturbation"
+    },
+    "D": {
+      "historical_selection": "CAND_13154, REP rank 614, high ductility response",
+      "manuscript_zh": "延性优先候选",
+      "manuscript_en": "Ductility-prioritized"
+    }
+  },
+  "patches": [
+    {
+      "id": "R01",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 72,
+      "old": "Fig.~\\ref{fig:candidate_prioritization}(a) 展示了候选成分的平均筛选响应。以4项任务的平均值表征响应水平。可以看到高响应候选分布于多个连续区域，并未集中在单一成分中心。四组核心候选中，B 和 C 的 \\(S_{1-4}\\) 分别为 0.779 和 0.761，A 和 D 分别为 0.682 和 0.658。B/C 更偏向较高的硬度和强度响应，而 A/D 的优势逐渐转向延性安全和相兼容性。由于各筛选任务的权重和目标侧重不同，四组候选最终分布在不同的响应区域，并分别承担不同的验证角色。",
+      "new": "Fig.~\\ref{fig:candidate_prioritization}(a) 展示了候选成分的平均筛选响应，以 \\(T_1\\)--\\(T_4\\) 的算术平均值 \\(S_{1-4}\\) 表征其整体响应水平。高响应候选分布于多个连续区域，并未集中在单一成分中心。B 和 C 的 \\(S_{1-4}\\) 分别为 0.779 和 0.761，A 和 D 分别为 0.682 和 0.658。B、C 的较高平均得分主要来自硬度和强度响应，D 则更侧重延性。A 的硬度和强度得分介于 B/C 与 D 之间，同时保持较高的延性及相兼容性得分，体现出不同于单纯强化优先或延性优先的目标组合。",
+      "reason": "区分A和D；保留四个平均值，纠正等权平均不是不同任务权重造成"
+    },
+    {
+      "id": "R02",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 74,
+      "old": "这种差异在 Pareto 排序中进一步展开。以 \\(T_1\\)--\\(T_4\\) 进行非支配排序后，75{,}885 条候选中有 978 条位于 Pareto 第0层，1{,}217 条位于第1层，1{,}401 条位于第2层，其余 72{,}289 条归入后续优先级集合。Fig.~\\ref{fig:candidate_prioritization}(b) 中，前三层候选沿多个成分区域展开，说明不同目标组合可以在不同成分位置形成非支配优势，这种多区域分布也见于多目标多组元合金的 Pareto 成分空间 \\cite{Moitzi2024_TradeoffAlloys}。A--D 均位于第0层。虽然 A 和 D 的 \\(S_{1-4}\\) 低于 B/C，但 A 的 \\(T_3\\) 和 \\(T_4\\) 较高，D 则具有四组中最高的 \\(T_3\\)。因此，四组候选能够同时保留在第一非支配前沿，并形成不同目标之间的互补优势。",
+      "new": "这种差异在 Pareto 排序中进一步展开。以 \\(T_1\\)--\\(T_4\\) 进行非支配排序后，75{,}885 条候选中有 978 条位于 Pareto 第0层，1{,}217 条位于第1层，1{,}401 条位于第2层，其余 72{,}289 条归入后续优先级集合。Fig.~\\ref{fig:candidate_prioritization}(b) 中，前三层候选沿多个成分区域展开，说明不同目标组合可以在不同成分位置形成非支配优势，这种多区域分布也见于多目标多组元合金的 Pareto 成分空间 \\cite{Moitzi2024_TradeoffAlloys}。A--D 均位于第0层。虽然 A 和 D 的 \\(S_{1-4}\\) 低于 B/C，但 A 在硬度、强度与延性之间形成了不同的得分组合，并与 B、C 保持相同的 \\(T_4\\)，D 则具有四组中最高的 \\(T_3\\)。第一非支配前沿保留了这些具有不同目标组合的候选成分。",
+      "reason": "说明非支配前沿为何保留A/D，不把A当作T4独占最高"
+    },
+    {
+      "id": "R03",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 78,
+      "old": "在 Pareto 优先级的基础上，角色化筛选继续收缩候选空间。综合排序最高的成分形成主候选 B，其邻近区域进一步得到局部扰动候选 C。在保持成分差异的条件下，延性安全方向的代表位置对应 D，相兼容性方向则对应 A。代表性选样同时考虑预测响应和成分差异，可以减少候选过度集中在同一高分区域 \\cite{Wen2025_RHEAMultiObjectiveExperimental,Liao2024_UnsupervisedExtrapolation}。最终得到的 A--D 因而具有不同的筛选侧重。B 位于综合优先级最高的位置，C 用于考察其邻域内的局部响应变化，D 更偏向延性安全，A 则兼顾较高的延性安全与相兼容性。四组均位于 Pareto 第0层，其名义成分及 \\(T_1\\)--\\(T_5\\) 得分列于 Table~\\ref{tab:validation_compositions}。",
+      "new": "在 Pareto 优先级的基础上，进一步按实验验证目的筛选候选成分。综合排序最高的成分作为主候选 B，在其成分邻域内选取局部扰动候选 C。在保持成分差异的条件下，D 从延性优先方向选出，A 则从较低竞争相风险方向选出。与 B、C 相比，A 在保持相同相兼容性得分的同时具有较高的延性得分，其硬度和强度得分又高于 D，因此将 A 用于验证兼顾相兼容性的强塑性平衡方案。代表性选样同时考虑预测响应与成分差异，可以减少候选过度集中在同一高分区域 \\cite{Wen2025_RHEAMultiObjectiveExperimental,Liao2024_UnsupervisedExtrapolation}。四组候选均位于 Pareto 第 0 层，其名义成分及 \\(T_1\\)--\\(T_5\\) 得分列于 Table~\\ref{tab:validation_compositions}。",
+      "reason": "原始选样方向与论文验证目的分开，保持B排名第一及C近邻关系"
+    },
+    {
+      "id": "R04",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 82,
+      "old": "\\caption{Nominal compositions, Pareto ranks, screening roles, applicability-domain status and evidence scores of the four core validation candidates.}",
+      "new": "\\caption{Nominal compositions, Pareto ranks, validation roles, applicability-domain status and evidence scores of the four core validation candidates.}",
+      "reason": "图表术语与角色的验证用途一致"
+    },
+    {
+      "id": "R05",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 89,
+      "old": "Alloy & \\shortstack[l]{Nominal composition\\\\(at.\\%)} & \\shortstack{Pareto\\\\rank} & Screening role & Domain & \\(T_1\\) & \\(T_2\\) & \\(T_3\\) & \\(T_4\\) & \\(T_5\\) \\\\",
+      "new": "Alloy & \\shortstack[l]{Nominal composition\\\\(at.\\%)} & \\shortstack{Pareto\\\\rank} & Validation role & Domain & \\(T_1\\) & \\(T_2\\) & \\(T_3\\) & \\(T_4\\) & \\(T_5\\) \\\\",
+      "reason": "表头统一"
+    },
+    {
+      "id": "R06",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 91,
+      "old": "A & Fe22Co21Ni32Cr16Al4Ti5 & 0 & Phase-compatible & OOD & 0.541 & 0.457 & 0.751 & 0.979 & 0.350 \\\\",
+      "new": "A & Fe22Co21Ni32Cr16Al4Ti5 & 0 & Strength--ductility balance & OOD & 0.541 & 0.457 & 0.751 & 0.979 & 0.350 \\\\",
+      "reason": "A新角色"
+    },
+    {
+      "id": "R07",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 93,
+      "old": "C & Fe24Co20Ni23Cr23Al4Ti6 & 0 & Near-neighbor perturbation & ND & 0.712 & 0.956 & 0.396 & 0.979 & 0.750 \\\\",
+      "new": "C & Fe24Co20Ni23Cr23Al4Ti6 & 0 & Local composition perturbation & ND & 0.712 & 0.956 & 0.396 & 0.979 & 0.750 \\\\",
+      "reason": "C明确局部成分扰动"
+    },
+    {
+      "id": "R08",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 94,
+      "old": "D & Fe20Co16Ni34Cr24Al4Ti2 & 0 & Ductility-safe & OOD & 0.434 & 0.292 & 0.971 & 0.933 & 0.350 \\\\",
+      "new": "D & Fe20Co16Ni34Cr24Al4Ti2 & 0 & Ductility-prioritized & OOD & 0.434 & 0.292 & 0.971 & 0.933 & 0.350 \\\\",
+      "reason": "D统一延性优先角色（不更改T3名称或参考权重字段）"
+    },
+    {
+      "id": "R09",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 99,
+      "old": "上述筛选过程将大规模候选空间收缩为四组具有不同验证作用的实验合金。四组在性能目标、成分邻近关系和适用域位置上的差异，为后续比较实际熔覆材料的硬度、拉伸性能及相结构提供了依据。",
+      "new": "选取上述四组成分开展激光熔覆实验，比较不同筛选方向所对应的实际强化效果、延性及强塑性匹配。",
+      "reason": "4.4收束至实验验证，避免重复角色"
+    },
+    {
+      "id": "R10",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 108,
+      "old": "图~\\ref{fig:validation_evidence_heatmap}(a) 给出了四组合金在五项筛选指标上的得分。B 的硬度收益和强度阈值得分较高，\\(T_1\\) 和 \\(T_2\\) 分别为 0.844 和 0.945，C 与其具有相近的响应特征，但 \\(T_1\\) 降至 0.712，\\(T_2\\) 略升至 0.956。相比之下，A 的 \\(T_3\\) 达到 0.751，D 则具有四组中最高的延性安全得分（0.971），表明两者更偏向延性安全方向。同时，四组的 \\(T_4\\) 均保持在 0.933--0.979，具有较高的相兼容性得分。这些差异与前述角色化筛选结果相对应，也为比较不同筛选目标下的实际力学性能提供了依据。",
+      "new": "图~\\ref{fig:validation_evidence_heatmap}(a) 给出了四组合金在五项筛选指标上的得分。B 的硬度收益和强度阈值得分较高，\\(T_1\\) 和 \\(T_2\\) 分别为 0.844 和 0.945；C 的 \\(T_1\\) 降至 0.712，\\(T_2\\) 略升至 0.956。延性优先候选 D 的 \\(T_3\\) 达到四组最高值 0.971。强塑性平衡候选 A 的 \\(T_1\\) 和 \\(T_2\\) 分别为 0.541 和 0.457，均高于 D，其 \\(T_3\\) 为 0.751，高于 B 和 C。A、B 和 C 的 \\(T_4\\) 同为 0.979，D 为 0.933。上述得分差异为比较强化优先、延性优先及强塑性平衡方案的实测性能提供了依据。",
+      "reason": "Fig9(a)以实际得分说明A的平衡特征"
+    },
+    {
+      "id": "R11",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 112,
+      "old": "图~\\ref{fig:validation_evidence_heatmap}(c) 展示了四组合金的室温工程应力--应变曲线。A 的屈服强度为 665.19 MPa，抗拉强度达到 1040.35 MPa，为四组最高，同时保持了 26.61\\% 的总延伸率。B 的屈服强度与 A 接近，为 646.16 MPa，但拉伸曲线在较小应变下便终止，抗拉强度仅为 740.93 MPa，总延伸率为 0.60\\%。C 的屈服强度降至 578.10 MPa，随后仍能持续承载至 896.69 MPa，总延伸率提高至 8.69\\%。D 则表现出较低的屈服强度（384.23 MPa）和抗拉强度（717.86 MPa），但其总延伸率达到 42.83\\%，具有四组中最大的塑性变形范围。实测延伸率遵循 D\\(>\\)A\\(>\\)C\\(>\\)B 的顺序，与 \\(T_3\\) 完全一致。值得关注的是，硬度最高的 B 并未获得最高的抗拉强度，而 A 在硬度低于 B/C 的情况下仍表现出较高的强度和塑性，说明局部压入阻力与宏观拉伸承载能力之间存在不同的响应规律。",
+      "new": "图~\\ref{fig:validation_evidence_heatmap}(c) 展示了四组合金的室温工程应力--应变曲线。A 的屈服强度为 665.19 MPa，抗拉强度达到 1040.35 MPa，为四组最高，同时保持了 26.61\\% 的总延伸率。B 的屈服强度与 A 接近，为 646.16 MPa，但拉伸曲线在较小应变下便终止，抗拉强度仅为 740.93 MPa，总延伸率为 0.60\\%。C 的屈服强度降至 578.10 MPa，随后仍能持续承载至 896.69 MPa，总延伸率提高至 8.69\\%。D 则表现出较低的屈服强度（384.23 MPa）和抗拉强度（717.86 MPa），但其总延伸率达到 42.83\\%，具有四组中最大的塑性变形范围。实测延伸率遵循 D\\(>\\)A\\(>\\)C\\(>\\)B 的顺序，与 \\(T_3\\) 完全一致。综合排序最高的 B 获得了四组最高的硬度，但其屈服后承载和塑性变形范围均较为有限。强塑性平衡候选 A 的硬度低于 B、C，却获得了四组最高的抗拉强度，并保持较高的延伸率。这一差异说明局部压入阻力的提高并不直接对应宏观拉伸性能的改善。",
+      "reason": "将B实际强化收益与A拉伸优势对应，不声称满足绝对分类阈值"
+    },
+    {
+      "id": "R12",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 114,
+      "old": "强度相关筛选指标与实验结果之间也存在一定差异。\\(T_2\\) 按 C\\(>\\)B\\(>\\)A\\(>\\)D 排列，而实测屈服强度和抗拉强度分别遵循 A\\(>\\)B\\(>\\)C\\(>\\)D 和 A\\(>\\)C\\(>\\)B\\(>\\)D 的顺序。特别是 A，其 \\(T_2\\) 低于 B/C，却获得了最高的抗拉强度。这与 \\(T_2\\) 的评价方式有关，该指标综合了模型对高屈服强度和高抗拉强度阈值的支持程度，而实际拉伸性能还受到屈服后持续承载及最终失效过程的影响。激光定向能量沉积合金中，不同工艺条件下的最高抗拉强度和最大延伸率也可能出现在不同的组织状态，对应的力学性能变化并不完全同步 \\cite{Gao2025_LDEDEnergyDensity}。因此，四组材料在拉伸曲线中表现出的不同承载过程，还需要结合其实际组织特征进一步分析。",
+      "new": "强度相关筛选指标与实验结果之间也存在一定差异。\\(T_2\\) 按 C\\(>\\)B\\(>\\)A\\(>\\)D 排列，而实测屈服强度和抗拉强度分别遵循 A\\(>\\)B\\(>\\)C\\(>\\)D 和 A\\(>\\)C\\(>\\)B\\(>\\)D 的顺序。特别是强塑性平衡候选 A，其 \\(T_2\\) 低于 B/C，却获得了最高的屈服强度和抗拉强度。这与 \\(T_2\\) 的评价方式有关，该指标综合了模型对高屈服强度和高抗拉强度阈值的支持程度，而实际拉伸性能还受到屈服后持续承载及最终失效过程的影响。激光定向能量沉积合金中，不同工艺条件下的最高抗拉强度和最大延伸率也可能出现在不同的组织状态，对应的力学性能变化并不完全同步 \\cite{Gao2025_LDEDEnergyDensity}。因此，四组材料在拉伸曲线中表现出的不同承载过程，还需要结合其实际组织特征进一步分析。",
+      "reason": "突出A的实际强度与模型排序差异"
+    },
+    {
+      "id": "R13",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 120,
+      "old": "D 作为延性安全方向的代表成分，其名义配比为 Fe\\(_{20}\\)Co\\(_{16}\\)Ni\\(_{34}\\)Cr\\(_{24}\\)Al\\(_{4}\\)Ti\\(_{2}\\)。与偏向硬度和强度收益的 B、C 相比，D 具有较高的 Ni 含量和较低的 Ti 含量。四组的 Al 含量均为 4 at.\\%，D 的 Al+Ti 总量仅为 6 at.\\%，整体 Al/Ti 合金化水平较低。在多主元 FCC 固溶体中，组成元素的失配体积及弹性性质共同决定了位错与局部溶质环境的相互作用，进而影响材料的初始变形阻力~\\cite{Varvenne2016_StrengtheningFCC}。在 Al--Co--Cr--Fe--Ni--Ti 激光熔覆体系中，较低 Al+Ti 含量范围内 Ti 的固溶强化作用较为显著，进一步提高 Al/Ti 合金化水平还会促进枝晶间 B2 组织的形成~\\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}。D 的配比特征与前述 SHAP 分析所揭示的强度和延性响应差异相对应。原子半径离散度在 YS-high 和 EL-good 中均具有最高的全局重要性，但其贡献随取值变化的趋势存在差异，较大的尺寸差异对高屈服强度响应具有较高的正向贡献，而延性安全响应在较低的尺寸离散度范围内表现出更高的贡献。因此，D 的低 Ti、高 Ni 配比为降低初始滑移阻力并保持 FCC 基体的塑性变形能力提供了成分基础。",
+      "new": "D 作为延性优先候选，其名义配比为 Fe\\(_{20}\\)Co\\(_{16}\\)Ni\\(_{34}\\)Cr\\(_{24}\\)Al\\(_{4}\\)Ti\\(_{2}\\)。与偏向硬度和强度收益的 B、C 相比，D 具有较高的 Ni 含量和较低的 Ti 含量。四组的 Al 含量均为 4 at.\\%，D 的 Al+Ti 总量仅为 6 at.\\%，整体 Al/Ti 合金化水平较低。在多主元 FCC 固溶体中，组成元素的失配体积及弹性性质共同决定了位错与局部溶质环境的相互作用，进而影响材料的初始变形阻力~\\cite{Varvenne2016_StrengtheningFCC}。在 Al--Co--Cr--Fe--Ni--Ti 激光熔覆体系中，较低 Al+Ti 含量范围内 Ti 的固溶强化作用较为显著，进一步提高 Al/Ti 合金化水平还会促进枝晶间 B2 组织的形成~\\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}。D 的配比特征与前述 SHAP 分析所揭示的强度和延性响应差异相对应。原子半径离散度在 YS-high 和 EL-good 中均具有最高的全局重要性，但其贡献随取值变化的趋势存在差异，较大的尺寸差异对高屈服强度响应具有较高的正向贡献，而延性安全响应在较低的尺寸离散度范围内表现出更高的贡献。因此，D 的低 Ti、高 Ni 配比为降低初始滑移阻力并保持 FCC 基体的塑性变形能力提供了成分基础。",
+      "reason": "D角色名称统一，保留C06引用及全部机制正文"
+    },
+    {
+      "id": "R14",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 139,
+      "old": "由此，D 的高 Ni、低 Ti 配比通过实际合金化程度、FCC 主导相结构及凝固过程中的局部元素分配，形成了较低初始变形阻力与持续塑性承载相配合的力学响应。其最低硬度、屈服强度及最高延伸率分别与较低的硬度收益和最高的延性安全得分相对应，验证了筛选框架对延性优先成分方向的识别能力。D 的实验结果也为进一步理解其他合金的强塑性响应提供了组织和变形基准：在保留 FCC 基体塑性协调能力的基础上，如何通过实际化学组成和凝固亚结构提高初始强化水平，并维持屈服后的持续承载，是获得更高强度与较大延性组合的关键。",
+      "new": "由此，D 的高 Ni、低 Ti 配比通过实际合金化程度、FCC 主导相结构及凝固过程中的局部元素分配，形成了较低初始变形阻力与持续塑性承载相配合的力学响应。其最低硬度、屈服强度及最高延伸率分别与较低的硬度收益和最高的延性安全得分相对应，验证了筛选框架对延性优先成分方向的识别能力。以 D 的塑性变形特征为参照，进一步提高初始强化水平并维持屈服后的持续承载，是强塑性平衡候选 A 所要考察的问题。",
+      "reason": "D向A过渡明确"
+    },
+    {
+      "id": "R15",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 141,
+      "old": "A 在四组实验合金中表现出最佳的综合强塑性匹配，其名义配比为 Fe\\(_{22}\\)Co\\(_{21}\\)Ni\\(_{32}\\)Cr\\(_{16}\\)Al\\(_{4}\\)Ti\\(_{5}\\)。与 D 相比，A 的 Fe、Co 和 Ti 含量分别增加了 2、5 和 3 at.\\%，Ni 和 Cr 含量分别降低了 2 和 8 at.\\%，Al 含量保持不变。与偏向硬度和强度收益的 B、C 相比，A 的 Ni 含量增加了 9 at.\\%，Cr 和 Ti 含量分别降低了 7 和 1 at.\\%。A 的 Al+Ti 总量为 9 at.\\%，介于 D 的 6 at.\\% 和 B/C 的 10 at.\\% 之间，同时具有四组中最高的 Ni+Co 总量（53 at.\\%）。在多主元 FCC 固溶体中，组成元素的失配体积及弹性性质共同决定了运动位错与局部溶质环境之间的相互作用，改变元素配比能够调节位错滑移所需克服的能量障碍~\\cite{Varvenne2016_StrengtheningFCC}。在 Al–Co–Cr–Fe–Ni–Ti 激光熔覆体系中，较低 Al+Ti 含量范围内的硬度变化主要与固溶强化有关，其中 Ti 的强化作用较 Al 更为显著，而进一步提高 Al/Ti 合金化水平还会改变凝固组织中的相形成条件~\\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}。这一关系与前述 SHAP 分析所揭示的强度和延性响应差异相对应。原子半径离散度在 YS-high 和 UTS-high 中均具有最高的全局重要性，剪切模量离散度也位于两项强度任务的重要特征前列。YS-high 中原子半径离散度的正向贡献随取值增加而增强，在较高取值区间逐渐趋缓，剪切模量离散度则在贡献上升后趋于相对稳定，反映出强度响应对局部尺寸及弹性差异的敏感性。相比之下，原子半径离散度虽然在 EL-good 中同样具有最高的全局重要性，但其贡献在较低取值范围内较高，并随离散程度增大而总体下降。上述响应差异表明，模型对较大尺寸离散度所对应的屈服强化收益与延性安全具有不同的响应趋势，成分设计需要在提高局部滑移阻力的同时兼顾不同溶质环境之间的变形协调。相对于 D，A 提高了 Ti 含量并调整了其他组成元素的比例，为提高初始滑移阻力提供了成分基础；相对于 B 和 C，A 降低了 Al/Ti 合金化水平，并保持较高的 Ni、Co 含量，使成分设计在获得固溶强化收益的同时兼顾 FCC 基体的塑性变形条件。",
+      "new": "A 作为兼顾相兼容性的强塑性平衡候选，实测屈服强度和抗拉强度均为四组最高，同时保持较高的延伸率。其名义配比为 Fe\\(_{22}\\)Co\\(_{21}\\)Ni\\(_{32}\\)Cr\\(_{16}\\)Al\\(_{4}\\)Ti\\(_{5}\\)。与 D 相比，A 的 Fe、Co 和 Ti 含量分别增加了 2、5 和 3 at.\\%，Ni 和 Cr 含量分别降低了 2 和 8 at.\\%，Al 含量保持不变。与偏向硬度和强度收益的 B、C 相比，A 的 Ni 含量增加了 9 at.\\%，Cr 和 Ti 含量分别降低了 7 和 1 at.\\%。A 的 Al+Ti 总量为 9 at.\\%，介于 D 的 6 at.\\% 和 B/C 的 10 at.\\% 之间，同时具有四组中最高的 Ni+Co 总量（53 at.\\%）。在多主元 FCC 固溶体中，组成元素的失配体积及弹性性质共同决定了运动位错与局部溶质环境之间的相互作用，改变元素配比能够调节位错滑移所需克服的能量障碍~\\cite{Varvenne2016_StrengtheningFCC}。在 Al–Co–Cr–Fe–Ni–Ti 激光熔覆体系中，较低 Al+Ti 含量范围内的硬度变化主要与固溶强化有关，其中 Ti 的强化作用较 Al 更为显著，而进一步提高 Al/Ti 合金化水平还会改变凝固组织中的相形成条件~\\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}。这一关系与前述 SHAP 分析所揭示的强度和延性响应差异相对应。原子半径离散度在 YS-high 和 UTS-high 中均具有最高的全局重要性，剪切模量离散度也位于两项强度任务的重要特征前列。YS-high 中原子半径离散度的正向贡献随取值增加而增强，在较高取值区间逐渐趋缓，剪切模量离散度则在贡献上升后趋于相对稳定，反映出强度响应对局部尺寸及弹性差异的敏感性。相比之下，原子半径离散度虽然在 EL-good 中同样具有最高的全局重要性，但其贡献在较低取值范围内较高，并随离散程度增大而总体下降。上述响应差异表明，模型对较大尺寸离散度所对应的屈服强化收益与延性安全具有不同的响应趋势，成分设计需要在提高局部滑移阻力的同时兼顾不同溶质环境之间的变形协调。相对于 D，A 提高了 Ti 含量并调整了其他组成元素的比例，为提高初始滑移阻力提供了成分基础；相对于 B 和 C，A 降低了 Al/Ti 合金化水平，并保持较高的 Ni、Co 含量，使成分设计在获得固溶强化收益的同时兼顾 FCC 基体的塑性变形条件。",
+      "reason": "A开头统一实验前定位和实际优势，避免无定义全指标最优"
+    },
+    {
+      "id": "R16",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 158,
+      "old": "这一变形特征在 Fig.~\\ref{fig:validation_evidence_heatmap}(c) 的拉伸曲线中得到进一步体现。A 在达到 665.19 MPa 的屈服强度后，工程应力持续增加，直至约 24.32\\% 的工程应变达到抗拉峰值，其屈服后工程应力增量为 375.16 MPa，高于 D 和 C 的 333.63 MPa 和 318.59 MPa，更明显高于 B 的 94.77 MPa。与 D 相比，A 的抗拉强度提高了 322.49 MPa，其中屈服强度的差值达到 280.96 MPa，表明其强度优势主要建立在较高的初始承载水平上，同时保留了较大的屈服后承载增量。与 B 相比，两组的屈服强度仅相差 19.03 MPa，而抗拉强度相差 299.42 MPa，其中屈服后工程应力增量的差值达到 280.39 MPa，说明两组强度差异主要形成于塑性变形阶段。B 的高初始变形阻力未能转化为充分的屈服后承载能力，C 经局部成分扰动后虽然初始强化水平有所降低，但屈服后工程应力增量由 94.77 MPa 提高至 318.59 MPa，抗拉强度及延伸率也随之提高。相比之下，A 在获得更高初始承载水平的同时，进一步改善了 C 的持续承载及塑性变形能力。材料的均匀塑性变形取决于加工硬化对截面积减小所引起的承载能力损失的补偿作用，变形过程中位错的持续增殖与储存能够维持流动应力的增长，并延缓塑性变形的局部集中~\\cite{Guo2025_CellDislocation,Zhao2024_LDEDCrCoNiHardening}。A 在较大的应变范围内保持工程应力增长，与其连续枝晶主体及局部凝固亚结构所提供的塑性协调和组织约束条件相一致。A 的初始承载水平略高于 B，屈服后工程应力增量超过 C 和 D，并在这一过程中保持了较大的塑性变形范围，最终获得 1040.35 MPa 的抗拉强度及 26.61\\% 的延伸率。",
+      "new": "这一变形特征在 Fig.~\\ref{fig:validation_evidence_heatmap}(c) 的拉伸曲线中得到进一步体现。A 在达到 665.19 MPa 的屈服强度后，工程应力持续增加，直至约 24.32\\% 的工程应变达到抗拉峰值，其屈服后工程应力增量为 375.16 MPa，高于 D 和 C 的 333.63 MPa 和 318.59 MPa，更明显高于 B 的 94.77 MPa。与 D 相比，A 的抗拉强度提高了 322.49 MPa，其中屈服强度的差值达到 280.96 MPa，表明其强度优势主要建立在较高的初始承载水平上，同时保留了较大的屈服后承载增量。与 B 相比，两组的屈服强度仅相差 19.03 MPa，而抗拉强度相差 299.42 MPa，其中屈服后工程应力增量的差值达到 280.39 MPa，说明两组强度差异主要形成于塑性变形阶段。B 的高初始变形阻力未能转化为充分的屈服后承载能力，C 经局部成分扰动后虽然初始强化水平有所降低，但屈服后工程应力增量由 94.77 MPa 提高至 318.59 MPa，抗拉强度及延伸率也随之提高。与 C 相比，A 在具有更高屈服强度的同时，仍保持更大的屈服后工程应力增量和塑性变形范围。材料的均匀塑性变形取决于加工硬化对截面积减小所引起的承载能力损失的补偿作用，变形过程中位错的持续增殖与储存能够维持流动应力的增长，并延缓塑性变形的局部集中~\\cite{Guo2025_CellDislocation,Zhao2024_LDEDCrCoNiHardening}。A 在较大的应变范围内保持工程应力增长，与其连续枝晶主体及局部凝固亚结构所提供的塑性协调和组织约束条件相一致。A 的初始承载水平略高于 B，屈服后工程应力增量超过 C 和 D，并在这一过程中保持了较大的塑性变形范围，最终获得 1040.35 MPa 的抗拉强度及 26.61\\% 的延伸率。",
+      "reason": "避免误写A为C的迭代配比"
+    },
+    {
+      "id": "R17",
+      "path": "manuscript/latex/sections/04_results_discussion.tex",
+      "line": 162,
+      "old": "由此，A 的成分设计通过调节 Al/Ti 合金化水平及其他组成元素的比例，在保持 FCC 主导相结构的同时形成了具有连续枝晶主体、内部细尺度亚结构及局部化学差异的凝固组织。相对于 D，较高的实际 Al/Ti 合金化程度及不同尺度的组织约束为提高初始强化水平提供了条件；相对于 B 和 C，A 的连续枝晶主体所保留的塑性变形空间与局部组织约束之间的协调，为屈服后的持续承载提供了组织基础，使其获得了四组最高的屈服强度和抗拉强度，同时保持较大的延伸率。其 \\(T_4\\) 和 \\(T_3\\) 分别达到 0.979 和 0.751，与实际 FCC 主导相结构及较高延伸率相对应。尽管 A 的 \\(T_1\\) 和 \\(T_2\\) 低于 B 和 C，实际拉伸过程中较高的初始承载水平与充分的屈服后承载能力相结合，使其获得了更优的综合强塑性匹配。四组合金之间的性能差异表明，激光熔覆多主元合金的强塑性协同不仅取决于成分调节所带来的初始强化收益，还取决于凝固亚结构及局部化学环境对持续塑性变形和损伤演化的影响。A 的实验结果体现了上述因素之间的协调关系，为本研究通过多目标协同筛选实现成分优化及强塑性匹配提供了实验依据。",
+      "new": "由此，A 的成分设计通过调节 Al/Ti 合金化水平及其他组成元素的比例，在保持 FCC 主导相结构的同时形成了具有连续枝晶主体、内部细尺度亚结构及局部化学差异的凝固组织。相对于 D，较高的实际 Al/Ti 合金化程度及不同尺度的组织约束为提高初始强化水平提供了条件；相对于 B 和 C，A 的连续枝晶主体所保留的塑性变形空间与局部组织约束之间的协调，为屈服后的持续承载提供了组织基础，使其获得了四组最高的屈服强度和抗拉强度，同时保持较大的延伸率。其 \\(T_4\\) 和 \\(T_3\\) 分别达到 0.979 和 0.751，与实际 FCC 主导相结构及较高延伸率相对应。尽管 A 的 \\(T_1\\) 和 \\(T_2\\) 低于 B 和 C，实际拉伸过程中较高的初始承载水平与持续的屈服后承载相结合，使其在抗拉强度达到 1040.35 MPa 的同时保持 26.61\\% 的延伸率。A 的实验结果体现了强塑性平衡候选的设计目的，也说明保留不同目标组合的非支配候选有助于获得单一综合排序难以充分反映的强塑性匹配。",
+      "reason": "A收束到自身验证目的和Pareto意义；不提前代替B/C机制总结"
+    }
+  ],
+  "checks": {
+    "unique_old_matches": 17,
+    "citation_key_multiset_identical": true,
+    "active_source_file_count": 1
+  },
+  "source": "manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_ROLE_TABLE.csv",
+  "figure_check": "Fig.1/8/9 active captions do not use obsolete A role. Fig.8 historical source uses VC IDs/profile fields; preserve. Current PNG pixels not independently available via connector; Codex visually inspect active figures for old role labels, report if present, do not edit image under this handoff.",
+  "future": "Abstract, highlights, conclusions and B/C are placeholders; use role mapping later, no drafting now."
+}
