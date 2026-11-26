@@ -34,3 +34,7 @@ conda run -n hea_v7 pytest
 | D | 384.23 | 717.86 | 42.83 |
 
 See [formal results](manuscript/latex/exp/tensile_authoritative_20261124/TENSILE_RESULTS.csv), [raw-curve QC](manuscript/latex/exp/tensile_authoritative_20261124/RAW_CURVE_QC.csv), and [SHA-256 source manifest](manuscript/latex/exp/tensile_authoritative_20261124/SOURCE_MANIFEST.csv). This data designation does not itself change the formal manuscript or figures.
+
+## Conclusions writing skill / 结论写作规范
+
+Section 5 must follow [hea-v7-conclusions-writing](local_skills/hea-v7-conclusions-writing/SKILL.md) as its dedicated writing and review protocol. Read its [source casebook](local_skills/hea-v7-conclusions-writing/references/source_casebook.md) and [checklist](local_skills/hea-v7-conclusions-writing/references/conclusion_checklist.md), then lock the current manuscript and authoritative evidence. Section 4.5 remains governed by its separate composition-mechanism skill. ChatGPT drafts and scientifically reviews; Codex only integrates author-approved text and compiles/logs. The [PR #58 evidence-stage draft](manuscript/workflow_audits/conclusions_writing_20261126/CONCLUSIONS_REVIEW_DRAFT.md) is not approved for formal integration; B/C mechanisms and the full discussion must be completed before final Conclusions. Do not edit scientific artifacts or formal Conclusions merely because this skill is registered.
