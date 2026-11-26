@@ -7,3 +7,4 @@ C04,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_result
 C04-C05,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/exp/tensile_authoritative_20261124/TENSILE_RESULTS.csv,A-D,"report YS/UTS/EL; one tensile test per alloy",DIRECT_RECORD
 C05,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_results_discussion.tex,L91-L94;L116;L131-L162,"A nominal composition; FCC principal peaks; A/D actual Al+Ti and microstructure; A/D fracture and tensile interpretation",CURRENT_TEXT
 PENDING,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_results_discussion.tex,B/C TODO,"B/C mechanisms and final integrated conclusion",PENDING
+C05,475eae25bda66ccc3c1f435889cd3de455c6cfb9,manuscript/latex/sections/04_results_discussion.tex,L143-L156,"A actual Ti 3.82–4.52 at.%; dendritic Ti relative enrichment and fine-scale substructure",CURRENT_TEXT
