@@ -1,0 +1,5 @@
+alloy,prior_table_role,approved_zh,approved_en,original_selection_record
+A,Phase-compatible,兼顾相兼容性的强塑性平衡候选,Strength–ductility balance,"VC-4; CAND_28842; REP rank 430; Phase-conservative / low competing-phase-risk direction, not first under balanced weighting"
+B,Primary,综合排序最高的主候选,Primary,VC-1; CAND_46825; REP rank 1
+C,Near-neighbor perturbation,局部成分扰动候选,Local composition perturbation,"VC-5; CAND_41073; REP rank 7; 1 at.% Fe to Co relative to B"
+D,Ductility-safe,延性优先候选,Ductility-prioritized,VC-6; CAND_13154; REP rank 614; ductility direction

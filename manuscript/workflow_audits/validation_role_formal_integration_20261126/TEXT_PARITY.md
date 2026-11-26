@@ -1,0 +1,3 @@
+# Mechanical parity
+
+Rebuilt complete Section 4 from the PR #57 blob and the pinned JSON patches. R01–R17 old spans matched exactly once at their designated lines and new spans each matched exactly once. Complete result matches reconstructed expected bytes after normalization of Git line endings. Local replacement preserved all bytes outside the JSON spans. Citation-key occurrence counts and the four Table 5 rows excluding the authorized role column match the baseline, including composition, Pareto rank, domain and T1–T5. No changes to other sections, bibliography, or figure captions. No table layout override.
