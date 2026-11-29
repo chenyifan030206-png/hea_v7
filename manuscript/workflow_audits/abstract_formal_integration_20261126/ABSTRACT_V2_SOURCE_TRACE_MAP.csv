@@ -1,0 +1,9 @@
+item,source,locator
+V2 approved paragraph,manuscript/workflow_audits/abstract_writing_20261126/ABSTRACT_APPROVED_20261126_ZH_V2.md,eaffec33a6645e5aae0fd04c367f8d037ea175f8 blob 39ed7e64ab43a8988b6b4bd8e803e56f666406ee
+prior formal baseline,02e19a9b1582cfe1bc2053ce5e7cbb157e7cb57d,PR 60 V1
+V2 sentences 1-2,manuscript/latex/sections/03_materials_methods.tex,existing task definitions and study scope
+V2 sentences 3-4,manuscript/latex/sections/04_results_discussion.tex,Sections 4.2 and 4.3 OOF and SHAP
+V2 sentence 5,manuscript/latex/sections/04_results_discussion.tex,Section 4.4 and Table 5
+V2 sentences 6-8,manuscript/latex/sections/04_results_discussion.tex,Sections 4.4 and 4.5; Fig. 9; A engineering stress increment comparison
+V2 sentences 9-10,manuscript/latex/sections/04_results_discussion.tex,Section 4.5 Fig. 9(d) and A/D discussion
+historical V1 evidence,manuscript/workflow_audits/abstract_writing_20261126/SOURCE_TRACE_MAP.csv,retained and not used as V2 sentence numbering

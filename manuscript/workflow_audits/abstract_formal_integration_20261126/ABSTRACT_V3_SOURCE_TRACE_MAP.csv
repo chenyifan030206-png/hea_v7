@@ -1,0 +1,8 @@
+v3_sentence,claim,baseline_source,locator,scope
+1,Study question and multiobjective composition screening,03_materials_methods.tex,Sections 3.1 and 3.4,Study scope and method
+2,OOF regression and five classification metrics,04_results_discussion.tex,Section 4.2 lines 26–36 and Fig. 5–6,Micro 0.932; macro 0.752 corroborates distinction but is absent from V3
+3,Candidate records and four validation roles,04_results_discussion.tex,Section 4.4 lines 68–99 and Fig. 8 / Table 5,Pareto and applicability-domain selection
+4,Four-alloy order and nominal B to C perturbation,04_results_discussion.tex,Sections 4.4–4.5 lines 91–114 and Table 5 / Fig. 9,Experimental ordering and observed property changes
+5,Alloy A nominal composition and tensile response,04_results_discussion.tex,Section 4.5 lines 112–114 and 141 / 158,Engineering stress increment; not a hardening rate
+6,Atomic-radius dispersion attribution patterns,04_results_discussion.tex,Section 4.3 lines 55–57 and Fig. 7(d–e),Model attribution patterns
+7,FCC and A relative to D composition and solidification structure,04_results_discussion.tex,Section 4.5 lines 118–162 and Figs. 9(d) / 10 / 11,Author-approved interpretation of existing evidence
