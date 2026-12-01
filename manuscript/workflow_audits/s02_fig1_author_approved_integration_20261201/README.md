@@ -1,0 +1,5 @@
+# Section 2 and Fig. 1 approved integration
+
+Date: 2026-12-01. The exact author-pasted LaTeX blocks were saved separately and copied to Section 2 and its figure wrapper; byte comparison passes for both, including all five paragraphs. The author had already replaced the active PNG; the integration does not edit it. The Git review parent is PR #60 commit `15b6bae04ac95c8ba6a272c75f63bd3080f2b9b0`; the dirty desktop checkout was not switched, reset or merged. The PDF was built from the live local manuscript. Unchanged active compile inputs are verified against the review parent before committing.
+
+Reviewed project readmes, authoring instructions, handoff, repository management, format/build governance, active main/sections/bibliography and relevant writing, literature, figure and logging skills. Section 2 stays at framework level; Methods 3.1–3.5 carry implementation and experiments, and Results 4.1–4.5 carry the corresponding outputs and discussion. No conflict found in the checked 75,885/978 counts, rank 0, T1–T4 versus T5 or A–D roles. No scientific rewriting or recomputation.
