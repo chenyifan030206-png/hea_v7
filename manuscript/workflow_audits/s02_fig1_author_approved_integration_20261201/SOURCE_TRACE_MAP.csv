@@ -1,0 +1,7 @@
+item,source,locator
+Section 2,Author-pasted request (attachment 00acc6a3-0fee-49b8-b0da-df9854982d0d),Section 3 exact TeX block
+Fig. 1 caption,Same author attachment,Section 5 exact TeX block
+Fig. 1 image,manuscript/latex/figures/fig1/fig1.png,Author-supplied immutable PNG
+Candidate records and roles,03_materials_methods.tex and 04_results_discussion.tex,Sections 3.4 and 4.4 / Table 5
+Tensile numerical check,15b6bae04ac95c8ba6a272c75f63bd3080f2b9b0:manuscript/latex/exp/tensile_authoritative_20261124/TENSILE_RESULTS.csv,Rows A-D; no pointwise image provenance
+Image and caption placement,FIG1_PDF_PAGE.png,Physical PDF page 3
