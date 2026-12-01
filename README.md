@@ -42,3 +42,7 @@ Section 5 follows [hea-v7-conclusions-writing](local_skills/hea-v7-conclusions-w
 ## Abstract writing skill / 摘要写作规范
 
 The Abstract follows [hea-v7-abstract-writing](local_skills/hea-v7-abstract-writing/SKILL.md), with the [source casebook](local_skills/hea-v7-abstract-writing/references/source_casebook.md) and [checklist](local_skills/hea-v7-abstract-writing/references/abstract_checklist.md). The skill covers evidence tracing, selection of quantitative results, scientific contribution and language checks. ChatGPT drafts and reviews; Codex integrates only author-approved text. 作者已批准当前阶段 Abstract 正文回填，待 B/C 微观机制及4.5综合讨论完成后进行最终全文审核。See the [approved text and historical audit](manuscript/workflow_audits/abstract_writing_20261126/). Section 4.5 and Conclusions retain their dedicated skills.
+
+## Title and caption writing skill / 标题与图表注规范
+
+Use [hea-v7-title-caption-writing](local_skills/hea-v7-title-caption-writing/SKILL.md) for paper titles, section headings, figure captions and table captions, with the [quantified casebook](local_skills/hea-v7-title-caption-writing/references/casebook.md), [manuscript proposals](local_skills/hea-v7-title-caption-writing/references/manuscript_proposals.md) and [checklist](local_skills/hea-v7-title-caption-writing/references/checklist.md). 作者原则认可章节标题清单；总标题最终选择及图表注逐项审核尚待确认。Registration does not authorize formal manuscript edits. ChatGPT drafts/reviews; Codex integrates only author-approved text, compiles and logs. See [registration audit](manuscript/workflow_audits/title_caption_skill_20261201/README.md).

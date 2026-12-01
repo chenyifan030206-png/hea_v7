@@ -1,0 +1,7 @@
+claim,source,status
+"21 paper titles; 96 headings; 123 captions; 15 framework captions; 32 table captions","HEA_v7_title_caption_standard.md section 2 and prior corpus CSV; local_skills/hea-v7-title-caption-writing/references/casebook.md","inherited statistics; no new PDF extraction"
+"Current manuscript baseline","PR #61 ab909fbd660a18bd1426a72bd46131ca49c88b31","verified GitHub PR metadata"
+"Proposed section headings","prior report section 5.2 and author message 2026-12-01","accepted in principle; no formal integration"
+"Preferred and refined title","author message 2026-12-01; skill proposals","final selection pending"
+"Fig.1 image provenance and permissions","PR #61 audit and author-provided Codex result","pending"
+"Caption proposals","prior report section 5.3-5.4","review only; actual image check required"

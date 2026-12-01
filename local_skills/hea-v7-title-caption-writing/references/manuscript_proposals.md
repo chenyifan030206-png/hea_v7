@@ -1,0 +1,52 @@
+# Manuscript-specific title and caption proposals
+Baseline: PR #61 / ab909fbd660a18bd1426a72bd46131ca49c88b31. Status distinctions are binding; no formal source edits in this skill-registration PR.
+
+## Paper title — FINAL_SELECTION_PENDING
+Author preferred: Multi-objective design of laser-clad Fe–Co–Ni–Cr–Al–Ti alloys using machine learning
+Recommended refinement: Multi-objective composition design of laser-clad Fe–Co–Ni–Cr–Al–Ti alloys using machine learning
+Rationale: composition clarifies the optimized variable and distinguishes alloy design from process-parameter optimization. Alternative, more specific method: Machine learning-guided multi-objective composition screening for laser-clad Fe–Co–Ni–Cr–Al–Ti alloys. Do not replace Title placeholder until the author explicitly confirms one exact title and authorizes integration.
+
+## Section headings — AUTHOR_ACCEPTED_IN_PRINCIPLE, 2026-12-01
+Author said “章节标题我觉得可以” about the preceding proposal. Preserve this list, no mechanical changes in this PR; use it for the next authorized integration.
+|Section|Heading|
+|---|---|
+|1|Introduction|
+|2|Multi-objective screening framework|
+|3|Materials and Methods|
+|3.1|Data collection and task definition|
+|3.2|Descriptor construction and feature selection|
+|3.3|Surrogate modelling and evaluation|
+|3.4|Composition screening and selection|
+|3.5|Laser cladding and characterization|
+|4|Results and Discussion|
+|4.1|Dataset coverage and characteristics|
+|4.2|Model performance|
+|4.3|SHAP analysis|
+|4.4|Pareto fronts and candidate selection|
+|4.5|Experimental validation and strength–ductility mechanisms|
+|5|Conclusions|
+
+## Figure captions — REVIEW_ONLY
+Proposals from the previous quantified report, subject to the actual final figure, mandatory legend/abbreviation definitions and source/permission checks.
+1. Workflow for multi-objective composition screening and laser-cladding validation of Fe–Co–Ni–Cr–Al–Ti alloys. T₁–T₄ are the Pareto objectives; T₅ denotes applicability-domain support for candidate review.
+2. Shared descriptor pool and task-specific feature selection. O1, descriptor assembly; O2 and O3, Spearman correlation pruning (τ = 0.95 and 0.975, respectively); O4, ExtraTrees importance ranking; O5, GA-style pilot search. Numbers indicate retained features.
+3. Benchmark scores of the candidate models for the six prediction tasks. Red and grey bars denote selected and comparator models, respectively. The phase-risk panel uses micro-averaged PR-AUC.
+4. Dataset coverage and property distributions. (a) Composition and derived descriptors; thin lines, shaded bands and thick lines denote individual records, task-level coverage and central trends, respectively. (b) Mechanical property distributions and classification thresholds (dashed lines). (c) Phase-label counts and co-occurrence.
+5. Model performance before and after feature selection. Bars show the baseline metric (FS0) and out-of-fold gain; numbers indicate descriptor reduction. Metrics: R² (hardness regression), PR-AUC (binary classification) and micro PR-AUC (multilabel phase classification).
+6. Out-of-fold performance of the six surrogate models. (a1) Hardness regression and residuals; (a2) HV-high; (b1, b2) UTS-high and YS-high; (c) EL-good; (d) multilabel phase classification.
+7. SHAP analysis of six prediction tasks. (a) HV regression; (b) HV-high; (c) UTS-high; (d) YS-high; (e) EL-good; (f) phase-risk. Each panel shows feature importance and representative dependence plots.
+8. Distribution of candidate compositions. (a) Mean screening score S₁–₄; (b) first three Pareto fronts; (c) applicability-domain support T₅. A–D mark validation compositions; black and red outlines indicate near-domain and out-of-domain status, respectively. C₁* and C₂* are composition-derived display coordinates.
+9. Screening scores and experimental results for alloys A–D. (a) T₁–T₅ scores; (b) middle-layer microhardness (HV0.2, mean ± standard deviation, ten indentations per alloy); (c) room-temperature engineering stress–strain curves; (d) XRD patterns.
+10. Microstructure, fracture morphology and elemental distribution of alloy D. (a, a1) Low- and high-magnification dendritic micrographs; (b, b1) necking and fracture morphology; (c) SEM image and EDS maps; (d) heatmap of within-channel robust deviations from median EDS signals along the normalized scan position.
+11. Microstructure, fracture morphology and elemental distribution of alloy A. (a, a1) Low- and high-magnification SEM micrographs; (b, b1) low- and high-magnification fractographs; (c) SEM image and EDS maps; (d) heatmap of within-channel robust deviations from median EDS signals along the line scan.
+
+Fig.3 keep required model abbreviation definitions and score protocol; Fig.6 verify diagnostic types visible/self-contained; Fig.8 retain actual coordinate meaning and outlines; Fig.9 retain SD and technical repeats, official tensile dataset; Fig.10/11 compare the latest local figure against these labels and signal processing. Fig.1 license and point-level curve provenance pending; required attribution must be added before submission. No claim that all panels are measured.
+
+## Table captions — REVIEW_ONLY
+1. Datasets and prediction tasks.
+2. Selected surrogate models.
+3. Weights of the screening indicators for each reference profile.
+4. Nominal chemical compositions of the four validation alloys (at.%).
+5. Nominal compositions, screening scores and validation roles of alloys A–D.
+
+Table 5 may need domain status and Pareto rank explicitly retained if necessary to identify all contents; check actual table before approval.
