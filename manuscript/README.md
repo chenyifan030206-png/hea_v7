@@ -30,3 +30,7 @@ For Section 5, use [hea-v7-conclusions-writing](../local_skills/hea-v7-conclusio
 ## Abstract writing skill
 
 Use [hea-v7-abstract-writing](../local_skills/hea-v7-abstract-writing/SKILL.md) for the Abstract, including evidence tracing, selection of highlights and quantitative results, and Chinese/English style checks. 作者已批准当前阶段 Abstract 正文回填，待 B/C 微观机制及4.5综合讨论完成后进行最终全文审核。See the [approved abstract and historical audit](workflow_audits/abstract_writing_20261126/). Section 4.5 and Conclusions retain their separate dedicated skills.
+
+## Title and caption writing skill
+
+Use [hea-v7-title-caption-writing](../local_skills/hea-v7-title-caption-writing/SKILL.md) and its [proposals](../local_skills/hea-v7-title-caption-writing/references/manuscript_proposals.md) and [checklist](../local_skills/hea-v7-title-caption-writing/references/checklist.md). Heading proposals accepted in principle; exact paper title and figure/table captions await final review. Do not modify formal source merely because the skill is registered.
