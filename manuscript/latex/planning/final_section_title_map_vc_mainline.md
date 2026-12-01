@@ -1,5 +1,27 @@
 ﻿# Final Section Title Map: VC Mainline
 
+> Historical planning below; current authoritative titles and Fig. 1–11 captions are recorded in `workflow_audits/title_heading_caption_integration_20261201/` and the active LaTeX sources.
+
+| Section | Approved heading |
+| --- | --- |
+| 1 | Introduction |
+| 2 | Multi-objective screening framework |
+| 3 | Materials and Methods |
+| 3.1 | Data collection and task definition |
+| 3.2 | Descriptor construction and feature selection |
+| 3.3 | Surrogate modelling and evaluation |
+| 3.4 | Composition screening and selection |
+| 3.5 | Laser cladding and characterization |
+| 4 | Results and Discussion |
+| 4.1 | Dataset coverage and characteristics |
+| 4.2 | Model performance |
+| 4.3 | SHAP analysis |
+| 4.4 | Pareto fronts and candidate selection |
+| 4.5 | Experimental validation and strength–ductility mechanisms |
+| 5 | Conclusions |
+
+## Historical planning map
+
 | Section | Final title | One-line function |
 |---|---|---|
 | 1 | Introduction | 提出 FeCoNiCrAlTi 设计的多目标平衡问题，并引出 validation compositions 与 laser-cladding validation。 |

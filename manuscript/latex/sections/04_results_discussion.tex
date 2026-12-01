@@ -1,7 +1,7 @@
 \section{Results and Discussion}
 \label{sec:results-discussion}
 
-\subsection{Data adequacy and task-role support}
+\subsection{Dataset coverage and characteristics}
 \label{subsec:data_task_role}
 
 Fe--Co--Ni--Cr--Al--Ti 合金设计需要同时考虑力学性能、相兼容性及 Al/Ti 合金化的影响。然而，文献中合金的成分、加工状态和测试条件往往存在差异，硬度、强度、延性与相结构数据也缺乏完整的对应关系~\cite{SmallDataMaterialsML2023,Borg2020_MPEAPropertiesPhases}。本文将文献记录整理为面向不同预测目标的任务数据集，在统一成分描述的基础上分别保留各类性能与相结构信息。图~\ref{fig:data_task_role} 从成分覆盖、力学性能分布和相标签组成三个方面展示数据集的主要特征，并分析不同任务数据对后续多目标筛选的支持作用。
@@ -16,7 +16,7 @@ Fe--Co--Ni--Cr--Al--Ti 合金设计需要同时考虑力学性能、相兼容性
 
 综合图~\ref{fig:data_task_role} 可以看出，不同任务数据在成分覆盖、力学响应及相结构信息上形成了互补。因此本文针对数据的分布不均通过分任务建模的方式处理，并评估各项任务数据集的数值特征，合理确定了阈值，提高模型的专注度和可解释性。
 
-\subsection{Feature-optimized surrogate performance and final out-of-fold diagnostics}
+\subsection{Model performance}
 \label{subsec:surrogate_performance}
 
 在明确不同任务的数据覆盖及标签分布后，需要进一步检验相应模型能否提取与候选筛选有关的有效响应。图~\ref{fig:feature_optimization_gain} 比较了六个预测任务在特征优化前后的交叉验证表现，图~\ref{fig:surrogate_oof_diagnostics} 则通过折外预测、分类曲线和误判分布，考察优化后各任务的识别能力及其差异。
@@ -37,7 +37,7 @@ Fe--Co--Ni--Cr--Al--Ti 合金设计需要同时考虑力学性能、相兼容性
 
 综合图~\ref{fig:feature_optimization_gain} 和图~\ref{fig:surrogate_oof_diagnostics} 可以看出，特征优化使六个预测任务在减少输入描述符的同时获得了不同程度的性能提升。硬度回归与高硬度分类分别提供连续硬度响应和高值识别信息，屈服强度与抗拉强度分类共同描述高强度潜力，延性任务则从塑性方向提供独立的评价依据。相风险模型进一步将固溶体形成倾向与竞争相信息纳入候选筛选，形成与力学性能互补的相兼容性评价。与此同时，高硬度区间的回归误差、延性分类中的假阳性以及低频相标签的识别差异，也反映出各任务在不同响应区域内的预测特点。
 
-\subsection{SHAP-based descriptor attribution of task-wise surrogate responses}
+\subsection{SHAP analysis}
 \label{subsec:shap_descriptor_attribution}
 
 在确认六项代理模型的折外预测表现后，需要进一步分析不同任务的预测响应与材料描述符之间的关系。图~\ref{fig:shap_descriptor_attribution} 给出了优化后模型的 SHAP 特征贡献及代表性依赖关系。SHAP 基于特征对模型输出的贡献解释预测结果，其中平均绝对 SHAP 值反映描述符在相应任务中的总体重要性，带符号的贡献则用于分析不同特征取值对预测响应的影响方向~\cite{Lundberg2017_SHAP,Lee2022_MPEAPhaseInterpretability}。图中各任务采用各自的模型输出尺度，重点比较同一任务内的特征排序、贡献变化及不同任务所关注的物理信息。
@@ -62,7 +62,7 @@ Fe--Co--Ni--Cr--Al--Ti 合金设计需要同时考虑力学性能、相兼容性
 
 综合图~\ref{fig:shap_descriptor_attribution}，原子尺寸、弹性性质、电子结构及热物性描述符在不同任务中的贡献差异，可以进一步归纳为局部变形阻力、凝固组织形成和相结构竞争之间的联系。尺寸与模量差异能够参与固溶强化，而相同的局部障碍对塑性承载的作用，还受到凝固亚结构、化学分布及变形协调程度的影响~\cite{An2023_MultipleStrainHardening,Guo2025_CellDislocation}。
 
-\subsection{Multi-objective prioritization of candidate compositions and assignment of validation roles}
+\subsection{Pareto fronts and candidate selection}
 \label{subsec:candidate_prioritization}
 
 前述 SHAP 分析已经给出了硬度、强度、延性和相兼容性响应各自的描述符基础。进入候选空间后，还需要比较这些响应在同一成分上的组合关系。本文以 \(T_1\)--\(T_4\) 分别表征硬度收益、强度阈值、延性安全和相兼容性，并以 \(T_5\) 表征适用域支持，建立候选成分的优先级关系。多目标合金设计需要同时考虑性能目标与设计约束~\cite{Khatamsaz2023_ConstrainedMOBO}。为直观展示候选成分在筛选空间中的相对位置，Fig.~\ref{fig:candidate_prioritization} 将 75{,}885 条名义成分映射到 \(C_1^*\)--\(C_2^*\) 二维坐标。该坐标由 Fe、Co、Ni、Cr、Al 和 Ti 六元名义成分经过中心化对数比变换、标准化及稳健显示缩放得到，用于表征受限成分空间中的相对邻近关系。由于元素原子分数具有定和约束，采用对数比表示能够更合理地描述不同成分之间的相对变化 \cite{Greenacre2021_CompositionalData}。在同一坐标下分别叠加平均筛选响应、Pareto 层级和适用域支持后，可以进一步比较不同筛选依据在成分空间中的分布差异。
@@ -98,7 +98,7 @@ D & Fe20Co16Ni34Cr24Al4Ti2 & 0 & Ductility-prioritized & OOD & 0.434 & 0.292 & 0
 
 选取上述四组成分开展激光熔覆实验，比较不同筛选方向所对应的实际强化效果、延性及强塑性匹配。
 
-\subsection{Experimental validation and mechanisms underlying the strength--ductility response of laser-clad alloys}
+\subsection{Experimental validation and strength--ductility mechanisms}
 \label{subsec:composition-transfer-phase-constitution}
 
 上一节通过多目标排序确定了 A--D 四组具有不同筛选侧重的候选成分。为考察其在实际激光熔覆条件下的性能响应，图~\ref{fig:validation_evidence_heatmap} 汇总了各组的筛选得分、显微硬度、室温拉伸和 XRD 测试结果。四组材料在硬度和延性方面表现出与模型筛选方向一致的变化，而强度相关指标的对应关系有所不同，反映出不同性能目标在实际材料中的响应差异。
@@ -124,7 +124,7 @@ D 作为延性优先候选，其名义配比为 Fe\(_{20}\)Co\(_{16}\)Ni\(_{34}\
 \begin{figure*}[!t]
 \centering
 \includegraphics[width=\textwidth,height=0.77\textheight,keepaspectratio]{figures/sem/D/Dcombo.png}
-\caption{Microstructural characteristics, tensile fracture morphology, and elemental distribution of laser-cladded alloy D: (a, a1) low- and high-magnification micrographs of the dendritic microstructure in the middle region of the deposited layer; (b, b1) macroscopic necking morphology and high-magnification SEM fractograph showing dimples and tearing ridges; (c) SEM micrograph and corresponding EDS elemental maps of Fe, Co, Ni, Cr, Al, and Ti; (d) heatmap of relative EDS signal variations along the normalized scan position, expressed as within-channel robust deviations from the median.}
+\caption{Microstructure, fracture morphology and elemental distribution of alloy D. (a, a1) Low- and high-magnification dendritic micrographs; (b, b1) necking and fracture morphology; (c) SEM image and EDS maps; (d) heatmap of within-channel robust deviations from median EDS signals along the normalized scan position.}
 \label{fig:alloy_d_microstructure_fracture_eds}
 \end{figure*}
 
@@ -145,7 +145,7 @@ A 作为兼顾相兼容性的强塑性平衡候选，实测屈服强度和抗拉
 \begin{figure*}[!t]
 \centering
 \includegraphics[width=\textwidth,height=0.77\textheight,keepaspectratio]{figures/sem/A/Acombo.png}
-\caption{Microstructural characteristics, tensile fracture morphology, and elemental distribution of laser-cladded alloy A: (a, a1) low- and high-magnification SEM micrographs showing columnar and cellular dendritic morphologies and fine-scale substructures in the middle region of the deposited layer; (b, b1) low- and high-magnification SEM fractographs showing the tortuous fracture surface, dimples, pores, and tearing ridges; (c) SEM micrograph and corresponding EDS elemental maps of Fe, Co, Ni, Cr, Al, and Ti; (d) heatmap of relative EDS signal variations along the line scan, expressed as within-channel robust deviations from the median.}
+\caption{Microstructure, fracture morphology and elemental distribution of alloy A. (a, a1) Low- and high-magnification SEM micrographs; (b, b1) low- and high-magnification fractographs; (c) SEM image and EDS maps; (d) heatmap of within-channel robust deviations from median EDS signals along the line scan.}
 \label{fig:alloy_a_microstructure_fracture_eds}
 \end{figure*}
 

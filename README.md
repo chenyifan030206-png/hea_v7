@@ -45,4 +45,4 @@ The Abstract follows [hea-v7-abstract-writing](local_skills/hea-v7-abstract-writ
 
 ## Title and caption writing skill / 标题与图表注规范
 
-Use [hea-v7-title-caption-writing](local_skills/hea-v7-title-caption-writing/SKILL.md) for paper titles, section headings, figure captions and table captions, with the [quantified casebook](local_skills/hea-v7-title-caption-writing/references/casebook.md), [manuscript proposals](local_skills/hea-v7-title-caption-writing/references/manuscript_proposals.md) and [checklist](local_skills/hea-v7-title-caption-writing/references/checklist.md). 作者原则认可章节标题清单；总标题最终选择及图表注逐项审核尚待确认。Registration does not authorize formal manuscript edits. ChatGPT drafts/reviews; Codex integrates only author-approved text, compiles and logs. See [registration audit](manuscript/workflow_audits/title_caption_skill_20261201/README.md).
+总标题已获作者批准并回填（`AUTHOR_APPROVED_FINAL_TITLE`）；章节标题已整合（`AUTHOR_APPROVED_HEADINGS_INTEGRATED`），Fig. 1–11 图注已整合（`FIGURE_CAPTIONS_INTEGRATED`）；表注未修改。 见 [写作规范](local_skills/hea-v7-title-caption-writing/SKILL.md)和[标题登记](local_skills/hea-v7-title-caption-writing/references/manuscript_proposals.md)。

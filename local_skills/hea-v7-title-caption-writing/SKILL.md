@@ -19,7 +19,7 @@ description: HEA_v7及相关材料科学论文的英文总标题、章节标题�
 总标题直接组合研究对象、真实方法、设计目标或关键贡献。优先常见名词短语，避免叠加 framework、layer、response、evidence、role、support 等抽象词，不为显示创新创造新术语。不得宣称首次、全局最优、普适、创纪录、AI-discovered 或未经验证的强化机制。
 HEA_v7 的研究对象是固定激光熔覆工艺下的 Fe–Co–Ni–Cr–Al–Ti 名义成分设计；创新是六项独立预测任务的证据整合、四目标 Pareto 与独立适用域辅助审查、不同验证角色的候选实验。ML、SHAP、Pareto 本身不是首创。题目应避免误读为工艺参数优化、端到端多任务学习、实验迭代闭环。
 小标题用具体对象或分析任务，如 Data collection、Feature selection、Model performance、SHAP analysis、Candidate selection。避免把段落论证写进标题。章节标题采用 sentence case（通用一级标题按现有稿件格式），同级粒度一致，不强制相同句法。保持 label、章节结构和交叉引用不变。
-作者2026-12-01认可上一轮建议的章节标题清单；总标题仍为待选择状态，图注与表注仍需逐图审核。详见 proposals。登记本 skill 不授权修改正式主稿。
+总标题已获作者批准并回填（`AUTHOR_APPROVED_FINAL_TITLE`）；章节标题已整合（`AUTHOR_APPROVED_HEADINGS_INTEGRATED`），Fig. 1–11 图注已整合（`FIGURE_CAPTIONS_INTEGRATED`）；表注未修改。 详见 proposals。
 
 ## 4. Figure captions
 采用“整图主题 + 必要面板对应 + 必要图例/数据定义”。单图可用简短名词短语，组图按实际标号顺序说明，图内已经清晰展示的流程、数值、完整算法与现象解释不重复；正文负责方法细节、对比及机制。避免 This figure illustrates...、The panels establish... 等空泛句式。

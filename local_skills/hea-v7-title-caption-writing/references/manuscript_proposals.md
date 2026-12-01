@@ -1,13 +1,21 @@
 # Manuscript-specific title and caption proposals
-Baseline: PR #61 / ab909fbd660a18bd1426a72bd46131ca49c88b31. Status distinctions are binding; no formal source edits in this skill-registration PR.
+Baseline: PR #61 / ab909fbd660a18bd1426a72bd46131ca49c88b31. Historical proposal baseline; statuses below reflect the author-approved integration.
 
-## Paper title — FINAL_SELECTION_PENDING
+## Paper title — AUTHOR_APPROVED_FINAL_TITLE
+
+Approved 2026-12-01: **Machine learning-assisted multi-objective composition design of laser-clad Fe–Co–Ni–Cr–Al–Ti alloys for strength–ductility synergy**
+
+面向强塑性协同的 Fe–Co–Ni–Cr–Al–Ti 激光熔覆合金机器学习辅助多目标成分设计。
+
+Machine learning-assisted denotes ML-assisted materials design; multi-objective composition design refers to combining task responses, Pareto sorting and applicability-domain-assisted screening. Laser-clad Fe–Co–Ni–Cr–Al–Ti identifies the material and process; strength–ductility synergy is the design goal.
+
+Historical alternatives only (not active candidates):
 Author preferred: Multi-objective design of laser-clad Fe–Co–Ni–Cr–Al–Ti alloys using machine learning
 Recommended refinement: Multi-objective composition design of laser-clad Fe–Co–Ni–Cr–Al–Ti alloys using machine learning
-Rationale: composition clarifies the optimized variable and distinguishes alloy design from process-parameter optimization. Alternative, more specific method: Machine learning-guided multi-objective composition screening for laser-clad Fe–Co–Ni–Cr–Al–Ti alloys. Do not replace Title placeholder until the author explicitly confirms one exact title and authorizes integration.
+Rationale: composition clarifies the optimized variable and distinguishes alloy design from process-parameter optimization. Alternative, more specific method: Machine learning-guided multi-objective composition screening for laser-clad Fe–Co–Ni–Cr–Al–Ti alloys.
 
-## Section headings — AUTHOR_ACCEPTED_IN_PRINCIPLE, 2026-12-01
-Author said “章节标题我觉得可以” about the preceding proposal. Preserve this list, no mechanical changes in this PR; use it for the next authorized integration.
+## Section headings — AUTHOR_APPROVED_HEADINGS_INTEGRATED, 2026-12-01
+The author-approved headings below are now the formal manuscript headings.
 |Section|Heading|
 |---|---|
 |1|Introduction|
@@ -26,8 +34,8 @@ Author said “章节标题我觉得可以” about the preceding proposal. Pres
 |4.5|Experimental validation and strength–ductility mechanisms|
 |5|Conclusions|
 
-## Figure captions — REVIEW_ONLY
-Proposals from the previous quantified report, subject to the actual final figure, mandatory legend/abbreviation definitions and source/permission checks.
+## Figure captions — FIGURE_CAPTIONS_INTEGRATED
+The numbered entries below preserve the historic proposals. Exact integrated captions and evidence: manuscript/workflow_audits/title_heading_caption_integration_20261201/FIGURE_CAPTION_CHANGE_MAP.csv.
 1. Workflow for multi-objective composition screening and laser-cladding validation of Fe–Co–Ni–Cr–Al–Ti alloys. T₁–T₄ are the Pareto objectives; T₅ denotes applicability-domain support for candidate review.
 2. Shared descriptor pool and task-specific feature selection. O1, descriptor assembly; O2 and O3, Spearman correlation pruning (τ = 0.95 and 0.975, respectively); O4, ExtraTrees importance ranking; O5, GA-style pilot search. Numbers indicate retained features.
 3. Benchmark scores of the candidate models for the six prediction tasks. Red and grey bars denote selected and comparator models, respectively. The phase-risk panel uses micro-averaged PR-AUC.
