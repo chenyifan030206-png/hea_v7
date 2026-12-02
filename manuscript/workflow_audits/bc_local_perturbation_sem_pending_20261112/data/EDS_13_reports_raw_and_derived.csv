@@ -1,0 +1,82 @@
+﻿sample,report,measurement,element,raw_wt_percent,raw_wt_sigma,six_metal_wt_percent,six_metal_at_percent,six_metal_wt_sum_raw,source_file,source_sha256,remarks
+A,A1-M1,map,C,8.57,0.16,,,91.44,A1-M1.docx,4db0cb5961232968b2965a8d4a4c6e5add714d97eed45c8ab550fb37acc9affd,map 500 µm field; 7-element normalization includes C
+A,A1-M1,map,Al,1.4,0.03,1.5310586176727907,3.1402000297942303,91.44,A1-M1.docx,4db0cb5961232968b2965a8d4a4c6e5add714d97eed45c8ab550fb37acc9affd,map 500 µm field; 7-element normalization includes C
+A,A1-M1,map,Ti,3.44,0.05,3.762029746281715,4.349288539457305,91.44,A1-M1.docx,4db0cb5961232968b2965a8d4a4c6e5add714d97eed45c8ab550fb37acc9affd,map 500 µm field; 7-element normalization includes C
+A,A1-M1,map,Cr,14.29,0.09,15.627734033245844,16.63249669745534,91.44,A1-M1.docx,4db0cb5961232968b2965a8d4a4c6e5add714d97eed45c8ab550fb37acc9affd,map 500 µm field; 7-element normalization includes C
+A,A1-M1,map,Fe,26.47,0.13,28.947944006999126,28.685711973219213,91.44,A1-M1.docx,4db0cb5961232968b2965a8d4a4c6e5add714d97eed45c8ab550fb37acc9affd,map 500 µm field; 7-element normalization includes C
+A,A1-M1,map,Co,17.63,0.13,19.28040244969379,18.104574425506097,91.44,A1-M1.docx,4db0cb5961232968b2965a8d4a4c6e5add714d97eed45c8ab550fb37acc9affd,map 500 µm field; 7-element normalization includes C
+A,A1-M1,map,Ni,28.21,0.16,30.85083114610674,29.08772833456782,91.44,A1-M1.docx,4db0cb5961232968b2965a8d4a4c6e5add714d97eed45c8ab550fb37acc9affd,map 500 µm field; 7-element normalization includes C
+A,A1-X,line,C,5.18,0.22,,,94.82000000000001,A1-X.docx,ac81689912c7cc8683edeb004e3abdceca40e060a9e4e0d117115fca955a1707,line ~12 µm across etched cellular relief; includes C
+A,A1-X,line,Al,1.4,0.05,1.4764817549040286,3.0282866330564056,94.82000000000001,A1-X.docx,ac81689912c7cc8683edeb004e3abdceca40e060a9e4e0d117115fca955a1707,line ~12 µm across etched cellular relief; includes C
+A,A1-X,line,Ti,3.71,0.07,3.912676650495676,4.5234870746849385,94.82000000000001,A1-X.docx,ac81689912c7cc8683edeb004e3abdceca40e060a9e4e0d117115fca955a1707,line ~12 µm across etched cellular relief; includes C
+A,A1-X,line,Cr,14.75,0.13,15.55578991773887,16.55605664364374,94.82000000000001,A1-X.docx,ac81689912c7cc8683edeb004e3abdceca40e060a9e4e0d117115fca955a1707,line ~12 µm across etched cellular relief; includes C
+A,A1-X,line,Fe,28.09,0.2,29.624551782324403,29.35642034101794,94.82000000000001,A1-X.docx,ac81689912c7cc8683edeb004e3abdceca40e060a9e4e0d117115fca955a1707,line ~12 µm across etched cellular relief; includes C
+A,A1-X,line,Co,17.35,0.2,18.297827462560644,17.18205692573807,94.82000000000001,A1-X.docx,ac81689912c7cc8683edeb004e3abdceca40e060a9e4e0d117115fca955a1707,line ~12 µm across etched cellular relief; includes C
+A,A1-X,line,Ni,29.52,0.24,31.13267243197637,29.35369238185891,94.82000000000001,A1-X.docx,ac81689912c7cc8683edeb004e3abdceca40e060a9e4e0d117115fca955a1707,line ~12 µm across etched cellular relief; includes C
+A,A1-X2,line,C,8.5,0.26,,,91.49,A1-X2.docx,5c88a6bfc08eedb06f7dd1af00dd938c608607b6577b97aa2b2db0f37129df09,"line ~470 µm crossing sharp Fe/Co/Ni step; includes C; likely transition, site unproven"
+A,A1-X2,line,Al,0.9,0.04,0.9837140671111598,2.019301240807331,91.49,A1-X2.docx,5c88a6bfc08eedb06f7dd1af00dd938c608607b6577b97aa2b2db0f37129df09,"line ~470 µm crossing sharp Fe/Co/Ni step; includes C; likely transition, site unproven"
+A,A1-X2,line,Ti,1.92,0.06,2.0985900098371406,2.4282328584092103,91.49,A1-X2.docx,5c88a6bfc08eedb06f7dd1af00dd938c608607b6577b97aa2b2db0f37129df09,"line ~470 µm crossing sharp Fe/Co/Ni step; includes C; likely transition, site unproven"
+A,A1-X2,line,Cr,15.18,0.14,16.591977265274892,17.673652582278308,91.49,A1-X2.docx,5c88a6bfc08eedb06f7dd1af00dd938c608607b6577b97aa2b2db0f37129df09,"line ~470 µm crossing sharp Fe/Co/Ni step; includes C; likely transition, site unproven"
+A,A1-X2,line,Fe,40.44,0.25,44.20155208219477,43.83814452130967,91.49,A1-X2.docx,5c88a6bfc08eedb06f7dd1af00dd938c608607b6577b97aa2b2db0f37129df09,"line ~470 µm crossing sharp Fe/Co/Ni step; includes C; likely transition, site unproven"
+A,A1-X2,line,Co,11.39,0.21,12.44944802710679,11.700086089917065,91.49,A1-X2.docx,5c88a6bfc08eedb06f7dd1af00dd938c608607b6577b97aa2b2db0f37129df09,"line ~470 µm crossing sharp Fe/Co/Ni step; includes C; likely transition, site unproven"
+A,A1-X2,line,Ni,21.66,0.24,23.674718548475244,22.340582707278415,91.49,A1-X2.docx,5c88a6bfc08eedb06f7dd1af00dd938c608607b6577b97aa2b2db0f37129df09,"line ~470 µm crossing sharp Fe/Co/Ni step; includes C; likely transition, site unproven"
+B,B2-M1,map,Al,2.66,0.05,2.66,5.316495327837767,100.0,B2-M1.docx,c49519c6f48a8a84677175ba524222fcd3b583330307393fd61ebf45068f4375,"map 100 µm field, polished/flat surface"
+B,B2-M1,map,Ti,7.95,0.08,7.95,8.956563901891869,100.0,B2-M1.docx,c49519c6f48a8a84677175ba524222fcd3b583330307393fd61ebf45068f4375,"map 100 µm field, polished/flat surface"
+B,B2-M1,map,Cr,19.98,0.14,19.98,20.722169568985997,100.0,B2-M1.docx,c49519c6f48a8a84677175ba524222fcd3b583330307393fd61ebf45068f4375,"map 100 µm field, polished/flat surface"
+B,B2-M1,map,Fe,27.77,0.18,27.77,26.816499973218544,100.0,B2-M1.docx,c49519c6f48a8a84677175ba524222fcd3b583330307393fd61ebf45068f4375,"map 100 µm field, polished/flat surface"
+B,B2-M1,map,Co,18.88,0.19,18.88,17.27637094951417,100.0,B2-M1.docx,c49519c6f48a8a84677175ba524222fcd3b583330307393fd61ebf45068f4375,"map 100 µm field, polished/flat surface"
+B,B2-M1,map,Ni,22.76,0.21,22.76,20.911900278551652,100.0,B2-M1.docx,c49519c6f48a8a84677175ba524222fcd3b583330307393fd61ebf45068f4375,"map 100 µm field, polished/flat surface"
+B,B2-M2,map,Al,2.22,0.05,2.22,4.456289262775737,100.0,B2-M2.docx,06859ff95be99935ef9cc5b1e67db98160bb721530a7fb4658e2f45164ac5f23,"map 25 µm field, etched relief with pits"
+B,B2-M2,map,Ti,7.12,0.08,7.12,8.056212126546658,100.0,B2-M2.docx,06859ff95be99935ef9cc5b1e67db98160bb721530a7fb4658e2f45164ac5f23,"map 25 µm field, etched relief with pits"
+B,B2-M2,map,Cr,19.43,0.13,19.43,20.23900413665201,100.0,B2-M2.docx,06859ff95be99935ef9cc5b1e67db98160bb721530a7fb4658e2f45164ac5f23,"map 25 µm field, etched relief with pits"
+B,B2-M2,map,Fe,33.58,0.19,33.58,32.56743128006317,100.0,B2-M2.docx,06859ff95be99935ef9cc5b1e67db98160bb721530a7fb4658e2f45164ac5f23,"map 25 µm field, etched relief with pits"
+B,B2-M2,map,Co,16.4,0.19,16.4,15.072003203863288,100.0,B2-M2.docx,06859ff95be99935ef9cc5b1e67db98160bb721530a7fb4658e2f45164ac5f23,"map 25 µm field, etched relief with pits"
+B,B2-M2,map,Ni,21.25,0.21,21.25,19.609059990099137,100.0,B2-M2.docx,06859ff95be99935ef9cc5b1e67db98160bb721530a7fb4658e2f45164ac5f23,"map 25 µm field, etched relief with pits"
+B,B2-X,line,Al,2.45,0.07,2.4497550244975503,4.909085096094841,100.01,B2-X.docx,e2a92c5c0af43acbe2eb6f87e273a237717da89c59b0bae5a1d38bff7aaa9638,"line ~2300 µm, comparatively smooth"
+B,B2-X,line,Ti,7.79,0.11,7.789221077892211,8.79837430304343,100.01,B2-X.docx,e2a92c5c0af43acbe2eb6f87e273a237717da89c59b0bae5a1d38bff7aaa9638,"line ~2300 µm, comparatively smooth"
+B,B2-X,line,Cr,20.19,0.19,20.18798120187981,20.992624348081947,100.01,B2-X.docx,e2a92c5c0af43acbe2eb6f87e273a237717da89c59b0bae5a1d38bff7aaa9638,"line ~2300 µm, comparatively smooth"
+B,B2-X,line,Fe,27.24,0.25,27.237276272372764,26.37084181973363,100.01,B2-X.docx,e2a92c5c0af43acbe2eb6f87e273a237717da89c59b0bae5a1d38bff7aaa9638,"line ~2300 µm, comparatively smooth"
+B,B2-X,line,Co,18.88,0.26,18.87811218878112,17.319812914850292,100.01,B2-X.docx,e2a92c5c0af43acbe2eb6f87e273a237717da89c59b0bae5a1d38bff7aaa9638,"line ~2300 µm, comparatively smooth"
+B,B2-X,line,Ni,23.46,0.29,23.45765423457654,21.60926151819585,100.01,B2-X.docx,e2a92c5c0af43acbe2eb6f87e273a237717da89c59b0bae5a1d38bff7aaa9638,"line ~2300 µm, comparatively smooth"
+B,B2-X2,line,Al,1.71,0.06,1.71,3.436981649528202,100.0,B2-X2.docx,23fdceca6402edf5235a8874ada3e2038d82d1b839e4d17605b05519c499df19,"line ~3.6 µm, across local etched contrast"
+B,B2-X2,line,Ti,11.31,0.13,11.31,12.813689857790573,100.0,B2-X2.docx,23fdceca6402edf5235a8874ada3e2038d82d1b839e4d17605b05519c499df19,"line ~3.6 µm, across local etched contrast"
+B,B2-X2,line,Cr,16.89,0.17,16.89,17.61597527048108,100.0,B2-X2.docx,23fdceca6402edf5235a8874ada3e2038d82d1b839e4d17605b05519c499df19,"line ~3.6 µm, across local etched contrast"
+B,B2-X2,line,Fe,30.46,0.25,30.459999999999997,29.57967625783781,100.0,B2-X2.docx,23fdceca6402edf5235a8874ada3e2038d82d1b839e4d17605b05519c499df19,"line ~3.6 µm, across local etched contrast"
+B,B2-X2,line,Co,16.84,0.26,16.84,15.496367980885397,100.0,B2-X2.docx,23fdceca6402edf5235a8874ada3e2038d82d1b839e4d17605b05519c499df19,"line ~3.6 µm, across local etched contrast"
+B,B2-X2,line,Ni,22.79,0.28,22.79,21.05730898347694,100.0,B2-X2.docx,23fdceca6402edf5235a8874ada3e2038d82d1b839e4d17605b05519c499df19,"line ~3.6 µm, across local etched contrast"
+C,C2-M1,map,Al,1.49,0.04,1.49,3.028767138105319,100.0,C2-M1.docx,232cf52660c5b82ea3cd8733623341979d30ea5174ac661fef49d7d59a733aad,"map 10 µm field, etched surface with deep dark grooves"
+C,C2-M1,map,Ti,4.44,0.07,4.44,5.087367210302881,100.0,C2-M1.docx,232cf52660c5b82ea3cd8733623341979d30ea5174ac661fef49d7d59a733aad,"map 10 µm field, etched surface with deep dark grooves"
+C,C2-M1,map,Cr,22.64,0.14,22.64,23.88097082690964,100.0,C2-M1.docx,232cf52660c5b82ea3cd8733623341979d30ea5174ac661fef49d7d59a733aad,"map 10 µm field, etched surface with deep dark grooves"
+C,C2-M1,map,Fe,28.14,0.18,28.139999999999997,27.636696148330774,100.0,C2-M1.docx,232cf52660c5b82ea3cd8733623341979d30ea5174ac661fef49d7d59a733aad,"map 10 µm field, etched surface with deep dark grooves"
+C,C2-M1,map,Co,22.68,0.2,22.68,21.107140300528755,100.0,C2-M1.docx,232cf52660c5b82ea3cd8733623341979d30ea5174ac661fef49d7d59a733aad,"map 10 µm field, etched surface with deep dark grooves"
+C,C2-M1,map,Ni,20.61,0.21,20.61,19.259058375822633,100.0,C2-M1.docx,232cf52660c5b82ea3cd8733623341979d30ea5174ac661fef49d7d59a733aad,"map 10 µm field, etched surface with deep dark grooves"
+C,C2-X1,line,Al,1.62,0.08,1.6200000000000003,3.28753409430479,100.0,C2-X1.docx,85f4dbb3bbb64588928dfaa798744ece35e119c3d2444aa74c705c221e006c66,"line ~2300 µm, comparatively smooth"
+C,C2-X1,line,Ti,5.08,0.13,5.08,5.810981107071889,100.0,C2-X1.docx,85f4dbb3bbb64588928dfaa798744ece35e119c3d2444aa74c705c221e006c66,"line ~2300 µm, comparatively smooth"
+C,C2-X1,line,Cr,21.81,0.26,21.81,22.967136731744517,100.0,C2-X1.docx,85f4dbb3bbb64588928dfaa798744ece35e119c3d2444aa74c705c221e006c66,"line ~2300 µm, comparatively smooth"
+C,C2-X1,line,Fe,27.9,0.33,27.9,27.35532435811389,100.0,C2-X1.docx,85f4dbb3bbb64588928dfaa798744ece35e119c3d2444aa74c705c221e006c66,"line ~2300 µm, comparatively smooth"
+C,C2-X1,line,Co,22.62,0.36,22.62,21.01621884069672,100.0,C2-X1.docx,85f4dbb3bbb64588928dfaa798744ece35e119c3d2444aa74c705c221e006c66,"line ~2300 µm, comparatively smooth"
+C,C2-X1,line,Ni,20.97,0.38,20.97,19.56280486806819,100.0,C2-X1.docx,85f4dbb3bbb64588928dfaa798744ece35e119c3d2444aa74c705c221e006c66,"line ~2300 µm, comparatively smooth"
+C,C2-X2,line,Al,1.54,0.06,1.53984601539846,3.1322608703688424,100.01,C2-X2.docx,6a54da1c5fa4643a2c48fe7b022ddf092e9f01653d6166c7d90c3c4175705e08,"line ~19 µm, across etched dark grooves"
+C,C2-X2,line,Ti,3.25,0.08,3.24967503249675,3.7260704798411455,100.01,C2-X2.docx,6a54da1c5fa4643a2c48fe7b022ddf092e9f01653d6166c7d90c3c4175705e08,"line ~19 µm, across etched dark grooves"
+C,C2-X2,line,Cr,23.21,0.19,23.207679232076792,24.496739512475784,100.01,C2-X2.docx,6a54da1c5fa4643a2c48fe7b022ddf092e9f01653d6166c7d90c3c4175705e08,"line ~19 µm, across etched dark grooves"
+C,C2-X2,line,Fe,29.39,0.24,29.387061293870616,28.881464064436397,100.01,C2-X2.docx,6a54da1c5fa4643a2c48fe7b022ddf092e9f01653d6166c7d90c3c4175705e08,"line ~19 µm, across etched dark grooves"
+C,C2-X2,line,Co,22.74,0.26,22.73772622737726,21.175535174366917,100.01,C2-X2.docx,6a54da1c5fa4643a2c48fe7b022ddf092e9f01653d6166c7d90c3c4175705e08,"line ~19 µm, across etched dark grooves"
+C,C2-X2,line,Ni,19.88,0.27,19.87801219878012,18.587929898510907,100.01,C2-X2.docx,6a54da1c5fa4643a2c48fe7b022ddf092e9f01653d6166c7d90c3c4175705e08,"line ~19 µm, across etched dark grooves"
+D,D2-M1,map,Al,1.89,0.05,1.8900000000000001,3.8540072676592985,100.0,D2-M1.docx,f7d6321a473ac7cbe51af8427c73c2787be1352803d781325d1cfde1b680cc4c,"map 10 µm field, faint directional relief"
+D,D2-M1,map,Ti,1.78,0.05,1.78,2.0459792630826836,100.0,D2-M1.docx,f7d6321a473ac7cbe51af8427c73c2787be1352803d781325d1cfde1b680cc4c,"map 10 µm field, faint directional relief"
+D,D2-M1,map,Cr,23.0,0.14,23.0,24.337417958437555,100.0,D2-M1.docx,f7d6321a473ac7cbe51af8427c73c2787be1352803d781325d1cfde1b680cc4c,"map 10 µm field, faint directional relief"
+D,D2-M1,map,Fe,22.65,0.16,22.65,22.315228894908962,100.0,D2-M1.docx,f7d6321a473ac7cbe51af8427c73c2787be1352803d781325d1cfde1b680cc4c,"map 10 µm field, faint directional relief"
+D,D2-M1,map,Co,15.84,0.18,15.839999999999998,14.788108656280436,100.0,D2-M1.docx,f7d6321a473ac7cbe51af8427c73c2787be1352803d781325d1cfde1b680cc4c,"map 10 µm field, faint directional relief"
+D,D2-M1,map,Ni,34.84,0.21,34.84,32.65925795963106,100.0,D2-M1.docx,f7d6321a473ac7cbe51af8427c73c2787be1352803d781325d1cfde1b680cc4c,"map 10 µm field, faint directional relief"
+D,D2-X1,line,Al,1.93,0.09,1.9299999999999997,3.9356800925049664,100.0,D2-X1.docx,d1b6ba912ec68a1ab7c978cbde7c3695e2fd66ed6b9bbce67b72ef3a835141b6,"line ~2300 µm, comparatively smooth"
+D,D2-X1,line,Ti,1.78,0.11,1.78,2.0460346464366697,100.0,D2-X1.docx,d1b6ba912ec68a1ab7c978cbde7c3695e2fd66ed6b9bbce67b72ef3a835141b6,"line ~2300 µm, comparatively smooth"
+D,D2-X1,line,Cr,22.54,0.27,22.54,23.851315221685933,100.0,D2-X1.docx,d1b6ba912ec68a1ab7c978cbde7c3695e2fd66ed6b9bbce67b72ef3a835141b6,"line ~2300 µm, comparatively smooth"
+D,D2-X1,line,Fe,22.87,0.32,22.87,22.53258718129238,100.0,D2-X1.docx,d1b6ba912ec68a1ab7c978cbde7c3695e2fd66ed6b9bbce67b72ef3a835141b6,"line ~2300 µm, comparatively smooth"
+D,D2-X1,line,Co,16.3,0.35,16.3,15.21797323633296,100.0,D2-X1.docx,d1b6ba912ec68a1ab7c978cbde7c3695e2fd66ed6b9bbce67b72ef3a835141b6,"line ~2300 µm, comparatively smooth"
+D,D2-X1,line,Ni,34.58,0.42,34.58,32.416409621747086,100.0,D2-X1.docx,d1b6ba912ec68a1ab7c978cbde7c3695e2fd66ed6b9bbce67b72ef3a835141b6,"line ~2300 µm, comparatively smooth"
+D,D2-X2,line,Al,1.82,0.07,1.82,3.7152254274973555,100.0,D2-X2.docx,f5b081c3a2721eb2e93b8b795069a846b1a4ba92976d9863dcea53e431fb020a,"line ~22 µm, over directional marks"
+D,D2-X2,line,Ti,1.65,0.08,1.6500000000000001,1.898577050243935,100.0,D2-X2.docx,f5b081c3a2721eb2e93b8b795069a846b1a4ba92976d9863dcea53e431fb020a,"line ~22 µm, over directional marks"
+D,D2-X2,line,Cr,22.74,0.2,22.74,24.087968922610468,100.0,D2-X2.docx,f5b081c3a2721eb2e93b8b795069a846b1a4ba92976d9863dcea53e431fb020a,"line ~22 µm, over directional marks"
+D,D2-X2,line,Fe,23.28,0.24,23.28,22.960385361197638,100.0,D2-X2.docx,f5b081c3a2721eb2e93b8b795069a846b1a4ba92976d9863dcea53e431fb020a,"line ~22 µm, over directional marks"
+D,D2-X2,line,Co,16.0,0.26,16.0,14.953418761984741,100.0,D2-X2.docx,f5b081c3a2721eb2e93b8b795069a846b1a4ba92976d9863dcea53e431fb020a,"line ~22 µm, over directional marks"
+D,D2-X2,line,Ni,34.51,0.31,34.51,32.38442447646586,100.0,D2-X2.docx,f5b081c3a2721eb2e93b8b795069a846b1a4ba92976d9863dcea53e431fb020a,"line ~22 µm, over directional marks"

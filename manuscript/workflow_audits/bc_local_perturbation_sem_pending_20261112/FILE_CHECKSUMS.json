@@ -1,0 +1,95 @@
+{
+  "report_date": "2026-11-12",
+  "files": [
+    {
+      "path": "BC_EVIDENCE_CHAIN.md",
+      "size_bytes": 5483,
+      "sha256": "d208089ea3aef011ebf0af9e8759c17b928654efef9becc3b068d7262fe8a352"
+    },
+    {
+      "path": "FIGURE_DESIGN_AND_CLAIMS.md",
+      "size_bytes": 1598,
+      "sha256": "621eaeba0c0e67902e4aff0a76221ad45b453a54d3de17fc1f035277a6403a56"
+    },
+    {
+      "path": "LITERATURE_CLAIM_MAP.md",
+      "size_bytes": 2824,
+      "sha256": "3f11fd25f1a7eed3d0964cbc33064f2571fd64482dab50d89456c386aca93305"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4098,
+      "sha256": "da4259bb3685f9dad14aed0a857de34d9bbc50a804f739ea2360868d41b061c4"
+    },
+    {
+      "path": "RESUME_WITH_CODEX.md",
+      "size_bytes": 1968,
+      "sha256": "147b1f38b38f24f77ce7b7f56694f1087aeb2bf09a78099af468a528d668876a"
+    },
+    {
+      "path": "SEM_RESHOOT_AND_RESUME_GATE.md",
+      "size_bytes": 3639,
+      "sha256": "dfa7bbbde3dba3e679ab099d000c35ef4e710f033c1fc35c898d53046e8b8713"
+    },
+    {
+      "path": "data/BC_EDS_7_reports_detail.csv",
+      "size_bytes": 7743,
+      "sha256": "009d27c349e3820bb31b83a8955b9ef8fd2ed40779b907d4e40f98f3fb39c47d"
+    },
+    {
+      "path": "data/BC_EDS_long_line_comparison.csv",
+      "size_bytes": 682,
+      "sha256": "87a1855dae8dc0e6d3e56c59a06387ed4abd59c20a8300ce65d89ea3139807d2"
+    },
+    {
+      "path": "data/EDS_13_reports_raw_and_derived.csv",
+      "size_bytes": 15442,
+      "sha256": "252821762a0feed45da0a498d7a1571e7a61795209fa65c448b08049c966b1c8"
+    },
+    {
+      "path": "data/EDS_report_comparability_audit.csv",
+      "size_bytes": 1099,
+      "sha256": "26f7d09fdc6770cabce0510a7b1330b90ca10c67638b8ac18023735637ba18c2"
+    },
+    {
+      "path": "data/HEA_v7_EDS_13_reports_audit.xlsx",
+      "size_bytes": 17369,
+      "sha256": "ea79de00b55cffd775c642ea26c088a7806d6d045fc4da36722d1e483b58b67b"
+    },
+    {
+      "path": "data/Nominal_compositions_wt_and_at.csv",
+      "size_bytes": 712,
+      "sha256": "7f05e1c0bb782aa51af3a72306c483dee5b21ceb7a73d8ef18a36ce87b89de76"
+    },
+    {
+      "path": "data/RAW_SOURCE_MANIFEST.csv",
+      "size_bytes": 3001,
+      "sha256": "d34ecb2674020ee802a4bb77bddebffd76b4388d4d2a92b849bf14c5635932ea"
+    },
+    {
+      "path": "docs/EDS科学审核与组图逻辑报告.md",
+      "size_bytes": 10261,
+      "sha256": "e92c7aeea883a57da583943fd7ea323d14d1502a8586bbb4d533a09e32764d8f"
+    },
+    {
+      "path": "figures/BC_EDS_longline_reproducible.png",
+      "size_bytes": 155992,
+      "sha256": "1457231fa5d62ea6b85c5ce321c316036a5e73a5784d958b02a997d962c6da48"
+    },
+    {
+      "path": "figures/BC_long_lines_EDS_Wt_comparison.png",
+      "size_bytes": 133690,
+      "sha256": "10ae5fa282e839f8445eec6832a6f86b0657fa1d99cefeef3a42f48ab30d56c6"
+    },
+    {
+      "path": "figures/BC_map_microregion_source_contact.png",
+      "size_bytes": 1244239,
+      "sha256": "eeee9af97983bd552dc18e400703e316ad50ab53081aeaa13372386398222513"
+    },
+    {
+      "path": "scripts/plot_bc_eds.py",
+      "size_bytes": 1198,
+      "sha256": "920983c84a0c1cd4eb6c9857b6aa34d0fec3b4dc1d33ba4158d4df6b6f72a5de"
+    }
+  ]
+}
