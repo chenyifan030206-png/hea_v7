@@ -1,0 +1,6 @@
+item,source,verification
+Approved Chinese changes,Author attachment 137f0759-d666-4078-af2e-82a822235cfb,Sections 4–8 matched against local source anchors
+Bibliographic metadata,Crossref Works DOI records,REFERENCE_METADATA.csv
+Author-reviewed evidence,Author attachment section 3,REFERENCE_EVIDENCE_MAP.csv distinguishes evidence ownership
+Actual numbering,Final XeLaTeX AUX and PDF,CITATION_ORDER_AUDIT.csv
+Section 4.5 style,a970362cd80de5a70f08e9a8a4c5cd331f541863,Read from PR 52 without merge

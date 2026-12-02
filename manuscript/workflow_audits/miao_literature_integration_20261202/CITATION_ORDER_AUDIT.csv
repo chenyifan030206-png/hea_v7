@@ -1,0 +1,83 @@
+old,new,key,doi,first_section_block,uses,added
+1,1,Jiang2017_UltrastrongSteel,10.1038/nature22032,Introduction / source block 1,1,False
+2,2,Li2023_Ductile2GPaSteels,10.1126/science.add7857,Introduction / source block 1,1,False
+3,3,Yeh2004_HEA,10.1002/adem.200300567,Introduction / source block 2,1,False
+4,4,Cantor2004_Equiatomic,10.1016/j.msea.2003.10.257,Introduction / source block 2,1,False
+5,5,Varvenne2016_StrengtheningFCC,10.1016/j.actamat.2016.07.040,Introduction / source block 2,4,False
+6,6,Li2019_LCOStrengthening,10.1038/s41467-019-11464-7,Introduction / source block 2,1,False
+7,7,Chen2024_ChemicalMicrostructuralHeterogeneity,10.1038/s43246-024-00450-2,Introduction / source block 2,1,False
+8,8,He2016_PrecipitationHEA,10.1016/j.actamat.2015.08.076,Introduction / source block 2,1,False
+9,9,Li2016_TRIPHEA,10.1038/nature17981,Introduction / source block 2,1,False
+10,10,Wu2022_CoCrFeNiAlTiCodoping,10.1016/j.jallcom.2022.166751,Introduction / source block 2,1,False
+11,11,Joseph2022_AlTiWindow,10.1016/j.msea.2022.142620,Introduction / source block 3,1,False
+12,12,Kaspar2023_LaserCladdedAlCoCrFeNiTi,10.1007/s44210-023-00023-x,Introduction / source block 3,3,False
+13,13,Gerdt2025_AlCoCrFeNiTiLDED,10.1007/s11666-024-01902-4,Introduction / source block 3,2,False
+14,14,Liu2023_DED_PBF_Microstructure,10.1016/j.actamat.2023.118884,Introduction / source block 4,2,False
+15,15,Chao2017_DirectLaserCladding,10.1016/j.surfcoat.2017.09.072,Introduction / source block 4,1,False
+,16,Jie2025_FeMnCoCrPorosity,10.1016/j.surfcoat.2025.132396,Introduction / source block 4,1,True
+16,17,Du2021_LaserCladdingCracking,10.1016/j.surfcoat.2021.127617,Introduction / source block 4,1,False
+,18,Wang2026_FeCoCrNiAlTiCrackMitigation,10.1016/j.surfcoat.2026.133851,Introduction / source block 4,1,True
+17,19,Wen2019_HEAML,10.1016/j.actamat.2019.03.010,Introduction / source block 5,1,False
+18,20,Rao2022_MLHEADiscovery,10.1126/science.abo4940,Introduction / source block 5,1,False
+19,21,Sohail2025_FeNiCoAlTaML,10.1038/s41586-025-09160-2,Introduction / source block 5,1,False
+20,22,Liu2025_MLCladdingStrengthDuctility,10.1016/j.msea.2025.148788,Introduction / source block 5,1,False
+21,23,Alvi2025_UncertaintyAwareHEA,10.1038/s41524-025-01811-2,Multi-objective screening framework / source block 1,1,False
+22,24,Schultz2025_ApplicabilityDomain,10.1038/s41524-025-01573-x,Multi-objective screening framework / source block 1,1,False
+23,25,Giles2022_RHEA,10.1038/s41524-022-00926-0,Multi-objective screening framework / source block 1,1,False
+24,26,Gao2024_LW_RHEA,10.1038/s41524-024-01457-6,Multi-objective screening framework / source block 1,1,False
+25,27,Zhao2025_HEAMachineLearningReview,10.1007/s44210-025-00055-5,Data collection and task definition / source block 1,1,False
+26,28,Dunn2020_Matbench,10.1038/s41524-020-00406-3,Descriptor construction and feature selection / source block 1,1,False
+27,29,Qi2022_HEAIntermetallicML,10.1007/s44210-023-00017-9,Descriptor construction and feature selection / source block 1,1,False
+28,30,Liu2025_LaserCladPhaseML,10.1016/j.matchemphys.2024.130282,Descriptor construction and feature selection / source block 1,1,False
+29,31,Zhang2020_PhaseDescriptorSelection,10.1016/j.actamat.2019.11.067,Descriptor construction and feature selection / source block 4,1,False
+30,32,Saito2015_PrecisionRecall,10.1371/journal.pone.0118432,Surrogate modelling and evaluation / source block 5,1,False
+31,33,Breiman2001_RandomForests,10.1023/a:1010933404324,Surrogate modelling and evaluation / source block 9,1,False
+32,34,Geurts2006_ExtraTrees,10.1007/s10994-006-6226-1,Surrogate modelling and evaluation / source block 9,1,False
+33,35,Li2022_DomainConstrainedHEA,10.1016/j.matdes.2022.111186,Composition screening and selection / source block 1,1,False
+34,36,Zeng2022_ConstrainedHEAInverseDesign,10.1063/5.0109491,Composition screening and selection / source block 1,1,False
+35,37,SmallDataMaterialsML2023,10.1038/s41524-023-01000-z,Dataset coverage and characteristics / source block 1,1,False
+36,38,Borg2020_MPEAPropertiesPhases,10.1038/s41597-020-00768-9,Dataset coverage and characteristics / source block 1,1,False
+37,39,Rickman2018_ParallelCoordinates,10.1038/s41524-017-0061-8,Dataset coverage and characteristics / source block 3,1,False
+38,40,Rickman2019_MaterialsInformaticsHEA,10.1038/s41467-019-10533-1,Dataset coverage and characteristics / source block 3,1,False
+39,41,CompositionHardnessHEA2023,10.1016/j.jallcom.2023.171735,Dataset coverage and characteristics / source block 4,1,False
+40,42,Zhang2025_ElementalNumericHEA,10.1038/s41524-025-01560-2,Dataset coverage and characteristics / source block 4,1,False
+41,43,He2025_BCCFCC_RHEA,10.1038/s41524-025-01597-3,Dataset coverage and characteristics / source block 5,1,False
+42,44,Zhao2024DescriptorPhaseMap,10.1039/d3ta06402f,Dataset coverage and characteristics / source block 5,1,False
+43,45,Lundberg2017_SHAP,,SHAP analysis / source block 1,1,False
+44,46,Lee2022_MPEAPhaseInterpretability,10.1038/s41524-022-00704-y,SHAP analysis / source block 1,1,False
+45,47,Maresca2020_ScrewStrengtheningBCC,10.1016/j.actamat.2019.10.007,SHAP analysis / source block 2,1,False
+46,48,Feng2021_DuctileB2,10.1038/s41467-021-23689-6,SHAP analysis / source block 2,2,False
+47,49,Yin2020_NiCoCrMisfit,10.1038/s41467-020-16083-1,SHAP analysis / source block 2,1,False
+48,50,YinCurtin2019_FCCMisfit,10.1038/s41524-019-0151-x,SHAP analysis / source block 2,3,False
+49,51,TodaCaraballo2015_SSH,10.1016/j.actamat.2014.11.014,SHAP analysis / source block 3,1,False
+50,52,Zhang2026_DislocationMobility,10.1038/s41524-025-01942-6,SHAP analysis / source block 3,2,False
+51,53,Liang2026_SizeStiffnessMisfit,10.1038/s41524-025-01910-0,SHAP analysis / source block 3,3,False
+52,54,Troparevsky2015_SinglePhaseCriteria,10.1103/physrevx.5.011041,SHAP analysis / source block 3,4,False
+53,55,Zhuang2025_TiEnhancedCladding,10.1016/j.apsusc.2025.163085,SHAP analysis / source block 5,1,False
+54,56,Chen2021_SROStrengthDuctility,10.1038/s41467-021-25264-5,SHAP analysis / source block 6,1,False
+55,57,Yue2025_TiSpinodalCladding,10.1016/j.jmrt.2024.12.123,SHAP analysis / source block 6,2,False
+56,58,An2023_MultipleStrainHardening,10.1016/j.actamat.2022.118516,SHAP analysis / source block 6,2,False
+57,59,Guo2025_CellDislocation,10.1038/s41467-025-56710-3,SHAP analysis / source block 8,6,False
+58,60,Ren2023_RapidSolidification,10.1038/s41467-023-43563-x,SHAP analysis / source block 8,1,False
+59,61,Guo2011_VEC,10.1063/1.3587228,SHAP analysis / source block 9,2,False
+60,62,Khatamsaz2023_ConstrainedMOBO,10.1038/s41524-023-01006-7,Pareto fronts and candidate selection / source block 1,1,False
+61,63,Greenacre2021_CompositionalData,10.1146/annurev-statistics-042720-124436,Pareto fronts and candidate selection / source block 1,1,False
+62,64,Moitzi2024_TradeoffAlloys,10.1038/s41524-024-01342-2,Pareto fronts and candidate selection / source block 4,1,False
+63,65,Li2023_MaterialsDistributionShift,10.1038/s41524-023-01012-9,Pareto fronts and candidate selection / source block 5,1,False
+64,66,Wen2025_RHEAMultiObjectiveExperimental,10.1016/j.eng.2023.11.026,Pareto fronts and candidate selection / source block 6,1,False
+65,67,Liao2024_UnsupervisedExtrapolation,10.1038/s41524-024-01358-8,Pareto fronts and candidate selection / source block 6,1,False
+66,68,Gao2025_LDEDEnergyDensity,10.1016/j.jmrt.2025.10.074,Experimental validation and strength--ductility mechanisms / source block 6,1,False
+67,69,Huang2021_AlxCoCrFeNiLMD,10.1016/j.vacuum.2020.109875,Experimental validation and strength--ductility mechanisms / source block 7,1,False
+68,70,Song2025_AlCoCrFeNiTiCracking,10.1016/j.jallcom.2025.180999,Experimental validation and strength--ductility mechanisms / source block 7,1,False
+,71,Cui2025_FeCoNiCrMoNanoEutectic,10.1016/j.surfcoat.2025.132601,Experimental validation and strength--ductility mechanisms / source block 7,1,True
+69,72,Mooraj2024_CrackMitigation,10.1038/s43246-024-00542-z,Experimental validation and strength--ductility mechanisms / source block 7,1,False
+70,73,Lin2020_SiFeCoCrNiSLM,10.1016/j.addma.2020.101340,Experimental validation and strength--ductility mechanisms / source block 8,1,False
+71,74,Fan2021_StrengthHardnessHEA,10.1007/s40195-021-01252-y,Experimental validation and strength--ductility mechanisms / source block 8,1,False
+,75,He2022_FeCrNiMnAlCET,10.1016/j.surfcoat.2022.128851,Experimental validation and strength--ductility mechanisms / source block 12,1,True
+72,76,Wang2020_CoCrFeNiTiCladding,10.3390/ma13102209,Experimental validation and strength--ductility mechanisms / source block 13,1,False
+73,77,Schneiderman2021_InSituMnFeCoNiCu,10.1038/s41598-021-85430-z,Experimental validation and strength--ductility mechanisms / source block 13,1,False
+74,78,Zhao2024_LDEDCrCoNiHardening,10.1007/s12598-024-02628-6,Experimental validation and strength--ductility mechanisms / source block 15,2,False
+75,79,Pardoen2000_VoidCoalescence,10.1016/s0022-5096(00)00019-3,Experimental validation and strength--ductility mechanisms / source block 16,2,False
+,80,Jie2026_TiNStrengthDuctility,10.1080/21663831.2026.2713459,Experimental validation and strength--ductility mechanisms / source block 21,2,True
+,81,Cui2025_FeCoNiCrMoCET,10.1016/j.jmrt.2025.08.234,Experimental validation and strength--ductility mechanisms / source block 21,1,True
+76,82,Yu2024_FeCoCrNiAlTiLaserCladding,10.3390/coatings14081068,Experimental validation and strength--ductility mechanisms / source block 22,1,False
