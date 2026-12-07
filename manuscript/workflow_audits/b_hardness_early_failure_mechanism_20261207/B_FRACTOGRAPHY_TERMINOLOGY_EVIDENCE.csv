@@ -1,0 +1,9 @@
+current,proposed,location,comparison,figure_or_basis,B_status,decision
+Cellular dendrites,Cellular solidification morphology,a,10.1016/j.mtcomm.2024.109597,Fig.5 SEM/EDS,Shape alone,Qualify
+Dendritic region,Cell interior,a1,10.1016/j.mtcomm.2024.109597,Fig.5 SEM/EDS,No phase mapping,Qualify
+Interdendritic region,Intercellular etched boundary region,a1,10.1016/j.mtcomm.2024.109597,Fig.5 SEM/EDS,Shape alone,Qualify
+Flat fracture surface,Macroscopically relatively flat fracture surface,b,10.1007/s11340-025-01180-3,XCT and postmortem SEM,Flatness is not cleavage,Qualify
+Tearing ridges,Ridge-like relief,b1 arrows,10.1016/j.jallcom.2017.03.307,Figs.3–5 demonstrate need for independent path registration,Relief visible but insufficient for mode assignment,Qualify
+Pore,Irregular cavity,b1 upper dark feature,10.1016/j.addma.2021.101914,Figs.2 and 6–7 in-situ XCT,No pre-test defect correspondence,Rename
+TG,Facet-like region,b1 right,10.1016/j.jallcom.2017.03.307,Fig.5 registered SEM/IPF/phase map,No crack-to-grain map,Remove TG designation pending EBSD
+Particle pull-out pit,Rounded cavity,b1 lower feature,10.1007/s11340-025-01180-3,Pre- and post-test defect/fracture comparison,No particle or complementary surface evidence,Rename

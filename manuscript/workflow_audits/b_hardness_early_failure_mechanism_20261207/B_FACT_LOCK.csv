@@ -1,0 +1,10 @@
+item,value,unit,source
+Nominal Fe-Co-Ni-Cr-Al-Ti,25/19/23/23/4/6,at.%,Table 4 and Table 5
+Actual sampled area,29.32/16.65/18.22/23.76/4.08/7.97,at.%,20261203 Element.docx
+Al+Ti and VEC,12.05 / 7.5329,at.% / e per atom,B descriptor calculation
+Rank and domain,rank 0; near-domain,,Table 5
+T1-T5,0.844/0.945/0.349/0.979/0.750,,Table 5
+Hardness,472.60 ± 3.19,HV0.2,Fig.9 middle layer n=10 indents
+Rp0.2 and UTS,646.16/740.93,MPa,20261124 authoritative report
+Total EL,0.60,%,20261124 authoritative report
+UTS minus Rp0.2,94.77,MPa,Derived increment; not hardening rate

@@ -1,0 +1,9 @@
+# B hardness versus early tensile failure: PENDING_SPECIFIC_EVIDENCE
+
+Research only, 2026-12-07, based on pinned PR #60. Citation inventory: 133 entries / 76 active at that snapshot; 139 / 82 on current local and PR #63. To avoid false novelty, exclude the union (82 cited, 57 unused). A and D use seven each, five shared at PR #60. No narrative, bibliography or figure edited. Do not merge this research branch into the manuscript as a draft paragraph.
+
+18 curated DOI/title leads from five search routes; 17 in the external research pool, one already active. Eight external leads have historical path hits; nine have none in the scanned files. Four external full texts were consulted at specific results/figure locations, with two historically tracked; none was copied into the repository. They are provisional analogues, not 8–12 verified core B references. Title/abstract or partial-access entries remain leads. Direct R3/R5 support and the requested full-text depth remain pending.
+
+The data support an indentation-versus-tension contrast but do not identify which mechanism limits B's post-yield load. Missing: latest named WEBP, raw panel-coordinate and calibration mapping, line-scan distance and field alignment evidence, direct local strain/defect-path evidence, and independently confirmed matching near-composition literature. Tasks are evidence requests, not authorization to run new tests. See B_MECHANISM_LOGIC_CHAIN.md and CLAIM_EVIDENCE_MATRIX.csv.
+
+Reproduction: run research.py first (BibTeXParser 1.x and Python 3.12+; dependencies may be installed in a temporary target); measure.py replays raw stress/strain and composition descriptors without models; screen.py generates the deduplication and shortlist; research.py verify rechecks sampled protected inputs. No LaTeX build needed; source and formal PDF unchanged.
