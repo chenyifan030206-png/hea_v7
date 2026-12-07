@@ -1,0 +1,8 @@
+claim,source,qualifier
+Pinned and newer citation registries,PR 60 15b6bae0 and PR 63 792253b5 plus local main_elsevier.tex,Recursive inputs comment stripping
+B hardness and T values,Sections 4.4–4.5 and Table 5 / Fig.9,Reported values not refit
+Tensile,15b6bae0 exp/tensile_authoritative_20261124 source manifest plus raw CSV,Raw curve bytes matched to original manifest
+B area composition,exp/20261203/20261203/Element.docx,Native values one field
+Composition descriptors,src/hea_v7/element_props.py and feature_bank.py,Fixed weighted population standard deviation and mismatch
+Fracture/audit,figures/sem/B/bcombo.png and native TIFF inventory,Local only no picture edit or upload
+Dedicated skill,a970362cd80de5a70f08e9a8a4c5cd331f541863,Exact tree restored

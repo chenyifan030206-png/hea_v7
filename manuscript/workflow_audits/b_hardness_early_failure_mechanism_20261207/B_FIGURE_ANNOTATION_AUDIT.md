@@ -1,0 +1,3 @@
+# B image audit
+
+No bcombo.webp found locally. Inspected the active research asset figures/sem/B/bcombo.png (3343 × 4479), and a local contact sheet of December 20261203 raw TIFFs and the October B2 series. December 1-02.tif resembles (a1) and has a native 10 µm bar; visual similarity is not a coordinate match or calibration. The October B2 images show etched morphology, not a reliable mapping to B tensile fracture panels; old tensile B2 TIFFs are separate candidates. B's composite shows a relatively flat specimen-scale surface, ridge-like relief and two different cavities, not a confirmed crack path or initiation site. No figure modified.

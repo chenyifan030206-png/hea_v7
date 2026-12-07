@@ -1,0 +1,8 @@
+claim,level,source,status
+Highest hardness and limited tensile load increase,E0,Fig.9 plus manifest-verified tensile curve,SUPPORTED
+B area higher Al+Ti and lower VEC than selected A/D fields,E0 plus derived,Native report plus A/D fact records,SUPPORTED for fields only
+Cellular morphology could affect local compatibility,E2,B a/a1 plus external DIC analogues,PENDING local strain mapping
+Cavity could be pre-existing or formed in rupture,E3,B b1 plus external XCT analogues,PENDING pretest trace
+TG or quasi-cleavage,E3,B b1 only,NOT SUPPORTED
+EDS bands correspond to named cellular regions,E3,B c/d,PENDING scan coordinates and calibration
+T1/T3 align with tested order; T2 is not UTS,E1,Table 5 and Fig.9,SUPPORTED

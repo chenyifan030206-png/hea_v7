@@ -1,0 +1,7 @@
+panel,displayed_bar,source_check,status
+a,50 um,Native field and crop/resize not matched,PENDING
+a1,10 um,December 1-02.tif native 10 um; redrawn bar not calibrated,PENDING
+b,200 um,Tensile TIFF and resize transform not locked,PENDING
+b1,20 um,Tensile TIFF and resize transform not locked,PENDING
+c,50 um,EDS field width not locked,PENDING
+a-to-a1 and b-to-b1,NA,Yellow rectangles do not prove coordinate match,PENDING
