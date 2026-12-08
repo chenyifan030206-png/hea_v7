@@ -1,0 +1,11 @@
+key,doi,uses,source_locator,scope,verification
+Kaspar2023_LaserCladdedAlCoCrFeNiTi,10.1007/s44210-023-00023-x,1,Prior handoff: Ti series/solidification; exact locator pending,External composition/process comparison,Existing BibTeX and author/previous review: no new independent full-text verification
+Varvenne2016_StrengtheningFCC,10.1016/j.actamat.2016.07.040,1,FCC random solid-solution theory,Mismatch and elastic effects are proxies,Existing BibTeX and author/previous review: no new independent full-text verification
+He2022_FeCrNiMnAlCET,10.1016/j.surfcoat.2022.128851,1,Figs. 7–9 (Dec. 2 author evidence map),External solidification model,Existing BibTeX and author/previous review: no new independent full-text verification
+Schneiderman2021_InSituMnFeCoNiCu,10.1038/s41598-021-85430-z,1,"Figs. 4/6, phase evolution and diffusion discussion",Mn/Cu analogue only,Existing BibTeX and author/previous review: no new independent full-text verification
+Liu2023_DED_PBF_Microstructure,10.1016/j.actamat.2023.118884,1,p.11 Fig.11 discussion,External cell-scale analogue,Existing BibTeX and author/previous review: no new independent full-text verification
+Fan2021_StrengthHardnessHEA,10.1007/s40195-021-01252-y,1,Hardness–strength relationship; exact locator pending,Not direct B measurement,Existing BibTeX and author/previous review: no new independent full-text verification
+Guo2025_CellDislocation,10.1038/s41467-025-56710-3,2,Figs.3–4,Dislocation behavior in source alloy only,Existing BibTeX and author/previous review: no new independent full-text verification
+Zhao2024_LDEDCrCoNiHardening,10.1007/s12598-024-02628-6,1,Hardening discussion; exact locator pending,External post-yield analogue,Existing BibTeX and author/previous review: no new independent full-text verification
+Choo2021_LPBF316LFracture,10.1016/j.addma.2021.101914,1,"§4.4.1.2, OSTI accepted manuscript",LPBF 316L; not B crack origin,Publisher/accepted manuscript identity and previously reviewed results
+Pardoen2000_VoidCoalescence,10.1016/s0022-5096(00)00019-3,1,Void-coalescence model,Theoretical mechanism; no B void history,Existing BibTeX and author/previous review: no new independent full-text verification

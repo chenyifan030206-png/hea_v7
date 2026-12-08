@@ -1,0 +1,5 @@
+item,source,action
+block_order,Author instruction 2026-12-08,Move whole blocks to D B C A and keep C as LaTeX TODO
+baseline_section,PR #66 at f27ebc0271f79afaef50da33b490a9bf4a6e33e3,Preserve text figures captions references and labels
+overflow,Author screenshot and baseline XeLaTeX log,Use one local line break before the intact D composition
+figure_status,PR #65 handoff and PR #66 integration audit,Keep B asset in local review build only
