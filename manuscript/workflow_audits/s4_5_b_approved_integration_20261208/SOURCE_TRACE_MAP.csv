@@ -1,0 +1,7 @@
+claim,source,status
+"Author-approved nine paragraphs","Author message and edited writing block 82541, 2026-12-08; B_APPROVED_ZH.md","AUTHOR_TEXT_APPROVED; manually transcribed, LaTeX parity to be checked by Codex"
+"Skill citation style and A/D captions","PR #63 commit 792253b51dd93918b744a69717b2f6f085f1ef39, manuscript/latex/sections/04_results_discussion.tex","Verified read-only"
+"B factual data and open image gates","PR #64 commit 6e50a05947a56fc09d0dac8db103cad360723509, B_FACT_LOCK.csv, B_DESCRIPTOR_COMPARISON.csv, B_TENSILE_CURVE_ANALYSIS.csv, B_EDS_SOURCE_AND_SPATIAL_ALIGNMENT.md, B_FIGURE_ANNOTATION_AUDIT.md","Prior evidence retained; figure QA pending"
+"Existing reference keys","PR #63 manuscript/latex/bib/references.bib","Nine keys present; latest local DOI dedup pending"
+"Choo bibliographic metadata","https://doi.org/10.1016/j.addma.2021.101914; https://www.osti.gov/servlets/purl/1829823","Authors/title/volume/article number verified; full-text claim location from prior audit, local recheck pending"
+"New citation rule examples","Prior approved B draft and literature discussion, A/D approved style, updated skill references/mechanism_claim_citation_examples.md","Method/style approved; source location recheck at integration"
