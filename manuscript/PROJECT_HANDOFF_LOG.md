@@ -491,6 +491,8 @@ Future prompts to CC must include the exact handoff path, the target section, an
 
 ## 14. Recent action log
 
+- 2026-12-08: Reordered Section 4.5 mechanism blocks to D, B, C (source-only TODO), and A; retained the synthesis TODO last. Fixed the D nominal-composition column overflow with a local line break. XeLaTeX/BibTeX passed (27 pages, 83 references, no overfull boxes); Fig. 10/11/12 now correspond to D/B/A. Approved prose, figures, bibliography and frozen results unchanged. B image QA remains pending. Audit: `manuscript/workflow_audits/s45_order_and_formula_wrap_20261208/`.
+
 - 2026-12-08: AUTHOR_TEXT_INTEGRATED / FIGURE_QA_PENDING. Integrated PR #65 pinned B text (nine paragraphs, normalized parity), caption and Choo 2021 into the current manuscript on a separate review branch based on PR #63. C and synthesis TODOs retained. Synchronized the three approved 4.5 Skill updates. Local XeLaTeX/BibTeX review uses the pre-existing B PNG; its source scale, registration, scan-axis and fracture annotations are still pending. No image or reviewed PDF with unapproved assets promoted to Git. Audit: manuscript/workflow_audits/s4_5_b_approved_integration_20261208/.
 
 - 2026-12-02: MIAO_LITERATURE_INTEGRATED_REVIEW_REQUIRED. Applied five author-approved Introduction/Section 4.5 edits and added six DOI-verified references, cited seven times. XeLaTeX/BibTeX passed (25 pages, 82 references in first-citation order); audited the rendered passages. Original figures and scientific records unchanged. Source PDFs not independently archived in this session. Local compiled PDF contains pre-existing A/D figure revisions, so it is not included in PR #63. Audit: manuscript/workflow_audits/miao_literature_integration_20261202/.
