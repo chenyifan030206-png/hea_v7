@@ -824,3 +824,10 @@ Additional relevant folders found:
 - `manuscript/workflow_audits/_ml_manuscript_data_package_v1/`
 
 No requested source file/folder was not found.
+
+
+### 2026-12-08 — C mechanism text accepted for integration; D→B→C→A and layout repair
+
+- Delivery: `manuscript/workflow_audits/s4_5_c_approved_integration_20261208/README.md`, `C_APPROVED_ZH.md` (11 paragraphs, 10 citation groups, 9 unique keys), `C_NEW_REFERENCES.bib` (5 proposed new DOI entries).
+- Base PR #66 exact commit 2105c55d41b9e5fe09bbe85d9323fe51fb988953; use latest local manuscript, sync the newer citation Skill pinned at PR #65 commit 920110afeed658b4672caf1c9620e1e87a89049b. Preserve D/B/A scientific text, insert C at TODO, retain summary TODO. Final order D→B→C→A; dynamic figure numbers and references; remove forced `\\newline` after D composition lead-in, inspect rendered pages and recompile.
+- Status AUTHOR_TEXT_ACCEPTED_FOR_INTEGRATION / INTEGRATION_PENDING / FIGURE_QA_PENDING. No direct formal manuscript/BibTeX/figure/data changes. Raw-vs-report peak stress and original EDS/figure provenance issues retained in README; no claim of successful new build. No merge authorization.
