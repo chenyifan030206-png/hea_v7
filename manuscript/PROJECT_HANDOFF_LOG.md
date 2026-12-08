@@ -814,3 +814,11 @@ Additional relevant folders found:
 - `manuscript/workflow_audits/_ml_manuscript_data_package_v1/`
 
 No requested source file/folder was not found.
+
+
+### 2026-12-08 — B mechanism text approved; claim-level citation skill updated
+
+- Status: AUTHOR_TEXT_APPROVED / INTEGRATION_PENDING / FIGURE_QA_PENDING. The prior B-specific evidence gaps are not waived by text approval.
+- Delivery: manuscript/workflow_audits/s4_5_b_approved_integration_20261208/README.md, B_APPROVED_ZH.md, B_NEW_REFERENCE.bib, SOURCE_TRACE_MAP.csv.
+- The author-approved nine paragraphs are frozen for Codex integration. Updated local_skills/hea-v7-s45-composition-mechanism/ rules prefer concrete physical claims with local postfix citations in Results and Discussion; added mechanism claim examples.
+- Integration must preserve newer PR #63 and local author changes; this delivery branch is based on PR #64 only for the restored skill. No formal manuscript, BibTeX, figure, model or experimental-data edits in this delivery. Figure/source alignment remains pending; use README and create a separate integration Draft PR.
