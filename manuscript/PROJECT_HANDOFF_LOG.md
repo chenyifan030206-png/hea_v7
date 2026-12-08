@@ -814,3 +814,18 @@ Additional relevant folders found:
 - `manuscript/workflow_audits/_ml_manuscript_data_package_v1/`
 
 No requested source file/folder was not found.
+
+
+### 2026-12-08 — B mechanism text approved; claim-level citation skill updated
+
+- Status: AUTHOR_TEXT_APPROVED / INTEGRATION_PENDING / FIGURE_QA_PENDING. The prior B-specific evidence gaps are not waived by text approval.
+- Delivery: manuscript/workflow_audits/s4_5_b_approved_integration_20261208/README.md, B_APPROVED_ZH.md, B_NEW_REFERENCE.bib, SOURCE_TRACE_MAP.csv.
+- The author-approved nine paragraphs are frozen for Codex integration. Updated local_skills/hea-v7-s45-composition-mechanism/ rules prefer concrete physical claims with local postfix citations in Results and Discussion; added mechanism claim examples.
+- Integration must preserve newer PR #63 and local author changes; this delivery branch is based on PR #64 only for the restored skill. No formal manuscript, BibTeX, figure, model or experimental-data edits in this delivery. Figure/source alignment remains pending; use README and create a separate integration Draft PR.
+
+
+### 2026-12-08 — Citation methodology refinement by reverse citation tracing
+
+- Updated the unique S4.5 skill: own argument first; extract a concrete physical relationship from the cited source; independently paraphrase into the current mechanism chain, then cite. Complete source-study descriptions generally belong in Introduction, not the mechanism discussion. Citation position alone is insufficient.
+- Added `local_skills/hea-v7-s45-composition-mechanism/references/citation_pair_reverse_audit.md`: four double-sided text comparisons (Nature 2025 refs. 39/49; MSEA 2026 refs. 59/61), two pending full-text pairs (Tribol. Int. 2025 ref. 37; MSEA 2025 ref. 44); includes source locators, conditional/partial support, and limits of transfer. Selected sample, not population statistics. Some source screenshots unavailable; accessible text used with explicit access labels.
+- Existing PR #65 extended, not merged. Author-approved B text, integration README, proposed BibTeX, formal manuscript, formal bibliography, figure assets, and frozen records unchanged. No new references added to the manuscript. Latest skill revision supersedes earlier citation instructions, without changing the approved B content.
