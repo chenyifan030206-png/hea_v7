@@ -1,7 +1,7 @@
 ﻿\section{Materials and Methods}
 \label{sec:materials-methods}
 
-\subsection{Data curation and task definition}
+\subsection{Data collection and task definition}
 \label{subsec:data_task_definition}
 
 数据层决定了模型能够回答什么问题，也限定了模型结果的解释边界。本文的机器学习筛选建立在文献来源的 HEA/MPEA 性能与相信息记录之上。这类材料数据通常存在来源异质、性能缺失和覆盖不均等问题~\cite{Zhao2025_HEAMachineLearningReview}。不同研究中的合金体系、加工状态、测试条件、性能单位和相标注方式并不完全一致，原始记录难以直接用于同一预测任务。为减少异源数据对模型训练的影响，本文分别整理合金成分、力学性能、相信息及加工和测试条件，将成分统一表示为元素原子分数，并保留原始文献来源、性能标签、相标注和加工测试信息。依据不同任务的目标，提取出硬度、屈服强度、抗拉强度和延伸率记录分别用于构建相应性能任务，相信息则以多标签形式保留，用于后续相兼容性风险判断。
@@ -28,7 +28,7 @@ phase-risk & 4,957 & Nine phase labels & Multilabel phase evidence & Phase-compa
 
 六个任务分别为后续筛选提供不同的模型响应。HV regression 和 HV-high 共同构成硬度收益（$T_1$），YS-high 和 UTS-high 对应强度阈值（$T_2$），EL-good 提供延性安全（$T_3$）信息，phase-risk 对应相兼容性（$T_4$）。适用域边界（$T_5$）不属于上述六个训练任务，而是在候选筛选阶段根据训练数据的覆盖情况单独评价。
 
-\subsection{Descriptor construction and feature subset optimization}
+\subsection{Descriptor construction and feature selection}
 \label{subsec:descriptor_feature}
 
 任务标签确定之后，还需要为不同任务构建能够反映材料物理信息的输入描述符。Fe、Co、Ni、Cr、Al 和 Ti 的原子分数确定了候选合金的成分配比，但仅凭元素含量难以同时反映相选择、晶格畸变、热力学稳定性以及加工和测试条件带来的差异。材料的成分与结构信息可以通过描述符转化为机器学习模型的输入，并结合特征筛选建立材料性能预测模型~\cite{Dunn2020_Matbench}。对于 HEA/MPEA 体系，描述符设计还需要考虑多主元合金的相选择及金属间相形成问题。结合相图信息与元素物理性质构建的描述符，可用于高熵合金中固溶体及金属间化合物的分类与预测~\cite{Qi2022_HEAIntermetallicML}。对于激光熔覆合金，稀释率和碳当量等激光熔覆相关参数也可作为相预测模型的输入特征，以引入熔覆工艺及基材成分的影响~\cite{Liu2025_LaserCladPhaseML}。
@@ -46,7 +46,7 @@ phase-risk & 4,957 & Nine phase labels & Multilabel phase evidence & Phase-compa
 
 六个任务最终保留的特征数量及筛选方法有所不同。HV regression 和 HV-high 根据 ExtraTrees 特征重要性排序，分别保留 50 和 120 个特征，用于预测连续硬度响应和高硬度阈值。YS-high 和 UTS-high 采用 \(\tau=0.95\) 的 Spearman 相关性剪枝，分别保留 135 和 137 个特征。EL-good 经过 GA-style multi-objective pilot search，最终保留 62 个特征，以控制延性分类任务的输入维度。phase-risk 采用 \(\tau=0.975\) 的 Spearman 相关性剪枝，保留 148 个特征，用于多标签相风险预测。各任务的特征子集确定后，在后续代理模型训练和候选成分预测中保持不变。
 
-\subsection{Surrogate-model development and evaluation}
+\subsection{Surrogate modelling and evaluation}
 \label{subsec:surrogate_model}
 
 完成各任务的特征子集选择后，本文分别训练并比较相应的代理模型。HV regression 用于连续硬度预测，HV-high、YS-high、UTS-high 和 EL-good 对应四个二分类任务，phase-risk 则用于多标签相风险识别。由于各任务的标签形式和评价指标不同，模型比较与选择均在任务内部进行，以保留不同性能与相信息的预测特点。
@@ -166,7 +166,7 @@ phase-risk & Multilabel & 4,957 & 148 & ovr-RF classifier, \(n=100\), balanced \
 \end{flushleft}
 \end{table*}
 
-\subsection{Candidate prioritization and validation-composition selection}
+\subsection{Composition screening and selection}
 \label{subsec:vc_prioritization}
 
 在多主元合金的机器学习辅助设计中，将材料物理判据和成分先验知识引入虚拟空间构建，可以有效缩小高维成分搜索范围，提高后续预测与候选筛选的计算效率~\cite{Li2022_DomainConstrainedHEA,Zeng2022_ConstrainedHEAInverseDesign}。针对 Fe--Co--Ni--Cr--Al--Ti 体系，本文以 Fe、Co、Ni 和 Cr 的主元素配比为基础，结合 Al、Ti 对有序相形成及竞争相稳定性的影响，设置各元素的含量范围，并通过 Al+Ti、Al/Ti 和 Ni/(Al+Ti) 三项组合约束控制合金化程度与元素比例。
@@ -248,7 +248,7 @@ C_{i,p}^{\mathrm{cons}}=f_{20}+0.5f_{50}+0.25f_{100},
 \end{equation}
 其中，$f_n$ 表示候选进入前 $n$ 名的频率。最终结合式~\eqref{eq:vc_profile_score} 的参考剖面评分、式~\eqref{eq:vc_consensus_score} 的共识得分、Pareto rank 及成分差异，确定 A--D 四组承担不同验证角色的名义合金成分。
 
-\subsection{Laser-cladding validation and characterization}
+\subsection{Laser cladding and characterization}
 \label{subsec:laser_validation}
 
 选取 A、B、C 和 D 四组 Fe--Co--Ni--Cr--Al--Ti 名义成分开展激光熔覆实验，各元素的原子百分含量如表~\ref{tab:validation_alloy_compositions} 所示。四组合金的元素原子分数之和均为 100 at.\%。

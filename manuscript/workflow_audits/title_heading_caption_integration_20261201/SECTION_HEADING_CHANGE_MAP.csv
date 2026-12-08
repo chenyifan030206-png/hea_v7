@@ -1,0 +1,16 @@
+section,old,approved
+1,Introduction,Introduction
+2,Multi-objective collaborative screening framework,Multi-objective screening framework
+3,Materials and Methods,Materials and Methods
+3.1,Data curation and task definition,Data collection and task definition
+3.2,Descriptor construction and feature subset optimization,Descriptor construction and feature selection
+3.3,Surrogate-model development and evaluation,Surrogate modelling and evaluation
+3.4,Candidate prioritization and validation-composition selection,Composition screening and selection
+3.5,Laser-cladding validation and characterization,Laser cladding and characterization
+4,Results and Discussion,Results and Discussion
+4.1,Data adequacy and task-role support,Dataset coverage and characteristics
+4.2,Feature-optimized surrogate performance and final out-of-fold diagnostics,Model performance
+4.3,SHAP-based descriptor attribution of task-wise surrogate responses,SHAP analysis
+4.4,Multi-objective prioritization of candidate compositions and assignment of validation roles,Pareto fronts and candidate selection
+4.5,Experimental validation and mechanisms underlying the strength--ductility response of laser-clad alloys,Experimental validation and strength–ductility mechanisms
+5,Conclusions,Conclusions

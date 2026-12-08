@@ -1,0 +1,3 @@
+# Manuscript text parity
+
+PASS: mask only the one paper title, 15 existing heading arguments and the 11 figure-caption arguments. All other bytes match the local pre-edit inputs, including abstract, keywords, all body paragraphs, labels, environments, equations, table content and table captions. See the integration script and change CSVs. The final `.bbl` SHA-256 equals the pre-edit build's SHA-256; bibliography source unchanged. The caption counts follow the skill's whitespace-token rule, excluding tokens without a letter or digit after LaTeX rendering syntax is removed; hyphenated tokens count once.

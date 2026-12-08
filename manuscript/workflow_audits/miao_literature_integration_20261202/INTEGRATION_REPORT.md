@@ -1,0 +1,9 @@
+# MIAO_LITERATURE_INTEGRATED_REVIEW_REQUIRED
+
+2026-12-02. Baseline: PR #63 at `de2fee6b653a8f1d300d8493cd0469b32258c2a2`. Wording source: attached author instruction `137f0759-d666-4078-af2e-82a822235cfb`. Scope: Introduction fourth paragraph, four specified Section 4.5 locations, six appended bibliography records and this audit. Complete revised paragraphs are in REVISED_PARAGRAPHS_ZH.md. Existing citation uses were retained; no experiments, calculations, figures, captions, tables or title fields were changed.
+
+The Section 4.5 skill and its citation/evidence references were consulted from PR #52 commit `a970362cd80de5a70f08e9a8a4c5cd331f541863` without merging. The requested local_skills/README.md is absent locally and at the review parent. Applicable registry/dependency/pending ledgers found under snapshot_20260608 and snapshot_20260720 are historical snapshots, not live registers; retained unchanged. This audit provides current incremental metadata, evidence, citation counts and numbering records.
+
+Crossref deposits verified all DOI identities, in-order author lists, publication fields and Xiaojin Miao's inclusion. M2 publisher displays surname first (e.g. He Rui, Miao Xiaojin), and the deposit swaps given/family fields; the BibTeX stores surname first using commas. Historical audit discussion of M5 was not treated as a duplicate active entry; all six DOIs were absent from the active bibliography before this task. Checked final bibliography for duplicate keys and normalized DOI fields.
+
+Full-text claim locations below are from the author-supplied ChatGPT review. Codex checked registration metadata and available publisher excerpts, but did not independently obtain and archive six original PDFs. No PDF checksums or independent full-text pass were claimed. Full-text archiving remains pending; no cross-material claim was promoted to project-specific measured evidence.

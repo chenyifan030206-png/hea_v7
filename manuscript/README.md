@@ -33,4 +33,4 @@ Use [hea-v7-abstract-writing](../local_skills/hea-v7-abstract-writing/SKILL.md) 
 
 ## Title and caption writing skill
 
-Use [hea-v7-title-caption-writing](../local_skills/hea-v7-title-caption-writing/SKILL.md) and its [proposals](../local_skills/hea-v7-title-caption-writing/references/manuscript_proposals.md) and [checklist](../local_skills/hea-v7-title-caption-writing/references/checklist.md). Heading proposals accepted in principle; exact paper title and figure/table captions await final review. Do not modify formal source merely because the skill is registered.
+总标题已获作者批准并回填（`AUTHOR_APPROVED_FINAL_TITLE`）；章节标题已整合（`AUTHOR_APPROVED_HEADINGS_INTEGRATED`），Fig. 1–11 图注已整合（`FIGURE_CAPTIONS_INTEGRATED`）；表注未修改。 见 [写作规范](../local_skills/hea-v7-title-caption-writing/SKILL.md)和[标题登记](../local_skills/hea-v7-title-caption-writing/references/manuscript_proposals.md)。

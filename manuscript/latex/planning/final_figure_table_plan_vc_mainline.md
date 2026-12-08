@@ -1,5 +1,7 @@
 ﻿# Final Figure and Table Plan: VC Mainline
 
+> Historical planning below; current authoritative titles and Fig. 1–11 captions are recorded in `workflow_audits/title_heading_caption_integration_20261201/` and the active LaTeX sources.
+
 ## Main figures
 
 ### Fig. 1. Multi-objective collaborative screening framework
