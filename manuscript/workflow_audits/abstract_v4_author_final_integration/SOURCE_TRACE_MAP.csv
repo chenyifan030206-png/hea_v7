@@ -1,0 +1,10 @@
+sentence,claim,formal_source,data_source,check
+1,Performance data coverage complicates joint composition screening,Introduction and Methods 3.1,Active independent task release table,Scope and coverage retained
+2,Six independent tasks / OOF R² and classification PR-AUC range,Methods 3.1 and Results 4.2 plus Conclusions #1,manuscript/workflow_audits/frozen_workflow_material_pool_20260608/MANUSCRIPT_FACT_LOCK.json and active Figs. 5–6,0.787 to 0.811 and 0.852–0.943; no phase score inserted
+3,Four objectives with AD and 4 validations from first front,Methods 3.4 and Results 4.4 Table 5,reports/derived_rep_cand_v1/11_REP_CAND_FULL_RANKING.csv,"75,885 rows including reference records; 978 rank-0 and all A–D rank-0; T5 not a Pareto objective"
+4,Hardness and elongation rank agreement,Results 4.4 and 4.5 Fig. 9,Table 5 plus Fig. 9 and authoritative tensile report,Hardness B>C>A>D and elongation D>A>C>B in both model and experiment; only four validated alloys
+5,B/C perturbation and response,Table 5 and Results 4.5 Fig. 9,Authoritative TENSILE_RESULTS.csv at 15b6bae04ac95c8ba6a272c75f63bd3080f2b9b0 and active Fig. 9b,1 at.% Fe to Co; 472.60/402.54 HV0.2; 740.93/896.69 MPa; 0.60/8.69 percent
+6,A composition performance and stress increment,Table 5 and Results 4.5 and Conclusions,Authoritative TENSILE_RESULTS.csv at 15b6bae04ac95c8ba6a272c75f63bd3080f2b9b0,Fe22Co21Ni32Cr16Al4Ti5; Rp0.2 665.19 UTS 1040.35 EL 26.61%; 375.16/94.77 = 3.9586367 not a hardening rate
+7,FCC principal diffraction features,Results 4.5 Fig. 9d,Active XRD panel and 4.5 author-final audit,Not a complete single-phase claim
+8,SHAP contribution differs between strength and ductility responses,Results 4.3 Fig. 7,Active SHAP attribution and frozen case audit,Response attribution not physical strengthening magnitude
+9,A slip constraints and sustained deformation,Results 4.5 Fig. 13,Author-approved SEM/EDS and tensile evidence plus prior Wang and Guo literature trace,Material mechanism interpretation rather than directly measured dislocation storage; image provenance limits unchanged
