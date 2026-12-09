@@ -21,7 +21,7 @@
 
 ## 3. 篇幅对标与预算
 
-上一轮审核的13篇出版PDF针对性样本页数：Wen Acta Mater 2019 9；Liu Mater Chem Phys 2025 9；Zhu MSEA 2026 11；Liu JAC 2025 11；Giles npj Comput Mater 2022 11；He npj Comput Mater 2025 11；Gao npj Comput Mater 2024 13；Feng npj Mater Degrad 2025 14；Alvi npj Comput Mater 2025 15；Liu MSEA 2025 16；Gao Tribol Int 2025 16；Tan npj Comput Mater 2025 16；Sohail Nature 2025 18（含Methods和Extended Data）。算术均值13.0页，中位数13页。不同期刊排版不直接可比。该表沿用上一轮审核统计，本次未重新逐篇核验PDF或期刊字数上限。直接参考：
+上一轮审核的13篇出版PDF针对性样本页数：Wen Acta Mater 2019 9；Liu Mater Chem Phys 2025 9；Zhu MSEA 2026 11；Liu JAC 2025 11；Giles npj Comput Mater 2022 11；He npj Comput Mater 2025 11；Gao npj Comput Mater 2024 13；Feng npj Mater Degrad 2025 14；Alvi npj Comput Mater 2025 15；Liu MSEA 2025 16；Gao Tribol Int 2025 16；Tan npj Comput Mater 2025 16；Sohail Nature 2025 18（含Methods和Extended Data）。算术均值13.1页，中位数13页。不同期刊排版不直接可比。该表沿用上一轮审核统计，本次未重新逐篇核验PDF或期刊字数上限。直接参考：
 - Liu MSEA 2025：https://www.sciencedirect.com/science/article/pii/S0921509325010123 （16页，14图5表，计算到实验及解释性）
 - Zhu MSEA 2026：https://www.sciencedirect.com/science/article/pii/S0921509326002182 （11页，12图，详细模型配置/数据进补充材料）
 - Liu JAC 2025：https://www.sciencedirect.com/science/article/pii/S0925838825034206 （11页，9图4表，按强度/延性机制组织）
