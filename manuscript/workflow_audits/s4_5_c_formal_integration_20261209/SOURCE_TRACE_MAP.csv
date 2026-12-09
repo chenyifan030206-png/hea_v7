@@ -1,0 +1,8 @@
+item,source,scope
+C paragraphs and caption,PR 67 at 93988d3cb711cf53df110082fb15d2d7de5dfd32,11 approved paragraphs and exact C caption
+Section 4.5 baseline,PR 66 at 2105c55d41b9e5fe09bbe85d9323fe51fb988953,D B A and synthesis TODO protected
+4.5 Skill,920110afeed658b4672caf1c9620e1e87a89049b,Four pinned files including citation reverse audit
+nominal compositions and T1/T3,Active Table 5 and C author handoff,Read only
+tensile report and curve originals,15b6bae04ac95c8ba6a272c75f63bd3080f2b9b0 manuscript/latex/exp/tensile_authoritative_20261124,Read-only report/curve and numerical parity
+B and C composites,manuscript/latex/figures/sem/B/bcombo.png and manuscript/latex/figures/sem/C/ccombo.png,Local review only; no publication approval
+citations,C_NEW_REFERENCES.bib plus active references.bib and Crossref/primary-source checks,Five new DOI entries and four reused keys
