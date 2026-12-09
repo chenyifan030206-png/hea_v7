@@ -1,0 +1,10 @@
+source,locator,role,access_status
+"main_s45_c_review.pdf","pp.7–8;14–25;Table 5;Figs.9–13","Author review composition process performance section order and visible morphology","Provided PDF pages and text inspected"
+"04_results_discussion.tex","PR68 d021a9dd002388cbf724c25de74d1f5224414bcd lines 110–225","Paragraph mapping and current TODO","Fetched"
+"local_skills/hea-v7-s45-composition-mechanism/SKILL.md","PR68 same commit","Writing and evidence standard","Fetched"
+"PROJECT_HANDOFF_LOG.md; REPOSITORY_MANAGEMENT.md","PR68 same commit","Scope and output location","Fetched relevant sections"
+"workflow_audits/s4_5_c_formal_integration_20261209/README.md; CITATION_EVIDENCE.md; FIGURE_AND_DATA_QA.md","PR68 same commit","Prior raw-data checks and limitations","Fetched; raw data not independently re-audited this turn"
+"Zhao 2024","10.1016/j.matdes.2023.112538","Constitutional undercooling and cell morphology transition","Publisher abstract and public full-text search; prior full-text audit"
+"Fan 2023","10.1016/j.ijmachtools.2023.104072","Partially melted particle nucleation and seed crystal mechanism","Publisher abstract and highlights"
+"Kou 2015","10.1016/j.actamat.2015.01.034","Separation versus lateral growth and liquid feeding","Publisher account; full derivation not rechecked"
+"Rice–Tracey; Pardoen–Hutchinson","Existing BibTeX and PR68 CITATION_EVIDENCE.md","Void growth and ligament localization","Prior audit; no renewed full-text claim"

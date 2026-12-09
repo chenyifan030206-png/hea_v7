@@ -826,3 +826,10 @@ Additional relevant folders found:
 - `manuscript/workflow_audits/_ml_manuscript_data_package_v1/`
 
 No requested source file/folder was not found.
+
+
+## 2026-12-09 — Author-confirmed D→B→C→A mechanism master plan
+
+- Read the author review PDF (pp.14–25), PR #68 source and current 4.5 Skill. Chapter-level plan: `manuscript/workflow_audits/s4_5_dbca_mechanism_master_plan_20261209/README.md`; source trace: `manuscript/workflow_audits/s4_5_dbca_mechanism_master_plan_20261209/SOURCE_TRACE_MAP.csv`.
+- D establishes plasticity retention; B establishes initial strengthening and its trade-off; C establishes local composition sensitivity, recovery of post-yield load growth and the additional composition–solidification–defect–damage bridge; A integrates these findings and its observed fine intradendritic substructure. Assign unique paragraph responsibilities and first owner of shared mechanisms; avoid repeated theoretical introductions. C-specific directed Fe→Co-to-defect causal link remains pending native quantitative/thermal evidence; no claim of defect-free A.
+- Status AUTHOR_LOGIC_ACCEPTED / WRITING_PLAN_READY / C_DEFECT_CAUSAL_LINK_PENDING. Planning only, subordinate to the unique Skill. Future edits by group after author review, on the latest formal local source. No changes to formal text, BibTeX, figures, raw data or frozen ML. No compile/merge requested.
