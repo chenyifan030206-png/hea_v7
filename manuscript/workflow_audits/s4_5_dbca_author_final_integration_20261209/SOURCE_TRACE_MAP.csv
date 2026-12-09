@@ -1,0 +1,9 @@
+item,source,scope
+Word approval,manuscript/latex/mechanism.docx SHA-256 c138d43076b7972ea6a3f8217e073a3f18d69f31ea723a204a19dc0f6c70cb4c,45 ordered paragraphs from native OOXML
+Formal baseline,PR 68 d021a9dd002388cbf724c25de74d1f5224414bcd,Section and bibliography blobs matched local input
+Mechanism index,PR 69 9146d133b9196a212efafa0788b171aec9ad1bfd,Planning and prior evidence pointers only
+Author-authorized C changes,Pasted author instruction sections 3.1–3.3,Two science wording edits and numerical validation
+Nominal/hardness/screens,Active Table 5 and Fig.9 plus approved alloy records,Read only
+Tensile provenance,15b6bae04ac95c8ba6a272c75f63bd3080f2b9b0 manuscript/latex/exp/tensile_authoritative_20261124,Official values raw peaks and integral to report EL
+Wang 2018,10.1038/nmat5021,One DOI-deduplicated addition
+Compiled review,TEMP/hea_s45_dbca_approved_20261209/main_s45_dbca_review.pdf,Local-only actual complete review
