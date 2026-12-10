@@ -1,5 +1,9 @@
 # 独立投稿精简稿（初始副本）
 
+## HEA7-DBCA-1210 V2：结论替换
+
+在 PR #72 的集成成果 `0b9bcbf13b9557a5d840134dcebea8e2709fc77d` 上，独立回填 [作者审定结论](chat_handoff_20261210/05_CONCLUSIONS_APPROVED.md)。新主稿及 SI 编译至 `build/review_v2_20261210/`；旧两份审阅 PDF 和正式稿均保留。执行记录、对账、精简统计、科学一致性和版面审核见 [V2 审计](review_v2_audit_20261210/README.md)。
+
 ## HEA7-DBCA-1210：2026-12-10 作者审阅副本
 
 基线为 PR #72 的 `38a47b5432c3aa25815f95beae1b62035d4504e3`。九份审定正文已回填至第 4 章，仅作等价 LaTeX 转换；4.5 按总体验证 → D → B → C → A。保留正式稿和原有 P1 副本中未授权改动的章节。参见 [执行与科学对账](DBCA_EXECUTION.md)、[PDF 逐页 QA](DBCA_PDF_QA.md)、[审定正文对账](DBCA_PARAGRAPH_ALIGNMENT.csv)、[保护哈希](DBCA_PROTECTED_HASHES.csv)及[补充数据与缺项索引](supplementary_data/DBCA_DATA_TRACE.csv)。
