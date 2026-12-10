@@ -15,4 +15,4 @@ latexmk -cd- -xelatex -interaction=nonstopmode -halt-on-error -outdir=drafts/con
 ```
 按真实环境核实BibTeX与XeLaTeX搜索路径，不改正式入口和正式输出；如需调整命令，只改副本构建脚本。B/C图片及完整PDF在#71仍未获上传批准，P0需在具备合法本地资产的独立worktree内验证，未获授权不得复制至远端。检查实际PDF而非仅判断退出码；原PDF不得覆盖。输出只能写入副本build或独立审计目录。
 
-状态 COPY_INITIALIZED；P0待审，P1–P7未开始。所有阶段由作者逐段批准，Codex执行；不自动merge、推广至正式稿或一键全文重写。
+状态 P1_PARTIAL_REVIEW_REQUIRED。P0 已验证隔离编译；P1 已按作者文件集成第2章及3.1、3.2、3.5并编译双份 PDF。3.3/3.4 缺少独立审定的上一轮精简全文，保留基线和本轮授权修正。参见 [执行报告](P1_EXECUTION_REPORT.md)、[版式核验](P1_PDF_QA.md)及[待确认项](P1_PENDING_ITEMS.md)。暂不进入 P2，不合并、不推广至正式稿。

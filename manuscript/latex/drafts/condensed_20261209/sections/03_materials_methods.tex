@@ -4,47 +4,48 @@
 \subsection{Data collection and task definition}
 \label{subsec:data_task_definition}
 
-数据层决定了模型能够回答什么问题，也限定了模型结果的解释边界。本文的机器学习筛选建立在文献来源的 HEA/MPEA 性能与相信息记录之上。这类材料数据通常存在来源异质、性能缺失和覆盖不均等问题~\cite{Zhao2025_HEAMachineLearningReview}。不同研究中的合金体系、加工状态、测试条件、性能单位和相标注方式并不完全一致，原始记录难以直接用于同一预测任务。为减少异源数据对模型训练的影响，本文分别整理合金成分、力学性能、相信息及加工和测试条件，将成分统一表示为元素原子分数，并保留原始文献来源、性能标签、相标注和加工测试信息。依据不同任务的目标，提取出硬度、屈服强度、抗拉强度和延伸率记录分别用于构建相应性能任务，相信息则以多标签形式保留，用于后续相兼容性风险判断。
+本文基于文献来源的 HEA/MPEA 性能与相信息构建任务数据集。考虑到不同研究在合金成分、加工状态、测试条件及相标注方式上的差异~\cite{Zhao2025_HEAMachineLearningReview}，将合金成分统一表示为元素原子分数，分别整理硬度、屈服强度、抗拉强度、延伸率及相结构信息，同时保留文献来源和加工测试条件。
 
-整理后的数据按照筛选目标划分为六个任务数据集，以保留各类性能和相信息的独立性。表~\ref{tab:task_releases} 给出了各任务的样本量、标签定义及筛选作用。HV regression 保留硬度的连续响应，用于描述候选成分的硬度变化趋势；HV-high 基于同一组硬度记录构建高硬度阈值标签，用于辅助判断强化潜力。YS-high 和 UTS-high 分别对应屈服强度和抗拉强度的高强度标签，共同支撑强度阈值判断。EL-good 由延伸率记录构建，为延性安全筛选提供依据。phase-risk 则保留九类相标签，以多标签形式表征相形成倾向，用于后续相兼容性判断。
+根据不同性能目标建立六项独立预测任务。其中，HV regression 保留连续硬度响应，HV-high、YS-high、UTS-high 和 EL-good 采用相应的性能阈值构建二分类标签，phase-risk 则保留九类非互斥相标签，用于多标签分类。各任务的样本量、标签定义及模型配置见 Table~\ref{tab:task_releases}，完整的数据来源、处理规则和标签信息见 Supplementary Information S1。
 
 \begin{table*}[!t]
 \centering
-\caption{Task-wise data releases and screening roles used for surrogate modelling.}
+\caption{Task releases and selected surrogate model configurations.}
 \label{tab:task_releases}
-\begin{tabular}{lllll}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrp{0.19\textwidth}rp{0.17\textwidth}p{0.25\textwidth}@{}}
 \toprule
-Task / stream & Records & Target definition & Data type & Screening role \\
+Task & Records & Target definition & Selected features & Selected model & Key parameters \\
 \midrule
-HV regression & 530 & HV = 94.7--1183.0 & Hardness regression & Continuous strengthening signal \\
-HV-high & 530 & HV $\geq$ 586 & High-hardness label & Hardness-threshold evidence \\
-YS-high & 1,067 & YS $\geq$ 1170 MPa & High-yield-strength label & Strength-threshold evidence \\
-UTS-high & 538 & UTS $\geq$ 1344 MPa & High-tensile-strength label & Strength-threshold evidence \\
-EL-good & 617 & EL $\geq$ 27.5\% & Elongation label & Ductility-safety evidence \\
-phase-risk & 4,957 & Nine phase labels & Multilabel phase evidence & Phase-compatibility evidence \\
+HV regression & 530 & HV = 94.7--1183.0 & 50 & ET regressor & \(n=140\), min leaf 1, no bootstrap \\
+HV-high & 530 & HV $\geq$ 586 & 120 & RF classifier & \(n=120\), balanced \\
+YS-high & 1,067 & YS $\geq$ 1170 MPa & 135 & RF classifier & \(n=120\), balanced \\
+UTS-high & 538 & UTS $\geq$ 1344 MPa & 137 & RF classifier & \(n=120\), balanced \\
+EL-good & 617 & EL $\geq$ 27.5\% & 62 & RF classifier & \(n=120\), balanced \\
+phase-risk & 4,957 & Nine phase labels & 148 & ovr-RF classifier & \(n=100\), balanced \\
 \bottomrule
-\end{tabular}
+\end{tabular*}
 \end{table*}
-
-六个任务分别为后续筛选提供不同的模型响应。HV regression 和 HV-high 共同构成硬度收益（$T_1$），YS-high 和 UTS-high 对应强度阈值（$T_2$），EL-good 提供延性安全（$T_3$）信息，phase-risk 对应相兼容性（$T_4$）。适用域边界（$T_5$）不属于上述六个训练任务，而是在候选筛选阶段根据训练数据的覆盖情况单独评价。
 
 \subsection{Descriptor construction and feature selection}
 \label{subsec:descriptor_feature}
 
-任务标签确定之后，还需要为不同任务构建能够反映材料物理信息的输入描述符。Fe、Co、Ni、Cr、Al 和 Ti 的原子分数确定了候选合金的成分配比，但仅凭元素含量难以同时反映相选择、晶格畸变、热力学稳定性以及加工和测试条件带来的差异。材料的成分与结构信息可以通过描述符转化为机器学习模型的输入，并结合特征筛选建立材料性能预测模型~\cite{Dunn2020_Matbench}。对于 HEA/MPEA 体系，描述符设计还需要考虑多主元合金的相选择及金属间相形成问题。结合相图信息与元素物理性质构建的描述符，可用于高熵合金中固溶体及金属间化合物的分类与预测~\cite{Qi2022_HEAIntermetallicML}。对于激光熔覆合金，稀释率和碳当量等激光熔覆相关参数也可作为相预测模型的输入特征，以引入熔覆工艺及基材成分的影响~\cite{Liu2025_LaserCladPhaseML}。
+仅凭元素含量难以同时表征多主元合金的晶格畸变、相形成倾向及加工状态差异，因此，本文结合元素物理性质、热力学及相稳定性相关信息构建共享描述符体系~\cite{Dunn2020_Matbench,Qi2022_HEAIntermetallicML}，并引入加工和测试条件相关特征，以反映不同制备条件下的材料响应~\cite{Liu2025_LaserCladPhaseML}。
 
 \input{figures/fig2/fig2_descriptor_feature}
 
-图~\ref{fig:descriptor_feature} 展示了六个预测任务、共享描述符池及任务特异特征子集优化之间的关系。六个任务采用相同的底层描述符体系，再根据各自的标签特点选择不同的特征子集。描述符池主要包括成分、物理性质、热力学、机制相关代理变量以及加工和测试条件五类信息。其中，成分描述符包含 Fe–Co–Ni–Cr–Al–Ti 的元素原子分数及成分派生变量。物理描述符通过元素性质的加权统计量引入原子半径、电负性、价电子浓度、熔点、密度、剪切模量和体积模量等信息，用于反映与固溶强化、晶格畸变和弹性响应相关的元素性质差异。热力学描述符包括构型熵、理想构型熵和 \(\Omega\) 等变量，为判断固溶体形成倾向和热力学稳定性提供参考。机制相关代理描述符围绕 Al/Ti 对相选择的影响设置，包括 Al/Ti、Ni/(Al+Ti)、BCC/B2 稳定化倾向、L1$_2$ readiness、B2 risk 和 Laves risk 等变量，用于表征不同成分配比下有序相及竞争相的形成倾向。加工和测试条件描述符则保留铸造、退火、测试温度及温度缺失标记等信息，以记录不同加工和测试状态下的性能差异。
+如 Fig.~\ref{fig:descriptor_feature} 所示，描述符池主要包括成分、物理性质、热力学、机制相关代理变量及加工测试条件五类信息。成分描述符包含元素原子分数及其组合变量；物理描述符通过元素性质的加权统计量引入原子半径、电负性、价电子浓度、熔点、密度、剪切模量和体积模量等信息，表征组成元素之间的物性差异；热力学描述符包括构型熵、理想构型熵及 $\Omega$ 等变量，用于描述固溶体形成倾向及热力学稳定性。机制相关代理描述符围绕 Al/Ti 合金化与相选择之间的关系构建，包括 Al/Ti、Ni/(Al+Ti)、BCC/B2 稳定化倾向、L1$_2$ readiness、B2 risk 和 Laves risk 等变量。加工和测试条件描述符则保留铸造、退火、测试温度及温度缺失标记等信息。各类描述符的完整定义、元素物性参数及计算方法见 Supplementary Information S2。
 
-六个任务共享同一描述符池，但各任务的数据规模和标签形式存在差异，因此需要分别进行特征筛选与优化~\cite{Zhang2020_PhaseDescriptorSelection}。图~\ref{fig:descriptor_feature} 中的 O1--O5 对应本文采用的特征构建与筛选操作。O1 将共享描述符池整理为任务级特征表。针对采用相关性剪枝的任务，本文使用 Spearman 秩相关系数识别高度相关的描述符。当任意两个候选描述符 \(x_i\) 和 \(x_j\) 的绝对 Spearman 秩相关系数满足
-\begin{equation}
-|r_s(x_i,x_j)|>\tau ,
-\label{eq:spearman_pruning}
-\end{equation}
-则将其视为高度相关的特征对，并在筛选过程中保留更适合当前任务的特征。其中，\(r_s(x_i,x_j)\) 为两个描述符在对应任务数据集上的 Spearman 秩相关系数，\(\tau\) 为相关性剪枝阈值。O2 和 O3 分别采用 \(\tau=0.95\) 和 \(\tau=0.975\) 的剪枝设置，用于减少同源统计量及高度相关描述符的重复输入。O4 根据 ExtraTrees 的特征重要性排序选择特征。O5 用于 EL-good 任务，采用 GA-style multi-objective pilot search，综合考虑特征重要性排名、描述符组覆盖和特征数量，对候选特征组合进行多目标筛选。
+考虑到六项任务的数据规模和标签形式存在差异，本文基于共享描述符池分别开展任务专用特征优化~\cite{Zhang2020_PhaseDescriptorSelection}。Fig.~\ref{fig:descriptor_feature} 中的 O1–O5 对应描述符构建及特征筛选操作。其中，O1 将共享描述符池整理为任务级特征表；O2 和 O3 采用 Spearman 秩相关系数识别高度相关的描述符，其剪枝判据为
 
-六个任务最终保留的特征数量及筛选方法有所不同。HV regression 和 HV-high 根据 ExtraTrees 特征重要性排序，分别保留 50 和 120 个特征，用于预测连续硬度响应和高硬度阈值。YS-high 和 UTS-high 采用 \(\tau=0.95\) 的 Spearman 相关性剪枝，分别保留 135 和 137 个特征。EL-good 经过 GA-style multi-objective pilot search，最终保留 62 个特征，以控制延性分类任务的输入维度。phase-risk 采用 \(\tau=0.975\) 的 Spearman 相关性剪枝，保留 148 个特征，用于多标签相风险预测。各任务的特征子集确定后，在后续代理模型训练和候选成分预测中保持不变。
+\begin{equation}|r_s(x_i,x_j)|>\tau,\label{eq:spearman_pruning}\end{equation}
+
+其中，$r_s(x_i,x_j)$ 为两个描述符在对应任务数据集上的 Spearman 秩相关系数，$\tau$ 为相关性剪枝阈值。O2 和 O3 分别采用 0.95 和 0.975 的阈值，以减少同源统计量及高度相关描述符的重复输入。O4 根据 ExtraTrees 特征重要性排序筛选特征；O5 针对 EL-good 任务采用 GA-style multi-objective pilot search，综合特征重要性排名、描述符组覆盖及特征数量，对候选特征组合进行多目标筛选。
+
+最终，HV regression 和 HV-high 分别采用 ExtraTrees 特征重要性排序保留 50 和 120 个特征；YS-high 和 UTS-high 采用 0.95 的 Spearman 相关性剪枝阈值，分别保留 135 和 137 个特征；EL-good 经多目标特征筛选后保留 62 个特征；phase-risk 采用 0.975 的相关性剪枝阈值，保留 148 个特征。确定后的各任务特征子集用于后续代理模型训练及候选成分预测。完整特征列表、相关性分析及特征筛选配置见 Supplementary Information S2。
+
+六项任务的 Spearman 相关性组图见 Supplementary Fig.~\ref{si-fig:si_spearman}。
 
 \subsection{Surrogate modelling and evaluation}
 \label{subsec:surrogate_model}
@@ -142,29 +143,9 @@ R_m^{\mathrm{micro}}
 
 完成模型比较后，本文进一步开展模型族敏感性检查，以入选模型为基准，引入树数量更高的 ExtraTrees 变体作为对照，考察模型选择结果对候选模型族变化的敏感性。
 
-所有冻结模型均先采用中位数填补缺失值，再输入相应的估计器。由于入选的树集成模型对特征尺度不敏感，建模过程中未增加额外的标准化步骤。HV regression 采用三折 K-fold 交叉验证生成折外预测，评价连续硬度响应的拟合效果；四个二分类任务则采用三折分层交叉验证，以保持不同数据划分中的类别比例相对稳定。phase-risk 使用 one-vs-rest random forest 多标签分类器，分别输出九类非互斥相标签的预测概率。四个阈值型分类任务同样保留模型的概率输出，用于评价候选成分满足相应性能阈值的可能性。表~\ref{tab:frozen_surrogate_models} 列出了六个任务最终入选的代理模型及其关键参数。
+所有冻结模型均先采用中位数填补缺失值，再输入相应的估计器。由于入选的树集成模型对特征尺度不敏感，建模过程中未增加额外的标准化步骤。HV regression 采用三折 K-fold 交叉验证生成折外预测，评价连续硬度响应的拟合效果；四个二分类任务则采用三折分层交叉验证，以保持不同数据划分中的类别比例相对稳定。phase-risk 使用 one-vs-rest random forest 多标签分类器，分别输出九类非互斥相标签的预测概率。四个阈值型分类任务同样保留模型的概率输出，用于评价候选成分满足相应性能阈值的可能性。表~\ref{tab:task_releases} 列出了六个任务最终入选的代理模型及其关键参数。
 
-\begin{table*}[!t]
-\centering
-\caption{Selected task-wise surrogate models used for downstream evidence-line construction.}
-\label{tab:frozen_surrogate_models}
-\small
-\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrp{0.46\textwidth}@{}}
-\toprule
-Task & Output & Records & Features & Selected model and key parameters \\
-\midrule
-HV regression & Reg. & 530 & 50 & ET regressor, \(n=140\), min leaf 1, no bootstrap \\
-HV-high & Binary & 530 & 120 & RF classifier, \(n=120\), balanced \\
-YS-high & Binary & 1,067 & 135 & RF classifier, \(n=120\), balanced \\
-UTS-high & Binary & 538 & 137 & RF classifier, \(n=120\), balanced \\
-EL-good & Binary & 617 & 62 & RF classifier, \(n=120\), balanced \\
-phase-risk & Multilabel & 4,957 & 148 & ovr-RF classifier, \(n=100\), balanced \\
-\bottomrule
-\end{tabular*}
-\begin{flushleft}
-\footnotesize Full comparator sets used for benchmark selection are shown in Fig.~\ref{fig:model_benchmark}. RF, random forest; ET, ExtraTrees; ovr, one-vs-rest.
-\end{flushleft}
-\end{table*}
+常规评价公式及模型配置亦见 Supplementary Information S2。
 
 \subsection{Composition screening and selection}
 \label{subsec:vc_prioritization}
@@ -188,7 +169,7 @@ T_{3,i} &= R(p_{\mathrm{EL},i}),\\
 T_{4,i} &= 1-R(q_{\mathrm{phase},i}).
 \end{aligned}
 \end{equation}
-式~\eqref{eq:vc_objective_scores} 中，$T_1$ 综合连续硬度预测与高硬度阈值概率，$T_2$ 汇合屈服强度和抗拉强度的阈值响应，$T_3$ 采用 EL-good 分类概率表征延性安全倾向，$T_4$ 通过相风险惩罚的反向百分位秩计算相兼容性得分。四项目标均采用得分越高越有利的评价方向。模型适用域支持程度定义为第五项指标 $T_5$，根据 in-domain、near-domain、out-of-domain 和 extreme-OOD 四类状态，分别赋值为 1.00、0.75、0.35 和 0.05，其他未分类状态赋值为 0.40。
+式~\eqref{eq:vc_objective_scores} 中，$T_1$ 综合连续硬度预测与高硬度阈值概率，$T_2$ 汇合屈服强度和抗拉强度的阈值响应，$T_3$ 采用 EL-good 分类概率表征延性安全倾向，$T_4$ 通过相风险惩罚的反向百分位秩计算相兼容性得分，其中 $q_{\mathrm{phase}}=0.45p_{\mathrm{B2}}+0.35p_{\mathrm{Laves}}+0.20p_\sigma$。四项目标均采用得分越高越有利的评价方向。模型适用域支持程度定义为第五项指标 $T_5$，根据 in-domain、near-domain、out-of-domain 和 extreme-OOD 四类状态，分别赋值为 1.00、0.75、0.35 和 0.05，其他未分类状态赋值为 0.40。$T_5$ 采用冻结候选记录的上游适用域状态，未针对 316L 重新计算。
 
 以 $T_1$--$T_4$ 为目标，对全部候选成分进行 Pareto 非支配排序。对于任意两个候选 $a$ 和 $b$，若 $T_k(a)\geq T_k(b)$ 对所有 $k=1,\ldots,4$ 均成立，且至少一项目标满足 $T_k(a)>T_k(b)$，则认为候选 $a$ 支配候选 $b$。按照这一判据，依次提取前三层非支配前沿，分别赋予 Pareto rank 0、1 和 2，其余候选统一标记为 rank 3。该排序方式根据硬度收益、强度阈值、延性安全与相兼容性的综合响应建立候选优先级，$T_5$ 则在后续评分中提供模型适用域信息。
 
@@ -236,10 +217,10 @@ P_i=0.12C_i+p_{\mathrm{AD},i}
 \end{equation}
 式~\eqref{eq:vc_penalty} 中，$p_{\mathrm{AD},i}$ 为适用域惩罚，对 in-domain、near-domain、out-of-domain 和 extreme-OOD 分别赋值 0、0.03、0.08 和 0.18，其他未分类状态赋值为 0.08；$I_{\mathrm{gate},i}$ 为竞争相风险预警指示量，出现预警时取 1；$m_i$ 为缺失评价指标的数量。根据综合评分对每个参考剖面内的候选进行降序排列，确定相应的 profile rank。75,885 条候选记录分别对应五组剖面评分，共形成 379,425 条 candidate--profile 记录。
 
-采用随机权重扰动评价参考剖面排序的稳定性。以表~\ref{tab:vc_reference_profiles} 中的初始权重为基准，对五个指标分别施加 0.8--1.2 倍的随机扰动，再将权重归一化至总和为 1。每次扰动后，按照新的加权响应与式~\eqref{eq:vc_penalty} 的固定惩罚项计算扰动评分：
+采用随机权重扰动评价参考剖面排序的稳定性。以表~\ref{tab:vc_reference_profiles} 中的初始权重为基准，对五个指标分别施加 0.8--1.2 倍的随机扰动，再将权重归一化至总和为 1。每次扰动后，按照新的加权响应与固定惩罚项 $P_i^{\mathrm{sens}}=0.12C_i+p_{\mathrm{AD},i}+0.10I_{\mathrm{gate},i}$ 计算扰动评分：
 \begin{equation}
 \label{eq:vc_perturbed_score}
-S_{i,p}^{(b)}=\sum_{k=1}^{5}\widetilde{w}_{p,k}^{(b)}T_{k,i}-P_i,
+S_{i,p}^{(b)}=\sum_{k=1}^{5}\widetilde{w}_{p,k}^{(b)}T_{k,i}-P_i^{\mathrm{sens}},
 \end{equation}
 其中，$\widetilde{w}_{p,k}^{(b)}$ 为第 $b$ 次扰动后归一化的权重。按式~\eqref{eq:vc_perturbed_score} 对候选降序排序。每组参考剖面重复 200 次，随机种子设为 20260514。统计各候选进入前 20、前 50 和前 100 名的频率，并计算排名中位数和四分位距。进一步计算权重扰动下的共识得分：
 \begin{equation}
@@ -248,35 +229,17 @@ C_{i,p}^{\mathrm{cons}}=f_{20}+0.5f_{50}+0.25f_{100},
 \end{equation}
 其中，$f_n$ 表示候选进入前 $n$ 名的频率。最终结合式~\eqref{eq:vc_profile_score} 的参考剖面评分、式~\eqref{eq:vc_consensus_score} 的共识得分、Pareto rank 及成分差异，确定 A--D 四组承担不同验证角色的名义合金成分。
 
+候选空间、剖面与排序细节见 Supplementary Information S3，代表性候选综合排序的定义见 S3.5。
+
 \subsection{Laser cladding and characterization}
 \label{subsec:laser_validation}
 
-选取 A、B、C 和 D 四组 Fe--Co--Ni--Cr--Al--Ti 名义成分开展激光熔覆实验，各元素的原子百分含量如表~\ref{tab:validation_alloy_compositions} 所示。四组合金的元素原子分数之和均为 100 at.\%。
+根据多目标成分筛选结果，选取 A、B、C 和 D 四组 Fe--Co--Ni--Cr--Al--Ti 名义成分开展激光熔覆实验，各组合金的元素原子百分含量见第~\ref{subsec:candidate_prioritization}~节候选成分表（表~\ref{tab:validation_compositions}）。采用尺寸为 $200\times200\times5$~mm 的 316L 不锈钢板作为基板，制备多道多层合金沉积体。四组合金采用相同的设定工艺参数，激光功率为 1800 W，扫描速度为 5 mm/s，共熔覆 3 层，沉积层厚度不低于 6 mm。熔覆完成后，分别截取用于相结构分析、截面组织观察、显微硬度及室温拉伸测试的试样，其中组织与硬度测试以沉积体中间区域为主。
 
-\begin{table}[!htbp]
-\centering
-\caption{Nominal chemical compositions of the four validation alloys (at.\%).}
-\label{tab:validation_alloy_compositions}
-\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccccc@{}}
-\toprule
-Alloy & Fe & Co & Ni & Cr & Al & Ti \\
-\midrule
-A & 22 & 21 & 32 & 16 & 4 & 5 \\
-B & 25 & 19 & 23 & 23 & 4 & 6 \\
-C & 24 & 20 & 23 & 23 & 4 & 6 \\
-D & 20 & 16 & 34 & 24 & 4 & 2 \\
-\bottomrule
-\end{tabular*}
-\end{table}
+采用 X 射线衍射（XRD）分析沉积态合金的相结构，测试使用 Cu K$\alpha$ 辐射，管电压和管电流分别为 40 kV 和 40 mA，$2\theta$ 扫描范围为 $10^\circ$--$90^\circ$，扫描步长约为 $0.01945^\circ$。结合衍射峰的位置及峰形比较四组合金的相组成和衍射特征。
 
-采用尺寸为 $200\times200\times5$ mm 的 316L 不锈钢板作为基板，通过激光熔覆制备多道多层合金沉积体。四组合金采用相同的设定工艺参数，激光功率为 1800 W，扫描速度为 5 mm/s，熔覆 3 层，熔覆层厚度$\geq 6$ mm。熔覆完成后，分别从沉积体截取用于相结构分析、截面组织观察、显微硬度测量及室温拉伸测试的试样；组织与硬度测试位置以沉积体中间区域为主。
+截面试样经机械研磨、抛光后，采用体积比为 3:1 的盐酸与硝酸混合液进行两次腐蚀，每次 30 s。通过光学显微镜（OM）和扫描电子显微镜（SEM）观察熔池边界、层间重熔区域及中间层代表区域，分析柱状、胞状及枝晶组织的形貌与空间分布。
 
-采用 X 射线衍射（XRD）分析沉积态合金的相结构。测试使用 Cu K$\alpha$ 辐射，管电压和管电流分别设为 40 kV 和 40 mA，$2\theta$ 扫描范围为 $10^\circ$--$90^\circ$，扫描步长约为 $0.01945^\circ$。依据衍射峰的位置及峰形比较四组合金的相组成和衍射特征。
+采用配备能量色散 X 射线谱仪（EDS）的 SEM 分析 Fe、Co、Ni、Cr、Al 和 Ti 的元素分布。四组合金在胞状及枝晶组织清晰的代表区域进一步开展局部面扫描，比较枝晶主体与枝晶间区域的元素分配特征。
 
-截面组织采用光学显微镜（OM）和扫描电子显微镜（SEM）观察。试样经机械研磨、抛光后，使用盐酸与硝酸按体积比 3:1 配制的腐蚀液处理，每次腐蚀 30 s，共进行两次。观察位置包括熔池边界、层间重熔区域及中间层代表区域，重点记录胞状、柱状和枝晶组织的形貌及空间分布。
-
-采用配备能量色散 X 射线谱仪（EDS）的 SEM 分析 Fe、Co、Ni、Cr、Al 和 Ti 的元素分布，并结合面扫描与线扫描比较沉积体不同位置的成分变化。B、C 和 D 合金在中间层约 50 倍视野下进行横向线扫描，用于观察熔覆区沿截面方向的元素分布；A 合金采用涂层至过渡区的纵向线扫描表征成分转移。在胞状和枝晶组织清晰的代表区域，进一步开展局部面扫描及短距离线扫描，比较胞内与胞间区域的元素富集特征。
-
-采用维氏显微硬度试验测量沉积体中间区域的局部硬度，试验载荷为 0.2 kgf（1.961 N），记为 HV0.2。以经质量检查的有效压痕为统计单位，按合金分别计算算术平均硬度和样本标准差，并记录各组有效压痕数量。
-
-室温拉伸试样采用线切割加工为狗骨状，试样厚度为 1.5 mm、截面宽度为 2 mm，拉伸速度为 0.8 mm/min。记录工程应力--应变曲线，以 0.2\% 规定塑性延伸强度（$R_{\mathrm{p0.2}}$）、抗拉强度（UTS）和断裂工程应变评价合金的拉伸响应。试验后采用 SEM 观察断口整体形貌和局部断裂特征，并结合应力--应变曲线比较各合金的变形与失效行为。
+采用维氏显微硬度试验测量沉积体中间区域的硬度，试验载荷为 0.2 kgf（1.961 N），记为 HV$_{0.2}$。每组合金选取 10 个有效压痕，计算算术平均硬度及样本标准差。室温拉伸试样采用线切割加工为狗骨状，试样厚度为 1.5 mm，截面宽度为 2 mm，拉伸速度为 0.8 mm/min。根据工程应力–应变曲线获得 0.2\% 规定塑性延伸强度（$R_{p0.2}$）、抗拉强度（UTS）及总延伸率，并采用 SEM 观察断口整体形貌和局部断裂特征，结合拉伸响应分析各合金的变形及失效行为。

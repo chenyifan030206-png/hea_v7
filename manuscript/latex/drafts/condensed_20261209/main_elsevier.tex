@@ -87,6 +87,8 @@
 
 \journal{Target journal placeholder}
 
+\usepackage{xr}
+\externaldocument[si-]{drafts/condensed_20261209/build/review_p1_20261210/HEA_v7_Supplementary_Information_P1_20261210}
 \begin{document}
 
 \begin{frontmatter}
@@ -134,15 +136,14 @@
 %%             state={},
 %%             country={}}
 
-\author[inst1]{Author placeholder} %% Author name
-
-%% Author affiliation
-\affiliation[inst1]{organization={Institution placeholder},%Department and Organization
-            addressline={Address placeholder},
-            city={City placeholder},
-            postcode={Postcode placeholder},
-            state={State placeholder},
-            country={Country placeholder}}
+\author[inst1,inst2]{Xiaojin Miao\corref{cor1}}
+\ead{miaoxiaojin126@126.com}
+\affiliation[inst1]{organization={School of Mechanical Engineering, Jiangnan University},
+  addressline={No.1800, Lihu Avenue},city={Wuxi City},state={Jiangsu},postcode={214122},country={PR China}}
+\affiliation[inst2]{organization={Jiangsu Key Laboratory of Advanced Food Manufacturing Equipment and Technology (Jiangnan University)},
+  country={PR China}}
+\cortext[cor1]{Corresponding author at: School of Mechanical Engineering, Jiangnan University,
+  No.1800, Lihu Avenue, Wuxi City, Jiangsu, 214122, PR China.}
 
 %% Abstract
 \begin{abstract}
