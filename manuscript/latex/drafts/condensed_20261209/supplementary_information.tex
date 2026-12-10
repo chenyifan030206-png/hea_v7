@@ -176,6 +176,16 @@ phase-risk &179&148& Spearman pruning, $\tau=0.975$ \\
 \end{tabular}
 \end{table}
 
+相关性剪枝首先对数值表中的无穷值按缺失值处理，采用列中位数填补后计算绝对 Spearman 相关系数矩阵，按原特征列顺序检查矩阵上三角；当某列与前序列的绝对相关系数超过阈值时，移除该列。O4 采用 ExtraTrees 特征重要性，回归与二分类排序器均设80棵树，二分类采用 balanced 类别权重。计算前采用中位数填补。原程序中对应的历史特征集名称为 FS5，但实际排序依据为 ExtraTrees 的 feature\_importances\_。
+
+O5 采用有限预算的 GA-style pilot，使用与特征排序相同的首个随机种子20260509。以 ExtraTrees 特征重要性排序作为初始依据，对每个特征分别按0.35、0.45、0.55和0.65的保留概率生成随机掩码，每种保留概率生成12组候选掩码，少于20个特征的组合不进入评分。对于包含 $n$ 个特征的候选集合 $\mathcal F$，评分为
+\begin{equation}
+S_{\mathrm{pilot}}=\frac{1}{n}\sum_{j\in\mathcal F}\frac{1}{1+r_j}
++0.30\frac{g_{\mathcal F}}{g_{\mathrm{all}}}
++0.10\left(1-\frac{n}{N_{\mathrm{active}}}\right),
+\end{equation}
+其中 $r_j$ 为从0开始的特征重要性排序位置，$g_{\mathcal F}$ 和 $g_{\mathrm{all}}$ 分别为候选组合及完整特征池所覆盖的描述符组数，$N_{\mathrm{active}}$ 为完整活跃特征数量。该有限搜索最多评价48个随机候选组合，取评分最高者。预先形成的特征组合在后续三折模型比较中保持不变；上述重要性排序及随机掩码搜索使用开发数据，不将其描述为每个交叉验证训练折内部的嵌套特征选择。
+
 Fig.~\ref{fig:si_spearman} 比较六项任务所选描述符之间的 Spearman 相关性。矩阵上三角为相关系数，下三角气泡尺寸表示相关系数绝对值，颜色表示相关方向及大小，星号表示经过 FDR 校正后的统计支持。该图用于观察不同任务所采用的成分、元素物性及组合描述符之间的相关关系。
 
 \begin{figure}[p]
@@ -350,7 +360,7 @@ Fe+Co+Ni+Cr (at.\%) &$\geq82$&0.20\\
 \end{table}
 
 \subsection{Weight perturbation and ranking stability}
-每组参考剖面以随机种子20260514独立进行200次权重扰动。对五项初始权重分别抽取 $u_k^{(b)}\sim U(0.8,1.2)$，再计算
+采用随机种子20260514初始化随机数生成器，依次对五组参考剖面各进行200次权重扰动。对五项初始权重分别抽取 $u_k^{(b)}\sim U(0.8,1.2)$，再计算
 \begin{equation}
 \widetilde w_{p,k}^{(b)}=\frac{w_{p,k}u_k^{(b)}}{\sum_j w_{p,j}u_j^{(b)}}.
 \end{equation}
@@ -382,9 +392,36 @@ Total &75885&12927&50388&12570\\
 \end{tabular}
 \end{table}
 
+\subsection{Representative-candidate ranking and selection records}
+对每个候选分别取得五组参考剖面中的最佳排名 $r_i^{\mathrm{prof}}$ 和最大共识得分 $C_i^{\max}$。以六元成分向量相对于全体候选成分中心的绝对偏差之和进行 min--max 归一化，得到成分差异指标 $D_i$。上游代表性候选综合排序采用
+\begin{equation}
+S_i^{\mathrm{REP}}=-0.10r_i^{\mathrm{Pareto}}-10^{-5}r_i^{\mathrm{prof}}
++0.30C_i^{\max}-0.15C_i+0.02D_i.
+\end{equation}
+按该评分降序排列，得到 REP rank。Table~\ref{tab:si_rep} 按名义成分与上游候选记录匹配 A--D，Supplementary Data 5 保存其未舍入的指标及排序来源。最佳剖面由该候选在各剖面中的最小排名确定，最大共识得分则独立取各剖面共识得分的最大值。
+
+\begin{table}[!htbp]
+\centering
+\caption{Traceable ranking records of the four experimental compositions.}
+\label{tab:si_rep}
+\begin{tabular}{llrlrr}
+\toprule
+Alloy & Candidate ID & REP rank & Best profile & Pareto layer & Maximum consensus\\
+\midrule
+A & CAND\_28842 &430& Ductility-safe&0&0\\
+B & CAND\_46825 &1& Phase-safe&0&1.75\\
+C & CAND\_41073 &7& Phase-safe&0&1.71\\
+D & CAND\_13154 &614& Ductility-safe&0&0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+B 的综合排序最高是指上述代表性候选评分所得的 REP rank 为1；各组均位于第一非支配前沿，且其最终实验角色根据作者确定的验证目的及成分差异设置。最佳参考剖面的名称与最终实验角色分别记录。
+
 \section*{Supplementary data files}
 Supplementary Data 1: elemental property table used by the descriptor library.\\
 Supplementary Data 2: selected task-specific feature names.\\
 Supplementary Data 3: archived descriptor manifest.\\
-Supplementary Data 4: data underlying the model comparison in Fig. 3.
+Supplementary Data 4: data underlying the model comparison in Fig. 3.\\
+Supplementary Data 5: original ranking and objective records for the four experimental compositions.
 \end{document}

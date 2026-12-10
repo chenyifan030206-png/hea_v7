@@ -18,3 +18,6 @@ Profile scoring,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/
 Domain reference,src/hea_v7/ood.py,read at baseline,reference method not claimed freshly fit for current candidates
 Pareto counts,manuscript/workflow_audits/s4_4_validation_composition_lineage_audit_20260610/S4_4_7VC_PARETO_PROFILE_SUMMARY.csv,read at baseline,all-candidate counts only
 Original methods,manuscript/latex/sections/03_materials_methods.tex,read at baseline,formula and parameter migration
+O4 O5 implementation,scripts/feature_optimized_mainline_v2/run_fullsearch.py,read at baseline,actual feature ranking and GA-style masks
+A-D ranks,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/12_REP_CAND_SHORTLIST.csv,8ff4f2cde14adb29aae4a89e3171d084bd7bfa58,4 matched compositions
+REP score,manuscript/workflow_audits/_rep_cand_v1_collaborative_screening/scripts/run_rep_cand_v1.py,read at baseline,full_ranking
