@@ -20,6 +20,10 @@
 \captionsetup[figure]{name=Fig.,labelsep=period}
 \captionsetup[table]{name=Table,labelsep=period}
 \journal{Supplementary Information}
+\usepackage{xr}
+
+\externaldocument[main-]{drafts/condensed_20261209/build/review_20261210/HEA_v7_condensed_review_20261210}
+
 \begin{document}
 \onecolumn
 \begin{center}
@@ -76,6 +80,12 @@ Unknown phase & 251 & 4706 & 0 \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\subsection{Additional statistics of dataset distributions}
+
+为进一步比较不同预测任务在成分空间中的覆盖范围，对各任务数据中的名义成分进行统计，并结合元素含量及组合描述符的分布开展对照。Fig.~\ref{main-fig:data_task_role}(a) 采用分位范围归一化后的多维成分坐标展示各任务的分布特征，其中细线表示不同成分记录的分布轨迹，粗线和半透明色带分别表示各任务的中位数及四分位区间。
+
+各力学性能任务的工作阈值及标签统计见 Table~\ref{tab:si_release}。Fig.~\ref{main-fig:data_task_role}(b) 所对应的完整性能分布统计量及 Fig.~\ref{main-fig:data_task_role}(c) 所对应的相标签共现矩阵作为补充数据提供，用于描述不同任务的成分覆盖、性能分布及相标签关联特征。
 
 \section{Descriptor construction and surrogate modelling}
 \label{sec:si_features}
@@ -262,6 +272,97 @@ phase-risk & Macro AP &0.7066&0.7384&160\\
 \end{tabular}
 \end{table}
 
+\subsection{Feature optimization and out-of-fold performance}
+
+\begin{table}[!htbp]
+\centering
+\caption{Feature optimization results for the six prediction tasks.}
+\label{tab:si_fig5_features}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Task & Initial features & Selected features & Initial metric & Optimized metric & Gain \\
+\midrule
+HV regression & 180 & 50 & 0.787 & 0.811 & 0.024 \\
+HV-high & 180 & 120 & 0.931 & 0.943 & 0.012 \\
+YS-high & 180 & 135 & 0.833 & 0.866 & 0.033 \\
+UTS-high & 180 & 137 & 0.827 & 0.860 & 0.033 \\
+EL-good & 180 & 62 & 0.834 & 0.852 & 0.018 \\
+Phase-risk & 179 & 148 & 0.924 & 0.932 & 0.008 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+表格中使用与Fig. 5一致的三位小数显示。完整精度数据保存于补充CSV中。部分初始基线与最终OOF评价口径不同，保留真实记录，不能把差值都归因于严格的单因素消融。
+
+\begin{table}[!htbp]
+\centering
+\caption{Classification metrics of the selected mechanical-property surrogate models.}
+\label{tab:si_oof_mech}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Task & PR-AUC & ROC-AUC & Precision & Recall & F1-score \\
+\midrule
+HV-high & 0.943 & 0.967 & 0.903 & 0.818 & 0.858 \\
+YS-high & 0.866 & 0.935 & 0.811 & 0.773 & 0.792 \\
+UTS-high & 0.860 & 0.923 & 0.834 & 0.778 & 0.805 \\
+EL-good & 0.852 & 0.865 & 0.761 & 0.816 & 0.787 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+精确率、召回率和F1-score对应0.5判别阈值，采用当前正文及最终图表对应的评价记录。
+
+\subsection{SHAP calculation and descriptor attribution}
+
+基于优化后的六项代理模型及对应的任务专用特征表，采用 TreeExplainer 计算各输入描述符对模型预测响应的贡献。对于任务中的第 j 个描述符，其平均绝对 SHAP 值表示为
+
+\begin{equation}
+I_j=\frac{1}{N}\sum_{i=1}^{N}|\phi_{ij}|,
+\end{equation}
+
+其中，N 为参与归因计算的记录数量，$\phi_{ij}$ 为第 i 条记录中第 j 个描述符对模型输出的 SHAP 贡献。硬度回归的 SHAP 值采用与预测硬度一致的数值尺度，四项二分类任务采用各自正类预测响应对应的输出尺度。
+
+相风险任务包含九个相标签，每个相标签采用相应的二分类估计器。为综合评价不同描述符在多标签相预测中的重要性，计算各标签平均绝对 SHAP 值的均值：
+
+\begin{equation}
+I_j^{\mathrm{phase}}=
+\frac{1}{L}\sum_{\ell=1}^{L}I_{j,\ell},
+\end{equation}
+
+其中，$L=9$，$I_{j,\ell}$ 为第 j 个描述符在第 $\ell$ 个相标签预测中的平均绝对 SHAP 值。进一步分别计算各相标签的特征重要性，以分析不同相结构所对应的描述符贡献差异。
+
+正文 Fig.~\ref{main-fig:shap_descriptor_attribution} 重点展示与合金成分设计相关的元素组成及物性描述符。各任务的完整特征排序，包括加工及测试条件相关特征，作为补充数据提供。每项任务选取四项代表性描述符绘制依赖图，共包含24项特征依赖关系。依赖图筛选要求有效记录数不少于80、不同特征取值数不少于20，类别特征的主导取值比例不超过0.30。
+
+Supplementary Data S11–S13 分别提供图示排序、依赖图索引及九类相标签的前十项归因。完整特征排序和依赖图逐点数据尚待核对。
+
+\begin{table}[!htbp]
+\centering
+\caption{Representative descriptors for the SHAP dependence analysis.}
+\label{tab:si_shap_dependence}
+\small
+\begin{tabular}{lp{0.18\linewidth}p{0.17\linewidth}p{0.17\linewidth}p{0.17\linewidth}}
+\toprule
+Task & Dependence descriptor 1 & Descriptor 2 & Descriptor 3 & Descriptor 4 \\
+\midrule
+HV regression & Atomic radius mean & Metallic radius mean & Metallic radius std. & Shear modulus std. \\
+HV-high & Atomic radius mean & Metallic radius mean & Metallic radius std. & Shear modulus std. \\
+UTS-high & Electronegativity std. & Atomic radius mean & Melting point std. & Shear modulus std. \\
+YS-high & Atomic radius std. & Atomic radius mean & Melting point std. & Shear modulus std. \\
+EL-good & Atomic radius std. & Electronegativity mean & Melting point std. & Metallic radius std. \\
+Phase-risk & VEC mean & Shear modulus mean & Atomic radius mean & Electronegativity mean \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth,height=0.80\textheight,keepaspectratio]{figures/Sl/s4_3_phase_labelwise_shap/20260616/phase_risk_labelwise_shap_top10.png}
+\caption{Label-wise SHAP feature importance for the nine phase labels in the phase-risk surrogate model. The ten leading descriptors for each phase label are ranked according to their mean absolute SHAP values.}
+\label{fig:si_phase_shap}
+\end{figure}
+
 \section{Multi-objective composition screening}
 \label{sec:si_screening}
 
@@ -418,10 +519,148 @@ D & CAND\_13154 &614& Ductility-safe&0&0\\
 
 B 的综合排序最高是指上述代表性候选评分所得的 REP rank 为1；各组均位于第一非支配前沿，且其最终实验角色根据作者确定的验证目的及成分差异设置。最佳参考剖面的名称与最终实验角色分别记录。
 
+\subsection{Composition-space representation}
+
+为展示六元候选成分在受限成分空间中的分布，首先将 Fe、Co、Ni、Cr、Al 和 Ti 的名义含量归一化为原子分数向量 $\mathbf{c}$，使各元素原子分数之和为1。考虑成分数据的定和约束，对归一化后的成分向量采用中心化对数比（centered log-ratio，CLR）变换：
+
+\begin{equation}
+z_{i,k}=\ln(c_{i,k}+\varepsilon)
+-\frac{1}{6}\sum_{j=1}^{6}\ln(c_{i,j}+\varepsilon),
+\end{equation}
+
+其中，$c_{i,k}$ 为第 i 个候选中第 k 种元素的原子分数，$\varepsilon=10^{-9}$，用于处理四元参照成分中的零含量元素。
+
+对 CLR 变换后的六维坐标进行标准化，随后采用主成分分析提取前两个主成分 C\(_{1}\) 和 C\(_{2}\)，其方差解释率分别约为30.20\%和21.80\%，累计解释率为52.00\%。进一步采用基于中位数及四分位距的反双曲正弦变换调整坐标的显示范围：
+
+\begin{equation}
+C_k^{*}=\operatorname{asinh}
+\left[
+\frac{C_k-\operatorname{median}(C_k)}
+{1.8\,\operatorname{IQR}(C_k)}
+\right],
+\qquad k=1,2.
+\end{equation}
+
+在绘图阶段，采用固定随机种子42生成微小高斯显示扰动，其标准差为对应显示坐标范围的0.25\%，以改善密集候选点的可视化效果。
+
+上述坐标变换用于 Fig.~\ref{main-fig:candidate_prioritization} 中候选成分的二维分布展示。四项目标平均响应、Pareto 层级及适用域支持分别叠加至同一坐标体系中，候选成分的原始预测响应和排序结果保持不变。
+
+\section{Supplementary experimental results and analysis}
+
+\label{sec:si_experiment}
+
+\subsection{Summary of mechanical properties}
+
+\begin{table}[!htbp]
+\centering
+\caption{Mechanical properties and tensile-response parameters of alloys A--D.}
+\label{tab:si_mechanical_combined}
+\small
+\begin{tabular}{p{0.53\linewidth}rrrr}
+\toprule
+Property & D & B & C & A \\
+\midrule
+HV\(_{0.2}\) & 311.58 & 472.60 & 402.54 & 376.77 \\
+Hardness SD & 16.82 & 3.19 & 24.15 & 8.98 \\
+Hardness CV (\%) & 5.40 & 0.67 & 6.00 & 2.38 \\
+Rp\(_{0.2}\) (MPa) & 384.23 & 646.16 & 578.10 & 665.19 \\
+UTS (MPa) & 717.86 & 740.93 & 896.69 & 1040.35 \\
+EL (\%) & 42.83 & 0.60 & 8.69 & 26.61 \\
+Strain at peak stress (\%) & 35.3408 & 0.5981 & 8.4979 & 24.3221 \\
+Post-yield stress increment (MPa) & 333.63 & 94.77 & 318.59 & 375.16 \\
+Tensile energy absorption (MJ/m\(^3\)) & 265.63 & 2.73 & 68.90 & 246.34 \\
+Relative stress increase (\%) & 86.83 & 14.67 & 55.11 & 56.40 \\
+Stress increment between approximately 1\% and 2\% strain (MPa) & 19.07 & — & 63.52 & 40.30 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Calculation of tensile-response parameters}
+
+为进一步比较不同合金在初始塑性变形及后续承载阶段的力学响应，根据室温工程应力–应变曲线计算屈服后工程应力增量、相对承载增幅及拉伸吸收功密度。
+
+屈服后工程应力增量定义为
+
+\begin{equation}
+\Delta\sigma_{\mathrm{post}}=UTS-R_{\mathrm{p0.2}},
+\end{equation}
+
+相对于初始屈服强度的工程应力增幅为
+
+\begin{equation}
+\eta_{\sigma}=
+\frac{UTS-R_{\mathrm{p0.2}}}{R_{\mathrm{p0.2}}}
+\times100\%.
+\end{equation}
+
+拉伸吸收功密度通过对工程应力–应变曲线积分计算：
+
+\begin{equation}
+W_v=\int_0^{\varepsilon_f}
+\sigma_{\mathrm{eng}}(\varepsilon)\,\mathrm{d}\varepsilon,
+\end{equation}
+
+其中，$\sigma_{\mathrm{eng}}$ 为工程应力，$\varepsilon_f$ 为总延伸率对应的工程应变。计算时将百分数形式的应变转换为无量纲应变，采用梯形积分法对原始应力–应变数据进行数值积分，并根据正式报告中的总延伸率确定积分终点。当积分终点位于相邻采样点之间时，采用线性插值确定相应应力。
+
+各组合金的峰值工程应变由原始拉伸曲线获得，屈服强度、抗拉强度及总延伸率采用正式实验报告中的结果。上述指标用于比较不同材料的初始承载水平、屈服后工程应力增长及拉伸过程中的能量吸收能力。
+
+\subsection{Elemental composition and derived material descriptors}
+
+\begin{table}[!htbp]
+\centering
+\caption{Measured elemental compositions and composition-derived descriptors.}
+\label{tab:si_actual_eds}
+\small
+\begin{tabular}{p{0.48\linewidth}rrr}
+\toprule
+参数 & D & B & A \\
+\midrule
+实际Ti（at.\%） & 1.90–2.05 & 7.97 & 3.82–4.52 \\
+实际Al+Ti（at.\%） & 5.61–5.98 & 12.05 & 7.49–7.56 \\
+实际Fe（at.\%） & 22.32–22.96 & 29.32 & 28.69–33.35 \\
+代表测区尺寸错配（\%） & 3.62 & 5.14 & 4.19 \\
+VEC & 8.040–8.054 & — & 8.019–8.099 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+C暂不加入这张实际成分对比表，待其可对应测区的完整定量数据得到核对后再补充。B的数据对应单个代表性测区，A和D的部分结果为三个测区的范围，不应将二者混淆为同一种统计口径。
+
+\begin{table}[!htbp]
+\centering
+\caption{Nominal composition descriptors for alloys B and C.}
+\label{tab:si_bc_descriptors}
+\small
+\begin{tabular}{lrr}
+\toprule
+Descriptor & B & C \\
+\midrule
+Fe/Co atomic ratio & 1.316 & 1.200 \\
+Al+Ti (at.\%) & 10 & 10 \\
+Atomic radius std. (pm) & 6.082 & 6.085 \\
+Shear modulus std. (GPa) & 21.909 & 21.921 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Comparative tensile-response analysis}
+
+为进一步分析各组合金在塑性变形过程中的承载响应，从原始工程应力–应变曲线中提取代表性应变位置对应的工程应力，并比较不同应变区间内的应力增量。对于具有不同初始屈服水平的合金，屈服后工程应力增长及其持续范围能够反映材料在塑性变形阶段的宏观承载特征。
+
+结合屈服强度、屈服后工程应力增量、抗拉峰值对应应变及拉伸吸收功密度，进一步比较不同凝固组织条件下初始强化与后续承载之间的关系。各项曲线分析结果及完整数值记录见对应 Supplementary Data。
+
+四组合金的力学性能及派生参数汇总于 Table~\ref{tab:si_mechanical_combined}。
+
 \section*{Supplementary data files}
 Supplementary Data 1: elemental property table used by the descriptor library.\\
 Supplementary Data 2: selected task-specific feature names.\\
 Supplementary Data 3: archived descriptor manifest.\\
 Supplementary Data 4: data underlying the model comparison in Fig. 3.\\
 Supplementary Data 5: original ranking and objective records for the four experimental compositions.
+
+Supplementary Data S6–S10: distribution and co-occurrence summaries, feature optimization, and OOF diagnostics.
+
+Supplementary Data S11–S14: displayed SHAP rankings, dependence-panel index, label-wise top ten, and candidate-space coordinates.
+
+Supplementary Data S15–S18: mechanical properties, regional EDS compositions, descriptor summaries, and tensile-curve samples. See the source-trace CSV for provenance and incomplete fields.
 \end{document}

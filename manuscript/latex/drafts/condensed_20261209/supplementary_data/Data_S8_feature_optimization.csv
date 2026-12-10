@@ -1,0 +1,7 @@
+task,metric_name,fs0_value,optimized_value,feature_gain,feature_from,feature_to,plotting_metric_layer
+HV regression,R2,0.787,0.811363,0.024362999999999913,180,50,final-performance-aligned OOF plotting layer
+HV-high,PR-AUC,0.931,0.943145,0.012144999999999961,180,120,final-performance-aligned OOF plotting layer
+YS-high,PR-AUC,0.833,0.866133,0.03313300000000008,180,135,final-performance-aligned OOF plotting layer
+UTS-high,PR-AUC,0.827,0.860434,0.033434000000000075,180,137,final-performance-aligned OOF plotting layer
+EL-good,PR-AUC,0.834,0.852259,0.018259000000000025,180,62,final-performance-aligned OOF plotting layer
+phase-risk,micro PR-AUC,0.924,0.931596,0.007595999999999936,179,148,final-performance-aligned OOF plotting layer

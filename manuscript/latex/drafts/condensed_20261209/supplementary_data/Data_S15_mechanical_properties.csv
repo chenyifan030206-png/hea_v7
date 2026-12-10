@@ -1,0 +1,5 @@
+alloy,specimen_count,Rp02_MPa,UTS_MPa,EL_pct,UTS_minus_Rp02_MPa,relative_engineering_stress_increase_pct,HV0_2_mean,HV0_2_sample_SD,peak_strain_pct,raw_csv_peak_MPa,work_MJ_m3,stress_increment_near_1_to_2_pct_MPa
+A,1,665.19,1040.35,26.61,375.16,56.3989,376.77,8.98,24.3221,1040.3462,246.34,40.30
+B,1,646.16,740.93,0.6,94.77,14.6666,472.60,3.19,0.5981,740.9272,2.73,
+C,1,578.1,896.69,8.69,318.59,55.1098,402.54,24.15,8.4979,896.9286,68.90,63.52
+D,1,384.23,717.86,42.83,333.63,86.8308,311.58,16.82,35.3408,718.1187,265.63,19.07

@@ -1,5 +1,11 @@
 # 独立投稿精简稿（初始副本）
 
+## HEA7-DBCA-1210：2026-12-10 作者审阅副本
+
+基线为 PR #72 的 `38a47b5432c3aa25815f95beae1b62035d4504e3`。九份审定正文已回填至第 4 章，仅作等价 LaTeX 转换；4.5 按总体验证 → D → B → C → A。保留正式稿和原有 P1 副本中未授权改动的章节。参见 [执行与科学对账](DBCA_EXECUTION.md)、[PDF 逐页 QA](DBCA_PDF_QA.md)、[审定正文对账](DBCA_PARAGRAPH_ALIGNMENT.csv)、[保护哈希](DBCA_PROTECTED_HASHES.csv)及[补充数据与缺项索引](supplementary_data/DBCA_DATA_TRACE.csv)。
+
+本轮使用 `build/review_20261210/` 中的两个独立 jobname；先编译 SI，再编译主稿，最后用主稿的实际 AUX 复核 SI。两份 PDF 和受限制的本地图件不进入 Git。下节保留 P0/P1 的历史工作记录。
+
 此目录为作者要求的独立工作副本，基线 PR #71 / cc5075226dbecea7fd89ba45012e7c307cdeef0c。五章源文件按原样复制，入口仅重定向五条 sections input。原文没有被精简，也没有被替换。规划入口：../../../workflow_audits/condensed_manuscript_plan_20261209/README.md（仓库根路径 manuscript/workflow_audits/condensed_manuscript_plan_20261209/README.md）。
 
 ## 执行要求
