@@ -1,5 +1,9 @@
 # 独立投稿精简稿（初始副本）
 
+## HEA7-DBCA-1210 V3：固定脚本集成
+
+以 V2 提交 `3f11a80e8067c7c66e1c078dcd06b24d274ed734` 为基线。见 [V3 执行与验收记录](review_v3_audit_20261214/README.md)。本地输出位于 `build/review_v3_20261214/`，仅供作者审阅。既有 V1、V2 记录和底层补充数据保留。
+
 ## HEA7-DBCA-1210 V2：结论替换
 
 在 PR #72 的集成成果 `0b9bcbf13b9557a5d840134dcebea8e2709fc77d` 上，独立回填 [作者审定结论](chat_handoff_20261210/05_CONCLUSIONS_APPROVED.md)。新主稿及 SI 编译至 `build/review_v2_20261210/`；旧两份审阅 PDF 和正式稿均保留。执行记录、对账、精简统计、科学一致性和版面审核见 [V2 审计](review_v2_audit_20261210/README.md)。

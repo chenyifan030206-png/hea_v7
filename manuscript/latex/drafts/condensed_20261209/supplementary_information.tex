@@ -22,7 +22,7 @@
 \journal{Supplementary Information}
 \usepackage{xr}
 
-\externaldocument[main-]{drafts/condensed_20261209/build/review_v2_20261210/HEA_v7_condensed_review_V2_20261210}
+\externaldocument[main-]{drafts/condensed_20261209/build/review_v3_20261214/HEA_v7_condensed_review_V3}
 
 \begin{document}
 \onecolumn
@@ -32,62 +32,7 @@
 {\large Machine learning-assisted multi-objective composition design of laser-clad Fe--Co--Ni--Cr--Al--Ti alloys for strength--ductility synergy\par}
 \end{center}
 
-\section{Dataset construction and task definitions}
-\label{sec:si_data}
-
-\subsection{Data organization}
-文献记录按硬度、屈服强度、抗拉强度、延伸率及相结构分别整理，统一采用元素原子分数表示成分，并保留原始文献来源、加工状态和测试条件。六项任务的数据表分别建立；其中连续硬度与高硬度分类使用同一批硬度记录。对每项性能任务核查记录重复情况及成分指纹重复情况，成分相同但性能或加工测试条件不同的记录不能简单等同于完全重复记录。Table~\ref{tab:si_release} 汇总数据发布阶段的统计记录。
-
-\begin{table}[!htbp]
-\centering
-\caption{Task-wise data records, working thresholds and label balance.}
-\label{tab:si_release}
-\begin{tabular}{lrrrrl}
-\toprule
-Task & Records & Positive fraction (\%) & Exact duplicates & Composition groups* & Target \\
-\midrule
-HV regression & 530 & -- & 0 & 66 & 94.7--1183.0 HV \\
-HV-high & 530 & 30.0 & 0 & 66 & HV $\geq 586$ \\
-YS-high & 1067 & 30.2 & 0 & 142 & YS $\geq1170$ MPa \\
-UTS-high & 538 & 30.1 & 0 & 81 & UTS $\geq1344$ MPa \\
-EL-good & 617 & 50.1 & 0 & 88 & EL $\geq27.5\%$ \\
-phase-risk & 4957 & -- & -- & -- & Nine phase labels \\
-\bottomrule
-\end{tabular}
-\par\smallskip{\footnotesize *Duplicate composition-fingerprint groups at the $10^{-3}$ resolution in the release QA, not the number of unique compositions.}
-\end{table}
-
-\subsection{Phase-label representation}
-相信息采用非互斥标签，保留同一条文献记录中多类相同时存在的信息。原始相数据的标签统计见 Table~\ref{tab:si_phases}。对于有序相及金属间相，原始记录中的未知状态与明确的负例分别记录；Fig. 3 的相风险模型比较程序在构建九列评价标签时将缺失值填为 0。该表中的未知数量为数据整理阶段统计，不是该模型评价矩阵的负例计数。
-
-\begin{table}[!htbp]
-\centering
-\caption{Phase-label counts in the original phase-risk release (4957 records).}
-\label{tab:si_phases}
-\begin{tabular}{lrrr}
-\toprule
-Label & Positive & Negative & Unknown \\
-\midrule
-FCC & 2106 & 2851 & 0 \\
-BCC & 2465 & 2492 & 0 \\
-SS & 4090 & 867 & 0 \\
-IM & 1616 & 3341 & 0 \\
-B2 & 448 & 2069 & 2440 \\
-L1$_2$ & 176 & 2167 & 2614 \\
-Laves & 207 & 2210 & 2540 \\
-Sigma & 64 & 2245 & 2648 \\
-Unknown phase & 251 & 4706 & 0 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-\subsection{Additional statistics of dataset distributions}
-
-为进一步比较不同预测任务在成分空间中的覆盖范围，对各任务数据中的名义成分进行统计，并结合元素含量及组合描述符的分布开展对照。Fig.~\ref{main-fig:data_task_role}(a) 采用分位范围归一化后的多维成分坐标展示各任务的分布特征，其中细线表示不同成分记录的分布轨迹，粗线和半透明色带分别表示各任务的中位数及四分位区间。
-
-各力学性能任务的工作阈值及标签统计见 Table~\ref{tab:si_release}。Fig.~\ref{main-fig:data_task_role}(b) 所对应的完整性能分布统计量及 Fig.~\ref{main-fig:data_task_role}(c) 所对应的相标签共现矩阵作为补充数据提供，用于描述不同任务的成分覆盖、性能分布及相标签关联特征。
-
-\section{Descriptor construction and surrogate modelling}
+\section{Descriptor construction and feature selection}
 \label{sec:si_features}
 
 \subsection{Composition and elemental-property descriptors}
@@ -99,7 +44,7 @@ E_c &= -\sum_{c_i>0}c_i\ln c_i/\ln n_e \quad (n_e>1).
 \end{align}
 当 $n_e=1$ 时，$E_c=1$。$R=8.314462618$ J/(mol K)。
 
-元素物性采用计算所用的固定参数表。Supplementary Data 1 给出完整元素物性参数。对具有有效物性值 $x_i$ 的元素集合 $\mathcal A_x$，加权均值及加权标准差分别为
+元素物性采用固定参数表，Fe、Co、Ni、Cr、Al 和 Ti 的主要物性参数见 Table~\ref{tab:si_element}。对具有有效物性值 $x_i$ 的元素集合 $\mathcal A_x$，加权均值及加权标准差分别为
 \begin{align}
 \bar{x} &= \frac{\sum_{i\in\mathcal A_x}c_ix_i}{\sum_{i\in\mathcal A_x}c_i},\\
 s_x &= \left[\frac{\sum_{i\in\mathcal A_x}c_i(x_i-\bar{x})^2}{\sum_{i\in\mathcal A_x}c_i}\right]^{1/2}.
@@ -166,27 +111,9 @@ Laves risk & (Refractory fraction)$\times$(Al+Cr+Ti) \\
 加工状态以铸造、变形加工、退火、粉末工艺和增材制造/激光工艺等类别编码，保留其他和未知状态。测试温度以摄氏度记录；15--35 $^\circ$C 为室温标记范围，200 $^\circ$C 及以上为高温标记范围，另记录测试温度缺失状态。
 
 \subsection{Task-specific feature subsets}
-原始共享描述符库包含186个字段。完成特征可用性检查后，五项力学性能任务具有180个活跃字段，相风险任务具有179个活跃字段。后续通过正文 Fig. 2 中 O1--O5 的操作形成任务级特征子集。Supplementary Data 2 给出六项任务各自完整的入选特征列表，共652条任务--特征对应记录；Supplementary Data 3 保存原始描述符清单及其来源索引。各任务的输入维度见 Table~\ref{tab:si_subsets}。
+原始共享描述符库包含186个字段。完成特征可用性检查后，五项力学性能任务具有180个活跃字段，相风险任务具有179个活跃字段。通过正文 Fig.~\ref{main-fig:descriptor_feature} 中 O1--O5 的操作形成任务级特征子集，最终特征数量见正文 Table~\ref{main-tab:task_releases}。
 
-\begin{table}[!htbp]
-\centering
-\caption{Initial active descriptor counts and final task-specific subset sizes.}
-\label{tab:si_subsets}
-\begin{tabular}{lrrl}
-\toprule
-Task & Active & Selected & Operation \\
-\midrule
-HV regression &180&50& Importance-based subset \\
-HV-high &180&120& Importance-based subset \\
-YS-high &180&135& Spearman pruning, $\tau=0.95$ \\
-UTS-high &180&137& Spearman pruning, $\tau=0.95$ \\
-EL-good &180&62& GA-style multi-objective pilot \\
-phase-risk &179&148& Spearman pruning, $\tau=0.975$ \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-相关性剪枝首先对数值表中的无穷值按缺失值处理，采用列中位数填补后计算绝对 Spearman 相关系数矩阵，按原特征列顺序检查矩阵上三角；当某列与前序列的绝对相关系数超过阈值时，移除该列。O4 采用 ExtraTrees 特征重要性，回归与二分类排序器均设80棵树，二分类采用 balanced 类别权重。计算前采用中位数填补。原程序中对应的历史特征集名称为 FS5，但实际排序依据为 ExtraTrees 的 feature\_importances\_。
+相关性剪枝首先对数值表中的无穷值按缺失值处理，采用列中位数填补后计算绝对 Spearman 相关系数矩阵，按原特征列顺序检查矩阵上三角；当某列与前序列的绝对相关系数超过阈值时，移除该列。O4 采用 ExtraTrees 特征重要性，回归与二分类排序器均设80棵树，二分类采用 balanced 类别权重。计算前采用中位数填补。
 
 O5 采用有限预算的 GA-style pilot，使用与特征排序相同的首个随机种子20260509。以 ExtraTrees 特征重要性排序作为初始依据，对每个特征分别按0.35、0.45、0.55和0.65的保留概率生成随机掩码，每种保留概率生成12组候选掩码，少于20个特征的组合不进入评分。对于包含 $n$ 个特征的候选集合 $\mathcal F$，评分为
 \begin{equation}
@@ -194,24 +121,26 @@ S_{\mathrm{pilot}}=\frac{1}{n}\sum_{j\in\mathcal F}\frac{1}{1+r_j}
 +0.30\frac{g_{\mathcal F}}{g_{\mathrm{all}}}
 +0.10\left(1-\frac{n}{N_{\mathrm{active}}}\right),
 \end{equation}
-其中 $r_j$ 为从0开始的特征重要性排序位置，$g_{\mathcal F}$ 和 $g_{\mathrm{all}}$ 分别为候选组合及完整特征池所覆盖的描述符组数，$N_{\mathrm{active}}$ 为完整活跃特征数量。该有限搜索最多评价48个随机候选组合，取评分最高者。预先形成的特征组合在后续三折模型比较中保持不变；上述重要性排序及随机掩码搜索使用开发数据，不将其描述为每个交叉验证训练折内部的嵌套特征选择。
+其中 $r_j$ 为从0开始的特征重要性排序位置，$g_{\mathcal F}$ 和 $g_{\mathrm{all}}$ 分别为候选组合及完整特征池所覆盖的描述符组数，$N_{\mathrm{active}}$ 为完整活跃特征数量。该有限搜索最多评价48个随机候选组合，取评分最高者。上述特征重要性排序及随机掩码搜索基于开发数据，所得特征组合在后续三折模型比较中保持不变。
 
-Fig.~\ref{fig:si_spearman} 比较六项任务所选描述符之间的 Spearman 相关性。矩阵上三角为相关系数，下三角气泡尺寸表示相关系数绝对值，颜色表示相关方向及大小，星号表示经过 FDR 校正后的统计支持。该图用于观察不同任务所采用的成分、元素物性及组合描述符之间的相关关系。
+Fig.~\ref{fig:si_spearman} 比较六项任务代表性描述符之间的 Spearman 相关性。矩阵上三角为相关系数，下三角气泡尺寸表示相关系数绝对值，颜色表示相关方向及大小，星号表示经过 FDR 校正后的统计支持。该图用于观察不同任务所采用的成分、元素物性及组合描述符之间的相关关系。
 
 \begin{figure}[p]
 \centering
 \includegraphics[width=\linewidth,height=0.83\textheight,keepaspectratio]{figures/Sl/si_spearman/figS_taskwise_spearman_maps.png}
-\caption{Task-specific Spearman rank-correlation maps of selected descriptor subsets: (a1) HV regression, (a2) HV-high, (b1) UTS-high, (b2) YS-high, (c) EL-good, and (d) phase-risk. The upper triangles report Spearman coefficients; the lower triangles show bubble correlations with sizes proportional to $|\rho|$. Colours indicate correlation magnitude and sign, and significance stars denote FDR-adjusted statistical support.}
+\caption{Task-specific Spearman rank-correlation maps of representative descriptors: (a1) HV regression, (a2) HV-high, (b1) UTS-high, (b2) YS-high, (c) EL-good, and (d) phase-risk. The upper triangles report Spearman coefficients; the lower triangles show bubble correlations with sizes proportional to $|\rho|$. Colours indicate correlation magnitude and sign, and significance stars denote FDR-adjusted statistical support.}
 \label{fig:si_spearman}
 \end{figure}
 
-\subsection{Evaluation metrics and model configuration}
+\section{Surrogate modelling and evaluation}
+\label{sec:si_evaluation}
+\subsection{Evaluation metrics}
 模型比较以两个随机种子20260509和20260510下的三折交叉验证为基础。对每个种子汇总折外预测，计算对应任务的主评价指标。跨种子的主指标均值及样本标准差分别为
 \begin{align}
 \overline M_{\mathrm{primary}}&=\frac{1}{K}\sum_{k=1}^{K}M_{\mathrm{primary}}^{(k)},\\
 \sigma_{\mathrm{seeds}}&=\sqrt{\frac{1}{K-1}\sum_{k=1}^{K}(M_{\mathrm{primary}}^{(k)}-\overline M_{\mathrm{primary}})^2},
 \end{align}
-其中 $K=2$。综合选择分数及特征简洁性奖励的定义保留于正文3.3节。
+其中 $K=2$，综合选择分数见正文式~\eqref{main-eq:selection_score}。上述统计量用于模型选择。最终力学性能折外预测诊断及相风险总体微平均评价先计算同一样本两个种子的平均折外预测响应 $\bar{\hat y}_i=K^{-1}\sum_{k=1}^{K}\hat y_i^{(k)}$（分类任务为对应类别的预测响应），再计算相应评价指标。Fig.~\ref{main-fig:feature_optimization_gain} 所示的初始配置与最终配置评价结果采用各自对应的评价记录。
 
 连续硬度回归的决定系数为
 \begin{equation}
@@ -231,28 +160,10 @@ R_m^{\mathrm{micro}}&=\frac{\sum_{\ell=1}^{L}\mathrm{TP}_{\ell,m}}{\sum_{\ell=1}
 \end{align}
 其中 $L=9$。
 
-最终入选代理模型的关键参数见 Table~\ref{tab:si_model}. Supplementary Data 4 提供正文 Fig. 3 所用的逐模型评价数据。该组数据对应模型比较阶段，与正文4.2节优化前后及最终折外预测诊断所用评价记录分别保存。
-
-\begin{table}[!htbp]
-\centering
-\caption{Key settings of the selected surrogate models.}
-\label{tab:si_model}
-\begin{tabularx}{\linewidth}{lrrX}
-\toprule
-Task & Features & Trees & Estimator and settings \\
-\midrule
-HV regression &50&140& ExtraTrees regressor; minimum leaf size 1; no bootstrap \\
-HV-high &120&120& RF classifier; balanced class weights \\
-YS-high &135&120& RF classifier; balanced class weights \\
-UTS-high &137&120& RF classifier; balanced class weights \\
-EL-good &62&120& RF classifier; balanced class weights \\
-phase-risk &148&100& One-vs-rest RF; balanced class weights \\
-\bottomrule
-\end{tabularx}
-\end{table}
+相信息采用九类非互斥标签。在 Fig.~\ref{main-fig:model_benchmark} 的相风险模型比较中，评价标签矩阵的缺失值填为 0；原始记录中的未知状态与明确负例分别保留。分类诊断中的精确率、召回率及混淆矩阵按 0.5 判别阈值计算。最终模型及关键参数见正文 Table~\ref{main-tab:task_releases}。
 
 \subsection{Model-family sensitivity check}
-在初始模型比较基础上，以固定入选模型为 C0，引入具有较多树的 ExtraTrees 变体 C1 进行单种子（20260509）三折交叉验证对照。该检查比较模型族和树数量变化下的预测响应；最终冻结模型沿用正文所列的固定模型参数。Table~\ref{tab:si_sensitivity} 为原敏感性检查的评价记录，其中相风险任务采用当时的宏平均指标。
+在初始模型比较基础上，以固定入选模型为 C0，引入具有较多树的 ExtraTrees 变体 C1 进行单种子（20260509）三折交叉验证对照。该检查比较模型族和树数量变化下的预测响应；最终冻结模型沿用正文所列的固定模型参数。结果见 Table~\ref{tab:si_sensitivity}，其中相风险任务采用宏平均 AP。
 
 \begin{table}[!htbp]
 \centering
@@ -272,98 +183,7 @@ phase-risk & Macro AP &0.7066&0.7384&160\\
 \end{tabular}
 \end{table}
 
-\subsection{Feature optimization and out-of-fold performance}
-
-\begin{table}[!htbp]
-\centering
-\caption{Feature optimization results for the six prediction tasks.}
-\label{tab:si_fig5_features}
-\small
-\begin{tabular}{lrrrrr}
-\toprule
-Task & Initial features & Selected features & Initial metric & Optimized metric & Gain \\
-\midrule
-HV regression & 180 & 50 & 0.787 & 0.811 & 0.024 \\
-HV-high & 180 & 120 & 0.931 & 0.943 & 0.012 \\
-YS-high & 180 & 135 & 0.833 & 0.866 & 0.033 \\
-UTS-high & 180 & 137 & 0.827 & 0.860 & 0.033 \\
-EL-good & 180 & 62 & 0.834 & 0.852 & 0.018 \\
-Phase-risk & 179 & 148 & 0.924 & 0.932 & 0.008 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-表格中使用与Fig. 5一致的三位小数显示。完整精度数据保存于补充CSV中。部分初始基线与最终OOF评价口径不同，保留真实记录，不能把差值都归因于严格的单因素消融。
-
-\begin{table}[!htbp]
-\centering
-\caption{Classification metrics of the selected mechanical-property surrogate models.}
-\label{tab:si_oof_mech}
-\small
-\begin{tabular}{lrrrrr}
-\toprule
-Task & PR-AUC & ROC-AUC & Precision & Recall & F1-score \\
-\midrule
-HV-high & 0.943 & 0.967 & 0.903 & 0.818 & 0.858 \\
-YS-high & 0.866 & 0.935 & 0.811 & 0.773 & 0.792 \\
-UTS-high & 0.860 & 0.923 & 0.834 & 0.778 & 0.805 \\
-EL-good & 0.852 & 0.865 & 0.761 & 0.816 & 0.787 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-精确率、召回率和F1-score对应0.5判别阈值，采用当前正文及最终图表对应的评价记录。
-
-\subsection{SHAP calculation and descriptor attribution}
-
-基于优化后的六项代理模型及对应的任务专用特征表，采用 TreeExplainer 计算各输入描述符对模型预测响应的贡献。对于任务中的第 j 个描述符，其平均绝对 SHAP 值表示为
-
-\begin{equation}
-I_j=\frac{1}{N}\sum_{i=1}^{N}|\phi_{ij}|,
-\end{equation}
-
-其中，N 为参与归因计算的记录数量，$\phi_{ij}$ 为第 i 条记录中第 j 个描述符对模型输出的 SHAP 贡献。硬度回归的 SHAP 值采用与预测硬度一致的数值尺度，四项二分类任务采用各自正类预测响应对应的输出尺度。
-
-相风险任务包含九个相标签，每个相标签采用相应的二分类估计器。为综合评价不同描述符在多标签相预测中的重要性，计算各标签平均绝对 SHAP 值的均值：
-
-\begin{equation}
-I_j^{\mathrm{phase}}=
-\frac{1}{L}\sum_{\ell=1}^{L}I_{j,\ell},
-\end{equation}
-
-其中，$L=9$，$I_{j,\ell}$ 为第 j 个描述符在第 $\ell$ 个相标签预测中的平均绝对 SHAP 值。进一步分别计算各相标签的特征重要性，以分析不同相结构所对应的描述符贡献差异。
-
-正文 Fig.~\ref{main-fig:shap_descriptor_attribution} 重点展示与合金成分设计相关的元素组成及物性描述符。各任务的完整特征排序，包括加工及测试条件相关特征，作为补充数据提供。每项任务选取四项代表性描述符绘制依赖图，共包含24项特征依赖关系。依赖图筛选要求有效记录数不少于80、不同特征取值数不少于20，类别特征的主导取值比例不超过0.30。
-
-Supplementary Data S11–S13 分别提供图示排序、依赖图索引及九类相标签的前十项归因。完整特征排序和依赖图逐点数据尚待核对。
-
-\begin{table}[!htbp]
-\centering
-\caption{Representative descriptors for the SHAP dependence analysis.}
-\label{tab:si_shap_dependence}
-\small
-\begin{tabular}{lp{0.18\linewidth}p{0.17\linewidth}p{0.17\linewidth}p{0.17\linewidth}}
-\toprule
-Task & Dependence descriptor 1 & Descriptor 2 & Descriptor 3 & Descriptor 4 \\
-\midrule
-HV regression & Atomic radius mean & Metallic radius mean & Metallic radius std. & Shear modulus std. \\
-HV-high & Atomic radius mean & Metallic radius mean & Metallic radius std. & Shear modulus std. \\
-UTS-high & Electronegativity std. & Atomic radius mean & Melting point std. & Shear modulus std. \\
-YS-high & Atomic radius std. & Atomic radius mean & Melting point std. & Shear modulus std. \\
-EL-good & Atomic radius std. & Electronegativity mean & Melting point std. & Metallic radius std. \\
-Phase-risk & VEC mean & Shear modulus mean & Atomic radius mean & Electronegativity mean \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=\linewidth,height=0.80\textheight,keepaspectratio]{figures/Sl/s4_3_phase_labelwise_shap/20260616/phase_risk_labelwise_shap_top10.png}
-\caption{Label-wise SHAP feature importance for the nine phase labels in the phase-risk surrogate model. The ten leading descriptors for each phase label are ranked according to their mean absolute SHAP values.}
-\label{fig:si_phase_shap}
-\end{figure}
-
-\section{Multi-objective composition screening}
+\section{Supplementary composition screening methods}
 \label{sec:si_screening}
 
 \subsection{Composition windows}
@@ -393,13 +213,9 @@ Total (at.\%) &100&100\\
 \end{table}
 
 \subsection{Phase-risk and applicability-domain inputs}
-正文 $T_4$ 使用已冻结候选计算记录中的相风险惩罚（phase\_risk\_penalty\_v2）。其上游计算采用
-\begin{equation}
-q_{\mathrm{phase}}=0.45p_{\mathrm{B2}}+0.35p_{\mathrm{Laves}}+0.20p_{\sigma}.
-\end{equation}
-上游候选风险记录对相风险惩罚大于0.35的情况设置 warning，否则为 controlled；候选级风险预警状态采用已有冻结记录。$T_4$ 采用该风险值的反向百分位秩。
+相风险惩罚的定义见正文式~\eqref{main-eq:vc_objective_scores} 及其后的说明。候选相风险惩罚大于 0.35 时设置预警，否则为非预警状态；相应指示量为正文综合惩罚中的 $I_{\mathrm{gate},i}$。
 
-适用域参考方法采用中位数填补、RobustScaler 和 PCA，将任务特征转换至低维空间，计算候选至参考数据的最近邻距离。参考数据的留一最近邻距离用于建立分位阈值。按第90、95及99百分位划分 in-domain、near-domain、out-of-domain 和 extreme-OOD。正文 $T_5$ 直接采用冻结候选记录 OOD\_warning\_v2 的类别，类别与得分的对应关系见 Table~\ref{tab:si_ad}。上游记录为各稀释情景的聚合风险类别；该记录与当前名义成分的零稀释性能响应是不同的输入字段。
+适用域参考方法采用中位数填补、RobustScaler 和 PCA，将任务特征转换至低维空间，计算候选至参考数据的最近邻距离。参考数据的留一最近邻距离用于建立分位阈值。按第90、95及99百分位划分 in-domain、near-domain、out-of-domain 和 extreme-OOD。正文 $T_5$ 采用候选记录中各稀释情景聚合后的适用域类别，其得分及适用域惩罚的对应关系见 Table~\ref{tab:si_ad}。
 
 \begin{table}[!htbp]
 \centering
@@ -418,26 +234,7 @@ Other/unclassified &0.40&0.08\\
 \end{tabular}
 \end{table}
 
-\subsection{Reference-profile weights and chemical penalties}
-参考剖面的五项权重见 Table~\ref{tab:si_profiles}。在四目标非支配排序基础上，75,885条候选记录分别对应五组剖面评分，共形成379,425条 candidate--profile 记录。
-
-\begin{table}[!htbp]
-\centering
-\caption{Weight coefficients of the five indicators for each reference profile.}
-\label{tab:si_profiles}
-\begin{tabular}{lccccc}
-\toprule
-Reference profile &$T_1$&$T_2$&$T_3$&$T_4$&$T_5$\\
-\midrule
-Balanced strong-tough&0.28&0.24&0.22&0.18&0.08\\
-High-strength&0.38&0.26&0.12&0.16&0.08\\
-Ductility-safe&0.22&0.18&0.32&0.18&0.10\\
-Phase-safe&0.22&0.18&0.18&0.32&0.10\\
-Boundary-exploration&0.26&0.20&0.18&0.16&0.20\\
-\bottomrule
-\end{tabular}
-\end{table}
-
+\subsection{Chemical penalties}
 化学成分惩罚根据元素比例相对于参考窗口的偏离幅度计算。对于取值 $x$ 和窗口 $[l,h]$，归一化偏离量为
 \begin{equation}
 d(x;l,h)=\min\left\{1,\frac{\max(l-x,0)}{\max(|l|,1)}+\frac{\max(x-h,0)}{\max(|h|,1)}\right\}.
@@ -461,63 +258,36 @@ Fe+Co+Ni+Cr (at.\%) &$\geq82$&0.20\\
 \end{table}
 
 \subsection{Weight perturbation and ranking stability}
-采用随机种子20260514初始化随机数生成器，依次对五组参考剖面各进行200次权重扰动。对五项初始权重分别抽取 $u_k^{(b)}\sim U(0.8,1.2)$，再计算
+采用随机种子20260514初始化随机数生成器，依次对五组参考权重方案各进行200次权重扰动。对五项初始权重分别抽取 $u_k^{(b)}\sim U(0.8,1.2)$，再计算
 \begin{equation}
 \widetilde w_{p,k}^{(b)}=\frac{w_{p,k}u_k^{(b)}}{\sum_j w_{p,j}u_j^{(b)}}.
 \end{equation}
-原扰动程序使用固定的化学惩罚、适用域惩罚及相风险预警惩罚：
+权重扰动评分采用固定的化学惩罚、适用域惩罚及相风险预警惩罚：
 \begin{equation}
 P_i^{\mathrm{sens}}=0.12C_i+p_{\mathrm{AD},i}+0.10I_{\mathrm{gate},i}.
 \end{equation}
-按扰动后的加权指标之和减去 $P_i^{\mathrm{sens}}$ 进行降序排序。与常规剖面评分相比，该扰动程序未加入最小相对得分修正项及缺失指标数量惩罚；计算时缺失指标填为0。对每个候选统计进入前20、50和100名的频率
+扰动评分定义为
+\begin{equation}
+S_{i,p}^{(b)}=\sum_{k=1}^{5}\widetilde w_{p,k}^{(b)}T_{k,i}-P_i^{\mathrm{sens}}.
+\end{equation}
+按扰动评分降序排列候选。与常规参考权重方案评分不同，扰动评分采用上述固定惩罚项，缺失指标填为0。对每个候选统计进入前20、50和100名的频率
 \begin{equation}
 f_n=\frac{1}{200}\sum_{b=1}^{200}\mathbf 1\{r_i^{(b)}\leq n\}.
 \end{equation}
-排名中位数及四分位距 $Q_{0.75}-Q_{0.25}$ 用于表征排序分布，共识得分按照正文3.4节定义计算。
-
-\begin{table}[!htbp]
-\centering
-\caption{Candidate counts by Pareto layer and applicability-domain category.}
-\label{tab:si_pareto}
-\begin{tabular}{lrrrr}
-\toprule
-Layer & Total & Near-domain & Out-of-domain & Extreme-OOD\\
-\midrule
-0 &978&124&553&301\\
-1 &1217&170&682&365\\
-2 &1401&224&788&389\\
-3 or later &72289&12409&48365&11515\\
-\midrule
-Total &75885&12927&50388&12570\\
-\bottomrule
-\end{tabular}
-\end{table}
+其中 $r_i^{(b)}$ 为候选在第 $b$ 次扰动下的排名。排名中位数及四分位距 $Q_{0.75}-Q_{0.25}$ 用于表征排序分布，共识得分定义为
+\begin{equation}
+C_{i,p}^{\mathrm{cons}}=f_{20}+0.5f_{50}+0.25f_{100}.
+\end{equation}
 
 \subsection{Representative-candidate ranking and selection records}
-对每个候选分别取得五组参考剖面中的最佳排名 $r_i^{\mathrm{prof}}$ 和最大共识得分 $C_i^{\max}$。以六元成分向量相对于全体候选成分中心的绝对偏差之和进行 min--max 归一化，得到成分差异指标 $D_i$。上游代表性候选综合排序采用
+对每个候选分别取得五组参考权重方案中的最佳排名 $r_i^{\mathrm{prof}}$ 和最大共识得分 $C_i^{\max}$。以六元成分向量相对于全体候选成分中心的绝对偏差之和进行 min--max 归一化，得到成分差异指标 $D_i$。上游代表性候选综合排序采用
 \begin{equation}
 S_i^{\mathrm{REP}}=-0.10r_i^{\mathrm{Pareto}}-10^{-5}r_i^{\mathrm{prof}}
 +0.30C_i^{\max}-0.15C_i+0.02D_i.
 \end{equation}
-按该评分降序排列，得到 REP rank。Table~\ref{tab:si_rep} 按名义成分与上游候选记录匹配 A--D，Supplementary Data 5 保存其未舍入的指标及排序来源。最佳剖面由该候选在各剖面中的最小排名确定，最大共识得分则独立取各剖面共识得分的最大值。
+按该评分降序排列得到代表性候选综合排名。其中 $r_i^{\mathrm{Pareto}}$ 为非支配层级，最佳参考权重方案由最小排名确定，最大共识得分独立取各方案共识得分的最大值。
 
-\begin{table}[!htbp]
-\centering
-\caption{Traceable ranking records of the four experimental compositions.}
-\label{tab:si_rep}
-\begin{tabular}{llrlrr}
-\toprule
-Alloy & Candidate ID & REP rank & Best profile & Pareto layer & Maximum consensus\\
-\midrule
-A & CAND\_28842 &430& Ductility-safe&0&0\\
-B & CAND\_46825 &1& Phase-safe&0&1.75\\
-C & CAND\_41073 &7& Phase-safe&0&1.71\\
-D & CAND\_13154 &614& Ductility-safe&0&0\\
-\bottomrule
-\end{tabular}
-\end{table}
-
-B 的综合排序最高是指上述代表性候选评分所得的 REP rank 为1；各组均位于第一非支配前沿，且其最终实验角色根据作者确定的验证目的及成分差异设置。最佳参考剖面的名称与最终实验角色分别记录。
+B 的代表性候选综合排名为第 1 名，C 为第 7 名；四组最终实验角色结合验证目的及成分差异确定。
 
 \subsection{Composition-space representation}
 
@@ -545,122 +315,4 @@ C_k^{*}=\operatorname{asinh}
 
 上述坐标变换用于 Fig.~\ref{main-fig:candidate_prioritization} 中候选成分的二维分布展示。四项目标平均响应、Pareto 层级及适用域支持分别叠加至同一坐标体系中，候选成分的原始预测响应和排序结果保持不变。
 
-\section{Supplementary experimental results and analysis}
-
-\label{sec:si_experiment}
-
-\subsection{Summary of mechanical properties}
-
-\begin{table}[!htbp]
-\centering
-\caption{Mechanical properties and tensile-response parameters of alloys A--D.}
-\label{tab:si_mechanical_combined}
-\small
-\begin{tabular}{p{0.53\linewidth}rrrr}
-\toprule
-Property & D & B & C & A \\
-\midrule
-HV\(_{0.2}\) & 311.58 & 472.60 & 402.54 & 376.77 \\
-Hardness SD & 16.82 & 3.19 & 24.15 & 8.98 \\
-Hardness CV (\%) & 5.40 & 0.67 & 6.00 & 2.38 \\
-Rp\(_{0.2}\) (MPa) & 384.23 & 646.16 & 578.10 & 665.19 \\
-UTS (MPa) & 717.86 & 740.93 & 896.69 & 1040.35 \\
-EL (\%) & 42.83 & 0.60 & 8.69 & 26.61 \\
-Strain at peak stress (\%) & 35.3408 & 0.5981 & 8.4979 & 24.3221 \\
-Post-yield stress increment (MPa) & 333.63 & 94.77 & 318.59 & 375.16 \\
-Tensile energy absorption (MJ/m\(^3\)) & 265.63 & 2.73 & 68.90 & 246.34 \\
-Relative stress increase (\%) & 86.83 & 14.67 & 55.11 & 56.40 \\
-Stress increment between approximately 1\% and 2\% strain (MPa) & 19.07 & — & 63.52 & 40.30 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-\subsection{Calculation of tensile-response parameters}
-
-为进一步比较不同合金在初始塑性变形及后续承载阶段的力学响应，根据室温工程应力–应变曲线计算屈服后工程应力增量、相对承载增幅及拉伸吸收功密度。
-
-屈服后工程应力增量定义为
-
-\begin{equation}
-\Delta\sigma_{\mathrm{post}}=UTS-R_{\mathrm{p0.2}},
-\end{equation}
-
-相对于初始屈服强度的工程应力增幅为
-
-\begin{equation}
-\eta_{\sigma}=
-\frac{UTS-R_{\mathrm{p0.2}}}{R_{\mathrm{p0.2}}}
-\times100\%.
-\end{equation}
-
-拉伸吸收功密度通过对工程应力–应变曲线积分计算：
-
-\begin{equation}
-W_v=\int_0^{\varepsilon_f}
-\sigma_{\mathrm{eng}}(\varepsilon)\,\mathrm{d}\varepsilon,
-\end{equation}
-
-其中，$\sigma_{\mathrm{eng}}$ 为工程应力，$\varepsilon_f$ 为总延伸率对应的工程应变。计算时将百分数形式的应变转换为无量纲应变，采用梯形积分法对原始应力–应变数据进行数值积分，并根据正式报告中的总延伸率确定积分终点。当积分终点位于相邻采样点之间时，采用线性插值确定相应应力。
-
-各组合金的峰值工程应变由原始拉伸曲线获得，屈服强度、抗拉强度及总延伸率采用正式实验报告中的结果。上述指标用于比较不同材料的初始承载水平、屈服后工程应力增长及拉伸过程中的能量吸收能力。
-
-\subsection{Elemental composition and derived material descriptors}
-
-\begin{table}[!htbp]
-\centering
-\caption{Measured elemental compositions and composition-derived descriptors.}
-\label{tab:si_actual_eds}
-\small
-\begin{tabular}{p{0.48\linewidth}rrr}
-\toprule
-参数 & D & B & A \\
-\midrule
-实际Ti（at.\%） & 1.90–2.05 & 7.97 & 3.82–4.52 \\
-实际Al+Ti（at.\%） & 5.61–5.98 & 12.05 & 7.49–7.56 \\
-实际Fe（at.\%） & 22.32–22.96 & 29.32 & 28.69–33.35 \\
-代表测区尺寸错配（\%） & 3.62 & 5.14 & 4.19 \\
-VEC & 8.040–8.054 & — & 8.019–8.099 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-C暂不加入这张实际成分对比表，待其可对应测区的完整定量数据得到核对后再补充。B的数据对应单个代表性测区，A和D的部分结果为三个测区的范围，不应将二者混淆为同一种统计口径。
-
-\begin{table}[!htbp]
-\centering
-\caption{Nominal composition descriptors for alloys B and C.}
-\label{tab:si_bc_descriptors}
-\small
-\begin{tabular}{lrr}
-\toprule
-Descriptor & B & C \\
-\midrule
-Fe/Co atomic ratio & 1.316 & 1.200 \\
-Al+Ti (at.\%) & 10 & 10 \\
-Atomic radius std. (pm) & 6.082 & 6.085 \\
-Shear modulus std. (GPa) & 21.909 & 21.921 \\
-\bottomrule
-\end{tabular}
-\end{table}
-
-\subsection{Comparative tensile-response analysis}
-
-为进一步分析各组合金在塑性变形过程中的承载响应，从原始工程应力–应变曲线中提取代表性应变位置对应的工程应力，并比较不同应变区间内的应力增量。对于具有不同初始屈服水平的合金，屈服后工程应力增长及其持续范围能够反映材料在塑性变形阶段的宏观承载特征。
-
-结合屈服强度、屈服后工程应力增量、抗拉峰值对应应变及拉伸吸收功密度，进一步比较不同凝固组织条件下初始强化与后续承载之间的关系。各项曲线分析结果及完整数值记录见对应 Supplementary Data。
-
-四组合金的力学性能及派生参数汇总于 Table~\ref{tab:si_mechanical_combined}。
-
-\section*{Supplementary data files}
-Supplementary Data 1: elemental property table used by the descriptor library.\\
-Supplementary Data 2: selected task-specific feature names.\\
-Supplementary Data 3: archived descriptor manifest.\\
-Supplementary Data 4: data underlying the model comparison in Fig. 3.\\
-Supplementary Data 5: original ranking and objective records for the four experimental compositions.
-
-Supplementary Data S6–S10: distribution and co-occurrence summaries, feature optimization, and OOF diagnostics.
-
-Supplementary Data S11–S14: displayed SHAP rankings, dependence-panel index, label-wise top ten, and candidate-space coordinates.
-
-Supplementary Data S15–S18: mechanical properties, regional EDS compositions, descriptor summaries, and tensile-curve samples. See the source-trace CSV for provenance and incomplete fields.
 \end{document}
