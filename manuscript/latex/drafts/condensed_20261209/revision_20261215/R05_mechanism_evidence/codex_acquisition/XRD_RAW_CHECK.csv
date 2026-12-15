@@ -1,0 +1,5 @@
+alloy,n_records,local_peak_1_2theta_deg,local_peak_2_2theta_deg,local_peak_3_2theta_deg,uxd_sha256,interpretation
+A,4114,43.8,50.92,74.76,612744f4f1b0c6c450171d091a662ba1ad1c099b6dac76f93dab3ce7e205b77e,FCC 主反射相容；无物相定量；D 第二处较弱
+B,4114,43.63,50.8,74.63,80db5cbe6a738c2c3d5745421f0535748241148456f98520d3e75d8c06fa64d8,FCC 主反射相容；无物相定量；D 第二处较弱
+C,4115,43.8,51.0,74.76,5b10993c849d7e4c4b8330f5cfd00c7cd3da1ddabe065cbe52a069ae1f548ec3,FCC 主反射相容；无物相定量；D 第二处较弱
+D,4115,43.65,50.72,74.63,91d8bab72e8fceb3eb22f08e0f83edf4f99051c8d97a726733be38367db97607,FCC 主反射相容；无物相定量；D 第二处较弱

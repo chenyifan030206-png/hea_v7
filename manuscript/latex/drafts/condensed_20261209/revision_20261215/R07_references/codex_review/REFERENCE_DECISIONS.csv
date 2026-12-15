@@ -1,0 +1,72 @@
+baseline_row,key,doi,main_occurrences,si_occurrences,sections,source_id,access,claim_or_function,proposal,compare_with,reason,guard
+1,Jiang2017_UltrastrongSteel,10.1038/nature22032,1,0,introduction,K01,METADATA_ONLY,INTRO 强韧矛盾,MERGE_REVIEW,Li2023_Ductile2GPaSteels,钢中高强设计背景与 K02 职能接近，合并背景时优先比较两文材料状态,未核正文，非通过或删除授权
+2,Li2023_Ductile2GPaSteels,10.1126/science.add7857,1,0,introduction,K02,METADATA_ONLY,INTRO 强韧协同,RETAIN_MAIN_REVIEW,,保留超高强钢外部参照位，不向熔覆层迁移性能,未核正文，非通过或删除授权
+3,Yeh2004_HEA,10.1002/adem.200300567,1,0,introduction,K03,METADATA_ONLY,INTRO HEA 概念,RETAIN_MAIN_REVIEW,,多主元合金概念源头；与 K04 的实验范式分开,未核正文，非通过或删除授权
+4,Cantor2004_Equiatomic,10.1016/j.msea.2003.10.257,1,0,introduction,K04,METADATA_ONLY,INTRO 等原子实验,RETAIN_MAIN_REVIEW,,为早期等原子实验体系留下独立出处,未核正文，非通过或删除授权
+5,Varvenne2016_StrengtheningFCC,10.1016/j.actamat.2016.07.040,3,2,introduction;3.2/3.3;3.4/3.5;SI_R04,E15,PDF_BYTES,M01,RETAIN_MAIN_REVIEW,,E15 主理论需连同勘误审；不要以半径当失配体积,仅定位过的论点可复审
+6,Li2019_LCOStrengthening,10.1038/s41467-019-11464-7,1,0,introduction,K06,METADATA_ONLY,M09,RETAIN_MAIN_REVIEW,,局部化学有序作为竞争解释；无本组有序参数,未核正文，非通过或删除授权
+7,Chen2024_ChemicalMicrostructuralHeterogeneity,10.1038/s43246-024-00450-2,1,0,introduction,K07,METADATA_ONLY,M09 M13,MERGE_REVIEW,Sohail2025_FeNiCoAlTaML,与 K06/K21 背景重合，异质性具体类型待核后再合并,未核正文，非通过或删除授权
+8,He2016_PrecipitationHEA,10.1016/j.actamat.2015.08.076,1,0,introduction,K08,METADATA_ONLY,M20,RETAIN_MAIN_REVIEW,,析出强化是另一种材料状态，仅作体系背景,未核正文，非通过或删除授权
+9,Li2016_TRIPHEA,10.1038/nature17981,1,0,introduction,K09,METADATA_ONLY,INTRO 变形机制,RETAIN_MAIN_REVIEW,,TRIP 属跨体系机制参照，不移植给 A–D,未核正文，非通过或删除授权
+10,Wu2022_CoCrFeNiAlTiCodoping,10.1016/j.jallcom.2022.166751,1,0,introduction,K10,METADATA_ONLY,M02 M20,RETAIN_MAIN_REVIEW,,Al/Ti 协同设计方向直接相关，但配比和相条件待取,未核正文，非通过或删除授权
+11,Joseph2022_AlTiWindow,10.1016/j.msea.2022.142620,1,0,introduction,K11,METADATA_ONLY,M02,MERGE_REVIEW,Wu2022_CoCrFeNiAlTiCodoping,配比窗口与 K10 一并比照，原文未审不设阈值,未核正文，非通过或删除授权
+12,Kaspar2023_LaserCladdedAlCoCrFeNiTi,10.1007/s44210-023-00023-x,2,0,introduction;3.4/3.5,E03,PDF_BYTES,M02 M20,RETAIN_MAIN_REVIEW,,近六元沉积态证据，分开硬度讨论与均匀化图,仅定位过的论点可复审
+13,Gerdt2025_AlCoCrFeNiTiLDED,10.1007/s11666-024-01902-4,2,0,introduction;3.4/3.5,E11,PDF_BYTES,M20,RETAIN_MAIN_REVIEW,,热处理后晶界相对照有助限定外推；与 K12 有样品来源关系,仅定位过的论点可复审
+14,Liu2023_DED_PBF_Microstructure,10.1016/j.actamat.2023.118884,2,0,introduction;3.4/3.5,E14,PDF_BYTES,M09 M10 M11,RETAIN_MAIN_REVIEW,,同成分不同制备路线的松弛试验，限制单变量解释,仅定位过的论点可复审
+15,Chao2017_DirectLaserCladding,10.1016/j.surfcoat.2017.09.072,1,0,introduction,K15,METADATA_ONLY,M03,RETAIN_MAIN_REVIEW,,直接熔覆背景可留，缺稀释测量时另寻来源,未核正文，非通过或删除授权
+16,Jie2025_FeMnCoCrPorosity,10.1016/j.surfcoat.2025.132396,1,0,introduction,K16,BODY_UNVERIFIED,M15,LOCK_MAIN,,学校锁定；孔隙表征需核原图，避免认定孔源,未核正文，非通过或删除授权
+17,Du2021_LaserCladdingCracking,10.1016/j.surfcoat.2021.127617,1,0,introduction,K17,METADATA_ONLY,M16,MERGE_REVIEW,Wang2026_FeCoCrNiAlTiCrackMitigation,一般裂纹背景与 K18 相近，待分清开裂阶段后合并,未核正文，非通过或删除授权
+18,Wang2026_FeCoCrNiAlTiCrackMitigation,10.1016/j.surfcoat.2026.133851,1,0,introduction,K18,BODY_UNVERIFIED,M16,LOCK_MAIN,,学校锁定；同六元裂纹缓解方向须查材料状态与对照,未核正文，非通过或删除授权
+19,Wen2019_HEAML,10.1016/j.actamat.2019.03.010,1,0,introduction,K19,METADATA_ONLY,INTRO HEA 机器学习,RETAIN_MAIN_REVIEW,,保留早期机器学习设计工作的取样和验证背景,未核正文，非通过或删除授权
+20,Rao2022_MLHEADiscovery,10.1126/science.abo4940,1,0,introduction,K20,METADATA_ONLY,INTRO 机器学习发现,RETAIN_MAIN_REVIEW,,用于区分预测与实物验证，具体筛选规模待核,未核正文，非通过或删除授权
+21,Sohail2025_FeNiCoAlTaML,10.1038/s41586-025-09160-2,1,0,introduction,E08,PDF_BYTES,M13,RETAIN_MAIN_REVIEW,,兼有 ML 筛选和塑性异质性表征，不能直接推 A/C 背应力,仅定位过的论点可复审
+22,Liu2025_MLCladdingStrengthDuctility,10.1016/j.msea.2025.148788,1,0,introduction,K22,METADATA_ONLY,INTRO 熔覆预测,RETAIN_MAIN_REVIEW,,直接对应激光熔覆强塑目标；核预测对象及验证方式,未核正文，非通过或删除授权
+23,Zhao2025_HEAMachineLearningReview,10.1007/s44210-025-00055-5,1,0,methods,K23,METADATA_ONLY,METHOD 综述,MOVE_SI_REVIEW,,用作方法谱系索引，不取代算法原始出处,未核正文，非通过或删除授权
+24,Dunn2020_Matbench,10.1038/s41524-020-00406-3,1,0,methods,K24,METADATA_ONLY,METHOD 基准,MOVE_SI_REVIEW,,Matbench 是评测背景，不能为本组泛化性背书,未核正文，非通过或删除授权
+25,Qi2022_HEAIntermetallicML,10.1007/s44210-023-00017-9,1,0,methods,K25,METADATA_ONLY,METHOD 相标签,RETAIN_MAIN_REVIEW,,区分金属间化合物标签与多标签相风险；核定义,未核正文，非通过或删除授权
+26,Liu2025_LaserCladPhaseML,10.1016/j.matchemphys.2024.130282,1,0,methods,K26,METADATA_ONLY,METHOD 熔覆物相,RETAIN_MAIN_REVIEW,,直接相关于熔覆状态，需对照训练域与相定义,未核正文，非通过或删除授权
+27,Zhang2020_PhaseDescriptorSelection,10.1016/j.actamat.2019.11.067,1,0,methods,K27,METADATA_ONLY,METHOD 描述符,RETAIN_MAIN_REVIEW,,核相特征筛选过程，不能把筛选结果当机理,未核正文，非通过或删除授权
+28,Saito2015_PrecisionRecall,10.1371/journal.pone.0118432,1,0,methods,K28,METADATA_ONLY,METHOD PR,RETAIN_MAIN_REVIEW,,不平衡评估保留 PR 指标来源，核 AP 具体定义,未核正文，非通过或删除授权
+29,Breiman2001_RandomForests,10.1023/A:1010933404324,1,0,methods,K29,METADATA_ONLY,METHOD RF,RETAIN_MAIN_REVIEW,,若使用随机森林则保留算法原始出处,未核正文，非通过或删除授权
+30,Geurts2006_ExtraTrees,10.1007/s10994-006-6226-1,1,0,methods,K30,METADATA_ONLY,METHOD ET,RETAIN_MAIN_REVIEW,,极端随机树并非随机森林别名，保留单独出处,未核正文，非通过或删除授权
+31,Li2022_DomainConstrainedHEA,10.1016/j.matdes.2022.111186,1,0,methods,K31,METADATA_ONLY,METHOD 约束域,RETAIN_MAIN_REVIEW,,保留设计域限制背景；不代替本组 OOD 检查,未核正文，非通过或删除授权
+32,Zeng2022_ConstrainedHEAInverseDesign,10.1063/5.0109491,1,0,methods,K32,METADATA_ONLY,METHOD 逆向设计,MERGE_REVIEW,Li2022_DomainConstrainedHEA,与 K31 同层次，合并时保留可追溯的不同限制条件,未核正文，非通过或删除授权
+33,Rickman2018_ParallelCoordinates,10.1038/s41524-017-0061-8,1,0,3.1,K33,METADATA_ONLY,RESULT 数据呈现,MOVE_SI_REVIEW,,平行坐标更接近展示方法，移至补充图说明,未核正文，非通过或删除授权
+34,Rickman2019_MaterialsInformaticsHEA,10.1038/s41467-019-10533-1,1,0,3.1,K34,METADATA_ONLY,RESULT 材料信息学,MERGE_REVIEW,Wen2019_HEAML,与 K19/K20 信息学背景重叠，合并后不重复引用,未核正文，非通过或删除授权
+35,CompositionHardnessHEA2023,10.1016/j.jallcom.2023.171735,1,0,3.1,K35,METADATA_ONLY,RESULT 成分硬度,RETAIN_MAIN_REVIEW,,直接对应硬度预测，待核试验状态和数据拆分,未核正文，非通过或删除授权
+36,Zhang2025_ElementalNumericHEA,10.1038/s41524-025-01560-2,1,0,3.1,K36,METADATA_ONLY,RESULT 特征表达,MOVE_SI_REVIEW,,数值编码对照宜放补充描述符说明，非归因证据,未核正文，非通过或删除授权
+37,He2025_BCCFCC_RHEA,10.1038/s41524-025-01597-3,1,0,3.1,K37,METADATA_ONLY,M19,MOVE_SI_REVIEW,,难熔体系相区与当前六元体系不同，作为范围反例,未核正文，非通过或删除授权
+38,Zhao2024DescriptorPhaseMap,10.1039/D3TA06402F,1,0,3.1,K38,METADATA_ONLY,M19,MERGE_REVIEW,Zhang2020_PhaseDescriptorSelection,相图描述符与 K27/K42 并读，避免重复解释分类关联,未核正文，非通过或删除授权
+39,Lundberg2017_SHAP,,1,1,3.2/3.3;SI_R04,K39,PDF_BYTES,METHOD_SHAP,RETAIN_MAIN_REVIEW,,保留原始归因定义；相风险聚合另按冻结实现核验,仅定位过的论点可复审
+40,Guo2025_CellDislocation,10.1038/s41467-025-56710-3,4,1,3.2/3.3;3.4/3.5;SI_R04,E01,PDF_BYTES,M10 M11 M12,RETAIN_MAIN_REVIEW,,位错锁、割阶和密度来自形变表征，不是 A 的实测,仅定位过的论点可复审
+41,Ren2023_RapidSolidification,10.1038/s41467-023-43563-x,1,1,3.2/3.3;SI_R04,E02,PDF_BYTES,M04 M22,RETAIN_MAIN_REVIEW,,非平衡凝固输运可引用，不由熔点离散度推液相线,仅定位过的论点可复审
+42,Guo2011_VEC,10.1063/1.3587228,1,1,3.2/3.3;SI_R04,K42,PDF_BYTES,M19,RETAIN_MAIN_REVIEW,,原始经验图有反例，只论倾向,仅定位过的论点可复审
+43,Yue2025_TiSpinodalCladding,10.1016/j.jmrt.2024.12.123,1,0,3.2/3.3,K43,BODY_UNVERIFIED,M20 M21,MOVE_SI_REVIEW,,调幅分解不等同 σ/Laves；待有相鉴定后再定用途,未核正文，非通过或删除授权
+44,Khatamsaz2023_ConstrainedMOBO,10.1038/s41524-023-01006-7,1,0,3.4/3.5,K44,METADATA_ONLY,METHOD 约束优化,MOVE_SI_REVIEW,,若非实用算法，仅留作补充方法比较,未核正文，非通过或删除授权
+45,Greenacre2021_CompositionalData,10.1146/annurev-statistics-042720-124436,1,0,3.4/3.5,K45,METADATA_ONLY,METHOD 成分约束,RETAIN_MAIN_REVIEW,,闭合约束限制各元素单独解释；须核与本文处理的一致性,未核正文，非通过或删除授权
+46,Moitzi2024_TradeoffAlloys,10.1038/s41524-024-01342-2,1,0,3.4/3.5,K46,METADATA_ONLY,RESULT 权衡,MERGE_REVIEW,Khatamsaz2023_ConstrainedMOBO,与 K44 设计权衡背景一并评估，不替代目标定义,未核正文，非通过或删除授权
+47,Li2023_MaterialsDistributionShift,10.1038/s41524-023-01012-9,1,0,3.4/3.5,K47,METADATA_ONLY,RESULT 分布偏移,RETAIN_MAIN_REVIEW,,保留适用域讨论位置；需核偏移类型,未核正文，非通过或删除授权
+48,Song2025_AlCoCrFeNiTiCracking,10.1016/j.jallcom.2025.180999,1,0,3.4/3.5,K48,BODY_UNVERIFIED,M15 M16,RETAIN_MAIN_REVIEW,,同元素异工艺，有必要区分 LPBF 与熔覆开裂证据,未核正文，非通过或删除授权
+49,Cui2025_FeCoNiCrMoNanoEutectic,10.1016/j.surfcoat.2025.132601,1,0,3.4/3.5,K49,BODY_UNVERIFIED,M21,LOCK_MAIN,,学校锁定；Mo/Ti 基材共晶不是本组合金相界损伤的证明,未核正文，非通过或删除授权
+50,Mooraj2024_CrackMitigation,10.1038/s43246-024-00542-z,1,0,3.4/3.5,K50,PDF_BYTES,M15 M16,RETAIN_MAIN_REVIEW,,热裂和固态开裂可并列辨别；跨工艺应用须限定,仅定位过的论点可复审
+51,He2022_FeCrNiMnAlCET,10.1016/j.surfcoat.2022.128851,1,0,3.4/3.5,K51,BODY_UNVERIFIED,M06,LOCK_MAIN,,学校锁定；核组织演化是否为晶粒还是胞形貌,未核正文，非通过或删除授权
+52,Wang2020_CoCrFeNiTiCladding,10.3390/ma13102209,1,0,3.4/3.5,E06,PDF_BYTES,M02 M04 M05,RETAIN_MAIN_REVIEW,,Table 2 直接定量，保留析出/分异与整体成分之别,仅定位过的论点可复审
+53,Schneiderman2021_InSituMnFeCoNiCu,10.1038/s41598-021-85430-z,1,0,3.4/3.5,K53,PDF_BYTES,M04 M07,MOVE_SI_REVIEW,,异体系时序衍射有价值，详细扩散模型移补充,仅定位过的论点可复审
+54,Zhao2024_LDEDCrCoNiHardening,10.1007/s12598-024-02628-6,1,0,3.4/3.5,K54,BODY_UNVERIFIED,M10 M11,RETAIN_MAIN_REVIEW,,待取得 CrCoNi LDED 原文；暂以 E01/E14 核实段落作一般参照,未核正文，非通过或删除授权
+55,Pardoen2000_VoidCoalescence,10.1016/S0022-5096(00)00019-3,1,0,3.4/3.5,E13,PDF_BYTES,M18,RETAIN_MAIN_REVIEW,,单孔长大不能替代韧带局部化，保留独立模型,仅定位过的论点可复审
+56,Fan2021_StrengthHardnessHEA,10.1007/s40195-021-01252-y,1,0,3.4/3.5,K56,BODY_UNVERIFIED,M08,RETAIN_MAIN_REVIEW,,硬度与强度定义和适用范围是独立问题，待取原文,未核正文，非通过或删除授权
+57,Choo2021_LPBF316LFracture,10.1016/j.addma.2021.101914,1,0,3.4/3.5,E18,WEB_PDF_TEXT,M15,RETAIN_MAIN_REVIEW,,缺陷取向及表面连通性有三维时序证据，不能排除混杂,仅定位过的论点可复审
+58,Zhao2024_CoCrNiCET,10.1016/j.matdes.2023.112538,1,0,3.4/3.5,E04,WEB_PDF_TEXT,M06,RETAIN_MAIN_REVIEW,,LDED 中胞形貌和工艺条件有直接量化,仅定位过的论点可复审
+59,PartiallyMeltedPowder2023_DED,10.1016/j.ijmachtools.2023.104072,1,0,3.4/3.5,K59,BODY_UNVERIFIED,M17,RETAIN_MAIN_REVIEW,,留作粉末身份核验入口；无同颗粒证据不指认为未熔粉,未核正文，非通过或删除授权
+60,Kou2015_SolidificationCracking,10.1016/j.actamat.2015.01.034,1,0,3.4/3.5,E17,BODY_UNVERIFIED,M16,RETAIN_MAIN_REVIEW,,Acta 原文仍缺，保留待查席位；同年 WJ 只作独立线索,未核正文，非通过或删除授权
+61,Zheng2021_CETDeformationHEA,10.1016/j.addma.2020.101660,1,0,3.4/3.5,K61,BODY_UNVERIFIED,M06 M07,RETAIN_MAIN_REVIEW,,变形响应与单纯形貌有别，待查载荷条件与组织尺度,未核正文，非通过或删除授权
+62,RiceTracey1969_VoidGrowth,10.1016/0022-5096(69)90033-7,1,0,3.4/3.5,E12,WEB_PDF_TEXT,M18,RETAIN_MAIN_REVIEW,,孔洞长大的理论源头，与 K55 聚合模型分工,仅定位过的论点可复审
+63,Jie2026_TiNStrengthDuctility,10.1080/21663831.2026.2713459,1,0,3.4/3.5,K63,WEB_PDF_TEXT,M11 M13,LOCK_MAIN,,学校锁定；可比较自支撑涂层拉伸，非 HDI 证据,仅定位过的论点可复审
+64,Cui2025_FeCoNiCrMoCET,10.1016/j.jmrt.2025.08.234,1,0,3.4/3.5,K64,BODY_UNVERIFIED,M06,LOCK_MAIN,,学校锁定；异基材纵向差异与 CET 需分别核对,未核正文，非通过或删除授权
+65,Yu2024_FeCoCrNiAlTiLaserCladding,10.3390/coatings14081068,1,0,3.4/3.5,K65,PDF_BYTES,M02 M04 M20,RETAIN_MAIN_REVIEW,,同六元不同成分和基材，保留区域分异参照,仅定位过的论点可复审
+66,Wang2018_Hierarchical316L,10.1038/nmat5021,1,0,3.4/3.5,E05,PDF_BYTES,M10,RETAIN_MAIN_REVIEW,,316L 低应变 TEM 直接识别位错聚集；不移植至 A,仅定位过的论点可复审
+67,Lee2022_MPEAPhaseInterpretability,10.1038/s41524-022-00704-y,0,1,SI_R04,K67,METADATA_ONLY,SI 相解释,RETAIN_SI,,用于多元合金相解释范围说明，不与主图归因混用,未核正文，非通过或删除授权
+68,YinCurtin2019_FCCMisfit,10.1038/s41524-019-0151-x,0,2,SI_R04,K68,PDF_BYTES,M01,RETAIN_SI,,弹性相互作用式适合补充定义，主文先用 E15,仅定位过的论点可复审
+69,Liang2026_SizeStiffnessMisfit,10.1038/s41524-025-01910-0,0,1,SI_R04,K69,PDF_BYTES,M01,RETAIN_SI,,构造模型区分刚度与尺寸，不替代实测失配,仅定位过的论点可复审
+70,An2023_MultipleStrainHardening,10.1016/j.actamat.2022.118516,0,1,SI_R04,K70,METADATA_ONLY,M11,RETAIN_SI,,多机制硬化留补充背景，核实应变阶段后再引用,未核正文，非通过或删除授权
+71,Troparevsky2015_SinglePhaseCriteria,10.1103/PhysRevX.5.011041,0,1,SI_R04,K71,METADATA_ONLY,M19,RETAIN_SI,,单相形成经验判据与 XRD 证据不同，留补充比较,未核正文，非通过或删除授权
