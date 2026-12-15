@@ -1,0 +1,68 @@
+\section{Supplementary SHAP analysis}
+\label{sec:si_shap}
+\subsection{SHAP calculation and visualization}
+采用 TreeSHAP 分析六项冻结代理模型中各输入特征对预测响应的贡献~\cite{Lundberg2017_SHAP,Lee2022_MPEAPhaseInterpretability}。对于连续硬度回归任务，SHAP 值表示各描述符对硬度预测值的贡献；对于四项力学性能分类任务，采用对应正类预测输出的 SHAP 值进行分析。各任务的 SHAP 计算沿用最终模型的特征子集及缺失值填补方法。
+
+对于样本量不超过 1500 的任务，采用全部记录进行归因分析；相风险任务采用固定随机种子 42 抽取 1500 条记录。特征重要性通过平均绝对 SHAP 值计算：
+\begin{equation}
+I_{j,t}=\frac{1}{N_t}\sum_{i=1}^{N_t}|\phi_{ij,t}|,
+\label{eq:si_shap_importance}
+\end{equation}
+其中，$N_t$ 为任务 $t$ 参与 SHAP 分析的记录数，$\phi_{ij,t}$ 为描述符 $j$ 对第 $i$ 条记录模型输出的贡献。各任务的主要成分及物性描述符按其重要性进行排序。
+
+对于包含九个相标签的 phase-risk 任务，分别计算各标签对应正类输出的 SHAP 值，并对各标签的有符号 SHAP 值取平均，随后计算总体特征重要性：
+\begin{equation}
+\bar{\phi}_{ij}=\frac{1}{L}\sum_{\ell=1}^{L}\phi_{ij\ell},
+\qquad
+I_{j,\mathrm{phase}}=\frac{1}{N_{\mathrm{phase}}}\sum_{i=1}^{N_{\mathrm{phase}}}|\bar{\phi}_{ij}|,
+\label{eq:si_shap_phase}
+\end{equation}
+其中 $L=9$。各相标签的独立归因结果分别计算其平均绝对 SHAP 值：
+\begin{equation}
+I_{j,\ell}=\frac{1}{N_{\mathrm{phase}}}\sum_{i=1}^{N_{\mathrm{phase}}}|\phi_{ij\ell}|.
+\label{eq:si_shap_label}
+\end{equation}
+正文 Fig.~\ref{main-fig:shap_descriptor_attribution}(a) 采用任务内相对重要性展示六项任务的主要描述符，以各任务中平均绝对 SHAP 值最高的显示特征作为归一化基准：
+\begin{equation}
+I_{j,t}^{*}=\frac{I_{j,t}}{\max_k I_{k,t}},
+\label{eq:si_shap_relative}
+\end{equation}
+其中 $k$ 为该任务纳入重要性展示的描述符。
+
+Supplementary Fig.~\ref{fig:si_shap_complete} 汇集六项任务的完整 SHAP 分析，包括各任务的前十位显示特征、蜂群分布及四组代表性描述符的依赖关系。依赖图以描述符取值为横坐标，以对应 SHAP 值为纵坐标，通过等频分箱中位数及分段三次 Hermite 保形插值（PCHIP）描述贡献随描述符取值的变化趋势。拟合过程首先选取描述符第 1 至第 99 百分位数之间的数据，并划分为 20 个等频区间，根据各区间内描述符及 SHAP 值的中位数进行插值。
+
+正文 Fig.~\ref{main-fig:shap_descriptor_attribution}(b, c) 将代表性依赖趋势转换为有符号 SHAP 色带，以蓝色和棕橙色分别表示负向和正向贡献，灰色区域对应趋势拟合范围之外。完整特征重要性、依赖图描述符及逐相标签归因结果见 Supplementary Data S11--S13。
+
+\input{figures/fig7/fig7_supplementary_original}
+
+\subsection{Hardness-related descriptors}
+连续硬度回归的主要描述符涉及相稳定倾向、弹性性质及原子尺寸差异。如 Supplementary Fig.~\ref{fig:si_shap_complete}(a) 所示，FCC stabilizer sum、BCC/B2 stabilizer sum 和剪切模量离散度位居图示特征的前三位，平均绝对 SHAP 值分别为 21.36、17.22 和 14.49~HV，随后为 VEC、原子半径均值及离散度等描述符。依赖图显示，原子半径均值及金属半径均值在中间取值区间具有较高贡献，金属半径离散度的贡献在低值至中间区间逐渐增强，剪切模量离散度则呈现先增强后减弱的变化。
+
+与连续硬度回归相比，Supplementary Fig.~\ref{fig:si_shap_complete}(b) 中的 HV-high 更加关注原子尺寸分布。原子半径均值、金属半径均值及金属半径离散度的平均绝对 SHAP 值分别为 0.0285、0.0282 和 0.0269。两项平均半径描述符在中间取值区间呈现较高的正向贡献，金属半径离散度的贡献总体随取值增加而增强，剪切模量离散度则表现出非单调变化。
+
+尺寸失配及弹性性质差异能够改变位错与局部溶质环境之间的相互作用，使滑移过程中需要克服的能量障碍呈现空间起伏~\cite{Varvenne2016_StrengtheningFCC,YinCurtin2019_FCCMisfit}。不同失配效应之间的组合还会影响合金的强化响应~\cite{Liang2026_SizeStiffnessMisfit}。两项硬度任务共同体现了原子尺寸及弹性差异的重要性，其中连续硬度回归对相稳定相关描述符具有较高敏感性，高硬度分类则更加关注与较大局部变形阻力相关的尺寸分布特征。
+
+\subsection{Strength-related descriptors}
+Supplementary Fig.~\ref{fig:si_shap_complete}(c, d) 分别展示了 UTS-high 和 YS-high 的完整 SHAP 分析结果。原子半径离散度在两项任务的图示特征中均位居首位，平均绝对 SHAP 值分别为 0.0274 和 0.0294。
+
+UTS-high 中，价电子均值和剪切模量离散度分别位居第二和第三，平均绝对 SHAP 值为 0.0251 和 0.0199，Fe+Co+Ni 总量及 Al+Ti 含量也进入重要特征序列。从依赖关系来看，电负性离散度的贡献总体随取值增加而增强，原子半径均值及剪切模量离散度呈现区间变化，熔点离散度则表现出峰形响应。
+
+相比之下，YS-high 更加关注原子尺寸及弹性性质差异，原子半径均值、熔点离散度和剪切模量离散度分别位居第二至第四。原子半径离散度的正向贡献随取值增加而增强后趋缓，平均原子半径及熔点离散度呈现非单调变化。
+
+屈服强度主要反映宏观塑性变形开始时的阻力，抗拉强度还与屈服后的位错活动、应力增长及损伤发展有关~\cite{YinCurtin2019_FCCMisfit,An2023_MultipleStrainHardening}。两项任务均对原子尺寸失配及弹性性质差异具有较高敏感性，但抗拉强度预测进一步表现出对电子结构和元素组合特征的依赖，反映出两项强度预测所涉及材料信息的差异。
+
+\subsection{Ductility-related descriptors}
+如 Supplementary Fig.~\ref{fig:si_shap_complete}(e) 所示，EL-good 的前三项图示描述符为原子半径离散度、熔点离散度和熔点范围，平均绝对 SHAP 值分别为 0.0252、0.0246 和 0.0234。此外，金属半径离散度及平均熔点也具有较高贡献。
+
+与 YS-high 中原子半径离散度的正向贡献随取值增加而增强不同，EL-good 中原子半径离散度的贡献总体下降，并在部分区间出现回升。熔点离散度由较低值向较高值变化时，其贡献总体由正转负，而金属半径离散度及电负性均值则表现出较为复杂的区间变化。
+
+组成元素的尺寸差异能够改变局部滑移阻力，而持续塑性变形还需要位错储存及不同组织区域之间的变形协调~\cite{Varvenne2016_StrengtheningFCC,Guo2025_CellDislocation}。熔点相关描述符在延性任务中的较高贡献进一步反映了热物性信息与延性预测之间的联系。对于激光熔覆合金，快速凝固过程中的溶质分配及由此形成的局部组织差异值得结合实际表征进一步分析~\cite{Ren2023_RapidSolidification}。
+
+\subsection{Phase-specific descriptors}
+Supplementary Fig.~\ref{fig:si_shap_complete}(f) 展示了 phase-risk 任务的总体 SHAP 分析结果。价电子均值、剪切模量均值及原子半径均值位居图示特征的前三位，平均绝对 SHAP 值分别为 0.00776、0.00735 和 0.00711，随后为电负性均值及 Fe+Co+Ni+Cr 总量。依赖关系显示，价电子均值和剪切模量均值的贡献在中间取值区域发生变化，原子半径均值及电负性均值则表现出非单调响应。
+
+逐相标签归因结果见 Supplementary Data S13。FCC 标签的主要描述符为价电子均值、VEC 及原子半径均值，其平均绝对 SHAP 值分别为 0.0496、0.0386 和 0.0317。价电子浓度及原子尺寸反映了组成元素的电子结构与几何匹配条件，与多主元合金中 FCC 和 BCC 固溶体的相对稳定性有关~\cite{Guo2011_VEC,Troparevsky2015_SinglePhaseCriteria}。
+
+B2 标签对 Ni$\times$Al、Al 含量及 Ni/(Al+Ti) 具有较高敏感性，其中 Ni$\times$Al 的平均绝对 SHAP 值达到 0.0253。Laves 标签的主要描述符集中于内聚能范围、最大值及平均值，其平均绝对 SHAP 值分别为 0.0308、0.0211 和 0.0182；$\sigma$ 标签则主要关注 Fe 含量及平均剪切模量。
+
+不同相标签在元素组合、电子结构及热力学相关描述符上的归因差异表明，相结构预测涉及多种材料信息。上述结果为在成分筛选过程中分别考虑 B2、Laves 和 $\sigma$ 的预测风险提供了模型归因依据。

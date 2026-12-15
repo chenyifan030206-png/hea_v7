@@ -1,0 +1,8 @@
+claim,source,scope
+"Fig.5 feature counts and metrics","manuscript/latex/drafts/condensed_20261209/sections/04_results_discussion.tex; supplementary_data/Data_S8*; Data_S9_oof_performance.csv","existing approved metrics"
+"Fig.6 OOF metrics and panels","author latest Fig6 image 2026-12-15; original manuscript; S4_1_BINARY_OOF_PREDICTIONS.csv; Data_S10_phase_labelwise_metrics.csv","macro AP unresolved; no recalculation"
+"Fig.7 importance","manuscript/latex/drafts/condensed_20261209/supplementary_data/Data_S11_shap_display_importance.csv","within-task relative importance and top-5 ranks"
+"Fig.7 dependencies","author latest Fig7 image; original Fig7 SVG; scripts/shap_code_pool/plot_dependence.py; Data_S12_shap_dependence_panel_index.csv","PCHIP trend; index discrepancy pending"
+"Fig.7 phase labels","manuscript/latex/drafts/condensed_20261209/supplementary_data/Data_S13_phase_labelwise_shap_top10.csv","label-specific mean absolute SHAP"
+"SI SHAP computation","scripts/generate_shap_formal_final.py; scripts/generate_hv_reg_shap_v2.py; scripts/shap_code_pool/plot_dependence.py","signed phase average before absolute; 1500 rows seed 42; original full group retained"
+"SI original group","manuscript/latex/figures/fig7/fig7.png blob a94ef7d214159cd55293420a58a5001cc1795a7e","original a-f panel labels unchanged"
