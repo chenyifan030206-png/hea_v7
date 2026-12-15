@@ -34,7 +34,7 @@ Fig.~\ref{fig:surrogate_oof_diagnostics}(c) 中，相风险模型的 micro PR-AU
 \subsection{SHAP analysis}
 \label{subsec:shap_descriptor_attribution}
 
-\input{drafts/condensed_20261209/revision_20261215/R09_layout_v3/fig7}
+\input{drafts/condensed_20261209/revision_20261215/R09_layout_v5/fig7}
 
 为分析不同预测任务对材料物性的依赖关系，采用 SHAP 评价各描述符对模型输出的贡献~\cite{Lundberg2017_SHAP}。特征重要性以平均绝对 SHAP 值表示，Fig.~\ref{fig:shap_descriptor_attribution}(a) 进一步采用任务内归一化的相对重要性比较六项任务的主要描述符。具体的 SHAP 计算方法、各任务的完整归因结果及依赖关系分析见 Supplementary Information~\ref{si-sec:si_shap}（Supplementary Fig.~\ref{si-fig:si_shap_complete}）。
 
@@ -82,8 +82,6 @@ D & Fe20Co16Ni34Cr24Al4Ti2 & 0 & Ductility-prioritized & OOD & 0.434 & 0.292 & 0
 结合非支配排序、参考权重方案评分及权重扰动结果，对候选成分进行综合排序，具体评分及排序方法见 Supplementary Information S3。B 的代表性候选综合排名为第 1 名，因此选为主候选；在其成分邻域内，将 1 at.\% Fe 替换为 Co、其余元素名义含量保持不变的 C 选为局部成分扰动候选，其综合排名为第 7 名。进一步考虑各项性能目标及成分差异，从延性优先方向选取 D，从较低竞争相风险方向选取 A。A 在保持与 B、C 相同 T\(_{4}\) 得分的同时，具有较高的 T\(_{3}\)，其硬度及强度得分又高于 D，因而用于验证兼顾相兼容性的强塑性平衡方案。四组候选的名义成分、非支配层级、验证角色及 T\(_{1}\)–T\(_{5}\) 得分见相应候选成分表。
 
 选取上述四组成分开展激光熔覆实验，通过不同性能设计方向的对照及近邻成分扰动，进一步考察合金配比、凝固组织与实际强塑性响应之间的关系。
-
-\FloatBarrier
 
 \subsection{Experimental validation and strength--ductility mechanisms}
 \label{subsec:composition-transfer-phase-constitution}

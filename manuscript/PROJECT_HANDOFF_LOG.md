@@ -491,6 +491,8 @@ Future prompts to CC must include the exact handoff path, the target section, an
 
 ## 14. Recent action log
 
+- 2026-12-15: Updated the independent 400 DPI review to Layout V5 using the author-specified main Fig. 7, with existing text continuing below it in the right column on p9. Figure caption and SI figure unchanged; original files and V4 PDF preserved. Audit: `manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v5/`.
+
 - 2026-12-15: Layout V4 fills the long V3 p10 column gap with the following text. Fig. 8 and Table 3 share p10, main remains 19 pages, paired SI remains 10, and all figures remain 400 × 400 PPI. Scientific content and earlier PDFs unchanged. Audit: `manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v4/`.
 
 - 2026-12-15: Built Layout V3 on Draft PR #76, strictly in the independent condensed draft. Main 19 pages, companion SI 10 pages, 13 main figures verified at 400 × 400 PPI with all V2 derivatives reused. The formerly empty p13 column is populated; Fig. 6/7 remain top-aligned figure pages and p10 has residual column space. Original images, scientific text, formal sources, bibliography, frozen results and earlier PDFs unchanged. Audit: `manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v3/`.
