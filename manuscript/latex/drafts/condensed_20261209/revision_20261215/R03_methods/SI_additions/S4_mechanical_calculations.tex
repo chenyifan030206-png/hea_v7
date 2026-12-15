@@ -1,0 +1,16 @@
+\section{Supplementary mechanical-property calculations}
+\label{sec:si_mechanical_calculations}
+每组合金取10个有效维氏显微硬度压痕，以算术平均值、样本标准差和标准差与平均值之比（变异系数）描述测量结果，硬度记为 HV$_{0.2}$。每组合金进行一次正式室温拉伸测试，屈服强度、抗拉强度及总延伸率采用正式实验报告结果。
+
+屈服后工程应力增量及相对承载增幅分别为
+\begin{equation}
+\Delta\sigma_{\mathrm{post}}=\mathrm{UTS}-R_{\mathrm{p0.2}},\qquad
+\eta_{\mathrm{post}}=\frac{\Delta\sigma_{\mathrm{post}}}{R_{\mathrm{p0.2}}}\times100\%.
+\label{eq:si_post_yield}
+\end{equation}
+拉伸吸收功密度为
+\begin{equation}
+W_v=\int_0^{\varepsilon_f}\sigma_{\mathrm{eng}}(\varepsilon)\,\mathrm{d}\varepsilon,
+\label{eq:si_tensile_work}
+\end{equation}
+其中 $\sigma_{\mathrm{eng}}$ 为工程应力，$\varepsilon_f$ 为总延伸率对应的无量纲工程应变。将原始应变百分数转换为无量纲应变后采用梯形积分，积分终点按正式报告中的总延伸率确定，必要时在相邻采样点之间线性插值。峰值工程应变及各代表性应变位置的应力从原始曲线提取。
