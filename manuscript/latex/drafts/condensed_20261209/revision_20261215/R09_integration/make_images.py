@@ -18,10 +18,10 @@ def sha(p):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
-def main():
+def main(jobs=(("main", 13), ("si", 2)), map_name="graphics_map.tex"):
     mapping = {}
     rows = []
-    for doc, expected in (("main", 13), ("si", 2)):
+    for doc, expected in jobs:
         log = (B / f"measure_{doc}.log").read_text(encoding="utf8", errors="replace")
         dims = re.findall(r"^R09IMAGE\|([^|\n]+)\|(\d+)\|(\d+)\|(\d+)$", log, re.M)
         names = dict(re.findall(r"^R09FILE\|([^|\n]+)\|([^\n]+)$", log, re.M))
@@ -62,7 +62,7 @@ def main():
             mapping[key] = code
             rows.append([label,doc,key,path.as_posix(),digest,*orig,round(wp,4),round(hp,4),
                          ow,oh,dx,dy,dest.as_posix(),dest.stat().st_size,method,status])
-    (A/"graphics_map.tex").write_text("\n".join(mapping.values())+"\n",encoding="ascii")
+    (A/map_name).write_text("\n".join(mapping.values())+"\n",encoding="ascii")
     with (Q/"IMAGE_400DPI_MANIFEST.csv").open("w",encoding="utf8",newline="") as f:
         w=csv.writer(f)
         w.writerow(["figure","document","tex_key","source","sha256","source_px_w","source_px_h",

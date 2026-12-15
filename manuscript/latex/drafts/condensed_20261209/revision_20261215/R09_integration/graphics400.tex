@@ -32,8 +32,9 @@
     \fi
   \fi
 }
+\providecommand\Rgraphicmap{drafts/condensed_20261209/assets_400dpi/graphics_map.tex}
 \ifdefined\Rmeasure\else
-  \InputIfFileExists{drafts/condensed_20261209/assets_400dpi/graphics_map.tex}{}{%
+  \InputIfFileExists{\Rgraphicmap}{}{%
     \PackageError{R09}{Missing graphics map}{Run the R09 build preparation.}}%
 \fi
 \makeatother

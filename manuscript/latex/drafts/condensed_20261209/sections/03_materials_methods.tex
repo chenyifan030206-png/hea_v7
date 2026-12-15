@@ -40,9 +40,9 @@ phase-risk & 4,957 & Nine phase labels & 148 & ovr-RF classifier & \(n=100\), ba
 \subsection{Descriptor construction and feature selection}
 \label{subsec:descriptor_feature}
 
-仅凭元素含量难以同时表征多主元合金的晶格畸变、相形成倾向及加工状态差异。本文结合元素物理性质、热力学与相稳定性信息构建共享描述符体系~\cite{Dunn2020_Matbench,Qi2022_HEAIntermetallicML}，并引入加工和测试条件相关特征~\cite{Liu2025_LaserCladPhaseML}。
+\input{drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig2}
 
-\input{figures/fig2/fig2_descriptor_feature}
+仅凭元素含量难以同时表征多主元合金的晶格畸变、相形成倾向及加工状态差异。本文结合元素物理性质、热力学与相稳定性信息构建共享描述符体系~\cite{Dunn2020_Matbench,Qi2022_HEAIntermetallicML}，并引入加工和测试条件相关特征~\cite{Liu2025_LaserCladPhaseML}。
 
 如 Fig.~\ref{fig:descriptor_feature} 所示，描述符池包括成分、物理性质、热力学、机制相关代理变量及加工测试条件五类信息。其中，物理描述符采用元素性质的加权统计量表征原子尺寸、电子结构及弹性性质等差异；机制相关代理描述符围绕 Al/Ti 合金化与相选择之间的关系构建。各描述符的定义、计算方法及实际启用情况见 Supplementary Information S1。
 
@@ -57,6 +57,8 @@ HV regression 和 HV-high 经特征重要性筛选分别保留 50 和 120 个特
 \subsection{Surrogate modelling and evaluation}
 \label{subsec:surrogate_model}
 
+\input{drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig3}
+
 基于各任务的特征子集，分别开展代理模型训练与比较。为兼顾预测表现、不同数据划分下的稳定性及特征数量，采用综合选择分数对候选特征子集与模型组合进行排序：
 
 \begin{equation}
@@ -70,8 +72,6 @@ S_{\mathrm{selection}}
 其中，主评价指标的均值和样本标准差由两个固定随机种子下的三折交叉验证结果计算，$N_{\mathrm{feat}}$ 为特征数量。HV regression 采用决定系数 $R^2$，四项力学性能分类采用平均精度（AP）形式的 PR-AUC，phase-risk 则采用汇总九类相标签的 micro PR-AUC。各评价指标的计算方法（分类评价参见文献~\cite{Saito2015_PrecisionRecall}）见 Supplementary Information S2。
 
 连续硬度预测比较 Ridge、ElasticNet、random forest、ExtraTrees、HistGradientBoosting、K-nearest neighbors 和 support vector regression 七种模型。四项二分类任务采用由树集成、支持向量机、逻辑回归、K-nearest neighbors 及 Gaussian naive Bayes 等组成的八种候选模型。phase-risk 采用 one-vs-rest 策略，比较六种基础分类器的多标签预测表现。
-
-\input{figures/fig3/fig3_model_benchmark}
 
 根据 Fig.~\ref{fig:model_benchmark} 中的模型比较结果，HV regression 选用 ExtraTrees regressor，四项力学性能分类采用 random forest，phase-risk 采用 one-vs-rest random forest（ovr-RF）~\cite{Breiman2001_RandomForests,Geurts2006_ExtraTrees}，具体配置见 Table~\ref{tab:task_releases}。模型族敏感性检查及结果见 Supplementary Information S2。
 
@@ -107,9 +107,7 @@ T_{4,i} &= 1-R(q_{\mathrm{phase},i}).
 
 $T_1$ 综合连续硬度预测与高硬度概率，$T_2$ 汇合屈服强度及抗拉强度阈值概率，$T_3$ 表征延性安全倾向，$T_4$ 则根据 B2、Laves 和 $\sigma$ 相的预测风险评价相兼容性。相风险惩罚中三类相的权重分别为 0.45、0.35 和 0.20。模型适用域支持程度定义为 $T_5$，其类别映射及评价方法见 Supplementary Information S3。
 
-以 $T_1$--$T_4$ 为目标对全部候选成分进行 Pareto 非支配排序，依次提取前三层非支配前沿，分别记为 rank 0、1 和 2，其余候选统一记为 rank 3。在此基础上，设置五组参考权重方案，比较不同性能偏好及适用域支持条件下的候选响应，具体权重见 Table~\ref{tab:vc_reference_profiles}。
-
-\begin{table*}[t]
+\begin{table*}[!tp]
 \centering
 \caption{Weight coefficients of the five screening indicators for different reference profiles.}
 \label{tab:vc_reference_profiles}
@@ -125,6 +123,8 @@ Boundary-exploration & 0.26 & 0.20 & 0.18 & 0.16 & 0.20 \\
 \bottomrule
 \end{tabular*}
 \end{table*}
+
+以 $T_1$--$T_4$ 为目标对全部候选成分进行 Pareto 非支配排序，依次提取前三层非支配前沿，分别记为 rank 0、1 和 2，其余候选统一记为 rank 3。在此基础上，设置五组参考权重方案，比较不同性能偏好及适用域支持条件下的候选响应，具体权重见 Table~\ref{tab:vc_reference_profiles}。
 
 候选 i 在参考权重方案 p 下的综合评分定义为：
 
