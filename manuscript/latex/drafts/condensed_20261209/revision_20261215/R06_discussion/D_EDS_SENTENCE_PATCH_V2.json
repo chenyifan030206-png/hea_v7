@@ -1,0 +1,11 @@
+{
+  "base": "4c310b285d974adaac6384b858f694f533659b16",
+  "target": "manuscript/latex/drafts/condensed_20261209/sections/04_results_discussion.tex",
+  "expected_occurrences": 1,
+  "old": "快速凝固过程中的界面推进与溶质输运共同影响局部元素分配，使初生枝晶与后续凝固区域形成不同的化学环境~\\cite{Ren2023_RapidSolidification}。在名义 Ti 含量为 2.44 at.\\% 的 CoCrFeNiTi\\(_{0.1}\\) 激光熔覆合金中，枝晶主体与枝晶间的 Ti 含量分别为 0.96 at.\\% 和 15.78 at.\\%~\\cite{Wang2020_CoCrFeNiTiCladding}，说明较低的整体 Ti 合金化水平仍可与明显的枝晶间富集共存。",
+  "new": "快速凝固过程中的界面推进与溶质输运共同影响局部元素分配~\\cite{Ren2023_RapidSolidification}。即使在较低的 Ti 合金化水平下，凝固过程中的元素分异仍可使 Ti 在枝晶间明显富集~\\cite{Wang2020_CoCrFeNiTiCladding}。",
+  "reference_keys": [
+    "Ren2023_RapidSolidification",
+    "Wang2020_CoCrFeNiTiCladding"
+  ]
+}
