@@ -1,0 +1,8 @@
+\subsection{Multi-objective screening framework}
+\label{sec:framework}
+
+本文建立了如 Fig.~\ref{fig:framework} 所示的多目标成分筛选与激光熔覆实验验证框架。基于文献来源的 HEA/MPEA 数据，构建硬度、强度、延性及相结构相关的六项独立预测任务，通过共享描述符体系及任务专用特征优化建立代理模型，并采用 SHAP 分析不同材料描述符对模型预测的贡献。
+
+\input{figures/fig1/fig1_framework}
+
+基于模型响应，以硬度收益（$T_1$）、强度阈值（$T_2$）、延性安全（$T_3$）及相兼容性（$T_4$）为目标进行 Pareto 非支配排序，结合适用域评价（$T_5$）、参考设计偏好及成分差异选取代表性合金。通过激光熔覆实验及组织和力学性能表征，分析不同合金配比下凝固组织与强塑性匹配之间的关系。
