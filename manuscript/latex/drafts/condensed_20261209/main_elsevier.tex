@@ -88,7 +88,7 @@
 \journal{Target journal placeholder}
 
 \usepackage{xr}
-\externaldocument[si-]{drafts/condensed_20261209/build/review_400dpi_layout_v5/HEA_v7_SI_400dpi_layout_v5}
+\externaldocument[si-]{drafts/condensed_20261209/build/review_400dpi_text_v2/HEA_v7_SI_400dpi_layout_v3_text_v2}
 \input{drafts/condensed_20261209/revision_20261215/R09_layout_v3/float_layout}
 \renewcommand{\Rgraphicmap}{drafts/condensed_20261209/assets_400dpi/graphics_map_layout_v5.tex}
 \input{drafts/condensed_20261209/revision_20261215/R09_integration/graphics400}
@@ -150,7 +150,7 @@
 
 %% Abstract
 \begin{abstract}
-激光熔覆多主元合金的成分设计需兼顾强化、延性及相兼容性，而各类性能数据的覆盖差异增加了协同筛选的难度。本文基于文献数据，建立面向 Fe--Co--Ni--Cr--Al--Ti 体系的六项独立预测任务，与初始特征配置相比，采用任务专用特征子集后，硬度回归的折外预测 \(R^2\) 由 0.787 提高至 0.811，四项力学性能分类的 PR-AUC 达到 0.852--0.943。以硬度收益、强度阈值、延性安全及相兼容性为目标，对 \(75{,}885\) 条候选成分记录进行 Pareto 非支配排序，结合适用域评价，从第一非支配前沿的 978 条记录中选取四组具有不同设计侧重的合金进行激光熔覆。四组实测硬度和总延伸率排序分别与对应筛选指标一致。其中，C 相较于 B 仅将名义成分中的 1 at.\% Fe 替换为 Co，显微硬度降低 14.82\%，抗拉强度提高 21.02\%，总延伸率提高 8.09 \%。强塑性平衡候选 Fe\(_{22}\)\hspace{0pt}Co\(_{21}\)\hspace{0pt}Ni\(_{32}\)\hspace{0pt}Cr\(_{16}\)\hspace{0pt}Al\(_4\)\hspace{0pt}Ti\(_5\) 在沉积态下获得 665.19~MPa 的屈服强度和 1040.35~MPa 的抗拉强度，同时保持 26.61\% 的总延伸率，其屈服后工程应力增量约为 B 的 4 倍。XRD 表征显示四组合金均呈现 FCC 型主要衍射特征。结合 SHAP 分析、SEM/EDS 表征及拉伸响应发现，实际 Ti 合金化水平与固溶强化程度及显微硬度密切相关，凝固亚结构与局部元素分异影响后续加工硬化能力，而组织的连续性及局部缺陷的分布进一步影响塑性变形的持续性和损伤容纳能力。
+针对激光熔覆 Fe--Co--Ni--Cr--Al--Ti 合金的强塑性协同设计，本文基于文献数据建立硬度、强度、延性及相风险相关的六项预测任务。经任务专用特征优化，硬度回归的折外预测 \(R^2\) 由 0.787 提高至 0.811，四项力学性能分类的 PR-AUC 达到 0.852--0.943。结合 Pareto 非支配排序及适用域评价，从 \(75{,}885\) 条候选成分记录中选取四组合金开展激光熔覆实验。四组实测硬度和总延伸率排序分别与对应筛选指标一致。其中，C 相较于 B 仅将名义成分中的 1 at.\% Fe 替换为 Co，显微硬度降低 14.82\%，抗拉强度提高 21.02\%，总延伸率由 0.60\% 增至 8.69\%。强塑性平衡候选 Fe\(_{22}\)\hspace{0pt}Co\(_{21}\)\hspace{0pt}Ni\(_{32}\)\hspace{0pt}Cr\(_{16}\)\hspace{0pt}Al\(_4\)\hspace{0pt}Ti\(_5\) 在沉积态下获得 665.19~MPa 的屈服强度、1040.35~MPa 的抗拉强度及 26.61\% 的总延伸率。四组合金均呈现 FCC 型主要衍射特征。结合 SHAP 分析及组织表征发现，实际 Ti 合金化水平与初始强化密切相关，凝固亚结构、局部元素分异及组织连续性进一步影响屈服后的持续承载与损伤容纳能力。
 \end{abstract}
 
 %%Graphical abstract
