@@ -22,8 +22,9 @@
 \journal{Supplementary Information}
 \usepackage{xr}
 
-\externaldocument[main-]{drafts/condensed_20261209/build/review_v3_20261214/HEA_v7_condensed_review_V3}
+\externaldocument[main-]{drafts/condensed_20261209/build/review_400dpi_20261215/HEA_v7_review_400dpi}
 
+\input{drafts/condensed_20261209/revision_20261215/R09_integration/graphics400}
 \begin{document}
 \onecolumn
 \begin{center}
@@ -162,6 +163,10 @@ R_m^{\mathrm{micro}}&=\frac{\sum_{\ell=1}^{L}\mathrm{TP}_{\ell,m}}{\sum_{\ell=1}
 
 相信息采用九类非互斥标签。在 Fig.~\ref{main-fig:model_benchmark} 的相风险模型比较中，评价标签矩阵的缺失值填为 0；原始记录中的未知状态与明确负例分别保留。分类诊断中的精确率、召回率及混淆矩阵按 0.5 判别阈值计算。最终模型及关键参数见正文 Table~\ref{main-tab:task_releases}。
 
+\subsection{Candidate model configurations}
+\label{subsec:si_candidate_models}
+连续硬度预测比较 Ridge、ElasticNet、random forest、ExtraTrees、HistGradientBoosting、K-nearest neighbors 和 support vector regression 七种模型。四个阈值型分类任务采用相同的候选模型池，包括 random forest、ExtraTrees、GradientBoosting、SVC、L2-regularized logistic regression、linear SVC、K-nearest neighbors 和 Gaussian naive Bayes。phase-risk 采用 one-vs-rest 多标签分类策略，分别比较以 ExtraTrees、random forest、K-nearest neighbors、logistic regression、linear SVC 和 Gaussian naive Bayes 为基础分类器的模型表现。最终入选模型及关键参数见正文 Table~\ref{main-tab:task_releases}。
+
 \subsection{Model-family sensitivity check}
 在初始模型比较基础上，以固定入选模型为 C0，引入具有较多树的 ExtraTrees 变体 C1 进行单种子（20260509）三折交叉验证对照。该检查比较模型族和树数量变化下的预测响应；最终冻结模型沿用正文所列的固定模型参数。结果见 Table~\ref{tab:si_sensitivity}，其中相风险任务采用宏平均 AP。
 
@@ -257,6 +262,14 @@ Fe+Co+Ni+Cr (at.\%) &$\geq82$&0.20\\
 \end{tabular}
 \end{table}
 
+\subsection{Pareto dominance and reference-profile scoring}
+\label{subsec:si_pareto_definition}
+对于任意两个候选 $a$ 和 $b$，若 $T_k(a)\geq T_k(b)$ 对所有 $k=1,\ldots,4$ 均成立，且至少一项目标满足 $T_k(a)>T_k(b)$，则候选 $a$ 支配候选 $b$。四项目标均采用得分越高越有利的评价方向。依次提取前三层非支配前沿，分别赋予 Pareto rank 0、1 和 2，其余候选统一标记为 rank 3。$T_5$ 在后续评分中提供模型适用域信息。
+
+正文式~\eqref{main-eq:vc_percentile_rank} 中，$x_i$ 为候选 $i$ 的某项预测响应，$N=75\,885$ 为候选库中的记录数，$\operatorname{rank}_{\mathrm{avg}}$ 表示对相同数值赋予平均秩的排序运算。正文式~\eqref{main-eq:vc_objective_scores} 中，$\widehat{HV}_i$ 为连续硬度预测值，$p_{\mathrm{HV},i}$、$p_{\mathrm{YS},i}$、$p_{\mathrm{UTS},i}$ 和 $p_{\mathrm{EL},i}$ 分别为对应性能阈值的预测概率，相风险惩罚为 $q_{\mathrm{phase},i}=0.45p_{\mathrm{B2},i}+0.35p_{\mathrm{Laves},i}+0.20p_{\sigma,i}$。
+
+五组参考权重方案见正文 Table~\ref{main-tab:vc_reference_profiles}。Balanced strong-tough 侧重各项性能和相兼容性的均衡表现；high-strength 提高硬度及强度指标的权重；ductility-safe 和 phase-safe 分别强调延性安全与相兼容性；boundary-exploration 提高适用域指标的权重。正文式~\eqref{main-eq:vc_profile_score} 中，$w_{p,k}$ 为参考权重方案 $p$ 对指标 $T_k$ 的权重，$P_i$ 为综合惩罚项。评分由加权响应、最小相对得分修正和综合惩罚构成。正文式~\eqref{main-eq:vc_penalty} 中，$C_i$ 为化学成分惩罚，$p_{\mathrm{AD},i}$ 为适用域惩罚，$I_{\mathrm{gate},i}$ 为竞争相风险预警指示量（预警时取1，否则取0），$m_i$ 为缺失评价指标的数量。
+
 \subsection{Weight perturbation and ranking stability}
 采用随机种子20260514初始化随机数生成器，依次对五组参考权重方案各进行200次权重扰动。对五项初始权重分别抽取 $u_k^{(b)}\sim U(0.8,1.2)$，再计算
 \begin{equation}
@@ -314,5 +327,94 @@ C_k^{*}=\operatorname{asinh}
 在绘图阶段，采用固定随机种子42生成微小高斯显示扰动，其标准差为对应显示坐标范围的0.25\%，以改善密集候选点的可视化效果。
 
 上述坐标变换用于 Fig.~\ref{main-fig:candidate_prioritization} 中候选成分的二维分布展示。四项目标平均响应、Pareto 层级及适用域支持分别叠加至同一坐标体系中，候选成分的原始预测响应和排序结果保持不变。
+
+\section{Supplementary mechanical-property calculations}
+\label{sec:si_mechanical_calculations}
+每组合金取10个有效维氏显微硬度压痕，以算术平均值、样本标准差和标准差与平均值之比（变异系数）描述测量结果，硬度记为 HV$_{0.2}$。每组合金进行一次正式室温拉伸测试，屈服强度、抗拉强度及总延伸率采用正式实验报告结果。
+
+屈服后工程应力增量及相对承载增幅分别为
+\begin{equation}
+\Delta\sigma_{\mathrm{post}}=\mathrm{UTS}-R_{\mathrm{p0.2}},\qquad
+\eta_{\mathrm{post}}=\frac{\Delta\sigma_{\mathrm{post}}}{R_{\mathrm{p0.2}}}\times100\%.
+\label{eq:si_post_yield}
+\end{equation}
+拉伸吸收功密度为
+\begin{equation}
+W_v=\int_0^{\varepsilon_f}\sigma_{\mathrm{eng}}(\varepsilon)\,\mathrm{d}\varepsilon,
+\label{eq:si_tensile_work}
+\end{equation}
+其中 $\sigma_{\mathrm{eng}}$ 为工程应力，$\varepsilon_f$ 为总延伸率对应的无量纲工程应变。将原始应变百分数转换为无量纲应变后采用梯形积分，积分终点按正式报告中的总延伸率确定，必要时在相邻采样点之间线性插值。峰值工程应变及各代表性应变位置的应力从原始曲线提取。
+
+\section{Supplementary SHAP analysis}
+\label{sec:si_shap}
+\subsection{SHAP calculation and visualization}
+采用 TreeSHAP 分析六项冻结代理模型中各输入特征对预测响应的贡献~\cite{Lee2022_MPEAPhaseInterpretability}。对于连续硬度回归任务，SHAP 值表示各描述符对硬度预测值的贡献；对于四项力学性能分类任务，采用对应正类预测输出的 SHAP 值进行分析。各任务的 SHAP 计算沿用最终模型的特征子集及缺失值填补方法。
+
+对于样本量不超过 1500 的任务，采用全部记录进行归因分析；相风险任务采用固定随机种子 42 抽取 1500 条记录。特征重要性通过平均绝对 SHAP 值计算：
+\begin{equation}
+I_{j,t}=\frac{1}{N_t}\sum_{i=1}^{N_t}|\phi_{ij,t}|,
+\label{eq:si_shap_importance}
+\end{equation}
+其中，$N_t$ 为任务 $t$ 参与 SHAP 分析的记录数，$\phi_{ij,t}$ 为描述符 $j$ 对第 $i$ 条记录模型输出的贡献。各任务的主要成分及物性描述符按其重要性进行排序。
+
+对于包含九个相标签的 phase-risk 任务，分别计算各标签对应正类输出的 SHAP 值，并对各标签的有符号 SHAP 值取平均，随后计算总体特征重要性：
+\begin{equation}
+\bar{\phi}_{ij}=\frac{1}{L}\sum_{\ell=1}^{L}\phi_{ij\ell},
+\qquad
+I_{j,\mathrm{phase}}=\frac{1}{N_{\mathrm{phase}}}\sum_{i=1}^{N_{\mathrm{phase}}}|\bar{\phi}_{ij}|,
+\label{eq:si_shap_phase}
+\end{equation}
+其中 $L=9$。各相标签的独立归因结果分别计算其平均绝对 SHAP 值：
+\begin{equation}
+I_{j,\ell}=\frac{1}{N_{\mathrm{phase}}}\sum_{i=1}^{N_{\mathrm{phase}}}|\phi_{ij\ell}|.
+\label{eq:si_shap_label}
+\end{equation}
+正文 Fig.~\ref{main-fig:shap_descriptor_attribution}(a) 采用任务内相对重要性展示六项任务的主要描述符，以各任务中平均绝对 SHAP 值最高的显示特征作为归一化基准：
+\begin{equation}
+I_{j,t}^{*}=\frac{I_{j,t}}{\max_k I_{k,t}},
+\label{eq:si_shap_relative}
+\end{equation}
+其中 $k$ 为该任务纳入重要性展示的描述符。
+
+Supplementary Fig.~\ref{fig:si_shap_complete} 汇集六项任务的完整 SHAP 分析，包括各任务的前十位显示特征、蜂群分布及四组代表性描述符的依赖关系。依赖图以描述符取值为横坐标，以对应 SHAP 值为纵坐标，通过等频分箱中位数及分段三次 Hermite 保形插值（PCHIP）描述贡献随描述符取值的变化趋势。拟合过程首先选取描述符第 1 至第 99 百分位数之间的数据，并划分为 20 个等频区间，根据各区间内描述符及 SHAP 值的中位数进行插值。
+
+正文 Fig.~\ref{main-fig:shap_descriptor_attribution}(b, c) 将代表性依赖趋势转换为有符号 SHAP 色带，以蓝色和棕橙色分别表示负向和正向贡献，灰色区域对应趋势拟合范围之外。完整特征重要性、依赖图描述符及逐相标签归因结果见 Supplementary Data S11--S13。
+
+\input{drafts/condensed_20261209/revision_20261215/R09_integration/fig7_supplementary_original}
+
+\subsection{Hardness-related descriptors}
+连续硬度回归的主要描述符涉及相稳定倾向、弹性性质及原子尺寸差异。如 Supplementary Fig.~\ref{fig:si_shap_complete}(a) 所示，FCC stabilizer sum、BCC/B2 stabilizer sum 和剪切模量离散度位居图示特征的前三位，平均绝对 SHAP 值分别为 21.36、17.22 和 14.49~HV，随后为 VEC、原子半径均值及离散度等描述符。依赖图显示，原子半径均值及金属半径均值在中间取值区间具有较高贡献，金属半径离散度的贡献在低值至中间区间逐渐增强，剪切模量离散度则呈现先增强后减弱的变化。
+
+与连续硬度回归相比，Supplementary Fig.~\ref{fig:si_shap_complete}(b) 中的 HV-high 更加关注原子尺寸分布。原子半径均值、金属半径均值及金属半径离散度的平均绝对 SHAP 值分别为 0.0285、0.0282 和 0.0269。两项平均半径描述符在中间取值区间呈现较高的正向贡献，金属半径离散度的贡献总体随取值增加而增强，剪切模量离散度则表现出非单调变化。
+
+尺寸失配及弹性性质差异能够改变位错与局部溶质环境之间的相互作用，使滑移过程中需要克服的能量障碍呈现空间起伏~\cite{YinCurtin2019_FCCMisfit}。不同失配效应之间的组合还会影响合金的强化响应~\cite{Liang2026_SizeStiffnessMisfit}。两项硬度任务共同体现了原子尺寸及弹性差异的重要性，其中连续硬度回归对相稳定相关描述符具有较高敏感性，高硬度分类则更加关注与较大局部变形阻力相关的尺寸分布特征。
+
+\subsection{Strength-related descriptors}
+Supplementary Fig.~\ref{fig:si_shap_complete}(c, d) 分别展示了 UTS-high 和 YS-high 的完整 SHAP 分析结果。原子半径离散度在两项任务的图示特征中均位居首位，平均绝对 SHAP 值分别为 0.0274 和 0.0294。
+
+UTS-high 中，价电子均值和剪切模量离散度分别位居第二和第三，平均绝对 SHAP 值为 0.0251 和 0.0199，Fe+Co+Ni 总量及 Al+Ti 含量也进入重要特征序列。从依赖关系来看，电负性离散度的贡献总体随取值增加而增强，原子半径均值及剪切模量离散度呈现区间变化，熔点离散度则表现出峰形响应。
+
+相比之下，YS-high 更加关注原子尺寸及弹性性质差异，原子半径均值、熔点离散度和剪切模量离散度分别位居第二至第四。原子半径离散度的正向贡献随取值增加而增强后趋缓，平均原子半径及熔点离散度呈现非单调变化。
+
+屈服强度主要反映宏观塑性变形开始时的阻力，抗拉强度还与屈服后的位错活动、应力增长及损伤发展有关~\cite{An2023_MultipleStrainHardening}。两项任务均对原子尺寸失配及弹性性质差异具有较高敏感性，但抗拉强度预测进一步表现出对电子结构和元素组合特征的依赖，反映出两项强度预测所涉及材料信息的差异。
+
+\subsection{Ductility-related descriptors}
+如 Supplementary Fig.~\ref{fig:si_shap_complete}(e) 所示，EL-good 的前三项图示描述符为原子半径离散度、熔点离散度和熔点范围，平均绝对 SHAP 值分别为 0.0252、0.0246 和 0.0234。此外，金属半径离散度及平均熔点也具有较高贡献。
+
+与 YS-high 中原子半径离散度的正向贡献随取值增加而增强不同，EL-good 中原子半径离散度的贡献总体下降，并在部分区间出现回升。熔点离散度由较低值向较高值变化时，其贡献总体由正转负，而金属半径离散度及电负性均值则表现出较为复杂的区间变化。
+
+原子半径离散度在两项任务中呈现不同的贡献趋势，熔点相关描述符在延性任务中则具有较高重要性，反映出强化与延性预测对尺寸及热物性信息的不同依赖。正文 3.3 节及实验机制讨论进一步结合实际组织和力学响应分析这些差异。
+
+\subsection{Phase-specific descriptors}
+Supplementary Fig.~\ref{fig:si_shap_complete}(f) 展示了 phase-risk 任务的总体 SHAP 分析结果。价电子均值、剪切模量均值及原子半径均值位居图示特征的前三位，平均绝对 SHAP 值分别为 0.00776、0.00735 和 0.00711，随后为电负性均值及 Fe+Co+Ni+Cr 总量。依赖关系显示，价电子均值和剪切模量均值的贡献在中间取值区域发生变化，原子半径均值及电负性均值则表现出非单调响应。
+
+逐相标签归因结果见 Supplementary Data S13。FCC 标签的主要描述符为价电子均值、VEC 及原子半径均值，其平均绝对 SHAP 值分别为 0.0496、0.0386 和 0.0317。价电子浓度及原子尺寸反映了组成元素的电子结构与几何匹配条件，与多主元合金中 FCC 和 BCC 固溶体的相对稳定性有关~\cite{Troparevsky2015_SinglePhaseCriteria}。
+
+B2 标签对 Ni$\times$Al、Al 含量及 Ni/(Al+Ti) 具有较高敏感性，其中 Ni$\times$Al 的平均绝对 SHAP 值达到 0.0253。Laves 标签的主要描述符集中于内聚能范围、最大值及平均值，其平均绝对 SHAP 值分别为 0.0308、0.0211 和 0.0182；$\sigma$ 标签则主要关注 Fe 含量及平均剪切模量。
+
+不同相标签在元素组合、电子结构及热力学相关描述符上的归因差异表明，相结构预测涉及多种材料信息。上述结果为在成分筛选过程中分别考虑 B2、Laves 和 $\sigma$ 的预测风险提供了模型归因依据。
+
+\bibliographystyle{elsarticle-num}
+\bibliography{bib/references}
 
 \end{document}

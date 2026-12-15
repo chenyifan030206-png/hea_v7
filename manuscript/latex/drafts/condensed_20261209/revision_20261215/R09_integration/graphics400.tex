@@ -1,0 +1,39 @@
+% Measurement pass uses the real graphicx box with image drawing disabled.
+\makeatletter
+\let\Roriginalgraphics\includegraphics
+\newsavebox{\Rgraphicbox}
+\def\Rgraphicname{}
+\newcommand\Rgraphicmeasure[2]{%
+  \begingroup
+  \Gin@drafttrue
+  \sbox\Rgraphicbox{\Roriginalgraphics[#1]{#2}}%
+  \typeout{R09IMAGE|\Rgraphicname|\number\wd\Rgraphicbox|\number\ht\Rgraphicbox|\number\dp\Rgraphicbox}%
+  \usebox\Rgraphicbox
+  \endgroup
+}
+\let\Rginsetfile\Gin@setfile
+\def\Gin@setfile#1#2#3{%
+  \ifdefined\Rmeasure\typeout{R09FILE|\Rgraphicname|#3}\fi
+  \Rginsetfile{#1}{#2}{#3}%
+}
+\newcommand\Rfileexists[3]{%
+  \ifdefined\Rmeasure\IfFileExists{#1}{#2}{#3}%
+  \else\ifcsname R09@#1\endcsname#2\else#3\fi\fi
+}
+\RenewDocumentCommand\includegraphics{O{} m}{%
+  \edef\Rgraphicname{#2}%
+  \ifdefined\Rmeasure
+    \Rgraphicmeasure{#1}{#2}%
+  \else
+    \ifcsname R09@\Rgraphicname\endcsname
+      \csname R09@\Rgraphicname\endcsname
+    \else
+      \PackageError{R09}{No 400 DPI graphics mapping for \Rgraphicname}{Run the R09 build preparation.}%
+    \fi
+  \fi
+}
+\ifdefined\Rmeasure\else
+  \InputIfFileExists{drafts/condensed_20261209/assets_400dpi/graphics_map.tex}{}{%
+    \PackageError{R09}{Missing graphics map}{Run the R09 build preparation.}}%
+\fi
+\makeatother

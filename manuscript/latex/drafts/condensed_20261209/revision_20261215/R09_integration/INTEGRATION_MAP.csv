@@ -1,0 +1,8 @@
+stage,source_commit,change,verification
+R01,ab23f76b7c3cb1ce0222afa01245522f671d06c9,Approved abstract only,Frontmatter unchanged; 8.09 percent wording retained
+R02+R03,ab23f76b7c3cb1ce0222afa01245522f671d06c9,One Methods heading plus framework plus five subsections,Fig1 once; six equations; SI three migrations inserted once
+R04,ab23f76b7c3cb1ce0222afa01245522f671d06c9,Approved wrappers for local 800-DPI Fig6 and Fig7 plus original SI Fig7,Main 6/7 on pp9/10; complete legacy group separately on SI p9
+R05,fd9513cd4b1c8e2caa810dd14b3bee15d0f6ad1f,Evidence source only,No alternate mechanism text adopted
+R06,ab23f76b7c3cb1ce0222afa01245522f671d06c9,Approved 3.5 as contained in R07,Exact equality before image path redirection only
+R07,050b7baab0bd62b624eec6a6cdf5443d97e6c2a0,Full Results plus SI SHAP once,49 main and 5 SI and 54 distinct keys; no formal BibTeX edits
+R08+R09,dbe0d2de569372314154963e43c5b3a2b4df69d7,Independent graphics and iterative compile,15/15 image objects at 400 x 400 ppi; audit and local PDFs
