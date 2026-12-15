@@ -491,6 +491,8 @@ Future prompts to CC must include the exact handoff path, the target section, an
 
 ## 14. Recent action log
 
+- 2026-12-15: Built Layout V3 on Draft PR #76, strictly in the independent condensed draft. Main 19 pages, companion SI 10 pages, 13 main figures verified at 400 × 400 PPI with all V2 derivatives reused. The formerly empty p13 column is populated; Fig. 6/7 remain top-aligned figure pages and p10 has residual column space. Original images, scientific text, formal sources, bibliography, frozen results and earlier PDFs unchanged. Audit: `manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v3/`.
+
 - 2026-12-15: Completed the second 400 DPI review layout pass in the independent condensed draft only. Rebalanced figure/table float anchors and section boundaries; final main PDF 20 pages, Fig. 1–13 mean delay 2.46 → 0.77 pages and all 13 at 400 × 400 PPI. Approved text, SI, v1 review PDF, formal manuscript, original images, bibliography, experiment and frozen ML artifacts preserved. Audit: `manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v2/`.
 
 - 2026-12-15: Integrated R01–R07 into the independent condensed review copy only, using the pinned R09 instructions and preserving approved Section 3.5. Built the R08/R09 400 DPI review pair: main 19 pages / 49 references; SI 10 pages / 5 references; 15/15 placed images measured at 400 × 400 PPI. Formal sources, original images, BibTeX, raw data and frozen artifacts were not modified. PDFs and the reproducible package with B/C images remain local. See `manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_integration/PDF_QA.md` for checks and pending author decisions.

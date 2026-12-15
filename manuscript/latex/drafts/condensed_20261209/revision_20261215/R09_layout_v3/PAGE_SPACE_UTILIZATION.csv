@@ -1,0 +1,40 @@
+version,page,figures,image_top,image_bottom,caption_bottom,page_number_y,float_only,reason,top_extra,left_text_start,left_text_end,left_unused_pt,left_longest_gap_pt,right_text_start,right_text_end,right_unused_pt,right_longest_gap_pt,matched_v2_figure_page,top_extra_delta_pt
+V2,1,,,,,,False,frontmatter/title/abstract,,89.72,762.44,150.63,47.86,89.72,755.24,147.49,64.5,,
+V2,2,,,,,770.57,False,column text / floats / natural section or page break,,82.62,762.6,29.45,18.46,82.62,764.17,88.34,14.48,,
+V2,3,1,81.22,443.02,471.89,770.57,False,column text / floats / natural section or page break,0.22,482.07,755.9,67.37,17.42,482.07,755.9,66.95,17.0,3,0.0
+V2,4,2,81.22,298.0,353.99,770.57,False,column text / floats / natural section or page break,0.22,368.04,763.85,76.84,14.05,82.62,758.41,57.91,14.48,4,0.0
+V2,5,3,81.22,406.81,453.33,770.57,False,column text / floats / natural section or page break,0.22,464.79,751.56,107.6,20.45,464.79,758.07,75.06,20.92,5,0.0
+V2,6,4,136.76,666.77,703.83,770.57,True,dedicated full-width float,55.76,,,125.09,59.17,,,134.56,68.63,6,0.0
+V2,7,5,333.32,463.66,519.65,770.57,False,column text / floats / natural section or page break,252.32,82.62,757.94,56.99,14.48,82.62,379.51,385.11,383.49,7,0.0
+V2,8,6,81.22,484.32,521.38,770.57,False,column text / floats / natural section or page break,0.22,536.56,762.6,25.96,15.18,536.04,761.19,36.31,24.12,8,0.0
+V2,9,7,140.15,663.38,700.45,770.57,True,dedicated full-width float,59.15,,,131.87,62.55,,,131.87,62.55,9,0.0
+V2,10,8,81.22,226.85,246.07,770.57,False,column text / floats / natural section or page break,0.22,245.23,758.3,48.67,14.65,245.23,420.04,374.57,342.96,10,0.0
+V2,11,9,212.58,553.79,581.39,770.57,False,column text / floats / natural section or page break,131.58,81.42,762.08,73.18,15.18,81.42,761.42,93.17,34.75,11,0.0
+V2,12,10,81.22,584.03,621.09,770.57,False,column text / floats / natural section or page break,0.22,635.74,753.83,34.2,14.65,635.74,753.83,43.67,24.12,12,0.0
+V2,13,,,,,770.57,False,column text / floats / natural section or page break,,82.62,726.21,38.41,36.79,,,682,682,,
+V2,14,11,150.33,653.2,690.31,770.57,True,dedicated full-width float,69.33,,,152.18,72.69,,,152.18,72.69,14,0.0
+V2,15,12,81.22,584.02,621.13,770.57,False,column text / floats / natural section or page break,0.22,635.74,753.82,34.16,14.61,635.74,753.82,34.16,14.61,15,0.0
+V2,16,,,,,770.57,False,column text / floats / natural section or page break,,82.62,762.08,2.55,1.62,82.62,463.2,301.43,299.8,,
+V2,17,13,150.37,653.16,690.27,770.57,True,dedicated full-width float,69.37,,,152.27,72.73,,,152.27,72.73,17,0.0
+V2,18,,,,,770.57,False,column text / floats / natural section or page break,,83.15,762.88,45.83,18.28,83.15,750.65,101.66,12.35,,
+V2,19,,,,,770.57,False,column text / floats / natural section or page break,,83.15,762.6,76.03,9.19,83.15,762.88,91.13,8.89,,
+V2,20,,,,,770.57,False,column text / floats / natural section or page break,,83.15,760.11,101.88,9.68,83.15,683.18,159.44,79.82,,
+V3,1,,,,,,False,frontmatter/title/abstract,,89.72,762.44,150.63,47.86,89.72,755.24,147.49,64.5,,
+V3,2,,,,,770.57,False,column text / floats / natural section or page break,,82.62,762.6,29.45,18.46,82.62,764.17,88.34,14.48,,
+V3,3,1,81.22,443.02,471.89,770.57,False,column text / floats / natural section or page break,0.22,482.07,753.9,67.37,15.43,482.07,753.9,66.95,15.28,3,0.0
+V3,4,2,81.22,298.0,353.99,770.57,False,column text / floats / natural section or page break,0.22,366.5,763.85,76.84,13.73,82.62,758.41,57.91,14.48,4,0.0
+V3,5,3,81.22,406.81,453.33,770.57,False,column text / floats / natural section or page break,0.22,464.79,749.57,107.6,20.45,464.79,756.08,75.06,20.92,5,0.0
+V3,6,4,81.22,611.23,648.29,770.57,False,column text / floats / natural section or page break,0.22,660.95,755.13,30.91,12.66,660.95,754.6,40.91,22.12,6,-55.54
+V3,7,5,141.04,271.38,327.37,770.57,False,column text / floats / natural section or page break,60.04,82.62,755.42,57.52,14.48,82.62,681.38,102.17,81.62,7,-192.28
+V3,8,6,81.22,484.32,521.38,770.57,True,dedicated full-width float,0.22,,,252.0,241.62,,,261.46,251.08,8,0.0
+V3,9,7,81.22,604.45,641.51,770.57,True,dedicated full-width float,0.22,,,131.87,121.49,,,131.87,121.49,9,-58.93
+V3,10,8,81.22,226.85,246.07,770.57,False,column text / floats / natural section or page break,0.22,245.23,313.43,477.59,449.57,245.23,754.56,38.06,19.23,10,0.0
+V3,11,9,212.58,553.79,581.39,770.57,False,column text / floats / natural section or page break,131.58,81.42,762.6,88.71,14.42,81.42,759.43,93.17,34.75,11,0.0
+V3,12,10,81.22,584.03,621.09,770.57,False,column text / floats / natural section or page break,0.22,633.75,751.84,34.2,12.66,633.75,751.84,43.67,22.12,12,0.0
+V3,13,11,81.22,584.09,621.2,770.57,False,column text / floats / natural section or page break,0.22,633.82,751.38,34.62,12.61,633.82,751.9,34.09,12.61,14,-69.11
+V3,14,,,,,770.57,False,column text / floats / natural section or page break,,82.62,762.6,2.02,1.62,82.62,762.6,2.02,1.62,,
+V3,15,12,81.22,584.02,621.13,770.57,False,column text / floats / natural section or page break,0.22,633.74,751.83,34.16,12.61,633.74,751.83,34.16,12.61,15,0.0
+V3,16,13,81.22,584.01,621.11,770.57,False,column text / floats / natural section or page break,0.22,633.73,751.82,34.18,12.61,633.73,762.08,50.65,18.38,17,-69.15
+V3,17,,,,,770.57,False,column text / floats / natural section or page break,,82.62,762.6,45.83,18.36,83.15,762.88,77.47,8.36,,
+V3,18,,,,,770.57,False,column text / floats / natural section or page break,,83.15,762.6,76.03,9.19,83.15,762.88,91.13,8.89,,
+V3,19,,,,,770.57,False,column text / floats / natural section or page break,,83.15,762.88,91.14,8.89,83.15,595.51,227.74,167.49,,

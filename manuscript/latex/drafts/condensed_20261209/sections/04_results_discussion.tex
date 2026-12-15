@@ -4,7 +4,7 @@
 \subsection{Dataset coverage and characteristics}
 \label{subsec:data_task_role}
 
-\input{drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig4}
+\input{drafts/condensed_20261209/revision_20261215/R09_layout_v3/fig4}
 
 Fig.~\ref{fig:data_task_role} 从成分覆盖、力学性能分布及相标签组成三个方面展示六项预测任务的数据特征。
 
@@ -31,12 +31,10 @@ Fig.~\ref{fig:surrogate_oof_diagnostics}(b1, b2) 中，HV-high 的 ROC 曲线最
 
 Fig.~\ref{fig:surrogate_oof_diagnostics}(c) 中，相风险模型的 micro PR-AUC 和 micro ROC-AUC 分别达到 0.932 和 0.975，但不同相标签的识别能力存在明显差异。SS、FCC 和 BCC 的 PR-AUC 均超过 0.960，而 B2、Laves 和 $\sigma$ 分别为 0.666、0.578 和 0.269。相标签占比与 PR-AUC 的分布关系显示，低频相总体具有较低的识别能力，但样本占比较高的 B2 相，其预测表现仍低于常见固溶体相关标签。因此，除模型的总体预测性能外，还需结合不同竞争相的预测响应及识别能力评价候选成分的相兼容性。
 
-\FloatBarrier
-
 \subsection{SHAP analysis}
 \label{subsec:shap_descriptor_attribution}
 
-\input{drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig7}
+\input{drafts/condensed_20261209/revision_20261215/R09_layout_v3/fig7}
 
 为分析不同预测任务对材料物性的依赖关系，采用 SHAP 评价各描述符对模型输出的贡献~\cite{Lundberg2017_SHAP}。特征重要性以平均绝对 SHAP 值表示，Fig.~\ref{fig:shap_descriptor_attribution}(a) 进一步采用任务内归一化的相对重要性比较六项任务的主要描述符。具体的 SHAP 计算方法、各任务的完整归因结果及依赖关系分析见 Supplementary Information~\ref{si-sec:si_shap}（Supplementary Fig.~\ref{si-fig:si_shap_complete}）。
 
@@ -54,17 +52,7 @@ Fig.~\ref{fig:shap_descriptor_attribution}(c) 显示，剪切模量离散度对�
 \subsection{Pareto fronts and candidate selection}
 \label{subsec:candidate_prioritization}
 
-\input{drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig8}
-
-基于各预测任务的材料物性响应，进一步比较不同性能目标在候选成分空间中的组合关系。多目标合金设计需要同时考虑性能收益及材料设计约束~\cite{Khatamsaz2023_ConstrainedMOBO}。为展示候选成分的空间分布，Fig.~\ref{fig:candidate_prioritization} 将 75,885 条名义成分记录经过中心化对数比变换、标准化及主成分分析映射至 C\(_{1}\)*–C\(_{2}\)* 二维坐标~\cite{Greenacre2021_CompositionalData}，并分别叠加四目标平均筛选响应、Pareto 层级及适用域支持。具体坐标变换及显示参数见 Supplementary Information S3。
-
-Fig.~\ref{fig:candidate_prioritization}(a) 以 T\(_{1}\)–T\(_{4}\) 的算术平均值 S\(_{1-4}\) 表征候选成分的整体筛选响应。高响应候选沿多个成分区域连续分布，其中 B 和 C 的 S\(_{1-4}\) 分别为 0.779 和 0.761，A 和 D 分别为 0.682 和 0.658。B、C 的较高平均得分主要来自硬度及强度响应，D 更侧重延性，而 A 的硬度及强度得分介于 B/C 与 D 之间，同时保持较高的延性及相兼容性得分，体现出不同的性能目标组合。
-
-如 Fig.~\ref{fig:candidate_prioritization}(b) 所示，经四目标非支配排序后，75,885 条候选中分别有 978、1217 和 1401 条位于 Pareto 第 0、1 和 2 层，其余 72,289 条统一归入第3层及以后候选集合。前三层候选沿多个成分区域展开，反映了不同目标组合在受限成分空间中形成的非支配优势~\cite{Moitzi2024_TradeoffAlloys}。A–D 均位于第一非支配前沿。尽管 A 和 D 的平均响应低于 B、C，但 A 在保持与 B、C 相同相兼容性得分的同时具有较高的延性得分，D 则具有四组中最高的 T\(_{3}\)。由此，非支配排序保留了平均响应不同、但分别具有性能优势的候选成分。
-
-Fig.~\ref{fig:candidate_prioritization}(c) 进一步显示，适用域支持在候选空间中具有明显的区域分化。全部候选中，近域、域外和极端域外记录分别为 12,927、50,388 和 12,570 条，其中近域候选占 17.0\%；第一非支配前沿中的近域记录仅有 124 条，占 12.7\%。材料数据的分布迁移会影响模型在新成分区域中的泛化能力~\cite{Li2023_MaterialsDistributionShift}，因此，结合适用域状态考察不同非支配候选的实际响应具有重要意义。四组实验候选中，B、C 均属于近域，T\(_{5}\) 为 0.750；A、D 位于域外，T\(_{5}\) 为 0.350，分别覆盖了不同的模型适用范围。
-
-结合非支配排序、参考权重方案评分及权重扰动结果，对候选成分进行综合排序，具体评分及排序方法见 Supplementary Information S3。B 的代表性候选综合排名为第 1 名，因此选为主候选；在其成分邻域内，将 1 at.\% Fe 替换为 Co、其余元素名义含量保持不变的 C 选为局部成分扰动候选，其综合排名为第 7 名。进一步考虑各项性能目标及成分差异，从延性优先方向选取 D，从较低竞争相风险方向选取 A。A 在保持与 B、C 相同 T\(_{4}\) 得分的同时，具有较高的 T\(_{3}\)，其硬度及强度得分又高于 D，因而用于验证兼顾相兼容性的强塑性平衡方案。四组候选的名义成分、非支配层级、验证角色及 T\(_{1}\)–T\(_{5}\) 得分见相应候选成分表。
+\input{drafts/condensed_20261209/revision_20261215/R09_layout_v3/fig8}
 
 \begin{table*}[!t]
 \centering
@@ -85,6 +73,16 @@ D & Fe20Co16Ni34Cr24Al4Ti2 & 0 & Ductility-prioritized & OOD & 0.434 & 0.292 & 0
 \end{tabularx}
 \end{table*}
 
+基于各预测任务的材料物性响应，进一步比较不同性能目标在候选成分空间中的组合关系。多目标合金设计需要同时考虑性能收益及材料设计约束~\cite{Khatamsaz2023_ConstrainedMOBO}。为展示候选成分的空间分布，Fig.~\ref{fig:candidate_prioritization} 将 75,885 条名义成分记录经过中心化对数比变换、标准化及主成分分析映射至 C\(_{1}\)*–C\(_{2}\)* 二维坐标~\cite{Greenacre2021_CompositionalData}，并分别叠加四目标平均筛选响应、Pareto 层级及适用域支持。具体坐标变换及显示参数见 Supplementary Information S3。
+
+Fig.~\ref{fig:candidate_prioritization}(a) 以 T\(_{1}\)–T\(_{4}\) 的算术平均值 S\(_{1-4}\) 表征候选成分的整体筛选响应。高响应候选沿多个成分区域连续分布，其中 B 和 C 的 S\(_{1-4}\) 分别为 0.779 和 0.761，A 和 D 分别为 0.682 和 0.658。B、C 的较高平均得分主要来自硬度及强度响应，D 更侧重延性，而 A 的硬度及强度得分介于 B/C 与 D 之间，同时保持较高的延性及相兼容性得分，体现出不同的性能目标组合。
+
+如 Fig.~\ref{fig:candidate_prioritization}(b) 所示，经四目标非支配排序后，75,885 条候选中分别有 978、1217 和 1401 条位于 Pareto 第 0、1 和 2 层，其余 72,289 条统一归入第3层及以后候选集合。前三层候选沿多个成分区域展开，反映了不同目标组合在受限成分空间中形成的非支配优势~\cite{Moitzi2024_TradeoffAlloys}。A–D 均位于第一非支配前沿。尽管 A 和 D 的平均响应低于 B、C，但 A 在保持与 B、C 相同相兼容性得分的同时具有较高的延性得分，D 则具有四组中最高的 T\(_{3}\)。由此，非支配排序保留了平均响应不同、但分别具有性能优势的候选成分。
+
+Fig.~\ref{fig:candidate_prioritization}(c) 进一步显示，适用域支持在候选空间中具有明显的区域分化。全部候选中，近域、域外和极端域外记录分别为 12,927、50,388 和 12,570 条，其中近域候选占 17.0\%；第一非支配前沿中的近域记录仅有 124 条，占 12.7\%。材料数据的分布迁移会影响模型在新成分区域中的泛化能力~\cite{Li2023_MaterialsDistributionShift}，因此，结合适用域状态考察不同非支配候选的实际响应具有重要意义。四组实验候选中，B、C 均属于近域，T\(_{5}\) 为 0.750；A、D 位于域外，T\(_{5}\) 为 0.350，分别覆盖了不同的模型适用范围。
+
+结合非支配排序、参考权重方案评分及权重扰动结果，对候选成分进行综合排序，具体评分及排序方法见 Supplementary Information S3。B 的代表性候选综合排名为第 1 名，因此选为主候选；在其成分邻域内，将 1 at.\% Fe 替换为 Co、其余元素名义含量保持不变的 C 选为局部成分扰动候选，其综合排名为第 7 名。进一步考虑各项性能目标及成分差异，从延性优先方向选取 D，从较低竞争相风险方向选取 A。A 在保持与 B、C 相同 T\(_{4}\) 得分的同时，具有较高的 T\(_{3}\)，其硬度及强度得分又高于 D，因而用于验证兼顾相兼容性的强塑性平衡方案。四组候选的名义成分、非支配层级、验证角色及 T\(_{1}\)–T\(_{5}\) 得分见相应候选成分表。
+
 选取上述四组成分开展激光熔覆实验，通过不同性能设计方向的对照及近邻成分扰动，进一步考察合金配比、凝固组织与实际强塑性响应之间的关系。
 
 \FloatBarrier
@@ -98,30 +96,20 @@ D & Fe20Co16Ni34Cr24Al4Ti2 & 0 & Ductility-prioritized & OOD & 0.434 & 0.292 & 0
 
 如 Fig.~\ref{fig:validation_evidence_heatmap}(b, c) 所示，B、C、A 和 D 的显微硬度分别为 472.60 \(\pm\) 3.19、402.54 \(\pm\) 24.15、376.77 \(\pm\) 8.98 和 311.58 \(\pm\) 16.82 HV\(_{0.2}\)，与 T\(_{1}\) 的排序一致；总延伸率则依次为 D（42.83\%）、A（26.61\%）、C（8.69\%）和 B（0.60\%），同样与 T\(_{3}\) 的排序一致。相比之下，实测屈服强度和抗拉强度的排序与 T\(_{2}\) 存在差异。T\(_{2}\) 表征模型对强度阈值的支持程度，而实际抗拉强度还取决于材料在屈服后的持续承载能力。D、B、C 和 A 的屈服后工程应力增量分别为 333.63、94.77、318.59 和 375.16 MPa，其中 B 具有最高的硬度，但抗拉强度仅为 740.93 MPa；A 则同时获得四组最高的屈服强度（665.19 MPa）和抗拉强度（1040.35 MPa）。
 
-Fig.~\ref{fig:validation_evidence_heatmap}(d) 显示，四组合金均呈现 FCC 型 (111)、(200) 和 (220) 主要衍射特征，未出现能够独立识别的 BCC/B2 强衍射峰，与筛选过程中兼顾相兼容性的设计方向相符。在相近的主要晶体结构背景下，各组合金的硬度及拉伸响应仍存在显著差异。因此，进一步结合实际成分、凝固组织、元素分布及断口形貌，分析初始强化、屈服后应力增长及损伤容纳之间的关系。
-
-\FloatBarrier
-
-D 作为延性优先候选，具有四组中最低的 Ti 合金化水平，名义 Al+Ti 总量为 6 at.\%。在多主元 FCC 固溶体中，溶质原子引起的局部体积失配及其与位错弹性应力场的相互作用能够改变位错滑移的能量障碍~\cite{Varvenne2016_StrengtheningFCC}。在近 FCC 单相的低 Al/Ti 合金化沉积组织中，Ti 含量增加也表现出较为显著的固溶强化效应~\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}。D 的三个 EDS 测区中，Ti 含量保持在 1.90–2.05 at.\%，Al+Ti 总量为 5.61–5.98 at.\%，代表测区的原子尺寸错配参数为 3.62\%。其 Fe 含量较名义成分提高 2.32–2.96 个百分点，Ni 和 Co 含量有所降低，与 316L 基材参与熔池混合的成分变化方向相符。实际成分对应的 VEC 为 8.040–8.054，与 FCC 型主要衍射特征相吻合~\cite{Guo2011_VEC}。
-
-\begin{figure*}[!tp]
+\begin{figure*}[!t]
 \centering
 \includegraphics[width=\textwidth,height=0.74\textheight,keepaspectratio]{figures/sem/D/Dcombo.png}
 \caption{Microstructure, fracture morphology and elemental distribution of alloy D. (a, a1) Low- and high-magnification dendritic micrographs; (b, b1) necking and fracture morphology; (c) SEM image and EDS maps; (d) heatmap of within-channel robust deviations from median EDS signals along the normalized scan position.}
 \label{fig:alloy_d_microstructure_fracture_eds}
 \end{figure*}
 
+Fig.~\ref{fig:validation_evidence_heatmap}(d) 显示，四组合金均呈现 FCC 型 (111)、(200) 和 (220) 主要衍射特征，未出现能够独立识别的 BCC/B2 强衍射峰，与筛选过程中兼顾相兼容性的设计方向相符。在相近的主要晶体结构背景下，各组合金的硬度及拉伸响应仍存在显著差异。因此，进一步结合实际成分、凝固组织、元素分布及断口形貌，分析初始强化、屈服后应力增长及损伤容纳之间的关系。
+
+D 作为延性优先候选，具有四组中最低的 Ti 合金化水平，名义 Al+Ti 总量为 6 at.\%。在多主元 FCC 固溶体中，溶质原子引起的局部体积失配及其与位错弹性应力场的相互作用能够改变位错滑移的能量障碍~\cite{Varvenne2016_StrengtheningFCC}。在近 FCC 单相的低 Al/Ti 合金化沉积组织中，Ti 含量增加也表现出较为显著的固溶强化效应~\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}。D 的三个 EDS 测区中，Ti 含量保持在 1.90–2.05 at.\%，Al+Ti 总量为 5.61–5.98 at.\%，代表测区的原子尺寸错配参数为 3.62\%。其 Fe 含量较名义成分提高 2.32–2.96 个百分点，Ni 和 Co 含量有所降低，与 316L 基材参与熔池混合的成分变化方向相符。实际成分对应的 VEC 为 8.040–8.054，与 FCC 型主要衍射特征相吻合~\cite{Guo2011_VEC}。
+
 Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(a, a1) 显示，D 的中间层以定向延伸的柱状枝晶为主，宽阔、连续的枝晶主体之间分布着狭长而曲折的枝晶间轮廓。结合 Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(c) 中同视场的 SEM 与 EDS 面扫，Ni、Co 信号在枝晶主体内相对较高，Ti 信号则沿枝晶间轮廓明显增强。快速凝固过程中的界面推进与溶质输运共同影响局部元素分配，使初生枝晶与后续凝固区域形成不同的化学环境~\cite{Ren2023_RapidSolidification}。在名义 Ti 含量为 2.44 at.\% 的 CoCrFeNiTi\(_{0.1}\) 激光熔覆合金中，枝晶主体与枝晶间的 Ti 含量分别为 0.96 at.\% 和 15.78 at.\%~\cite{Wang2020_CoCrFeNiTiCladding}，说明较低的整体 Ti 合金化水平仍可与明显的枝晶间富集共存。Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(d) 中部分 Ti 信号增强位置伴随着 Fe、Cr 信号降低，进一步反映了 D 不同凝固区域之间的化学差异。
 
-D 较低的实际 Ti 合金化水平与其较低的显微硬度和屈服强度相对应，为塑性变形的启动提供了有利条件。随着变形进行，枝晶间的局部化学起伏能够改变位错跨越相邻凝固区域时的滑移阻力，为位错相互作用及储存提供条件~\cite{Liu2023_DED_PBF_Microstructure}。持续加工硬化有助于补偿拉伸过程中截面积减小造成的承载损失，延缓塑性失稳~\cite{MaWu2019_HeterogeneityStrengthDuctility}。D 的工程应力在约 10\%、20\% 和 30\% 应变处分别达到 543、648 和 708 MPa，直至约 35.34\% 的应变才达到抗拉峰值。连续枝晶主体与枝晶间局部化学障碍的空间配合，有利于在较大的变形范围内维持滑移活动及应力增长。
-
-D 达到抗拉峰值后仍发生明显的塑性变形，最终总延伸率达到 42.83\%，与 Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(b) 中明显的颈缩形貌相对应。高倍断口中广泛分布的细小韧窝及孔状凹陷之间的撕裂棱（Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(b1)），反映出局部损伤的发展伴随着周围金属的塑性流动。拉伸过程中，局部静水拉应力能够促进微孔扩展，相邻孔洞之间的金属韧带则通过塑性变形容纳应变，直至局部变形集中并发生聚合~\cite{RiceTracey1969_VoidGrowth,Pardoen2000_VoidCoalescence}。D 中连续枝晶主体所提供的变形空间与较低的初始滑移阻力相配合，使其在损伤发展过程中保持较大的塑性变形能力，拉伸吸收功密度达到 265.63 MJ/m\(^3\)，为四组最高。
-
-\FloatBarrier
-
-与 D 相比，综合排序最高的候选 B 具有更高的 Al/Ti 合金化水平。其代表 EDS 测区中 Ti 和 Al+Ti 含量分别达到 7.97 at.\% 和 12.05 at.\%，原子尺寸错配参数增至 5.14\%。较大的局部尺寸失配及较高的 Ti 合金化水平，为提高固溶体中的滑移阻力提供了成分条件。
-
-\begin{figure*}[!tp]
+\begin{figure*}[!t]
 \centering
 \Rfileexists{drafts/condensed_20261209/assets_400dpi/source/bcombo.png}{\includegraphics[width=\textwidth,height=0.74\textheight,keepaspectratio]{drafts/condensed_20261209/assets_400dpi/source/bcombo.png}}{%
   \PackageWarningNoLine{hea-v7}{Alloy B review image missing; author asset confirmation pending}}
@@ -129,13 +117,17 @@ D 达到抗拉峰值后仍发生明显的塑性变形，最终总延伸率达到
 \label{fig:alloy_b_microstructure_fracture_eds}
 \end{figure*}
 
+D 较低的实际 Ti 合金化水平与其较低的显微硬度和屈服强度相对应，为塑性变形的启动提供了有利条件。随着变形进行，枝晶间的局部化学起伏能够改变位错跨越相邻凝固区域时的滑移阻力，为位错相互作用及储存提供条件~\cite{Liu2023_DED_PBF_Microstructure}。持续加工硬化有助于补偿拉伸过程中截面积减小造成的承载损失，延缓塑性失稳~\cite{MaWu2019_HeterogeneityStrengthDuctility}。D 的工程应力在约 10\%、20\% 和 30\% 应变处分别达到 543、648 和 708 MPa，直至约 35.34\% 的应变才达到抗拉峰值。连续枝晶主体与枝晶间局部化学障碍的空间配合，有利于在较大的变形范围内维持滑移活动及应力增长。
+
+D 达到抗拉峰值后仍发生明显的塑性变形，最终总延伸率达到 42.83\%，与 Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(b) 中明显的颈缩形貌相对应。高倍断口中广泛分布的细小韧窝及孔状凹陷之间的撕裂棱（Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(b1)），反映出局部损伤的发展伴随着周围金属的塑性流动。拉伸过程中，局部静水拉应力能够促进微孔扩展，相邻孔洞之间的金属韧带则通过塑性变形容纳应变，直至局部变形集中并发生聚合~\cite{RiceTracey1969_VoidGrowth,Pardoen2000_VoidCoalescence}。D 中连续枝晶主体所提供的变形空间与较低的初始滑移阻力相配合，使其在损伤发展过程中保持较大的塑性变形能力，拉伸吸收功密度达到 265.63 MJ/m\(^3\)，为四组最高。
+
+与 D 相比，综合排序最高的候选 B 具有更高的 Al/Ti 合金化水平。其代表 EDS 测区中 Ti 和 Al+Ti 含量分别达到 7.97 at.\% 和 12.05 at.\%，原子尺寸错配参数增至 5.14\%。较大的局部尺寸失配及较高的 Ti 合金化水平，为提高固溶体中的滑移阻力提供了成分条件。
+
 Fig.~\ref{fig:alloy_b_microstructure_fracture_eds}(a, a1) 中，B 的凝固组织以密集排列的胞状枝晶为主，枝晶间轮廓沿不同方向延伸，并在多个枝晶交汇处相互连接。EDS 面扫显示，Ti 信号沿部分枝晶间轮廓增强，相邻枝晶主体的 Fe、Cr 信号则相对较高（Fig.~\ref{fig:alloy_b_microstructure_fracture_eds}(c)）。在线扫约 2.4–3.4 $\mu$m 的区间内，Ni、Co 信号同时增强，Fe、Cr 信号相对降低，其中约 2.7–3.2 $\mu$m 的区间还呈现较强的 Ti 信号（Fig.~\ref{fig:alloy_b_microstructure_fracture_eds}(d)）。凝固区域之间的溶质分异能够在原子尺度以上形成具有不同滑移阻力的局部化学环境~\cite{Liu2023_DED_PBF_Microstructure}。相较于 D 中沿定向枝晶延伸的枝晶间区域，B 中多方向分布的局部化学障碍增加了相邻组织之间的变形协调需求。
 
 B 的显微硬度较 D 提高约 51.7\%，屈服强度也由 384.23 MPa 提高至 646.16 MPa。然而，其工程应力在约 0.598\% 应变处便达到峰值，屈服后工程应力增量仅为 D 的 28.4\%。B 的屈服强度较 D 增加了 261.93 MPa，后续承载增量却减少了 238.86 MPa，使抗拉强度最终仅提高 23.07 MPa。由此可见，较高的初始变形阻力提高了硬度及屈服强度，但有限的塑性变形范围使其难以继续积累屈服后的强化收益。
 
 这一差异与 B 的断口形貌相对应。Fig.~\ref{fig:alloy_b_microstructure_fracture_eds}(b) 中相对平坦的断面与 D 的明显颈缩形成对照，高倍断口中的局部撕裂棱主要分布于不规则及近圆形空腔周围（Fig.~\ref{fig:alloy_b_microstructure_fracture_eds}(b1)）。缺陷的几何形态、连通性及其相对于载荷方向的排列能够影响局部应力分布和损伤发展~\cite{Choo2021_LPBF316LFracture}。结合 B 中胞状枝晶周围的局部化学障碍，空腔邻域组织的塑性变形及载荷重新分配需要克服较大的局部阻力，其有限的塑性变形与损伤容纳能力最终表现为仅 0.60\% 的总延伸率和 2.73 MJ/m\(^3\) 的拉伸吸收功密度。
-
-\FloatBarrier
 
 C 在 B 的名义成分基础上仅将 1 at.\% Fe 替换为 Co，Fe/Co 原子比由 1.316 降至 1.200，而 Al+Ti 总量仍为 10 at.\%。两组合金的名义原子半径离散度分别为 6.082 和 6.085 pm，剪切模量离散度分别为 21.909 和 21.921 GPa，整体物性描述符变化较小。C 的三个局部 EDS 总谱经六种金属元素原子分数归一化后，Ti 含量分别为 5.09、5.81 和 3.73 at.\%，均低于 B 的代表测区。这些局部定量结果与 B/C 的名义成分差异共同表明，近邻成分的实际性能响应还需结合沉积后的局部化学环境及凝固组织进行分析。
 
@@ -158,18 +150,16 @@ C 较低的初始变形阻力与部分连续枝晶主体相配合，为塑性滑
 
 然而，C 的工程应力在约 8.50\% 应变处便达到峰值。Fig.~\ref{fig:alloy_c_microstructure_fracture_eds}(a, a1) 中的局部组织不连续性增加了相邻区域之间的变形协调需求，损伤邻域的局部应力状态也会影响微孔扩展及剩余组织的承载能力~\cite{RiceTracey1969_VoidGrowth,Choo2021_LPBF316LFracture}。与 B 相对平坦的断面相比，C 的断口呈现明显的台阶状起伏，相邻断裂区域之间分布着较为连续的撕裂棱及细小韧窝（Fig.~\ref{fig:alloy_c_microstructure_fracture_eds}(b, b1)），反映出更加充分的局部塑性变形。其总延伸率提高至 8.69\%，拉伸吸收功密度达到 68.90 MJ/m\(^3\)，约为 B 的 25.2 倍，但持续承载及损伤容纳能力仍明显低于 D。
 
-B 与 C 的硬度及延伸率变化分别与 T\(_{1}\) 由 0.844 降至 0.712、T\(_{3}\) 由 0.349 提高至 0.396 的筛选结果一致。两者的对照进一步说明，在较高合金化水平下，改善强塑性匹配还需要协调局部滑移障碍与连续塑性变形空间，使初始强化能够与屈服后的持续承载相配合。
-
-\FloatBarrier
-
-兼顾强化与延性的候选 A 具有介于 D 和 B 之间的实际 Ti 合金化水平。三个 EDS 测区的 Ti 及 Al+Ti 含量分别为 3.82–4.52 at.\% 和 7.49–7.56 at.\%，代表测区的原子尺寸错配参数为 4.19\%，VEC 为 8.019–8.099。其实际 Ti 合金化水平及尺寸错配为提高初始滑移阻力提供了成分基础，但与 B 相比，A 较低的显微硬度却对应更高的屈服强度，表明还需考虑凝固组织中的其他滑移约束。
-
-\begin{figure*}[!tp]
+\begin{figure*}[!t]
 \centering
 \includegraphics[width=\textwidth,height=0.74\textheight,keepaspectratio]{figures/sem/A/Acombo.png}
 \caption{Microstructure, fracture morphology and elemental distribution of alloy A. (a, a1) Low- and high-magnification SEM micrographs; (b, b1) low- and high-magnification fractographs; (c) SEM image and EDS maps; (d) heatmap of within-channel robust deviations from median EDS signals within the first approximately 6.96 $\mu$m of the line scan.}
 \label{fig:alloy_a_microstructure_fracture_eds}
 \end{figure*}
+
+B 与 C 的硬度及延伸率变化分别与 T\(_{1}\) 由 0.844 降至 0.712、T\(_{3}\) 由 0.349 提高至 0.396 的筛选结果一致。两者的对照进一步说明，在较高合金化水平下，改善强塑性匹配还需要协调局部滑移障碍与连续塑性变形空间，使初始强化能够与屈服后的持续承载相配合。
+
+兼顾强化与延性的候选 A 具有介于 D 和 B 之间的实际 Ti 合金化水平。三个 EDS 测区的 Ti 及 Al+Ti 含量分别为 3.82–4.52 at.\% 和 7.49–7.56 at.\%，代表测区的原子尺寸错配参数为 4.19\%，VEC 为 8.019–8.099。其实际 Ti 合金化水平及尺寸错配为提高初始滑移阻力提供了成分基础，但与 B 相比，A 较低的显微硬度却对应更高的屈服强度，表明还需考虑凝固组织中的其他滑移约束。
 
 Fig.~\ref{fig:alloy_a_microstructure_fracture_eds}(a) 显示，A 的中间层具有柱状枝晶与胞状枝晶共存的凝固形貌。高倍图中，连续枝晶主体内部可见细密的定向条纹，局部呈现细小胞状亚结构，相邻枝晶主体之间则形成曲折的枝晶间轮廓（Fig.~\ref{fig:alloy_a_microstructure_fracture_eds}(a1)）。EDS 面扫显示，Ti 信号沿枝晶间轮廓呈条带状增强，部分位置伴随 Al 信号增强，而相邻枝晶主体的 Fe、Cr 信号相对较高（Fig.~\ref{fig:alloy_a_microstructure_fracture_eds}(c)）。这种空间分布与同类 Fe–Co–Ni–Cr–Al–Ti 激光熔覆体系中 Ni、Ti、Al 与 Fe、Cr 的区域分配特征具有相似性~\cite{Yu2024_FeCoCrNiAlTiLaserCladding}。Fig.~\ref{fig:alloy_a_microstructure_fracture_eds}(d) 进一步显示，部分 Ti 信号增强区段伴随着 Fe、Cr 信号降低。
 
