@@ -1,0 +1,20 @@
+Dear Editor,
+
+Please consider our manuscript, “Machine learning-assisted multi-objective composition design of laser-clad Fe–Co–Ni–Cr–Al–Ti alloys for strength–ductility synergy,” for publication as a Regular paper in Materials Science and Engineering: A.
+
+Increasing hardness does not necessarily improve the tensile load-bearing capacity of laser-clad alloys. We address this problem by combining six property-specific prediction tasks with multi-objective composition screening. Four alloys with distinct design priorities were selected from 75,885 candidate records and fabricated by laser cladding.
+
+The measured hardness and total elongation rankings followed the corresponding screening scores, whereas the strength rankings differed. Two neighboring nominal compositions, differing by a 1 at.% Fe-to-Co substitution, showed contrasting mechanical responses: ultimate tensile strength increased from 740.93 to 896.69 MPa and total elongation from 0.60% to 8.69%, despite a decrease in hardness. The alloy selected for strength–ductility balance achieved 1040.35 MPa in ultimate tensile strength and 26.61% total elongation in the as-deposited condition.
+
+We interpret these differences using solidification morphology, local elemental partitioning and fracture observations, with particular attention to the capacity to sustain deformation after yielding. This link between composition selection, laser processing, microstructure and mechanical behavior is the principal reason for submitting the work to Materials Science and Engineering: A.
+
+[Before submission: confirm originality, exclusive submission and approval by all authors; replace this line with the corresponding statement.]
+
+Thank you for considering the manuscript.
+
+Sincerely,
+
+Xiaojin Miao
+School of Mechanical Engineering, Jiangnan University
+Wuxi, Jiangsu, PR China
+Corresponding author (subject to final author confirmation)
