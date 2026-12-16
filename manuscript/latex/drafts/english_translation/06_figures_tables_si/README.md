@@ -1,7 +1,7 @@
 # Figures/Tables/SI — 英文译稿暂存
 
-状态：NOT_STARTED。尚未翻译、尚未审核。
+状态：NOT_STARTED。尚未翻译。
 
-参考源：`Author-approved active wrappers; resolve at source lock`；参考 commit：`39d7e0d5639596a597c328e692441282575266b4`。具体范围待锁定。 正式翻译必须先确认作者批准的原文。
+锁定来源：`manuscript/latex/drafts/condensed_20261209/supplementary_information.tex`；commit：`39d7e0d5639596a597c328e692441282575266b4`；blob：`7af6abd55216ca82f7d5d81644d37b06c7f58292`。图表另须按锁定主文及实际活动 wrapper 逐一确认。
 
-后续保存 draft_en.tex（审阅稿）、approved_en.tex（作者批准稿）、source_trace.md、review.md；如分小节，使用对应小节编号。不得覆盖活动中文主稿。
+保留 draft_en.tex、approved_en.tex、source_trace.md、review.md 的分离管理；不覆盖中文主稿。
