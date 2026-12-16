@@ -1,0 +1,21 @@
+# HEA_v7 英文翻译工作区
+
+建立日期：2026-12-16。状态：SKILL_UPLOADED / SOURCE_LOCK_PENDING / NO_TRANSLATED_SECTIONS。
+
+## 权限与来源
+- 工作分支：translation/hea-v7-english-20261216；参考中文稿：codex/condensed-r01-r09-400dpi-20261215 @ 39d7e0d5639596a597c328e692441282575266b4。这是初始化的参考快照，不代表作者已确认最终翻译源。首次正式翻译前核对作者批准的中文稿、准确 commit、活动文件及图表版本；不要自动换用 master。
+- Skill：`.agents/skills/hea-v7-english-translation/SKILL.md`。原始 v1.0 包的 12 个文件按 Git blob SHA 原样保存（见 skill_manifest.tsv）；README 中“未对 GitHub 写入”是原包创建时的历史说明。统计脚本仅供复核，不在本阶段重新计算材料数据。
+- 旧 AGENTS、handoff 和历史规划中可能存在早期 VC、纳米析出与不同章节框架等叙述。实际锁定稿、作者当前确认和真实证据优先；旧材料保留作来源记录，不以此改变当前 A–D 正文。未经批准不得修改原有治理文件、中文 tex、图表、数据或代码。
+
+## 单章节协作流程
+1. 作者指定一节；ChatGPT 从已锁定 commit 读取该节完整原文与相关引用、图表、前后文，执行 Skill 和逐段科学核对，交付完整译文及必要待核项，不擅改科学结论。
+2. 先交作者审阅。可将未批准译稿保存为相应目录的 draft_en.tex（或分小节命名），并附 source_trace.md、review.md；状态 DRAFT_REVIEW。不要把草稿当定稿。
+3. 作者批准后才保存 approved_en.tex（或分小节批准文件），记录批准依据、版本、源文件 commit/blob SHA、翻译 commit、术语变化、引用/标签检查，更新 translation_status.csv。每次只提交本节及相关审查文件。原有已批准文件不得未经授权改写。
+4. 术语主表只在作者确认后更新，涉及 T1–T5 等既有英文图件的冲突记录为待核差异，不自动改图。翻译顺序建议 1→2→3→4→5，摘要和关键词最后统一核对；可按作者要求调整。
+5. 全部正文、题名摘要、图表/SI 均批准后，才交 Codex 统一编排英文 LaTeX；不得自动生成未批准内容、重译锁定段落、修改原始数据、运行新计算或直接覆盖主稿。先核对最新源稿与译稿对应关系，在独立整合分支保留 labels、citation keys、图表路径、公式与数据，并完成构建及 PDF 排版检查。提交独立 Draft PR 与审计记录，未经作者批准不合并。
+
+## 文件约定
+- 每节目录 README.md 是任务登记，不是译文。允许按小节分批存放。
+- translation_status.csv 是审阅台账；REFERENCE_ONLY / NOT_STARTED 不表示已批准。
+- source_trace.md 记录原文段落范围、源 commit/blob、相关引用与图表；review.md 记录译文核对、待核证据与作者意见。
+- 需要同步主稿时严格遵循仓库保护边界和最终作者授权。本分支只做翻译暂存与文档管理。
