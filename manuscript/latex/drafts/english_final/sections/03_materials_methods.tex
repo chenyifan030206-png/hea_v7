@@ -13,7 +13,7 @@ Based on the model outputs, Pareto non-dominated sorting was performed with four
 \subsection{Data collection and task definition}
 \label{subsec:data_task_definition}
 
-Task-specific datasets were compiled from published studies on HEAs and MPEAs. Given the differences in alloy composition, processing conditions, test conditions and phase labeling among studies~\cite{Zhao2025_HEAMachineLearningReview}, all compositions were expressed in atomic fractions. The collected data included hardness, yield strength, ultimate tensile strength, elongation and phase constitution. The original literature sources were retained along with the corresponding processing and test conditions.
+Task-specific datasets were compiled from published studies on HEAs and MPEAs. Given the differences in alloy composition, processing states, test conditions and phase labeling among studies~\cite{Zhao2025_HEAMachineLearningReview}, all compositions were expressed in atomic fractions. The collected data included hardness, yield strength, ultimate tensile strength, elongation and phase constitution. The original literature sources were retained along with the corresponding processing states and test conditions.
 
 Six independent tasks were defined according to their prediction targets. HV regression predicts continuous hardness values, whereas HV-high, YS-high, UTS-high and EL-good use binary labels based on the corresponding property thresholds. The phase-risk task adopts multilabel classification with nine non-mutually exclusive phase labels. Table~\ref{tab:task_releases} lists the dataset sizes, label definitions and model configurations for each task. The treatment of phase labels is described in Supplementary Information S2.
 
@@ -44,7 +44,7 @@ phase-risk & 4,957 & Nine phase labels & 148 & ovr-RF classifier & \(n=100\), ba
 
 Elemental contents alone are insufficient to describe lattice distortion, phase formation tendencies and differences in processing conditions in MPEAs. A shared descriptor pool was constructed using elemental physical properties, thermodynamic data and phase stability information~\cite{Dunn2020_Matbench,Qi2022_HEAIntermetallicML}. Features related to processing and test conditions were also included~\cite{Liu2025_LaserCladPhaseML}.
 
-As shown in Fig.~\ref{fig:descriptor_feature}, the descriptor pool covers five categories: composition, physical properties, thermodynamics, mechanism-related proxies, and processing and test conditions. Physical descriptors use weighted statistics of elemental properties to capture differences in atomic size, electronic structure and elastic properties. Mechanism-related proxy descriptors were constructed to describe the relationship between Al/Ti alloying and phase selection. Supplementary Information S1 provides the descriptor definitions, calculation methods and details of feature activation.
+As shown in Fig.~\ref{fig:descriptor_feature}, the descriptor pool covers five categories: composition, physical properties, thermodynamics, mechanism-related proxies, and processing and test conditions. Physical descriptors use weighted statistics of elemental properties to capture differences in atomic size, electronic structure and elastic properties. Mechanism-related proxy descriptors were constructed to describe the relationship between Al/Ti alloying and phase selection. Supplementary Information S1 provides the descriptor definitions, calculation methods and which descriptors were enabled for use in the models.
 
 Given the differences in dataset size and label type across the six tasks, feature optimization was performed separately for each task using the shared descriptor pool~\cite{Zhang2020_PhaseDescriptorSelection}. In Fig.~\ref{fig:descriptor_feature}, O1 assembles task-specific feature tables. O2 and O3 remove correlated features using the Spearman rank correlation coefficient, according to the following criterion:
 
@@ -75,7 +75,7 @@ Seven models were compared for continuous hardness prediction: Ridge, ElasticNet
 
 Based on the results in Fig.~\ref{fig:model_benchmark}, ExtraTrees was selected for HV regression and random forest for the four mechanical property classification tasks. The phase-risk task adopted one-vs-rest random forest (ovr-RF)~\cite{Breiman2001_RandomForests,Geurts2006_ExtraTrees}. The selected model configurations are listed in Table~\ref{tab:task_releases}. Supplementary Information S2 presents the model-family sensitivity check and its results.
 
-Missing values were filled by median imputation in all frozen models, without additional feature standardization. Three-fold K-fold cross-validation was used for HV regression, while the four binary classification tasks used three-fold stratified cross-validation. The probability outputs of the classifiers were retained for subsequent assessment of mechanical property thresholds and phase compatibility.
+Missing values were filled by median imputation in all frozen models, without additional feature standardization. HV regression used three-fold cross-validation with a standard K-fold splitter. The four binary classification tasks used stratified three-fold cross-validation. The probability outputs of the classifiers were retained for subsequent assessment of mechanical property thresholds and phase compatibility.
 
 During model comparison, the primary metric was calculated separately for each random seed. The mean and standard deviation were then used for model selection. For the final out-of-fold evaluation, predictions for each sample were first averaged across the two seeds, followed by calculation of the mechanical property prediction metrics and overall micro-averaged PR-AUC for phase-risk.
 
@@ -86,7 +86,7 @@ The elemental content ranges for the Fe--Co--Ni--Cr--Al--Ti system were set by c
 
 A total of 75,884 six-component compositions satisfying these constraints were generated at intervals of 1~at.\%. The addition of an equiatomic Fe\(_{25}\)Co\(_{25}\)Ni\(_{25}\)Cr\(_{25}\) reference composition brought the candidate pool to 75,885 unique composition records. A narrower composition window containing 30,271 six-component compositions was also defined to examine the composition ranges of the experimental candidates. All four validation compositions were selected from the full candidate pool. Alloy D lies outside the narrower window and was retained as the ductility-prioritized candidate. The composition constraints are given in Supplementary Information S3.
 
-Using the feature construction methods described above, predictions were obtained from the frozen models under zero-dilution conditions. These included continuous hardness predictions, probabilities of meeting the thresholds for hardness, yield strength, ultimate tensile strength and elongation, as well as the multilabel phase-risk penalty. All responses were normalized using empirical percentile ranks:
+Using the feature construction methods described above, predictions were obtained from the frozen models under zero-dilution conditions. These included continuous hardness predictions, probabilities of meeting the thresholds for hardness, yield strength, ultimate tensile strength and elongation, as well as the phase-risk penalty derived from the multilabel predictions. All responses were normalized using empirical percentile ranks:
 
 \begin{equation}
 \label{eq:vc_percentile_rank}
@@ -105,7 +105,7 @@ T_{4,i} &= 1-R(q_{\mathrm{phase},i}).
 \end{aligned}
 \end{equation}
 
-\(T_1\) combines the continuous hardness prediction with the probability of high hardness, while \(T_2\) combines the probabilities of meeting the yield strength and ultimate tensile strength thresholds. \(T_3\) reflects the predicted tendency to meet the elongation threshold. \(T_4\) assesses phase compatibility based on the predicted risks of B2, Laves and \(\sigma\) phases, with respective weights of 0.45, 0.35 and 0.20 in the phase-risk penalty. \(T_5\) describes the degree of applicability domain support. Its category mapping and evaluation method are given in Supplementary Information S3.
+\(T_1\) combines the continuous hardness prediction with the probability of high hardness. \(T_2\) combines the probabilities of meeting the yield strength and ultimate tensile strength thresholds. \(T_3\) reflects the predicted tendency to meet the elongation threshold. \(T_4\) assesses phase compatibility based on the predicted risks of B2, Laves and \(\sigma\) phases, with respective weights of 0.45, 0.35 and 0.20 in the phase-risk penalty. \(T_5\) describes the degree of applicability domain support. Its category mapping and evaluation method are given in Supplementary Information S3.
 
 \begin{table*}[!tp]
 \centering
@@ -124,7 +124,7 @@ Boundary-exploration & 0.26 & 0.20 & 0.18 & 0.16 & 0.20 \\
 \end{tabular*}
 \end{table*}
 
-Pareto non-dominated sorting was performed on all candidate compositions using \(T_1\)--\(T_4\) as objectives. The first three non-dominated fronts were assigned ranks 0, 1 and 2, respectively, while all remaining candidates were assigned rank 3. Five reference profiles were then defined to compare candidate responses under different property preferences and levels of applicability domain support. The corresponding weights are listed in Table~\ref{tab:vc_reference_profiles}.
+Pareto non-dominated sorting was performed on all candidate compositions using \(T_1\)--\(T_4\) as objectives. The first three non-dominated fronts were assigned ranks 0, 1 and 2, respectively. All remaining candidates were assigned rank 3. Five reference profiles were then defined to compare candidate responses under different property preferences and levels of applicability domain support. The corresponding weights are listed in Table~\ref{tab:vc_reference_profiles}.
 
 The overall score of candidate \(i\) under reference profile \(p\) is defined as
 
@@ -141,7 +141,7 @@ where \(w\) is the weight assigned to each screening score and \(P\) is the comb
 P_i=0.12C_i+p_{\mathrm{AD},i}+0.10I_{\mathrm{gate},i}+0.05m_i,
 \end{equation}
 
-The combined penalty accounts for composition constraints, applicability domain support, competing-phase risk alerts and missing indicators. Candidates were ranked by their overall scores under each reference profile, yielding 379,425 candidate--profile records from the 75,885 original candidates.
+The combined penalty comprises penalties for chemical composition, applicability domain status, competing-phase risk alerts and missing indicators. Candidates were ranked by their overall scores under each reference profile, yielding 379,425 candidate--profile records from the 75,885 original candidates.
 
 To assess ranking stability, 200 random weight perturbations were performed for each reference profile. The frequency with which each candidate appeared in the top 20, 50 and 100 was recorded. The median rank, interquartile range and consensus score were also calculated. Four alloys (A--D) were selected for different validation roles based on their Pareto ranks, rankings under the reference profiles, consensus scores and compositional differences. Details of the penalties, applicability domain mapping, weight perturbation and overall ranking are provided in Supplementary Information S3.
 
