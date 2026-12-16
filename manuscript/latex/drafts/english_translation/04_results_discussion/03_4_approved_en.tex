@@ -1,0 +1,35 @@
+\subsection{Pareto fronts and candidate selection}
+\label{subsec:candidate_prioritization}
+
+\input{drafts/condensed_20261209/revision_20261215/R09_layout_v3/fig8}
+
+Following the analysis of how each prediction task responds to material properties, the combinations of different property objectives were examined across the candidate composition space. Multi-objective alloy design requires consideration of both property improvements and material design constraints~\cite{Khatamsaz2023_ConstrainedMOBO}. To visualize the distribution of candidate compositions, the 75,885 nominal composition records were mapped onto the two-dimensional C\(_1\)*--C\(_2\)* coordinates in Fig.~\ref{fig:candidate_prioritization} using centered log-ratio transformation, standardization and principal component analysis~\cite{Greenacre2021_CompositionalData}. The mean screening scores of the four objectives, Pareto ranks and applicability domain support are displayed separately on these coordinates. Details of the coordinate transformation and visualization parameters are provided in Supplementary Information S3.
+
+Fig.~\ref{fig:candidate_prioritization}(a) uses the arithmetic mean of \(T_1\)--\(T_4\), denoted by \(S_{1-4}\), to represent the overall screening response of each candidate. Candidates with high scores form continuous distributions across several composition regions. The \(S_{1-4}\) values of B and C are 0.779 and 0.761, respectively, compared with 0.682 for A and 0.658 for D. The higher mean scores of B and C mainly come from their hardness and strength scores, whereas D favors ductility. The hardness and strength scores of A lie between those of B/C and D, while its ductility and phase-compatibility scores remain relatively high. These candidates therefore represent different combinations of property objectives.
+
+As shown in Fig.~\ref{fig:candidate_prioritization}(b), Pareto non-dominated sorting based on the four objectives assigns 978, 1217 and 1401 of the 75,885 candidates to ranks 0, 1 and 2, respectively. The remaining 72,289 candidates belong to rank 3 or subsequent fronts and are grouped together. Candidates on the first three fronts extend across several composition regions, reflecting the non-dominated combinations of different objectives within the constrained composition space~\cite{Moitzi2024_TradeoffAlloys}. Alloys A--D lie on the first Pareto front. Although A and D have lower mean scores than B and C, alloy A retains the same phase-compatibility score as B and C while offering a higher ductility score. Alloy D has the highest \(T_3\) among the four candidates. Pareto non-dominated sorting thus retains candidates with different property advantages despite differences in their mean scores.
+
+Fig.~\ref{fig:candidate_prioritization}(c) shows clear regional differences in applicability domain support across the candidate space. The candidate pool contains 12,927 near-domain, 50,388 out-of-domain and 12,570 extreme out-of-domain records. Near-domain candidates account for 17.0\% of the entire pool, but only 124 records (12.7\%) on the first Pareto front. Distribution shifts in materials data can affect model generalization to new composition regions~\cite{Li2023_MaterialsDistributionShift}. It is therefore important to consider the applicability domain status when examining the actual responses of different non-dominated candidates. Among the four experimental candidates, B and C are classified as near-domain with a \(T_5\) score of 0.750, whereas A and D are out-of-domain with a score of 0.350. The four candidates thus cover different levels of model applicability.
+
+\begin{table*}[!t]
+\centering
+\caption{Nominal compositions, Pareto ranks, validation roles, applicability-domain status and evidence scores of the four core validation candidates.}
+\label{tab:validation_compositions}
+\small
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}p{0.24\textwidth} c *{5}{r}@{}}
+\toprule
+Alloy & \shortstack[l]{Nominal composition\\(at.\%)} & \shortstack{Pareto\\rank} & Validation role & Domain & \(T_1\) & \(T_2\) & \(T_3\) & \(T_4\) & \(T_5\) \\
+\midrule
+A & Fe22Co21Ni32Cr16Al4Ti5 & 0 & Strength--ductility balance & OOD & 0.541 & 0.457 & 0.751 & 0.979 & 0.350 \\
+B & Fe25Co19Ni23Cr23Al4Ti6 & 0 & Primary & ND & 0.844 & 0.945 & 0.349 & 0.979 & 0.750 \\
+C & Fe24Co20Ni23Cr23Al4Ti6 & 0 & Local composition perturbation & ND & 0.712 & 0.956 & 0.396 & 0.979 & 0.750 \\
+D & Fe20Co16Ni34Cr24Al4Ti2 & 0 & Ductility-prioritized & OOD & 0.434 & 0.292 & 0.971 & 0.933 & 0.350 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+The overall candidate ranking was obtained by considering the Pareto ranks, reference profile scores and weight perturbation results. Details of the scoring and ranking methods are provided in Supplementary Information S3. Alloy B ranked first in the overall ranking of representative candidates and was therefore selected as the primary candidate. Within its composition neighborhood, alloy C was selected for local composition perturbation by replacing 1~at.\% Fe with Co while keeping the nominal contents of the other elements unchanged. Alloy C ranked seventh overall. Further consideration of the property objectives and compositional differences led to the selection of D for ductility and A for lower competing-phase risk. Alloy A has the same \(T_4\) score as B and C but a higher \(T_3\) score. Its hardness and strength scores are also higher than those of D, making it suitable for validating a strength--ductility balance that also accounts for phase compatibility. Table~\ref{tab:validation_compositions} lists the nominal compositions, Pareto ranks, validation roles and \(T_1\)--\(T_5\) scores of the four candidates.
+
+The four compositions were selected for laser cladding experiments. Comparisons between different design priorities, together with the local composition perturbation, were used to further examine the relationships among alloy composition, solidification microstructure and actual strength--ductility behavior.
