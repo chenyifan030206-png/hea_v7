@@ -1,0 +1,5 @@
+- Six property-specific prediction tasks guide multi-objective composition screening.
+- Pareto sorting and domain assessment guide selection from 75,885 candidate records.
+- Measured hardness and total elongation rankings agree with screening scores.
+- A nominal 1 at.% Fe-to-Co substitution accompanies contrasting tensile behavior.
+- Alloy A achieves 1040.35 MPa tensile strength and 26.61% total elongation.
