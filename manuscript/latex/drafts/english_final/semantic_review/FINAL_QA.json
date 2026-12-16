@@ -1,0 +1,219 @@
+{
+  "static": {
+    "sections/01_introduction.tex": {
+      "display_block_parity": true,
+      "citation_multiset_parity": true,
+      "numeric_only_cn": {
+        "2": 2,
+        "7": 1,
+        "1": 1,
+        "4": 1,
+        "5": 1
+      },
+      "numeric_only_en": {
+        "0.2": 1
+      },
+      "subsections": 0
+    },
+    "sections/03_materials_methods.tex": {
+      "display_block_parity": true,
+      "citation_multiset_parity": true,
+      "numeric_only_cn": {
+        "3": 1,
+        "10": 1
+      },
+      "numeric_only_en": {},
+      "subsections": 6
+    },
+    "sections/04_results_discussion.tex": {
+      "display_block_parity": true,
+      "citation_multiset_parity": true,
+      "numeric_only_cn": {
+        "1": 1,
+        "5": 1,
+        "7": 1
+      },
+      "numeric_only_en": {},
+      "subsections": 5
+    },
+    "sections/05_conclusions.tex": {
+      "display_block_parity": true,
+      "citation_multiset_parity": true,
+      "numeric_only_cn": {},
+      "numeric_only_en": {},
+      "subsections": 0
+    },
+    "supplementary_information.tex": {
+      "display_block_parity": true,
+      "citation_multiset_parity": true,
+      "numeric_only_cn": {
+        "20261209": 1,
+        "400": 2,
+        "75": 1,
+        "884": 1,
+        "30": 1,
+        "271": 1
+      },
+      "numeric_only_en": {
+        "75884": 1,
+        "30271": 1
+      },
+      "subsections": 18
+    },
+    "frozen_records": {
+      "candidate_rows": 75885,
+      "first_front": 978,
+      "mechanical_crosswalk": "four authorized samples, no new processing",
+      "sources": [
+        "Data_S5",
+        "Data_S8",
+        "Data_S9",
+        "Data_S14",
+        "Data_S15",
+        "exp/tensile_authoritative_20261124/TENSILE_RESULTS.csv"
+      ]
+    }
+  },
+  "build": {
+    "HEA_v7_english": {
+      "pages": 22,
+      "bytes": 32492998,
+      "sha256": "135947333b7e6b0c8c50cdba9e73a08d5a1708f5adb81b5c7bdaaab67a57acd8",
+      "references": 49,
+      "figure_table_positions": [
+        [
+          "fig:framework",
+          "1",
+          "3"
+        ],
+        [
+          "tab:task_releases",
+          "1",
+          "4"
+        ],
+        [
+          "fig:descriptor_feature",
+          "2",
+          "4"
+        ],
+        [
+          "fig:model_benchmark",
+          "3",
+          "5"
+        ],
+        [
+          "tab:vc_reference_profiles",
+          "2",
+          "6"
+        ],
+        [
+          "fig:data_task_role",
+          "4",
+          "8"
+        ],
+        [
+          "fig:feature_optimization_gain",
+          "5",
+          "9"
+        ],
+        [
+          "fig:surrogate_oof_diagnostics",
+          "6",
+          "10"
+        ],
+        [
+          "fig:shap_descriptor_attribution",
+          "7",
+          "11"
+        ],
+        [
+          "fig:candidate_prioritization",
+          "8",
+          "12"
+        ],
+        [
+          "tab:validation_compositions",
+          "3",
+          "12"
+        ],
+        [
+          "fig:validation_evidence_heatmap",
+          "9",
+          "13"
+        ],
+        [
+          "fig:alloy_d_microstructure_fracture_eds",
+          "10",
+          "14"
+        ],
+        [
+          "fig:alloy_b_microstructure_fracture_eds",
+          "11",
+          "15"
+        ],
+        [
+          "fig:alloy_c_microstructure_fracture_eds",
+          "12",
+          "17"
+        ],
+        [
+          "fig:alloy_a_microstructure_fracture_eds",
+          "13",
+          "18"
+        ]
+      ],
+      "overfull": [],
+      "underfull": 25
+    },
+    "HEA_v7_english_SI": {
+      "pages": 11,
+      "bytes": 3416283,
+      "sha256": "ac88e7f769a3913e24eee8b9b4b0e6093708f89bc8961fda60c89f8718cd0242",
+      "references": 5,
+      "figure_table_positions": [
+        [
+          "tab:si_element",
+          "S1",
+          "S1"
+        ],
+        [
+          "tab:si_proxies",
+          "S2",
+          "S2"
+        ],
+        [
+          "fig:si_spearman",
+          "S1",
+          "S4"
+        ],
+        [
+          "tab:si_sensitivity",
+          "S3",
+          "S5"
+        ],
+        [
+          "tab:si_windows",
+          "S4",
+          "S5"
+        ],
+        [
+          "tab:si_ad",
+          "S5",
+          "S6"
+        ],
+        [
+          "tab:si_chem",
+          "S6",
+          "S6"
+        ],
+        [
+          "fig:si_shap_complete",
+          "S2",
+          "S10"
+        ]
+      ],
+      "overfull": [],
+      "underfull": 0
+    }
+  }
+}

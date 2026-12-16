@@ -1,0 +1,12 @@
+# Open author decisions
+
+No proposed change below has been applied to the approved text, tables or graphics.
+
+| Audit | Open question / recommended action |
+|---|---|
+| R01, R03 | Locked SI explicitly describes development-set feature selection and three-fold OOF diagnostics (not external or nested validation). The historical split summary does not by itself establish grouped independence for every released task. Confirm split manifests and training-versus-evaluation unknown treatment; manuscript only states evaluation masking in the phase model comparison. Data S9 stores the micro pooled result, separate from label AP; do not fold the historical macro discrepancy into the English text. |
+| R02, R04–R05 | Absolute measurement targets differ from rank agreement. Data S5 and S15 plus formal tensile release confirm one test per alloy, B/C nominal perturbation and score/measurement differences. Decide whether to supply gauge-length and speed provenance, or clarify morphology labels. Do not infer independent Co causality, phase identification from EDS, or verified dislocation mechanisms. |
+| R06, R08 | Methods/S3 preserve zero-dilution model responses versus scenario-aggregated T5, four Pareto objectives and separate ordinary/perturbation formulas. Table 3 A/B/C T4 all round to 0.979; decide whether to clarify the lower-risk wording and disclose the aggregation inputs. |
+| R07, R09–R10 | Confirm main Fig. 7 wording distinguishes mean valence electron count and VEC as in S5; approve any needed expansions for plotted/table abbreviations (e.g. LinSVC, SVR) without changing model names; clarify Al/Ti ratio versus total alloying level as appropriate. Preserve original profile identifiers, including Balanced strong-tough. |
+| R11 | Fig. 13 has a repeated (d) marker. Consider the earlier hypotheses for labels: Pore → pore-like cavity (Figs. 10/13), Particle pull-out pit → nearly circular cavity or remove unsupported TG (Fig. 11), Unmelted particle → particle-like feature and Microcracks → crack-like features (Fig. 12). The old Fig. 1 labels differ from the preferred English T1–T5 terms; align only with approval. Confirm 6.96 µm caption approximation. No panel or scale edited. |
+| R12 | Choose target journal and approve separate Highlights/graphical abstract if needed. The retained Introduction candidate is not yet a line-approved document. Its added HV0.2 qualifier for Wang's 554 HV result requires author confirmation. No journal-specific manuscript declarations invented. |

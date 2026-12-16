@@ -1,0 +1,39 @@
+{
+  "patch_sha256": "640959b7ee0c35c42628bef9392ae0ae5ddc8acbccb49ea96f6cab71bc7ee9be",
+  "before": {
+    "while": 44,
+    "whereas": 20,
+    "further": 19,
+    "significantly": 0,
+    "significant": 0,
+    "remarkably": 0,
+    "dramatically": 0,
+    "markedly": 0,
+    "substantially": 0,
+    "approximately": 25,
+    "deformation compatibility": 1,
+    "damage accommodation": 7,
+    "dislocation storage": 3,
+    "elemental partitioning": 8,
+    "solidification substructure": 3,
+    "applicability domain": 19
+  },
+  "after": {
+    "while": 14,
+    "whereas": 20,
+    "further": 16,
+    "significantly": 0,
+    "significant": 0,
+    "remarkably": 0,
+    "dramatically": 0,
+    "markedly": 0,
+    "substantially": 0,
+    "approximately": 24,
+    "deformation compatibility": 2,
+    "damage accommodation": 7,
+    "dislocation storage": 3,
+    "elemental partitioning": 8,
+    "solidification substructure": 3,
+    "applicability domain": 19
+  }
+}

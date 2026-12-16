@@ -491,6 +491,10 @@ Future prompts to CC must include the exact handoff path, the target section, an
 
 ## 14. Recent action log
 
+- 2026-12-16: Applied 73 unique author-supplied English semantic/style edits to the independent English review copy; separated five conditional scientific/caption items. Compiled 22/11 pages, retained 49/5 citations and 15 images at 400 × 400 PPI. Chinese source, historical approvals, images, models and experimental records unchanged. Audit: `manuscript/latex/drafts/english_final/semantic_review/`.
+
+- 2026-12-16: Assembled the English main/SI in the independent `english_final/` directory from PR #77 at 749f3e32 and Chinese basis 39d7e0d5, using the latest author-task abstract. Compiled 22 main and 11 SI pages; 49/5 references and all 15 images at 400 × 400 PPI. Formulas, data, Chinese source and research assets preserved. Status: ENGLISH_BUILD_READY_WITH_REVIEW_ITEMS. Trace, checks and open decisions: `manuscript/latex/drafts/english_final/`.
+
 - 2026-12-15: Applied the pinned author-approved Abstract V2 and exact D EDS patch to the independent 400 DPI review at 4c310b28. Both matches verified; main 19 pages, SI 10 pages, 49 main references and unchanged figure/table placements and 400 DPI assets. Formal sources, original figures, data and frozen assets preserved. Audit: `manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_text_v2/`.
 
 - 2026-12-15: Updated the independent 400 DPI review to Layout V5 using the author-specified main Fig. 7, with existing text continuing below it in the right column on p9. Figure caption and SI figure unchanged; original files and V4 PDF preserved. Audit: `manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v5/`.
