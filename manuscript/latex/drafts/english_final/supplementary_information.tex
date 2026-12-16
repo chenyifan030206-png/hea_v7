@@ -1,0 +1,421 @@
+% !TEX program = xelatex
+% Compile from manuscript/latex, keeping output in the isolated draft build directory.
+\documentclass[final,5p,times]{elsarticle}
+\usepackage{graphicx,amsmath,amssymb,booktabs,array,tabularx,longtable}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[UTF8]{ctex}
+\else
+  \usepackage{xeCJK}
+  \IfFontExistsTF{SimSun}{\setCJKmainfont{SimSun}}{\setCJKmainfont{FandolSong-Regular}}
+\fi
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thepage}{S\arabic{page}}
+\captionsetup[figure]{name=Fig.,labelsep=period}
+\captionsetup[table]{name=Table,labelsep=period}
+\journal{Supplementary Information}
+\usepackage{xr}
+
+\externaldocument[main-]{drafts/english_final/build/HEA_v7_english}
+
+\def\Rgraphicmap{drafts/english_final/assets/map-si.tex}
+\input{drafts/condensed_20261209/revision_20261215/R09_integration/graphics400}
+\begin{document}
+\onecolumn
+\begin{center}
+{\Large\bfseries Supplementary Information\par}
+\vspace{0.5em}
+{\large Machine learning-assisted multi-objective composition design of laser-clad Fe--Co--Ni--Cr--Al--Ti alloys for strength--ductility synergy\par}
+\end{center}
+
+\section{Descriptor construction and feature selection}
+\label{sec:si_features}
+
+\subsection{Composition and elemental-property descriptors}
+Let $c_i$ be the atomic fraction of element $i$. Composition descriptors include the atomic fraction of each element, the number of elements with nonzero contents $n_e$, the largest and smallest nonzero atomic fractions, the sums of the two and three largest elemental fractions, the Herfindahl index and composition entropy. The Herfindahl index, composition entropy and degree of equiatomicity are defined as follows:
+\begin{align}
+H_c &= \sum_i c_i^2,\\
+S_c/R &= -\sum_{c_i>0}c_i\ln c_i,\\
+E_c &= -\sum_{c_i>0}c_i\ln c_i/\ln n_e \quad (n_e>1).
+\end{align}
+For $n_e=1$, $E_c=1$. The gas constant is $R=8.314462618$ J/(mol K).
+
+Elemental properties were taken from a fixed parameter table. The main properties of Fe, Co, Ni, Cr, Al and Ti are listed in Table~\ref{tab:si_element}. For the set of elements with valid property values $x_i$, denoted by $\mathcal A_x$, the weighted mean and weighted standard deviation are calculated as follows:
+\begin{align}
+\bar{x} &= \frac{\sum_{i\in\mathcal A_x}c_ix_i}{\sum_{i\in\mathcal A_x}c_i},\\
+s_x &= \left[\frac{\sum_{i\in\mathcal A_x}c_i(x_i-\bar{x})^2}{\sum_{i\in\mathcal A_x}c_i}\right]^{1/2}.
+\end{align}
+The maximum, minimum and range of valid property values among the elements present in the composition were also recorded, together with missing-value indicators. The valence electron concentration is the weighted mean of the elemental valence electron counts. The atomic size mismatch parameter is calculated as
+\begin{equation}
+\delta=100\left[\sum_{i\in\mathcal A_r}c_i(1-r_i/\bar r)^2\right]^{1/2}.
+\end{equation}
+The weighted melting point is a weighted statistic of the melting points of the constituent elements and does not represent the measured liquidus temperature of the alloy.
+
+\begin{table}[!htbp]
+\centering
+\caption{Elemental properties used for descriptor construction.}
+\label{tab:si_element}
+\begin{tabular}{lrrrrrr}
+\toprule
+Element & Radius (pm) & Electronegativity & VEC & $T_m$ (K) & $G$ (GPa) & $K$ (GPa)\\
+\midrule
+Fe &126&1.83&8&1811&82&170\\
+Co &125&1.88&9&1768&75&180\\
+Ni &124&1.91&10&1728&76&180\\
+Cr &128&1.66&6&2180&115&160\\
+Al &143&1.61&3&933.47&26&76\\
+Ti &147&1.54&4&1941&44&110\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Thermodynamic and mechanism-related descriptors}
+The ideal configurational entropy is $\Delta S_{\mathrm{mix}}=-R\sum_{c_i>0}c_i\ln c_i$. For element pairs with binary equiatomic mixing enthalpy data, the descriptor pool includes the following definitions of mixing enthalpy and $\Omega$:
+\begin{align}
+\Delta H_{\mathrm{mix}}&=4\sum_{i<j}c_ic_j\Delta H_{ij},\\
+\Omega&=\bar T_m\Delta S_{\mathrm{mix}}/|\Delta H_{\mathrm{mix}}|.
+\end{align}
+All mixing enthalpies must be expressed in J/mol. The strict mixing enthalpy requires valid parameters for every pair of elements with nonzero contents. The partial mixing enthalpy sums only the contributions of known pairs, with the coverage of valid pairs and the number of missing pairs recorded separately. Missing binary mixing enthalpies are not replaced with zero. According to the descriptor activation records used in this study, six thermodynamic fields were deactivated because valid mixing enthalpy parameters were unavailable. The thermodynamic definitions in the descriptor pool therefore do not all correspond to features used in the final models.
+
+Mechanism-related proxy descriptors were constructed from the atomic fractions of the constituent elements and their combinations, as defined in Table~\ref{tab:si_proxies}. These composition-derived functions provide input information relevant to phase selection.
+
+\begin{table}[!htbp]
+\centering
+\caption{Composition-derived mechanism-related proxy descriptors.}
+\label{tab:si_proxies}
+\begin{tabularx}{\linewidth}{lX}
+\toprule
+Descriptor & Definition \\
+\midrule
+Al+Ti & $c_{\mathrm{Al}}+c_{\mathrm{Ti}}$ \\
+Al/Ti & $c_{\mathrm{Al}}/c_{\mathrm{Ti}}$ \\
+Ni/(Al+Ti) & $c_{\mathrm{Ni}}/(c_{\mathrm{Al}}+c_{\mathrm{Ti}})$ \\
+Cr/(Al+Ti) & $c_{\mathrm{Cr}}/(c_{\mathrm{Al}}+c_{\mathrm{Ti}})$ \\
+Pair products & Al$\times$Ti, Ni$\times$Al, Ni$\times$Ti, Cr$\times$Al, Cr$\times$Ti (atomic-fraction products) \\
+FCC stabilizer sum & Fe+Co+Ni+Mn+Cu \\
+BCC/B2 stabilizer sum & Al+Ti+V+Nb+Mo+Ta+W \\
+Refractory fraction & Ti+V+Nb+Mo+Ta+W+Zr+Hf \\
+Light element fraction & Al+Ti+Si+B+C \\
+L1$_2$ readiness & Ni$\times$(Al+Ti)$\times$(Fe+Co+Ni+Cr) \\
+B2 risk & (Al+Ti)$\times$(BCC/B2 stabilizer sum) \\
+Laves risk & (Refractory fraction)$\times$(Al+Cr+Ti) \\
+\bottomrule
+\end{tabularx}
+\par\smallskip{\footnotesize All element symbols in the definitions represent atomic fractions. Ratios with a zero denominator are recorded as missing.}
+\end{table}
+
+Processing conditions were encoded using categories such as casting, deformation processing, annealing, powder processing and additive manufacturing/laser processing, with other and unknown conditions retained. Test temperatures were recorded in degrees Celsius. The range 15--35 $^\circ$C was labeled as room temperature and 200 $^\circ$C or above as high temperature. Missing test temperatures were recorded separately.
+
+\subsection{Task-specific feature subsets}
+The initial shared descriptor pool contained 186 fields. After the feature availability check, 180 fields were active for the five mechanical property tasks and 179 for the phase-risk task. Task-specific feature subsets were obtained using operations O1--O5 in Fig.~\ref{main-fig:descriptor_feature} of the main text. The final numbers of features are listed in Table~\ref{main-tab:task_releases}.
+
+For correlation pruning, infinite values in the numerical feature table were first treated as missing values. The absolute Spearman correlation matrix was then calculated after column-wise median imputation. Its upper triangle was examined in the original feature column order, and a column was removed if its absolute correlation with a preceding column exceeded the threshold. O4 uses ExtraTrees feature importance, with 80 trees for both the regression and binary classification models used to rank features. Balanced class weights were used for binary classification. Missing values were filled by median imputation before calculation.
+
+O5 uses a GA-style pilot search with a limited budget and the same first random seed as the feature ranking procedure (20260509). Starting from the ExtraTrees feature importance ranking, random feature masks were generated using retention probabilities of 0.35, 0.45, 0.55 and 0.65. 12 candidate masks were generated for each retention probability, and subsets with fewer than 20 features were excluded from scoring. For a candidate subset containing $n$ features, denoted by $\mathcal F$, the score is
+\begin{equation}
+S_{\mathrm{pilot}}=\frac{1}{n}\sum_{j\in\mathcal F}\frac{1}{1+r_j}
++0.30\frac{g_{\mathcal F}}{g_{\mathrm{all}}}
++0.10\left(1-\frac{n}{N_{\mathrm{active}}}\right),
+\end{equation}
+where $r_j$ is the feature importance rank starting from 0, $g_{\mathcal F}$ and $g_{\mathrm{all}}$ are the numbers of descriptor groups covered by the candidate subset and the full feature pool, respectively, and $N_{\mathrm{active}}$ is the total number of active features. This limited search evaluates at most 48 random candidate subsets and retains the one with the highest score. Feature importance ranking and random mask search were performed on the development data. The resulting subsets remained fixed during the subsequent three-fold model comparison.
+
+Fig.~\ref{fig:si_spearman} compares the Spearman correlations between representative descriptors for the six prediction tasks. The upper triangles show the correlation coefficients, while bubble sizes in the lower triangles represent their absolute values. Colors indicate the sign and magnitude of the correlations. Asterisks indicate statistical support after false discovery rate (FDR) correction. These maps illustrate the correlations among composition, elemental property and combined descriptors used in different tasks.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth,height=0.83\textheight,keepaspectratio]{figures/Sl/si_spearman/figS_taskwise_spearman_maps.png}
+\caption{Spearman correlation maps of representative descriptors: (a1) HV regression; (a2) HV-high; (b1) UTS-high; (b2) YS-high; (c) EL-good; (d) phase-risk. Asterisks indicate FDR-adjusted statistical support.}
+\label{fig:si_spearman}
+\end{figure}
+
+\section{Surrogate modeling and evaluation}
+\label{sec:si_evaluation}
+\subsection{Evaluation metrics}
+Model comparison was based on three-fold cross-validation with two random seeds, 20260509 and 20260510. Out-of-fold predictions were pooled separately for each seed to calculate the primary evaluation metric of each task. The mean and sample standard deviation of the primary metric across the two seeds are
+\begin{align}
+\overline M_{\mathrm{primary}}&=\frac{1}{K}\sum_{k=1}^{K}M_{\mathrm{primary}}^{(k)},\\
+\sigma_{\mathrm{seeds}}&=\sqrt{\frac{1}{K-1}\sum_{k=1}^{K}(M_{\mathrm{primary}}^{(k)}-\overline M_{\mathrm{primary}})^2},
+\end{align}
+where $K=2$. The selection score is defined in Eq.~\eqref{main-eq:selection_score} of the main text. These statistics were used for model selection. For the final mechanical property out-of-fold diagnostics and overall micro-averaged phase-risk evaluation, the out-of-fold predictions for each sample were first averaged across the two seeds, $\bar{\hat y}_i=K^{-1}\sum_{k=1}^{K}\hat y_i^{(k)}$ (the corresponding class prediction outputs for classification tasks). The evaluation metrics were then calculated from these averaged predictions. The initial and final configurations shown in Fig.~\ref{main-fig:feature_optimization_gain} were evaluated using their respective evaluation records.
+
+The coefficient of determination for continuous hardness regression is
+\begin{equation}
+R^2=1-\frac{\sum_j(y_j-\hat y_j)^2}{\sum_j(y_j-\bar y)^2}.
+\end{equation}
+For the four mechanical property classifiers, PR-AUC is calculated in the form of average precision (AP):
+\begin{align}
+P_m&=\frac{\mathrm{TP}_m}{\mathrm{TP}_m+\mathrm{FP}_m},&
+R_m&=\frac{\mathrm{TP}_m}{\mathrm{TP}_m+\mathrm{FN}_m},\\
+\mathrm{AP}&=\sum_{m=1}^{T}(R_m-R_{m-1})P_m.
+\end{align}
+The operating points are ordered by increasing recall, with $P_m$ and $R_m$ denoting precision and recall, respectively. For the phase-risk model, classification results across all samples and nine phase labels are pooled to calculate micro-averaged precision, recall and AP:
+\begin{align}
+P_m^{\mathrm{micro}}&=\frac{\sum_{\ell=1}^{L}\mathrm{TP}_{\ell,m}}{\sum_{\ell=1}^{L}(\mathrm{TP}_{\ell,m}+\mathrm{FP}_{\ell,m})},\\
+R_m^{\mathrm{micro}}&=\frac{\sum_{\ell=1}^{L}\mathrm{TP}_{\ell,m}}{\sum_{\ell=1}^{L}(\mathrm{TP}_{\ell,m}+\mathrm{FN}_{\ell,m})},\\
+\mathrm{AP}_{\mathrm{micro}}&=\sum_{m=1}^{T}(R_m^{\mathrm{micro}}-R_{m-1}^{\mathrm{micro}})P_m^{\mathrm{micro}},
+\end{align}
+where $L=9$.
+
+Phase information is represented by nine non-mutually exclusive labels. For the phase-risk model comparison in Fig.~\ref{main-fig:model_benchmark}, missing entries in the evaluation label matrix were filled with 0. Unknown labels and explicit negative labels were retained separately in the original records. Precision, recall and confusion matrices in the classification diagnostics were calculated at a threshold of 0.5. The final models and their key parameters are listed in Table~\ref{main-tab:task_releases} of the main text.
+
+\subsection{Candidate model configurations}
+\label{subsec:si_candidate_models}
+Seven models were compared for continuous hardness prediction: Ridge, ElasticNet, random forest, ExtraTrees, HistGradientBoosting, k-nearest neighbors and support vector regression. The four threshold-based classification tasks used the same candidate model pool, consisting of random forest, ExtraTrees, GradientBoosting, SVC, L2-regularized logistic regression, linear SVC, k-nearest neighbors and Gaussian naive Bayes. For phase-risk, multilabel classification was performed using a one-vs-rest strategy with ExtraTrees, random forest, k-nearest neighbors, logistic regression, linear SVC and Gaussian naive Bayes as candidate base classifiers. The selected models and their key parameters are listed in Table~\ref{main-tab:task_releases} of the main text.
+
+\subsection{Model-family sensitivity check}
+Following the initial model comparison, the fixed selected model (C0) was compared with an ExtraTrees variant with more trees (C1) using three-fold cross-validation with a single seed (20260509). This check examined the prediction responses to changes in the model family and number of trees. The final frozen models retained the fixed parameters reported in the main text. Table~\ref{tab:si_sensitivity} presents the results, with macro-averaged AP used for phase-risk.
+
+\begin{table}[!htbp]
+\centering
+\caption{Model-family sensitivity check.}
+\label{tab:si_sensitivity}
+\begin{tabular}{llrrr}
+\toprule
+Task & Metric & C0 & C1 & C1 trees \\
+\midrule
+HV regression & $R^2$ &0.7951&0.7993&220\\
+HV-high & AP &0.9358&0.9320&220\\
+YS-high & AP &0.8457&0.8571&220\\
+UTS-high & AP &0.8361&0.8287&220\\
+EL-good & AP &0.8407&0.8395&220\\
+phase-risk & Macro AP &0.7066&0.7384&160\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Supplementary composition screening methods}
+\label{sec:si_screening}
+
+\subsection{Composition windows}
+Table~\ref{tab:si_windows} lists the constraints of the six-component candidate space and the narrower composition window used to examine the experimental candidates. Enumeration at intervals of 1~at.\% yielded 75,884 six-component compositions, to which an equiatomic four-component reference was added. The narrower window contains 30,271 six-component compositions. The Ni/(Al+Ti) ratio of alloy D is $34/6\approx5.67$, placing it outside the narrower window. It was retained as the ductility-prioritized candidate.
+
+\begin{table}[!htbp]
+\centering
+\caption{Composition constraints for the initial and narrower windows.}
+\label{tab:si_windows}
+\begin{tabular}{lll}
+\toprule
+Variable & Initial window & Narrower window \\
+\midrule
+Fe (at.\%) &18--30&18--28\\
+Co (at.\%) &15--28&15--25\\
+Ni (at.\%) &20--38&23--36\\
+Cr (at.\%) &10--24&14--24\\
+Al (at.\%) &3--10&4--10\\
+Ti (at.\%) &1--8&2--8\\
+Al+Ti (at.\%) &4--14&6--14\\
+Al/Ti &0.5--4.0&0.5--4.0\\
+Ni/(Al+Ti) &2.0--7.0&2.0--5.0\\
+Fe+Co+Ni+Cr (at.\%) &$\geq82$&86--94\\
+Total (at.\%) &100&100\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Phase-risk and applicability-domain inputs}
+The phase-risk penalty is defined in Eq.~\eqref{main-eq:vc_objective_scores} and the subsequent text in the main manuscript. A competing-phase risk alert is triggered when the phase-risk penalty of a candidate exceeds 0.35. Otherwise, no alert is triggered. The corresponding indicator in the combined penalty is $I_{\mathrm{gate},i}$.
+
+The applicability domain reference method uses median imputation, RobustScaler and principal component analysis (PCA) to transform task-specific features into a lower-dimensional space. The nearest-neighbor distance from each candidate to the reference data is then calculated. Leave-one-out nearest-neighbor distances within the reference data are used to establish percentile thresholds. The 90th, 95th and 99th percentiles define the boundaries between in-domain, near-domain, out-of-domain and extreme-OOD. In the main text, $T_5$ is based on the applicability domain category obtained by aggregating the dilution scenarios for each candidate record. The mapping between the domain categories, scores and penalties is given in Table~\ref{tab:si_ad}.
+
+\begin{table}[!htbp]
+\centering
+\caption{Applicability-domain scores and penalties.}
+\label{tab:si_ad}
+\begin{tabular}{lrr}
+\toprule
+Domain state & $T_5$ & $p_{\mathrm{AD}}$ \\
+\midrule
+In-domain &1.00&0\\
+Near-domain &0.75&0.03\\
+Out-of-domain &0.35&0.08\\
+Extreme-OOD &0.05&0.18\\
+Other/unclassified &0.40&0.08\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Chemical penalties}
+The composition penalty is calculated from deviations in elemental proportions from the reference windows. For a value $x$ and a window $[l,h]$, the normalized deviation is
+\begin{equation}
+d(x;l,h)=\min\left\{1,\frac{\max(l-x,0)}{\max(|l|,1)}+\frac{\max(x-h,0)}{\max(|h|,1)}\right\}.
+\end{equation}
+The reference windows and their coefficients are listed in Table~\ref{tab:si_chem}. The composition penalty $C_i$ is the weighted sum of these contributions, clipped to $[0,1]$. If the total content of the principal elements is below 82~at.\%, the shortfall is divided by 82 and multiplied by 0.20 to obtain its penalty contribution.
+
+\begin{table}[!htbp]
+\centering
+\caption{Reference windows and coefficients for the composition penalty.}
+\label{tab:si_chem}
+\begin{tabular}{lcc}
+\toprule
+Variable & Reference window & Coefficient \\
+\midrule
+Al+Ti (at.\%) &10--14&0.25\\
+Ni/(Al+Ti) &2.0--3.2&0.25\\
+Al/Ti &0.6--1.5&0.20\\
+Fe+Co+Ni+Cr (at.\%) &$\geq82$&0.20\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Pareto dominance and reference-profile scoring}
+\label{subsec:si_pareto_definition}
+For any two candidates $a$ and $b$, if $T_k(a)\geq T_k(b)$ holds for every $k=1,\ldots,4$ and at least one objective satisfies $T_k(a)>T_k(b)$, candidate $a$ dominates candidate $b$. Higher scores are preferred for all four objectives. The first three non-dominated fronts are extracted successively and assigned Pareto ranks 0, 1 and 2. All remaining candidates are assigned rank 3. $T_5$ provides applicability domain information for subsequent scoring.
+
+In Eq.~\eqref{main-eq:vc_percentile_rank} of the main text, $x_i$ denotes a prediction response for candidate $i$, $N=75\,885$ is the number of candidate records, and $\operatorname{rank}_{\mathrm{avg}}$ assigns average ranks to tied values. In Eq.~\eqref{main-eq:vc_objective_scores}, $\widehat{HV}_i$ is the continuous hardness prediction. The probabilities of meeting the corresponding property thresholds are denoted by $p_{\mathrm{HV},i}$, $p_{\mathrm{YS},i}$, $p_{\mathrm{UTS},i}$ and $p_{\mathrm{EL},i}$, respectively. The phase-risk penalty is $q_{\mathrm{phase},i}=0.45p_{\mathrm{B2},i}+0.35p_{\mathrm{Laves},i}+0.20p_{\sigma,i}$.
+
+The five reference profiles are listed in Table~\ref{main-tab:vc_reference_profiles} of the main text. Balanced strong-tough favors a balance between mechanical properties and phase compatibility. High-strength assigns greater weights to the hardness and strength scores. Ductility-safe and phase-safe emphasize ductility and phase compatibility, respectively, while boundary-exploration assigns more weight to applicability domain support. In Eq.~\eqref{main-eq:vc_profile_score}, $w_{p,k}$ is the weight assigned by reference profile $p$ to score $T_k$, and $P_i$ is the combined penalty. The overall score comprises a weighted response, a correction based on the minimum relative score and the combined penalty. In Eq.~\eqref{main-eq:vc_penalty}, $C_i$ is the composition penalty, $p_{\mathrm{AD},i}$ is the applicability domain penalty, $I_{\mathrm{gate},i}$ is the competing-phase risk alert indicator (1 if the alert is triggered and 0 otherwise), and $m_i$ is the number of missing screening indicators.
+
+\subsection{Weight perturbation and ranking stability}
+The random number generator was initialized with seed 20260514. Each of the five reference profiles was subjected to 200 weight perturbations in sequence. A random factor $u_k^{(b)}\sim U(0.8,1.2)$ was drawn for each of the five initial weights, and the perturbed weights were calculated as
+\begin{equation}
+\widetilde w_{p,k}^{(b)}=\frac{w_{p,k}u_k^{(b)}}{\sum_j w_{p,j}u_j^{(b)}}.
+\end{equation}
+Scoring under weight perturbation uses fixed penalties for composition, applicability domain status and phase-risk alerts:
+\begin{equation}
+P_i^{\mathrm{sens}}=0.12C_i+p_{\mathrm{AD},i}+0.10I_{\mathrm{gate},i}.
+\end{equation}
+The perturbed score is defined as
+\begin{equation}
+S_{i,p}^{(b)}=\sum_{k=1}^{5}\widetilde w_{p,k}^{(b)}T_{k,i}-P_i^{\mathrm{sens}}.
+\end{equation}
+Candidates are ranked in descending order of the perturbed score. Unlike conventional reference-profile scoring, perturbed scoring uses the fixed penalties defined above, and missing indicators are set to 0. For each candidate, the frequencies of appearing in the top 20, 50 and 100 are calculated as
+\begin{equation}
+f_n=\frac{1}{200}\sum_{b=1}^{200}\mathbf 1\{r_i^{(b)}\leq n\}.
+\end{equation}
+where $r_i^{(b)}$ is the rank of the candidate in the $b$th perturbation. The median rank and interquartile range $Q_{0.75}-Q_{0.25}$ characterize the rank distribution. The consensus score is defined as
+\begin{equation}
+C_{i,p}^{\mathrm{cons}}=f_{20}+0.5f_{50}+0.25f_{100}.
+\end{equation}
+
+\subsection{Representative-candidate ranking and selection records}
+For each candidate, the best rank $r_i^{\mathrm{prof}}$ and the highest consensus score $C_i^{\max}$ across the five reference profiles are obtained separately. The sum of absolute deviations of the six-component composition vector from the center of all candidate compositions is normalized using min--max scaling to obtain the composition difference indicator $D_i$. The representative-candidate ranking used in the screening procedure is based on
+\begin{equation}
+S_i^{\mathrm{REP}}=-0.10r_i^{\mathrm{Pareto}}-10^{-5}r_i^{\mathrm{prof}}
++0.30C_i^{\max}-0.15C_i+0.02D_i.
+\end{equation}
+Representative candidates are ranked in descending order of this score. Here, $r_i^{\mathrm{Pareto}}$ denotes the non-dominated rank. The best reference profile is determined by the lowest rank, whereas the maximum consensus score is obtained independently as the highest consensus score across the profiles.
+
+Alloy B ranked 1st overall among the representative candidates and alloy C ranked 7th. The final validation roles of the four alloys were determined according to the validation objectives and compositional differences.
+
+\subsection{Composition-space representation}
+
+To visualize the distribution of six-component candidates in the constrained composition space, the nominal contents of Fe, Co, Ni, Cr, Al and Ti were first normalized to an atomic fraction vector $\mathbf{c}$ so that the fractions sum to 1. To account for the constant-sum constraint of compositional data, the normalized vectors were subjected to a centered log-ratio (CLR) transformation:
+
+\begin{equation}
+z_{i,k}=\ln(c_{i,k}+\varepsilon)
+-\frac{1}{6}\sum_{j=1}^{6}\ln(c_{i,j}+\varepsilon),
+\end{equation}
+
+where $c_{i,k}$ is the atomic fraction of element k in candidate i, and $\varepsilon=10^{-9}$ is used to handle elements with zero content in the four-component reference composition.
+
+The six-dimensional CLR coordinates were standardized, followed by principal component analysis to extract the first two principal components C\(_{1}\) and C\(_{2}\). They explain approximately 30.20\% and 21.80\% of the variance, respectively, with a cumulative explained variance of 52.00\%. An inverse hyperbolic sine transformation based on the median and interquartile range was then applied to adjust the displayed coordinate ranges:
+
+\begin{equation}
+C_k^{*}=\operatorname{asinh}
+\left[
+\frac{C_k-\operatorname{median}(C_k)}
+{1.8\,\operatorname{IQR}(C_k)}
+\right],
+\qquad k=1,2.
+\end{equation}
+
+For plotting, a small Gaussian jitter was generated using fixed random seed 42, with a standard deviation of 0.25\% of the corresponding display coordinate range, to improve the visualization of densely distributed candidate points.
+
+These coordinate transformations were used to display the candidate compositions in two dimensions in Fig.~\ref{main-fig:candidate_prioritization}. The mean screening score of the four objectives, Pareto ranks and applicability domain support were displayed separately on the same coordinate system. The original prediction responses and candidate rankings remained unchanged.
+
+\section{Supplementary mechanical-property calculations}
+\label{sec:si_mechanical_calculations}
+A total of 10 valid Vickers microhardness indentations were obtained for each alloy. The arithmetic mean, sample standard deviation and ratio of the standard deviation to the mean (coefficient of variation) were used to describe the measurements. Hardness is denoted by HV$_{0.2}$. One formal room-temperature tensile test was performed for each alloy. Yield strength, ultimate tensile strength and total elongation were taken from the formal test reports.
+
+The post-yield engineering stress increment and relative increase in load-bearing stress are defined as
+\begin{equation}
+\Delta\sigma_{\mathrm{post}}=\mathrm{UTS}-R_{\mathrm{p0.2}},\qquad
+\eta_{\mathrm{post}}=\frac{\Delta\sigma_{\mathrm{post}}}{R_{\mathrm{p0.2}}}\times100\%.
+\label{eq:si_post_yield}
+\end{equation}
+The absorbed tensile energy per unit volume is
+\begin{equation}
+W_v=\int_0^{\varepsilon_f}\sigma_{\mathrm{eng}}(\varepsilon)\,\mathrm{d}\varepsilon,
+\label{eq:si_tensile_work}
+\end{equation}
+where $\sigma_{\mathrm{eng}}$ is the engineering stress and $\varepsilon_f$ is the dimensionless engineering strain corresponding to total elongation. The original strain percentages were converted to dimensionless strain before trapezoidal integration. The integration endpoint was set to the total elongation in the formal test report, with linear interpolation between adjacent data points where necessary. The engineering strain at peak stress and the stress values at representative strains were extracted from the original curves.
+
+\section{Supplementary SHAP analysis}
+\label{sec:si_shap}
+\subsection{SHAP calculation and visualization}
+TreeSHAP was used to evaluate the contribution of each input feature to predictions from the six frozen surrogate models~\cite{Lee2022_MPEAPhaseInterpretability}. For continuous hardness regression, SHAP values represent the contributions of individual descriptors to the predicted hardness. For the four mechanical property classifiers, SHAP values of the corresponding positive-class outputs were analyzed. Each task retained the feature subset and missing-value imputation method of its final model.
+
+All records were used for attribution analysis in tasks containing no more than 1500 samples. For phase-risk, 1500 records were sampled using fixed random seed 42. Feature importance is calculated as the mean absolute SHAP value:
+\begin{equation}
+I_{j,t}=\frac{1}{N_t}\sum_{i=1}^{N_t}|\phi_{ij,t}|,
+\label{eq:si_shap_importance}
+\end{equation}
+where $N_t$ is the number of records used for SHAP analysis in task $t$, and $\phi_{ij,t}$ is the contribution of descriptor $j$ to the model output for record $i$. The main composition and material property descriptors of each task were ranked by importance.
+
+For the phase-risk task with nine phase labels, SHAP values were calculated separately for the positive-class output of each label. The signed SHAP values were then averaged across the labels to calculate overall feature importance:
+\begin{equation}
+\bar{\phi}_{ij}=\frac{1}{L}\sum_{\ell=1}^{L}\phi_{ij\ell},
+\qquad
+I_{j,\mathrm{phase}}=\frac{1}{N_{\mathrm{phase}}}\sum_{i=1}^{N_{\mathrm{phase}}}|\bar{\phi}_{ij}|,
+\label{eq:si_shap_phase}
+\end{equation}
+where $L=9$. For individual phase labels, the mean absolute SHAP value is calculated separately:
+\begin{equation}
+I_{j,\ell}=\frac{1}{N_{\mathrm{phase}}}\sum_{i=1}^{N_{\mathrm{phase}}}|\phi_{ij\ell}|.
+\label{eq:si_shap_label}
+\end{equation}
+Fig.~\ref{main-fig:shap_descriptor_attribution}(a) in the main text compares the main descriptors of the six tasks using relative importance normalized within each task. The displayed feature with the highest mean absolute SHAP value in each task serves as the normalization reference:
+\begin{equation}
+I_{j,t}^{*}=\frac{I_{j,t}}{\max_k I_{k,t}},
+\label{eq:si_shap_relative}
+\end{equation}
+where $k$ denotes the descriptors included in the feature importance plot for the task.
+
+Supplementary Fig.~\ref{fig:si_shap_complete} presents the complete SHAP analysis of the six tasks, including the ten highest-ranked displayed features, beeswarm distributions and dependence plots for four representative descriptors in each task. The dependence plots show descriptor values on the horizontal axis and the corresponding SHAP values on the vertical axis. Trends were obtained from medians in equal-frequency bins using piecewise cubic Hermite interpolating polynomial (PCHIP) interpolation, which preserves the shape of the data. For each fit, data between the 1st and 99th percentiles of the descriptor values were first selected and divided into 20 equal-frequency bins. Interpolation was then performed using the median descriptor and SHAP values in each bin.
+
+Fig.~\ref{main-fig:shap_descriptor_attribution}(b, c) in the main text represents selected dependence trends as colored bands of signed SHAP values. Blue and brown-orange indicate negative and positive contributions, respectively, while gray regions lie outside the fitted range. Complete feature importance results, descriptors used in the dependence plots and phase-specific attributions are provided in Supplementary Data S11--S13.
+
+\input{drafts/english_final/figures/fig7_supplementary_original}
+
+\subsection{Hardness-related descriptors}
+The main descriptors for continuous hardness regression are related to phase stability tendencies, elastic properties and atomic size differences. In Supplementary Fig.~\ref{fig:si_shap_complete}(a), FCC stabilizer sum, BCC/B2 stabilizer sum and shear modulus standard deviation rank highest among the displayed features, with mean absolute SHAP values of 21.36, 17.22 and 14.49~HV, respectively. These are followed by descriptors such as VEC, mean atomic radius and atomic radius standard deviation. The dependence plots show relatively high contributions from mean atomic radius and mean metallic radius at intermediate values. The contribution of metallic radius standard deviation gradually increases from low to intermediate values, while that of shear modulus standard deviation initially increases and then decreases.
+
+Compared with continuous hardness regression, HV-high in Supplementary Fig.~\ref{fig:si_shap_complete}(b) is more sensitive to atomic size distributions. The mean absolute SHAP values of mean atomic radius, mean metallic radius and metallic radius standard deviation are 0.0285, 0.0282 and 0.0269, respectively. Both mean radius descriptors show relatively high positive contributions at intermediate values. The contribution of metallic radius standard deviation generally increases with its value, whereas that of shear modulus standard deviation varies non-monotonically.
+
+Size misfit and differences in elastic properties can alter interactions between dislocations and the local solute environment, causing spatial variations in the energy barriers to dislocation glide~\cite{YinCurtin2019_FCCMisfit}. The combined effects of different types of misfit also affect alloy strengthening~\cite{Liang2026_SizeStiffnessMisfit}. Both hardness tasks reflect the importance of atomic size and elastic property differences. Continuous hardness regression is more sensitive to descriptors related to phase stability, whereas high-hardness classification relies more on size distributions associated with greater local resistance to deformation.
+
+\subsection{Strength-related descriptors}
+Supplementary Fig.~\ref{fig:si_shap_complete}(c, d) presents the complete SHAP analysis of UTS-high and YS-high, respectively. Atomic radius standard deviation ranks first among the displayed features in both tasks, with mean absolute SHAP values of 0.0274 and 0.0294, respectively.
+
+In UTS-high, mean valence electron count and shear modulus standard deviation rank second and third, with mean absolute SHAP values of 0.0251 and 0.0199, respectively. The total Fe+Co+Ni content and Al+Ti content are also among the important features. The dependence plots show that the contribution of electronegativity standard deviation generally increases with its value. The contributions of mean atomic radius and shear modulus standard deviation vary across their value ranges, while melting point standard deviation shows a peak-shaped response.
+
+By contrast, YS-high is more sensitive to atomic size and elastic property differences. Mean atomic radius, melting point standard deviation and shear modulus standard deviation rank second to fourth, respectively. The positive contribution of atomic radius standard deviation increases with its value and then levels off, while mean atomic radius and melting point standard deviation show non-monotonic trends.
+
+Yield strength mainly reflects the resistance to the onset of macroscopic plastic deformation, whereas ultimate tensile strength also depends on dislocation activity, stress growth and damage evolution after yielding~\cite{An2023_MultipleStrainHardening}. Both tasks are sensitive to atomic size mismatch and differences in elastic properties. However, ultimate tensile strength prediction also depends on electronic structure and elemental combinations, reflecting differences in the material information involved in the two strength prediction tasks.
+
+\subsection{Ductility-related descriptors}
+As shown in Supplementary Fig.~\ref{fig:si_shap_complete}(e), atomic radius standard deviation, melting point standard deviation and melting point range are the three highest-ranked displayed descriptors for EL-good, with mean absolute SHAP values of 0.0252, 0.0246 and 0.0234, respectively. Metallic radius standard deviation and mean melting point also make relatively large contributions.
+
+Unlike the increasing positive contribution of atomic radius standard deviation in YS-high, its contribution to EL-good generally decreases, with local increases over some intervals. As melting point standard deviation increases from lower to higher values, its contribution generally changes from positive to negative. Metallic radius standard deviation and mean electronegativity show more complex variations across their value ranges.
+
+The contrasting trends of atomic radius standard deviation in the two tasks and the high importance of melting point descriptors for ductility reflect different dependencies of strengthening and ductility predictions on atomic size and thermophysical properties. Section 3.3 of the main text and the discussion of experimental mechanisms further examine these differences in relation to the observed microstructures and mechanical responses.
+
+\subsection{Phase-specific descriptors}
+Supplementary Fig.~\ref{fig:si_shap_complete}(f) presents the overall SHAP analysis of phase-risk. Mean valence electron count, mean shear modulus and mean atomic radius rank highest among the displayed features, with mean absolute SHAP values of 0.00776, 0.00735 and 0.00711, respectively. These are followed by mean electronegativity and the total Fe+Co+Ni+Cr content. The dependence plots show changes in the contributions of mean valence electron count and mean shear modulus at intermediate values, while mean atomic radius and mean electronegativity exhibit non-monotonic responses.
+
+The phase-specific attribution results are provided in Supplementary Data S13. The main descriptors for the FCC label are mean valence electron count, VEC and mean atomic radius, with mean absolute SHAP values of 0.0496, 0.0386 and 0.0317, respectively. Valence electron concentration and atomic size reflect the electronic structure and geometric compatibility of the constituent elements and are related to the relative stability of FCC and BCC solid solutions in multi-principal-element alloys~\cite{Troparevsky2015_SinglePhaseCriteria}.
+
+The B2 label is sensitive to Ni$\times$Al, Al content and Ni/(Al+Ti), with a mean absolute SHAP value of 0.0253 for Ni$\times$Al. The main descriptors for the Laves label are cohesive energy range, maximum cohesive energy and mean cohesive energy, with mean absolute SHAP values of 0.0308, 0.0211 and 0.0182, respectively. The $\sigma$ label is mainly associated with Fe content and mean shear modulus.
+
+The differences in feature attribution among phase labels for elemental combinations, electronic structure and thermodynamic descriptors indicate that phase prediction depends on multiple types of material information. These attribution results provide a basis for considering the predicted risks of B2, Laves and $\sigma$ separately during composition screening.
+
+\bibliographystyle{elsarticle-num}
+\bibliography{bib/references}
+
+\end{document}

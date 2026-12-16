@@ -1,0 +1,49 @@
+% Define \HEAStandardFrontmatter before this input to use the native title layout.
+\ifdefined\HEAStandardFrontmatter
+  \keywordtitle{\textup{Keywords:}}
+  \keywordtitlesep{\ }
+\else
+\makeatletter
+\RequirePackage{etoolbox}
+\newfontfamily\HEAFrontHeadingFont{Times New Roman}
+\newcommand{\HEAFrontLeft}{.23\textwidth}
+\newcommand{\HEAFrontGap}{.04\textwidth}
+\newcommand{\HEAFrontRight}{\dimexpr\textwidth-\HEAFrontLeft-\HEAFrontGap\relax}
+\newcommand{\HEAFrontHeading}[1]{%
+  \noindent{\HEAFrontHeadingFont\bfseries #1}\par
+  \kern3pt\hrule height .35pt\kern6pt
+}
+\newcommand{\HEAFrontSetup}[1]{%
+  \hsize=#1\relax
+  \linewidth=\hsize
+  \parindent=0pt \parskip=0pt
+  \normalfont\normalsize
+}
+\NewDocumentCommand{\HEAFrontKeywordSep}{g}{\unskip\par\noindent\ignorespaces}
+\RenewDocumentEnvironment{abstract}{+b}{%
+  \global\setbox\absbox=\vtop{%
+    \HEAFrontSetup{\HEAFrontRight}%
+    \HEAFrontHeading{ABSTRACT}%
+    \noindent\ignorespaces#1\unskip\par
+  }%
+}{}
+\RenewDocumentEnvironment{keyword}{+b}{%
+  \global\setbox\keybox=\vtop{%
+    \HEAFrontSetup{\HEAFrontLeft}%
+    \HEAFrontHeading{ARTICLE INFO}%
+    \raggedright
+    \let\sep\HEAFrontKeywordSep
+    \noindent Keywords:\par
+    \noindent\ignorespaces#1\unskip\par
+  }%
+}{}
+% Keep the class's title/author block and outer rules; replace only its two boxes.
+\patchcmd{\MaketitleBox}
+  {\ifvoid\absbox\else\unvbox\absbox\par\vskip10pt\fi
+   \ifvoid\keybox\else\unvbox\keybox\par\vskip10pt\fi}
+  {\hbox to\textwidth{\box\keybox\kern\HEAFrontGap\box\absbox}\vskip10pt}
+  {}
+  {\PackageError{hea-frontmatter}{Unsupported elsarticle title box}%
+    {Use \string\HEAStandardFrontmatter\space to restore the native layout.}}
+\makeatother
+\fi
