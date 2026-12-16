@@ -1,0 +1,3 @@
+# Conclusions review
+
+Source: manuscript/latex/drafts/condensed_20261209/sections/05_conclusions.tex @ 39d7e0d5639596a597c328e692441282575266b4, blob 98c35bb9018fa176d08bf60c7bc09f2a149a648a. Four numbered conclusions and introductory paragraph retained. Numeric tokens and structural commands match; composition formula and nonbreaking formatting preserved. No new data or references. Retain T2 ranking discrepancy, local Fe-to-Co nominal change, FCC main diffraction features and experimentally measured strength/elongation; distinguish interpretation of slip barriers and dislocation storage from direct observations. DRAFT_REVIEW. No compilation.

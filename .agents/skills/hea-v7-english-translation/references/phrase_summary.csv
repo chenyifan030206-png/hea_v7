@@ -1,0 +1,100 @@
+﻿phrase,count,papers_with_match,per_10000_tokens
+high-entropy alloy,132,12,14.91
+machine learning,145,13,16.38
+surrogate model,35,4,3.95
+composition space,46,10,5.2
+feature selection,13,6,1.47
+descriptor,91,8,10.28
+multi-objective,34,7,3.84
+Pareto front,10,4,1.13
+experimental validation,21,10,2.37
+strength–ductility trade-off,6,5,0.68
+balance between strength and ductility,2,2,0.23
+strength–ductility synergy,8,2,0.9
+laser cladding,111,4,12.54
+laser-clad,10,3,1.13
+as-deposited,1,1,0.11
+phase formation,20,5,2.26
+phase constitution,1,1,0.11
+phase structure,68,9,7.68
+phase composition,37,5,4.18
+solid solution strengthening,15,8,1.69
+atomic size mismatch,11,4,1.24
+valence electron concentration,17,7,1.92
+dendritic,20,4,2.26
+interdendritic,15,4,1.69
+cellular,0,0,0.0
+elemental distribution,6,5,0.68
+elemental segregation,2,2,0.23
+dilution rate,12,3,1.36
+microhardness,30,4,3.39
+yield strength,182,6,20.56
+ultimate tensile strength,20,6,2.26
+total elongation,2,1,0.23
+uniform elongation,8,1,0.9
+elongation to failure,0,0,0.0
+engineering stress,4,2,0.45
+work hardening,7,2,0.79
+strain hardening,7,2,0.79
+dislocation storage,1,1,0.11
+dislocation motion,4,4,0.45
+fracture surface,3,2,0.34
+fracture morphology,3,2,0.34
+dimples,6,2,0.68
+tearing ridges,1,1,0.11
+cleavage,4,1,0.45
+microvoid coalescence,0,0,0.0
+consistent with,27,11,3.05
+in agreement with,1,1,0.11
+attributed to,27,11,3.05
+may be attributed to,2,2,0.23
+suggests that,14,8,1.58
+indicates that,41,11,4.63
+reveals that,10,6,1.13
+as shown in,81,11,9.15
+compared with/to,62,13,7.0
+in this study/work,65,12,7.34
+we,175,13,19.77
+however,83,13,9.38
+therefore,56,12,6.33
+furthermore,26,9,2.94
+moreover,24,9,2.71
+not only,16,9,1.81
+rather than,10,4,1.13
+significantly,74,12,8.36
+delve,0,0,0.0
+pivotal,3,2,0.34
+crucial,8,7,0.9
+underscore,11,4,1.24
+leverage,14,4,1.58
+remarkable,1,1,0.11
+paradigm,3,2,0.34
+robust,21,9,2.37
+seamless,0,0,0.0
+holistic,0,0,0.0
+transformative,1,1,0.11
+it should be noted,2,2,0.23
+provides valuable insights,3,3,0.34
+paves the way,1,1,0.11
+applicability domain,0,0,0.0
+evidence line,0,0,0.0
+reference profile,0,0,0.0
+ductility safety,0,0,0.0
+phase compatibility,0,0,0.0
+hardness benefit,0,0,0.0
+strength threshold,0,0,0.0
+out-of-fold,0,0,0.0
+feature importance,10,8,1.13
+SHAP value,55,8,6.21
+precision–recall,0,0,0.0
+full width at half maximum,0,0,0.0
+energy absorption,0,0,0.0
+columnar dendrites,2,1,0.23
+equiaxed dendrites,0,0,0.0
+columnar-to-equiaxed transition,0,0,0.0
+elemental partitioning,0,0,0.0
+strain localization,1,1,0.11
+dislocation accumulation,1,1,0.11
+solidification microstructure,0,0,0.0
+coherent nanoprecipitates,1,1,0.11
+slip resistance,0,0,0.0

@@ -1,0 +1,11 @@
+\section{Materials and Methods}
+\label{sec:materials-methods}
+
+\subsection{Multi-objective screening framework}
+\label{sec:framework}
+
+Fig.~\ref{fig:framework} illustrates the framework for multi-objective composition screening and experimental validation by laser cladding. Based on literature data on HEAs and MPEAs, six independent prediction tasks were defined for hardness, strength, ductility and phase constitution. Surrogate models were developed through task-specific feature optimization using a shared descriptor pool. SHapley Additive exPlanations (SHAP) was used to evaluate the contribution of individual material descriptors to model predictions.
+
+\input{figures/fig1/fig1_framework}
+
+Based on the model outputs, Pareto non-dominated sorting was performed with four objectives: hardness score (\(T_1\)), strength-threshold score (\(T_2\)), ductility score (\(T_3\)) and phase-compatibility score (\(T_4\)). The applicability-domain score (\(T_5\)), reference design preferences and compositional differences were further considered when selecting representative alloys. The selected alloys were fabricated by laser cladding. Microstructural characterization and mechanical testing were then carried out to examine how solidification microstructures relate to the strength--ductility balance at different alloy compositions.

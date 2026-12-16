@@ -1,0 +1,288 @@
+﻿category,Chinese,preferred_English,evidence_grade,corpus_pattern,corpus_count,papers,source_page_index,usage_note
+领域与设计,高熵合金,high-entropy alloy (HEA),A,high-entropy alloy,132,12,"1-s2.0-S0254058424014111-main.pdf:p1,4,8; 1-s2.0-S0301679X25004025-main.pdf:p1,15; 1-s2.0-S0921509325010123-main.pdf:p1,2,7,11,15; 1-s2.0-S0921509326002182-main.pdf:p1,2,10; 1-s2.0-S1359645419301430-main.pdf:p1; s41524-022-00926-0.pdf:p1,2; s41524-024-01457-6.pdf:p1; s41524-025-01568-8.pdf:p1,2,3; s41524-025-01597-3.pdf:p1; s41524-025-01811-2.pdf:p1,2; s41529-025-00709-0.pdf:p1,2,3,4,6,7,8,9,10,11,12; s41586-025-09160-2.pdf:p1,6",复数 HEAs；不去掉连字符
+领域与设计,多主元合金,multi-principal-element alloy (MPEA),D,,,,,Sohail 2025 Nature p1 使用 multi-principal-element alloys；MPEA 与 HEA 分类不强制等同
+领域与设计,结构合金,structural alloy,D,,,,,structural application 不等同结构合金
+领域与设计,Fe–Co–Ni–Cr–Al–Ti体系,Fe–Co–Ni–Cr–Al–Ti alloy system,C,,,,,元素次序固定
+领域与设计,强塑性协同,strength–ductility synergy,A,strength–ductility synergy,8,2,"1-s2.0-S0921509326002182-main.pdf:p1,2,5,9; 1-s2.0-S0925838825034206-main.pdf:p1",当前英文标题已采用；勿替换 toughness
+领域与设计,强塑性平衡/匹配,strength–ductility balance,D,,,,,与 synergy 概念区分；文献 He 2025 表达 balance of strength and ductility
+领域与设计,强度与延性的取舍,strength–ductility trade-off,A,strength–ductility trade-off,6,5,"1-s2.0-S0921509326002182-main.pdf:p5,8; 1-s2.0-S0925838825034206-main.pdf:p9; s41524-025-01597-3.pdf:p2; s41524-025-01811-2.pdf:p4; s41586-025-09160-2.pdf:p1",真实竞争关系
+领域与设计,成分设计,composition design,D,,,,,保留标题用法；alloy design 用于更广义的合金设计
+领域与设计,成分空间,composition space,A,composition space,46,10,"1-s2.0-S0254058424014111-main.pdf:p1,4; 1-s2.0-S0921509325010123-main.pdf:p2; 1-s2.0-S0921509326002182-main.pdf:p1,2; 1-s2.0-S1359645419301430-main.pdf:p1,2; s41524-022-00926-0.pdf:p1,2,4,7; s41524-024-01457-6.pdf:p1; s41524-025-01568-8.pdf:p2,4,6,7,8,11,12,13; s41524-025-01597-3.pdf:p1; s41524-025-01811-2.pdf:p1,2,3,4; s41586-025-09160-2.pdf:p1",不用 composition landscape
+领域与设计,候选成分,candidate composition,D,,,,,不以 candidate alloy 指代尚未制备的实体
+领域与设计,名义成分,nominal composition,C,,,,,配粉设计值，不是实测
+领域与设计,验证合金,validation alloy,C,,,,,实验 A–D；前期内部 VC 名不替代 A–D
+领域与设计,主候选/综合排序最高的候选,highest-ranked candidate,C,,,,,B；不是 optimum alloy
+领域与设计,局部成分扰动候选,local-composition-perturbation candidate,C,,,,,C；首次宜用 candidate obtained by replacing 1 at.% Fe with Co 描述清楚，避免在正文反复堆叠标签
+领域与设计,延性优先候选,ductility-prioritized candidate,C,,,,,D
+领域与设计,强塑性平衡候选,strength–ductility-balanced candidate,C,,,,,A；正文后续直接 alloy A
+领域与设计,实验验证,experimental validation,A,experimental validation,21,10,"1-s2.0-S0301679X25004025-main.pdf:p2,9; 1-s2.0-S0921509325010123-main.pdf:p1,15; 1-s2.0-S0921509326002182-main.pdf:p2,4; 1-s2.0-S0925838825034206-main.pdf:p3; s41524-022-00926-0.pdf:p4; s41524-024-01457-6.pdf:p1; s41524-025-01568-8.pdf:p7,8,9; s41524-025-01597-3.pdf:p5,7; s41529-025-00709-0.pdf:p2,7; s41586-025-09160-2.pdf:p2",不等于独立测试集
+领域与设计,合金化,alloying,D,,,,,Al/Ti alloying
+领域与设计,试错法,trial-and-error approach,D,,,,,Wen 2019、Zhu 2026 引言
+机器学习,机器学习,machine learning (ML),A,machine learning,145,13,"1-s2.0-S0254058424014111-main.pdf:p1,2,3,5,8; 1-s2.0-S0301679X25004025-main.pdf:p1,2,3,4,15; 1-s2.0-S0921509325010123-main.pdf:p1,2,7,15; 1-s2.0-S0921509326002182-main.pdf:p1,2,3,4,10; 1-s2.0-S0925838825034206-main.pdf:p1,2,4; 1-s2.0-S1359645419301430-main.pdf:p1,2,3,7; s41524-022-00926-0.pdf:p1,2,4,7; s41524-024-01457-6.pdf:p1,2,3; s41524-025-01568-8.pdf:p1,2,3,4,5,12,13; s41524-025-01597-3.pdf:p1; s41524-025-01811-2.pdf:p1,2,3,6,9; s41529-025-00709-0.pdf:p1,2,3,6,10,11; s41586-025-09160-2.pdf:p1,2,3,6,7",修饰语 machine-learning-assisted 或按已批准标题
+机器学习,文献数据集,literature-derived dataset,D,,,,,数据集而非 database 的同义词
+机器学习,数据整理,data curation,D,,,,,data collection 仅对应收集
+机器学习,记录,record,D,,,,,record 数不等于 distinct compositions 或独立试样数
+机器学习,样本,sample,D,,,,,计算样本与 specimen 分开
+机器学习,不同名义成分,distinct nominal compositions,C,,,,,不同配比数量，不是记录数
+机器学习,原子分数,atomic fraction,D,,,,,0–1；at.% 为 atomic percentage
+机器学习,加工状态,processing condition,D,,,,,as-cast/as-deposited 等
+机器学习,测试条件,testing condition,D,,,,,与加工状态区分
+机器学习,数据覆盖,data coverage,D,,,,,不夸大为 representativeness guarantee
+机器学习,预测任务,prediction task,D,,,,,六项独立任务；不等于一个 multi-task model
+机器学习,任务数据集,task-specific dataset,C,,,,,不用 task-wise data release 指普通数据集
+机器学习,代理模型,surrogate model,A,surrogate model,35,4,"1-s2.0-S1359645419301430-main.pdf:p1,2,3,6; s41524-025-01811-2.pdf:p1,2,3,4,6,9; s41529-025-00709-0.pdf:p2; s41586-025-09160-2.pdf:p2",模型复数 surrogate models
+机器学习,代理建模,surrogate modeling,D,,,,,默认美式拼写
+机器学习,描述符,descriptor,A,descriptor,91,8,"1-s2.0-S0921509325010123-main.pdf:p2,3,15; 1-s2.0-S0921509326002182-main.pdf:p1,2,3,4,7; 1-s2.0-S1359645419301430-main.pdf:p1,2,4,5,7,8; s41524-022-00926-0.pdf:p2,3,4,5,7,8,9; s41524-025-01568-8.pdf:p11; s41524-025-01597-3.pdf:p9; s41524-025-01811-2.pdf:p2,3; s41586-025-09160-2.pdf:p2",物理化学含义；具体模型输入为 feature
+机器学习,特征,feature,D,,,,,不随意替换 descriptor
+机器学习,描述符池,descriptor pool,C,,,,,项目共同输入来源
+机器学习,特征筛选,feature selection,A,feature selection,13,6,"1-s2.0-S0254058424014111-main.pdf:p2; 1-s2.0-S0921509325010123-main.pdf:p2,3; 1-s2.0-S1359645419301430-main.pdf:p5; s41524-022-00926-0.pdf:p2,7,9; s41524-024-01457-6.pdf:p3; s41524-025-01568-8.pdf:p12",feature optimization 仅指更宽泛优化流程
+机器学习,特征子集,feature subset,D,,,,,源文定义
+机器学习,相关性剪枝,correlation-based feature pruning,C,,,,,按真实 Spearman 阈值定义
+机器学习,Spearman秩相关系数,Spearman rank correlation coefficient,D,,,,,r_s
+机器学习,特征重要性,feature importance,A,feature importance,10,8,"1-s2.0-S0254058424014111-main.pdf:p7; 1-s2.0-S0301679X25004025-main.pdf:p4; 1-s2.0-S0921509325010123-main.pdf:p15; 1-s2.0-S0921509326002182-main.pdf:p8,9; s41524-024-01457-6.pdf:p4; s41524-025-01568-8.pdf:p11; s41524-025-01811-2.pdf:p9; s41529-025-00709-0.pdf:p11",与因果效应区分
+机器学习,特征简洁性,feature parsimony,C,,,,,保留实际公式定义
+机器学习,超参数,hyperparameter,D,,,,,不增补未实施优化
+机器学习,回归,regression,D,,,,,HV regression 连续输出
+机器学习,二分类,binary classification,D,,,,,四项阈值任务
+机器学习,多标签分类,multilabel classification,D,,,,,phase-risk；非 multiclass
+机器学习,相标签,phase label,D,,,,,presence label 不等于 volume fraction
+机器学习,高硬度分类,HV-high,C,,,,,固定内部任务标识
+机器学习,高屈服强度分类,YS-high,C,,,,,固定内部任务标识
+机器学习,高抗拉强度分类,UTS-high,C,,,,,固定内部任务标识
+机器学习,延性分类,EL-good,C,,,,,固定内部任务标识；预测阈值标签
+机器学习,相风险任务,phase-risk,C,,,,,固定内部任务标识；九相标签
+机器学习,硬度回归,HV regression,C,,,,,固定内部任务标识
+机器学习,正类,positive class,D,,,,,按任务阈值定义
+机器学习,判别阈值,classification threshold,D,,,,,区分物性阈值与概率阈值
+机器学习,随机种子,random seed,D,,,,,记录数字
+机器学习,三折交叉验证,three-fold cross-validation,D,,,,,不得升级为 nested CV
+机器学习,折外预测,out-of-fold (OOF) prediction,D,,,,,当前原稿方法术语；非 external test
+机器学习,训练集,training set,D,,,,,与 validation/test set 区别
+机器学习,预测残差,prediction residual,D,,,,,符号与定义一致
+机器学习,决定系数,coefficient of determination (R²),D,,,,,R² 不写 accuracy
+机器学习,平均绝对误差,mean absolute error (MAE),D,,,,,单位跟目标变量
+机器学习,均方根误差,root mean square error (RMSE),D,,,,,单位跟目标变量
+机器学习,精确率,precision,D,,,,,勿替换 accuracy
+机器学习,召回率,recall,D,,,,,正类召回
+机器学习,PR-AUC,area under the precision–recall curve (PR-AUC),D,,,,,需核实实际计算是 AUC 还是 average precision
+机器学习,微平均PR-AUC,micro-averaged PR-AUC,C,,,,,与 macro 分开
+机器学习,宏平均PR-AUC,macro-averaged PR-AUC,C,,,,,与 micro 分开
+机器学习,SHAP,SHapley Additive exPlanations (SHAP),B,,,,,Lundberg & Lee 2017 NeurIPS 原始论文；不照搬错误全称
+机器学习,SHAP值,SHAP value,A,SHAP value,55,8,"1-s2.0-S0254058424014111-main.pdf:p5; 1-s2.0-S0921509325010123-main.pdf:p11,12,13; 1-s2.0-S0921509326002182-main.pdf:p7,8,9; s41524-022-00926-0.pdf:p3; s41524-024-01457-6.pdf:p4,8; s41524-025-01568-8.pdf:p4,5,6,11,12,13; s41524-025-01811-2.pdf:p9,10; s41529-025-00709-0.pdf:p3,11",对模型输出的贡献
+机器学习,平均绝对SHAP值,mean absolute SHAP value,D,,,,,特征重要性；不同任务尺度不可直接比较
+机器学习,SHAP依赖图,SHAP dependence plot,D,,,,,不写因果响应图
+机器学习,局部化学有序,local chemical order,D,,,,,Nature Sohail 2025；不同于短程有序的具体定义
+筛选,多目标筛选,multi-objective screening,D,,,,,当前第2章标题；multi-objective optimization 只指明确优化操作
+筛选,筛选框架,screening framework,C,,,,,不加 collaborative evidence-coupled
+筛选,筛选指标/得分,screening score,C,,,,,T1–T5 是研究自定义量；定义可用 indicator
+筛选,硬度收益,hardness score (T1),C,,,,,建议统一名；与实测硬度区分
+筛选,强度阈值,strength-threshold score (T2),C,,,,,YS-high + UTS-high 响应
+筛选,延性安全,ductility score (T3),C,,,,,EL-good；不是安全保证
+筛选,相兼容性,phase-compatibility score (T4),C,,,,,B2/Laves/σ 风险组合；不表示测得相含量
+筛选,适用域边界/支持,applicability-domain score (T5),C,,,,,适用域得分；边界本身写 applicability-domain boundary
+筛选,适用域,applicability domain (AD),B,,,,,Schultz 2025 DOI 10.1038/s41524-025-01573-x
+筛选,域内,in-domain,C,,,,,阈值按实际定义
+筛选,近域,near-domain,C,,,,,项目分类，定义后使用
+筛选,域外,out-of-domain (OOD),C,,,,,不是已知错误预测
+筛选,极端域外,extreme-OOD,C,,,,,项目标签，保持源阈值
+筛选,外推,extrapolation,D,,,,,不把 OOD 直接等同误差
+筛选,Pareto前沿,Pareto front,A,Pareto front,10,4,"1-s2.0-S0921509325010123-main.pdf:p8; 1-s2.0-S0925838825034206-main.pdf:p2,3,5; s41524-025-01811-2.pdf:p3; s41529-025-00709-0.pdf:p3,11",不是 weighted score 最优点
+筛选,非支配排序,non-dominated sorting,D,,,,,Liu 2025 JAC 中 NSGA-II 名；本文按实际算法
+筛选,Pareto第0层/第一非支配前沿,first Pareto front (rank 0),C,,,,,rank 0 与 first front 同义
+筛选,非支配解,non-dominated solution,D,,,,,只指指定目标下非支配
+筛选,平均筛选得分,mean screening score,C,,,,,S1–4；四指标均值
+筛选,参考剖面/参考偏好,reference profile,C,,,,,本文定义的一组权重，首次解释
+筛选,权重扰动,weight perturbation,C,,,,,不同于成分扰动
+筛选,排名稳定性,ranking stability,C,,,,,实际重复扰动统计
+筛选,共识得分,consensus score,C,,,,,按公式定义，不等于概率校准
+筛选,成分惩罚,composition penalty,C,,,,,按公式定义
+筛选,适用域惩罚,applicability-domain penalty,C,,,,,不是模型误差
+筛选,竞争相风险,risk of competing phase formation,C,,,,,模型判断；不自动称 brittleness
+筛选,成分映射图,composition map,C,,,,,非相图
+筛选,中心化对数比变换,centered log-ratio (clr) transformation,D,,,,,源文引用 Greenacre 2021；核对具体缩放
+筛选,平行坐标图,parallel-coordinate plot,D,,,,,不写 PCP diagram 重复
+筛选,四分位距,interquartile range (IQR),D,,,,,Q3–Q1；区间本身 interquartile interval
+激光熔覆,激光熔覆,laser cladding,A,laser cladding,111,4,"1-s2.0-S0254058424014111-main.pdf:p1,2,3,4,5,7,8; 1-s2.0-S0301679X25004025-main.pdf:p1,2,3,6,8,10,12,13,14,15; 1-s2.0-S0921509325010123-main.pdf:p1,2,8,9,10,15; s41524-024-01457-6.pdf:p1",形容词 laser-clad，避免 laser-cladded
+激光熔覆,激光熔覆合金,laser-clad alloy,A,laser-clad,10,3,"1-s2.0-S0254058424014111-main.pdf:p1; 1-s2.0-S0301679X25004025-main.pdf:p15; 1-s2.0-S0921509325010123-main.pdf:p2,8,10,15",工艺限定
+激光熔覆,沉积体/熔覆沉积体,laser-clad deposit,D,,,,,本研究多道多层取样；涂层用途与 specimen 语境区分
+激光熔覆,熔覆层,cladding layer,D,,,,,涂层（coating）是应用语境下的另一概念，不随意互换
+激光熔覆,沉积态,as-deposited,A,as-deposited,1,1,s41529-025-00709-0.pdf:p5,不写 as-cast
+激光熔覆,316L不锈钢基板,316L stainless steel substrate,D,,,,,substrate 不写 matrix
+激光熔覆,多道多层沉积体,"multi-track, multilayer deposit",D,,,,,保留道与层信息
+激光熔覆,同轴送粉,coaxial powder feeding,D,,,,,仅真实工艺
+激光熔覆,激光功率,laser power,D,,,,,W
+激光熔覆,扫描速度,scanning speed,D,,,,,mm/s
+激光熔覆,熔池,melt pool,D,,,,,与 molten pool 同义，全文选前者
+激光熔覆,熔池边界,melt pool boundary,D,,,,,不等于晶界
+激光熔覆,搭接,track overlap,D,,,,,区分 interlayer remelting
+激光熔覆,层间重熔,interlayer remelting,D,,,,,实际形貌/工艺
+激光熔覆,冶金结合,metallurgical bonding,D,,,,,Gao 2025 Tribology International 引言
+激光熔覆,基板稀释,substrate dilution,D,,,,,未实测定量时不用 dilution rate 数值
+激光熔覆,稀释率,dilution rate,A,dilution rate,12,3,"1-s2.0-S0254058424014111-main.pdf:p1,2,3; 1-s2.0-S0301679X25004025-main.pdf:p1,2; 1-s2.0-S0921509325010123-main.pdf:p1",按真实计算定义
+激光熔覆,成分转移,change in composition during laser cladding,C,,,,,避免生硬 composition transfer；若命名指标保留定义
+激光熔覆,实际成分/EDS测区成分,local composition measured by EDS,C,,,,,局部测区；不等同整体沉积体实际成分
+激光熔覆,凝固组织,solidification microstructure,D,,,,,Wang 2018 支持 cellular structure 表达；不是晶相
+激光熔覆,快速凝固,rapid solidification,D,,,,,与快速冷却区分
+激光熔覆,非平衡凝固,non-equilibrium solidification,D,,,,,Liu 2025 MCP 摘要
+激光熔覆,温度梯度,temperature gradient,D,,,,,未计算不提供数值
+激光熔覆,凝固速率,solidification rate,D,,,,,不混 cooling rate
+激光熔覆,冷却速率,cooling rate,D,,,,,不混 solidification rate
+激光熔覆,成形质量,deposit quality,D,,,,,按原文具体缺陷评价
+组织与相,相组成/相结构（物相身份）,phase constitution,A,phase constitution,1,1,s41524-025-01597-3.pdf:p7,phase structure 专用于晶体结构/相结构语境；不等于化学成分
+组织与相,晶体结构,crystal structure,D,,,,,相结构的晶体学含义
+组织与相,相形成,phase formation,A,phase formation,20,5,"1-s2.0-S0254058424014111-main.pdf:p1,3,4,7,8; 1-s2.0-S1359645419301430-main.pdf:p2,4,5; s41524-022-00926-0.pdf:p1,8; s41524-025-01568-8.pdf:p3,12; s41524-025-01597-3.pdf:p1,2,8",不是已确认相
+组织与相,相形成倾向,phase formation tendency,C,,,,,模型预测，不是相含量
+组织与相,固溶体,solid solution,D,,,,,修饰语 solid-solution
+组织与相,面心立方,face-centered cubic (FCC),D,,,,,美式 centered
+组织与相,体心立方,body-centered cubic (BCC),D,,,,,统一大写 FCC/BCC
+组织与相,有序相,ordered phase,D,,,,,相身份按证据
+组织与相,金属间化合物,intermetallic compound,D,,,,,不一律称 precipitate
+组织与相,B2相,B2 phase,D,,,,,模型标签/实测须分开
+组织与相,Laves相,Laves phase,D,,,,,专名大小写
+组织与相,σ相,σ phase,D,,,,,保留希腊字母
+组织与相,γ′（L1₂）相,γ′ (L1₂) phase,D,,,,,允许引用文献背景；不在本研究结果中认定
+组织与相,固溶强化,solid-solution strengthening,A,solid solution strengthening,15,8,"1-s2.0-S0921509325010123-main.pdf:p11,14; 1-s2.0-S0921509326002182-main.pdf:p8,9; 1-s2.0-S0925838825034206-main.pdf:p5,6; s41524-022-00926-0.pdf:p8; s41524-024-01457-6.pdf:p8; s41524-025-01811-2.pdf:p2,3; s41529-025-00709-0.pdf:p6; s41586-025-09160-2.pdf:p2",标准连字符样式
+组织与相,原子尺寸错配,atomic size mismatch,A,atomic size mismatch,11,4,"1-s2.0-S0254058424014111-main.pdf:p3; s41524-022-00926-0.pdf:p1,2,5,7; s41524-025-01568-8.pdf:p3,4; s41586-025-09160-2.pdf:p2",δ；与 atomic radius standard deviation 不混
+组织与相,原子半径均值,mean atomic radius,D,,,,,是否加权按特征定义
+组织与相,原子半径离散度,atomic radius standard deviation,C,,,,,须核实源特征确为 SD，非 range 或 variance
+组织与相,剪切模量离散度,shear modulus standard deviation,C,,,,,须核实源特征的加权方式与 SD 定义
+组织与相,价电子浓度,valence electron concentration (VEC),A,valence electron concentration,17,7,"1-s2.0-S0254058424014111-main.pdf:p1,2,3,5; 1-s2.0-S0921509325010123-main.pdf:p2; 1-s2.0-S1359645419301430-main.pdf:p4; s41524-025-01568-8.pdf:p3,4; s41524-025-01597-3.pdf:p1,8,9; s41524-025-01811-2.pdf:p2; s41586-025-09160-2.pdf:p7",勿改成 valence electron count
+组织与相,晶格畸变,lattice distortion,D,,,,,XRD峰宽不能单独证明
+组织与相,弹性错配,elastic mismatch,D,,,,,模量错配为 modulus mismatch
+组织与相,化学分异/元素分配,elemental partitioning,A,elemental partitioning,0,0,,凝固时的固液分配；元素偏析另用 segregation
+组织与相,元素偏析,elemental segregation,A,elemental segregation,2,2,s41524-024-01457-6.pdf:p8; s41524-025-01568-8.pdf:p8,不自动认定第二相
+组织与相,局部富集,local enrichment,D,,,,,EDS 定量/相对信号分开
+组织与相,枝晶,dendrite,A,dendritic,20,4,"1-s2.0-S0301679X25004025-main.pdf:p8,9,10; 1-s2.0-S0921509325010123-main.pdf:p9; s41524-024-01457-6.pdf:p7,8,9; s41524-025-01597-3.pdf:p1,3,6,7",形容词 dendritic
+组织与相,柱状枝晶,columnar dendrite,A,columnar dendrites,2,1,"1-s2.0-S0301679X25004025-main.pdf:p8,11",不是 columnar grain，除非晶粒证据
+组织与相,等轴枝晶,equiaxed dendrite,D,,,,,CET 支持术语见 Cui 2025、相关凝固文献
+组织与相,胞状组织,cellular structure,B,,,,,Wang 2018 Nature Materials DOI 10.1038/nmat5021
+组织与相,胞状亚结构,cellular substructure,D,,,,,不要称 dislocation cell，除非有证据
+组织与相,胞壁,cell wall,B,,,,,Wang 2018 中 cellular walls；本研究形貌称 cell wall，不宣称位错墙
+组织与相,胞内区域,cell interior,D,,,,,与 dendrite core 按实际对象区分
+组织与相,胞间区域,intercellular region,D,,,,,与 interdendritic region 按实际对象区分
+组织与相,枝晶主体/枝晶芯部,dendrite core,D,,,,,语义确为芯部时使用；连续枝晶主体可写 continuous dendrite cores
+组织与相,枝晶间区域,interdendritic region,A,interdendritic,15,4,"1-s2.0-S0301679X25004025-main.pdf:p9,11,14; 1-s2.0-S0921509325010123-main.pdf:p9; s41524-024-01457-6.pdf:p7,8,9; s41524-025-01597-3.pdf:p3,6,7",不可写 grain boundary
+组织与相,柱状晶向等轴晶转变,columnar-to-equiaxed transition (CET),B,,,,,Scientific Reports 2025 DOI 10.1038/s41598-025-06638-x；Cui 2025 JMRT 相关题名；如仅形貌则写 transition in morphology
+组织与相,细尺度亚结构,fine substructure,D,,,,,不擅自写 nanoscale 或 precipitate
+表征,X射线衍射,X-ray diffraction (XRD),D,,,,,pattern 为图谱
+表征,主要衍射峰,main diffraction peaks,D,,,,,FCC 主峰不证明单相
+表征,FCC主导的衍射特征,predominantly FCC diffraction peaks,C,,,,,衍射证据限定
+表征,半峰全宽,full width at half maximum (FWHM),D,,,,,实际若未拟合，只称 peak width
+表征,衍射峰展宽,diffraction peak broadening,D,,,,,不直接推出位错密度
+表征,扫描电子显微镜,scanning electron microscopy (SEM),D,,,,,方法 microscopy；仪器 microscope
+表征,SEM图像,SEM micrograph,D,,,,,图中不是 simulation
+表征,能量色散X射线谱,energy-dispersive X-ray spectroscopy (EDS),D,,,,,统一 EDS，不与 EDX 混写
+表征,元素分布,elemental distribution,A,elemental distribution,6,5,"1-s2.0-S0301679X25004025-main.pdf:p3; 1-s2.0-S0921509325010123-main.pdf:p9; s41524-024-01457-6.pdf:p7; s41524-025-01568-8.pdf:p3,8; s41586-025-09160-2.pdf:p3",以实际图为准
+表征,EDS面扫,EDS elemental map,D,,,,,过程 EDS mapping；结果 map
+表征,EDS线扫,EDS line scan,D,,,,,不是浓度剖面除非定量
+表征,EDS信号,EDS signal,C,,,,,强度和浓度区分
+表征,相对富集的Ti信号,locally enhanced Ti signal,C,,,,,定量证据不足时避免 absolute concentration
+表征,孔状凹陷,pore-like cavity,C,,,,,不确认初始孔隙来源
+力学与机制,维氏显微硬度,Vickers microhardness,A,microhardness,30,4,"1-s2.0-S0301679X25004025-main.pdf:p1,2,3,12,13,14; 1-s2.0-S0921509325010123-main.pdf:p2; 1-s2.0-S0921509326002182-main.pdf:p10; s41524-024-01457-6.pdf:p7,10",HV0.2
+力学与机制,有效压痕,valid indentation,D,,,,,不是独立试样
+力学与机制,样本标准差,sample standard deviation (SD),D,,,,,十个压痕内变异
+力学与机制,室温拉伸试验,room-temperature tensile test,D,,,,,不能写多个独立试验
+力学与机制,狗骨状试样,dog-bone-shaped tensile specimen,D,,,,,尺寸保留
+力学与机制,工程应力–应变曲线,engineering stress–strain curve,D,,,,,工程量不等于 true stress–strain
+力学与机制,屈服强度,yield strength (YS),A,yield strength,182,6,"1-s2.0-S0921509325010123-main.pdf:p2,3,4,5,6,7,8,9,11,12,13,15; 1-s2.0-S0921509326002182-main.pdf:p2,10; 1-s2.0-S0925838825034206-main.pdf:p2; s41524-022-00926-0.pdf:p1,2,3,4,5,6,7,8,9; s41524-025-01811-2.pdf:p1,2,4,5,7,10,11; s41586-025-09160-2.pdf:p1,2,4,5,6,7",方法中明确定义 Rp0.2
+力学与机制,0.2%规定塑性延伸强度,0.2% proof strength (Rp0.2),B,,,,,"ISO 6892-1:2019 proof strength, plastic extension；项目实际标准与符号待核"
+力学与机制,抗拉强度,ultimate tensile strength (UTS),A,ultimate tensile strength,20,6,"1-s2.0-S0921509325010123-main.pdf:p9; 1-s2.0-S0921509326002182-main.pdf:p1,2,6; 1-s2.0-S0925838825034206-main.pdf:p1,2,7,10; s41524-025-01811-2.pdf:p1,3,5; s41529-025-00709-0.pdf:p2; s41586-025-09160-2.pdf:p1,7",工程应力峰值
+力学与机制,总延伸率,total elongation (EL),A,total elongation,2,1,1-s2.0-S0921509325010123-main.pdf:p9,按报告定义，不替换 uniform elongation
+力学与机制,均匀延伸率,uniform elongation,A,uniform elongation,8,1,"s41586-025-09160-2.pdf:p1,2,4,7",文献均匀延伸率；本研究峰值工程应变不自动等同此量
+力学与机制,断裂工程应变,engineering strain at fracture,D,,,,,若定义为 EL，首次说明关系
+力学与机制,抗拉峰值应变,engineering strain at UTS,C,,,,,不能擅改 uniform elongation
+力学与机制,屈服后工程应力增量,stress increment from yielding to UTS,C,,,,,定义为 UTS−Rp0.2；不是加工硬化率
+力学与机制,拉伸吸收功密度,absorbed tensile energy per unit volume,C,,,,,明确工程应力–应变曲线积分至断裂；MJ/m³；不称 fracture toughness
+力学与机制,加工硬化,work hardening,A,work hardening,7,2,"s41524-025-01597-3.pdf:p2; s41586-025-09160-2.pdf:p1,2,4,5",全文采用 work hardening；引用题名除外
+力学与机制,加工硬化率,work-hardening rate,D,,,,,必须区分真应力导数与工程应力增量
+力学与机制,位错运动,dislocation motion,A,dislocation motion,4,4,1-s2.0-S0921509325010123-main.pdf:p9; 1-s2.0-S0921509326002182-main.pdf:p8; 1-s2.0-S0925838825034206-main.pdf:p7; 1-s2.0-S1359645419301430-main.pdf:p5,滑移另写 dislocation glide
+力学与机制,位错滑移,dislocation glide,D,,,,,不等于位错密度
+力学与机制,滑移阻力,resistance to dislocation glide,D,,,,,避免 slip resistance 的抽象叠加
+力学与机制,滑移障碍,barriers to dislocation glide,D,,,,,基于文献机制解释
+力学与机制,位错钉扎,dislocation pinning,B,,,,,Wang 2018；不得写成本文 TEM 实测
+力学与机制,位错储存,dislocation storage,A,dislocation storage,1,1,1-s2.0-S0925838825034206-main.pdf:p9,若无原位证据用机制解释语气
+力学与机制,位错累积,dislocation accumulation,A,dislocation accumulation,1,1,s41586-025-09160-2.pdf:p6,与 storage 按物理含义区分
+力学与机制,位错增殖,dislocation multiplication,D,,,,,Sohail 2025 p5 机制用语
+力学与机制,位错平均自由程,dislocation mean free path,D,,,,,不虚构计算值
+力学与机制,动态回复,dynamic recovery,D,,,,,不虚构直接观测
+力学与机制,应变局域化,strain localization,A,strain localization,1,1,s41586-025-09160-2.pdf:p4,美式 localization
+力学与机制,应变分配,strain partitioning,D,,,,,不虚构应变场
+力学与机制,持续塑性变形,sustained plastic deformation,D,,,,,与 high ductility 不完全同义
+力学与机制,损伤容纳,damage accommodation,D,,,,,明确局部塑性变形过程
+力学与机制,载荷传递,load transfer,D,,,,,注意非载荷均匀分配的直接证明
+力学与机制,颈缩,necking,D,,,,,断口收缩与峰后变形
+力学与机制,断口形貌,fracture morphology,A,fracture morphology,3,2,"1-s2.0-S0921509325010123-main.pdf:p9,12; 1-s2.0-S0921509326002182-main.pdf:p6",结果图 fractograph
+力学与机制,断裂表面,fracture surface,A,fracture surface,3,2,"1-s2.0-S0921509325010123-main.pdf:p9,10; 1-s2.0-S0921509326002182-main.pdf:p5",非横截面
+力学与机制,韧窝,dimple,A,dimples,6,2,1-s2.0-S0921509325010123-main.pdf:p10; 1-s2.0-S0921509326002182-main.pdf:p5,复数 dimples
+力学与机制,撕裂棱,tearing ridge,A,tearing ridges,1,1,1-s2.0-S0921509325010123-main.pdf:p10,与 tearing ligament 形貌区分
+力学与机制,孔间韧带,intervoid ligament,D,,,,,孔洞之间剩余承载区域
+力学与机制,解理,cleavage,A,cleavage,4,1,"1-s2.0-S0921509325010123-main.pdf:p10,15",仅有对应形貌时
+力学与机制,准解理断裂,quasi-cleavage fracture,D,,,,,Liu 2025 MSEA 断口段落；不凭平坦断面独断
+力学与机制,微孔聚合,microvoid coalescence,D,,,,,Liu 2025 MSEA 描述 void nucleation/growth/coalescence；该精确词组未检出
+力学与机制,韧性断裂,ductile fracture,D,,,,,依据断口和力学，保留推断级别
+力学与机制,脆性断裂,brittle fracture,D,,,,,不等于零塑性
+力学与机制,断裂韧性,fracture toughness,D,,,,,KIC 等独立指标，不能用于替代 EL 或吸收功密度
+描述符,物理描述符,physical descriptor,D,,,,,按源特征族定义
+描述符,热力学描述符,thermodynamic descriptor,D,,,,,按源特征族定义
+描述符,成分描述符,compositional descriptor,D,,,,,仅来源于成分
+描述符,机制代理描述符,mechanism-related descriptor,C,,,,,启发式特征，不表示已计算机制
+描述符,工艺与测试描述符,processing and testing descriptors,C,,,,,信息缺失标记不可删
+描述符,构型熵,configurational entropy,D,,,,,与混合熵区分
+描述符,混合熵,entropy of mixing,D,,,,,ΔSmix
+描述符,混合焓,enthalpy of mixing,D,,,,,ΔHmix
+描述符,电负性,electronegativity,D,,,,,按尺度和统计量定义
+描述符,金属半径,metallic radius,D,,,,,与 atomic radius 区别
+描述符,剪切模量,shear modulus,D,,,,,G
+描述符,体积模量,bulk modulus,D,,,,,B 或 K 按源
+描述符,熔点,melting point,D,,,,,与合金实测熔点区分
+描述符,内聚能,cohesive energy,D,,,,,按源描述符单位
+描述符,元素加权均值,composition-weighted mean,D,,,,,核对数学定义
+描述符,FCC稳定化元素含量之和,FCC stabilizer sum,C,,,,,固定特征名；首次解释为指定元素原子分数之和
+描述符,BCC/B2稳定化元素含量之和,BCC/B2 stabilizer sum,C,,,,,固定特征名，不代表真实相体积分数
+筛选,归一化,normalization,D,,,,,min–max/分位数按原公式
+筛选,标准化,standardization,D,,,,,与 normalization 区分
+筛选,参考窗口,reference range,C,,,,,化学惩罚公式中的界限
+筛选,归一化偏离量,normalized deviation,C,,,,,按实际公式
+机器学习,模型预测性能,predictive performance,D,,,,,避免泛称 prediction accuracy（若实际为 PR-AUC/R²）
+机器学习,预测概率,predicted probability,D,,,,,仅输出确为 probability 时；否则 score
+机器学习,分类曲线,classification performance curve,D,,,,,若明确 PR/ROC 则用对应名称
+机器学习,误判,misclassification,D,,,,,假正/假负单独定义
+机器学习,假阳性,false positive,D,,,,,正类语义固定
+机器学习,假阴性,false negative,D,,,,,正类语义固定
+组织与相,柱状晶,columnar grain,D,,,,,与 columnar dendrite 区分
+组织与相,等轴晶,equiaxed grain,D,,,,,与 equiaxed dendrite 区分
+组织与相,晶界,grain boundary,D,,,,,勿误指枝晶间
+组织与相,基体,matrix,D,,,,,不同于 substrate
+组织与相,晶粒细化,grain refinement,D,,,,,不将胞状结构细化直接称为 grain refinement
+组织与相,形貌转变,morphological transition,D,,,,,不直接断言动态机制
+组织与相,成分过冷,constitutional undercooling,D,,,,,不同于 thermal undercooling
+组织与相,凝固收缩,solidification shrinkage,D,,,,,孔洞来源有证据才归因
+组织与相,液相补缩,feeding of the residual liquid,D,,,,,避免 abstract feeding capacity；按原机制
+组织与相,固液界面,solid–liquid interface,D,,,,,凝固语境
+组织与相,未熔颗粒,unmelted particle,D,,,,,仅确认为未熔时
+组织与相,孔隙,pore,D,,,,,孔状凹陷另译 pore-like cavity
+组织与相,孔隙率,porosity,D,,,,,不凭单张SEM直接给体积分数
+组织与相,热循环,thermal cycling,D,,,,,工艺历史
+组织与相,热物性,thermophysical property,D,,,,,复数常用
+组织与相,元素重新分配,elemental redistribution,D,,,,,非实验实时跟踪
+表征,光学显微镜,optical microscopy (OM),D,,,,,方法 vs 仪器
+表征,截面组织,cross-sectional microstructure,D,,,,,与断口分开
+表征,低倍/高倍SEM图,low-/high-magnification SEM micrograph,D,,,,,说明对应面板
+表征,断口图,fractograph,D,,,,,显微断口图
+表征,扫描步长,scan step size,D,,,,,XRD 角度
+表征,Cu Kα辐射,Cu Kα radiation,D,,,,,按源设定
+表征,腐蚀（制样）,etching,D,,,,,不写 corrosion
+表征,稳健偏离热图,heatmap of robust deviations,C,,,,,必须接 from the median EDS signal within each element/channel 并明确定义
+力学与机制,变形抗力,resistance to plastic deformation,D,,,,,不要泛化为 toughness
+力学与机制,初始承载能力,load-bearing capacity at yielding,C,,,,,与 yield strength 对照，不增造指标
+力学与机制,屈服后承载,post-yield load-bearing response,D,,,,,描述性短语，不是新的性能指标
+力学与机制,局部应力集中,local stress concentration,D,,,,,根据实际缺陷与推断
+力学与机制,裂纹萌生,crack initiation,D,,,,,断口不能单独认定起裂源
+力学与机制,裂纹扩展,crack propagation,D,,,,,同上
+力学与机制,微孔形核,microvoid nucleation,D,,,,,机制解释；Liu 2025 MSEA 描述
+力学与机制,微孔长大,microvoid growth,D,,,,,机制解释
+力学与机制,塑性流动,plastic flow,D,,,,,不写 plasticity flow
+力学与机制,位错交截,dislocation intersections,D,,,,,未实测时保持推断
+力学与机制,位错结,dislocation junction,D,,,,,未实测时保持推断
+力学与机制,割阶,jog,D,,,,,位错术语，未实测时保持推断
+激光熔覆,涂层,coating,D,,,,,指表面涂层用途；本研究多道多层试样主体采用 deposit

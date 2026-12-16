@@ -1,0 +1,7 @@
+# Translation review
+
+Source: manuscript/latex/drafts/condensed_20261209/sections/04_results_discussion.tex @ 39d7e0d5639596a597c328e692441282575266b4, blob fa6f0471f0a3e127b85d3528d42ccf8411d3a8dd. Scope: all 3.4 and 3.5 overview plus D, ending before the opening comparison of B with D. Original source table and both figure environments preserved byte-for-byte, including the B float positioned in the D passage. Do not duplicate it later. All original citation groups and their order checked; the original literal candidate table reference is rendered as Table~\\ref{tab:validation_compositions}, not hardcoded. R09 Text V2 D EDS statements retain Ren2023_RapidSolidification and Wang2020_CoCrFeNiTiCladding keys ([40], [41]).
+
+Scientific checks: preserve separate arithmetic mean score vs representative candidate ranking, first Pareto front/rank 0, different domain states, scores and measured ranking differences, local composition (EDS) vs nominal composition, FCC main peaks without independently identifiable strong BCC/B2 peaks, local elemental signal vs concentration, work hardening and void growth explanation as in source rather than new measurements, D energy 265.63 MJ/m3. The two D statements are translated from the approved source; no newly asserted phase or dislocation observations. English prose uses no extra subsection headings. Existing Table 3 caption and original image calls retained, for later integration. No independent external literature re-audit or compilation.
+
+Status: DRAFT_REVIEW. The prior 3.1–3.3 approved file remains unchanged.

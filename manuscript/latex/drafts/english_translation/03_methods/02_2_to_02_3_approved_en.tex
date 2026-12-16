@@ -1,0 +1,43 @@
+\subsection{Data collection and task definition}
+\label{subsec:data_task_definition}
+
+Task-specific datasets were compiled from published studies on HEAs and MPEAs. Given the differences in alloy composition, processing conditions, test conditions and phase labeling among studies~\cite{Zhao2025_HEAMachineLearningReview}, all compositions were expressed in atomic fractions. The collected data included hardness, yield strength, ultimate tensile strength, elongation and phase constitution. The original literature sources were retained along with the corresponding processing and test conditions.
+
+Six independent tasks were defined according to their prediction targets. HV regression predicts continuous hardness values, whereas HV-high, YS-high, UTS-high and EL-good use binary labels based on the corresponding property thresholds. The phase-risk task adopts multilabel classification with nine non-mutually exclusive phase labels. Table~\ref{tab:task_releases} lists the dataset sizes, label definitions and model configurations for each task. The treatment of phase labels is described in Supplementary Information S2.
+
+\begin{table*}[!t]
+\centering
+\caption{Task releases and selected surrogate model configurations.}
+\label{tab:task_releases}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrp{0.19\textwidth}rp{0.17\textwidth}p{0.25\textwidth}@{}}
+\toprule
+Task & Records & Target definition & Selected features & Selected model & Key parameters \\
+\midrule
+HV regression & 530 & HV = 94.7--1183.0 & 50 & ET regressor & \(n=140\), min leaf 1, no bootstrap \\
+HV-high & 530 & HV $\geq$ 586 & 120 & RF classifier & \(n=120\), balanced \\
+YS-high & 1,067 & YS $\geq$ 1170 MPa & 135 & RF classifier & \(n=120\), balanced \\
+UTS-high & 538 & UTS $\geq$ 1344 MPa & 137 & RF classifier & \(n=120\), balanced \\
+EL-good & 617 & EL $\geq$ 27.5\% & 62 & RF classifier & \(n=120\), balanced \\
+phase-risk & 4,957 & Nine phase labels & 148 & ovr-RF classifier & \(n=100\), balanced \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\subsection{Descriptor construction and feature selection}
+\label{subsec:descriptor_feature}
+
+\input{drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig2}
+
+Elemental contents alone are insufficient to describe lattice distortion, phase formation tendencies and differences in processing conditions in MPEAs. A shared descriptor pool was constructed using elemental physical properties, thermodynamic data and phase stability information~\cite{Dunn2020_Matbench,Qi2022_HEAIntermetallicML}. Features related to processing and test conditions were also included~\cite{Liu2025_LaserCladPhaseML}.
+
+As shown in Fig.~\ref{fig:descriptor_feature}, the descriptor pool covers five categories: composition, physical properties, thermodynamics, mechanism-related proxies, and processing and test conditions. Physical descriptors use weighted statistics of elemental properties to capture differences in atomic size, electronic structure and elastic properties. Mechanism-related proxy descriptors were constructed to describe the relationship between Al/Ti alloying and phase selection. Supplementary Information S1 provides the descriptor definitions, calculation methods and details of feature activation.
+
+Given the differences in dataset size and label type across the six tasks, feature optimization was performed separately for each task using the shared descriptor pool~\cite{Zhang2020_PhaseDescriptorSelection}. In Fig.~\ref{fig:descriptor_feature}, O1 assembles task-specific feature tables. O2 and O3 remove correlated features using the Spearman rank correlation coefficient, according to the following criterion:
+
+\begin{equation}|r_s(x_i,x_j)|>\tau,\label{eq:spearman_pruning}\end{equation}
+
+where \(\tau\) is the correlation pruning threshold, set to 0.95 for O2 and 0.975 for O3. O4 ranks features by importance using ExtraTrees. For EL-good, O5 performs GA-style multi-objective feature selection based on feature importance, descriptor group coverage and subset size.
+
+Feature importance-based selection retained 50 features for HV regression and 120 for HV-high. Correlation pruning retained 135 features for YS-high and 137 for UTS-high. The final subsets for EL-good and phase-risk contained 62 and 148 features, respectively. These feature subsets remained fixed during subsequent model comparison, surrogate model training and candidate prediction. Further details of the selection methods and parameters are provided in Supplementary Information S1. Supplementary Fig.~\ref{si-fig:si_spearman} shows the correlations among representative descriptors.

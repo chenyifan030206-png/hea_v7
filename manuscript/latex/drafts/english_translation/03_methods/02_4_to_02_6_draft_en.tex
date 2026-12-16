@@ -1,0 +1,103 @@
+\subsection{Surrogate modeling and evaluation}
+\label{subsec:surrogate_model}
+
+\input{drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig3}
+
+Surrogate models were trained and compared separately for each task using the selected feature subsets. A selection score was used to rank combinations of feature subsets and models, taking into account predictive performance, stability across data splits and the number of features:
+
+\begin{equation}
+S_{\mathrm{selection}}
+= \overline{M}_{\mathrm{primary}}
+- 0.15\,\sigma_{\mathrm{seeds}}
++ \frac{0.02}{N_{\mathrm{feat}}}
+\label{eq:selection_score}
+\end{equation}
+
+The mean and sample standard deviation of the primary evaluation metric were calculated from three-fold cross-validation results obtained with two fixed random seeds. \(N_{\mathrm{feat}}\) is the number of features. The coefficient of determination (\(R^2\)) was used for HV regression. The four mechanical property classifiers were evaluated using PR-AUC in the form of average precision (AP), while the phase-risk task used micro-averaged PR-AUC across all nine phase labels. Details of the evaluation metrics are provided in Supplementary Information S2, with reference to~\cite{Saito2015_PrecisionRecall} for classification metrics.
+
+Seven models were compared for continuous hardness prediction: Ridge, ElasticNet, random forest, ExtraTrees, HistGradientBoosting, k-nearest neighbors and support vector regression. Eight candidate models were evaluated for the four binary classification tasks, including tree ensembles, support vector machines, logistic regression, k-nearest neighbors and Gaussian naive Bayes. For phase-risk, six base classifiers were compared using a one-vs-rest strategy for multilabel classification.
+
+Based on the results in Fig.~\ref{fig:model_benchmark}, ExtraTrees was selected for HV regression and random forest for the four mechanical property classification tasks. The phase-risk task adopted one-vs-rest random forest (ovr-RF)~\cite{Breiman2001_RandomForests,Geurts2006_ExtraTrees}. The selected model configurations are listed in Table~\ref{tab:task_releases}. Supplementary Information S2 presents the model-family sensitivity check and its results.
+
+Missing values were filled by median imputation in all frozen models, without additional feature standardization. Three-fold K-fold cross-validation was used for HV regression, while the four binary classification tasks used three-fold stratified cross-validation. The probability outputs of the classifiers were retained for subsequent assessment of mechanical property thresholds and phase compatibility.
+
+During model comparison, the primary metric was calculated separately for each random seed. The mean and standard deviation were then used for model selection. For the final out-of-fold evaluation, predictions for each sample were first averaged across the two seeds, followed by calculation of the mechanical property prediction metrics and overall micro-averaged PR-AUC for phase-risk.
+
+\subsection{Composition screening and selection}
+\label{subsec:vc_prioritization}
+
+The elemental content ranges for the Fe--Co--Ni--Cr--Al--Ti system were set by considering the proportions of the principal elements and the effects of Al and Ti on phase formation~\cite{Li2022_DomainConstrainedHEA,Zeng2022_ConstrainedHEAInverseDesign}. Three additional constraints, Al+Ti, Al/Ti and Ni/(Al+Ti), were imposed to control the alloying level and elemental ratios.
+
+A total of 75,884 six-component compositions satisfying these constraints were generated at intervals of 1~at.\%. The addition of an equiatomic Fe\(_{25}\)Co\(_{25}\)Ni\(_{25}\)Cr\(_{25}\) reference composition brought the candidate pool to 75,885 unique composition records. A narrower composition window containing 30,271 six-component compositions was also defined to examine the composition ranges of the experimental candidates. All four validation compositions were selected from the full candidate pool. Alloy D lies outside the narrower window and was retained as the ductility-prioritized candidate. The composition constraints are given in Supplementary Information S3.
+
+Using the feature construction methods described above, predictions were obtained from the frozen models under zero-dilution conditions. These included continuous hardness predictions, probabilities of meeting the thresholds for hardness, yield strength, ultimate tensile strength and elongation, as well as the multilabel phase-risk penalty. All responses were normalized using empirical percentile ranks:
+
+\begin{equation}
+\label{eq:vc_percentile_rank}
+R(x_i)=\frac{\operatorname{rank}_{\mathrm{avg}}(x_i)}{N},
+\end{equation}
+
+where \(N=75\,885\) and tied values are assigned their average rank. Four screening objectives were then defined from the prediction outputs:
+
+\begin{equation}
+\label{eq:vc_objective_scores}
+\begin{aligned}
+T_{1,i} &= \frac{R(\widehat{HV}_i)+R(p_{\mathrm{HV},i})}{2},\\
+T_{2,i} &= \frac{R(p_{\mathrm{YS},i})+R(p_{\mathrm{UTS},i})}{2},\\
+T_{3,i} &= R(p_{\mathrm{EL},i}),\\
+T_{4,i} &= 1-R(q_{\mathrm{phase},i}).
+\end{aligned}
+\end{equation}
+
+\(T_1\) combines the continuous hardness prediction with the probability of high hardness, while \(T_2\) combines the probabilities of meeting the yield strength and ultimate tensile strength thresholds. \(T_3\) reflects the predicted tendency to meet the elongation threshold. \(T_4\) assesses phase compatibility based on the predicted risks of B2, Laves and \(\sigma\) phases, with respective weights of 0.45, 0.35 and 0.20 in the phase-risk penalty. \(T_5\) describes the degree of applicability domain support. Its category mapping and evaluation method are given in Supplementary Information S3.
+
+\begin{table*}[!tp]
+\centering
+\caption{Weight coefficients of the five screening indicators for different reference profiles.}
+\label{tab:vc_reference_profiles}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Reference profile & $T_1$ & $T_2$ & $T_3$ & $T_4$ & $T_5$ \\
+\midrule
+Balanced strong-tough & 0.28 & 0.24 & 0.22 & 0.18 & 0.08 \\
+High-strength & 0.38 & 0.26 & 0.12 & 0.16 & 0.08 \\
+Ductility-safe & 0.22 & 0.18 & 0.32 & 0.18 & 0.10 \\
+Phase-safe & 0.22 & 0.18 & 0.18 & 0.32 & 0.10 \\
+Boundary-exploration & 0.26 & 0.20 & 0.18 & 0.16 & 0.20 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+Pareto non-dominated sorting was performed on all candidate compositions using \(T_1\)--\(T_4\) as objectives. The first three non-dominated fronts were assigned ranks 0, 1 and 2, respectively, while all remaining candidates were assigned rank 3. Five reference profiles were then defined to compare candidate responses under different property preferences and levels of applicability domain support. The corresponding weights are listed in Table~\ref{tab:vc_reference_profiles}.
+
+The overall score of candidate \(i\) under reference profile \(p\) is defined as
+
+\begin{equation}
+\label{eq:vc_profile_score}
+S_{i,p}=\sum_{k=1}^{5}w_{p,k}T_{k,i}
++0.03\min_k\left(\frac{T_{k,i}}{w_{p,k}}\right)-P_i,
+\end{equation}
+
+where \(w\) is the weight assigned to each screening score and \(P\) is the combined penalty, defined as
+
+\begin{equation}
+\label{eq:vc_penalty}
+P_i=0.12C_i+p_{\mathrm{AD},i}+0.10I_{\mathrm{gate},i}+0.05m_i,
+\end{equation}
+
+The combined penalty accounts for composition constraints, applicability domain support, competing-phase risk alerts and missing indicators. Candidates were ranked by their overall scores under each reference profile, yielding 379,425 candidate--profile records from the 75,885 original candidates.
+
+To assess ranking stability, 200 random weight perturbations were performed for each reference profile. The frequency with which each candidate appeared in the top 20, 50 and 100 was recorded. The median rank, interquartile range and consensus score were also calculated. Four alloys (A--D) were selected for different validation roles based on their Pareto ranks, rankings under the reference profiles, consensus scores and compositional differences. Details of the penalties, applicability domain mapping, weight perturbation and overall ranking are provided in Supplementary Information S3.
+
+\subsection{Laser cladding and characterization}
+\label{subsec:laser_validation}
+
+Based on the multi-objective screening results, four nominal Fe--Co--Ni--Cr--Al--Ti compositions (A--D) were selected for laser cladding. Their compositions are listed in Table~\ref{tab:validation_compositions}. Multi-track, multilayer alloy deposits were fabricated on 316L stainless steel substrates measuring \(200\times200\times5\)~mm. All four alloys were prepared using the same process settings: a laser power of 1800~W, a scanning speed of 5~mm/s and three deposited layers, with a deposit thickness of at least 6~mm. Specimens were cut for phase analysis, microstructural characterization, microhardness measurements and room-temperature tensile tests. Microstructural observations and hardness measurements focused mainly on the middle region of the deposits.
+
+The phase constitution of the as-deposited alloys was examined by X-ray diffraction (XRD) using Cu K\(\alpha\) radiation at 40~kV and 40~mA. The \(2\theta\) scan ranged from \(10^\circ\) to \(90^\circ\), with a step size of approximately \(0.01945^\circ\). Cross-sectional specimens were ground, polished and etched twice for 30~s each in a mixture of hydrochloric and nitric acids with a volume ratio of 3:1. Optical microscopy (OM) and scanning electron microscopy (SEM) were used to observe melt pool boundaries, interlayer remelting regions and the solidification microstructure in the middle layer.
+
+The distributions of Fe, Co, Ni, Cr, Al and Ti were examined by energy-dispersive X-ray spectroscopy (EDS). Elemental maps of representative solidification regions and signal variations along the scan paths were used to compare elemental partitioning between dendrite cores and interdendritic regions. Robust deviations from the median signal of each elemental channel were displayed as heatmaps. Local quantitative compositions were expressed in atomic percentages normalized over the six metallic elements.
+
+Vickers microhardness was measured under a load of 0.2~kgf (1.961~N). Ten valid indentations per alloy were used to calculate the mean hardness, sample standard deviation and coefficient of variation. Dog-bone-shaped tensile specimens with a thickness of 1.5~mm and a cross-sectional width of 2~mm were prepared by wire electrical discharge machining. One formal tensile test was conducted for each alloy at room temperature, with a crosshead speed of 0.8~mm/min. The 0.2\% proof strength (\(R_{p0.2}\)), ultimate tensile strength (UTS) and total elongation were obtained from the formal test reports. Fracture surfaces were examined by SEM.
+
+The post-yield engineering stress increment was defined as the difference between UTS and \(R_{p0.2}\). The relative increase in load-bearing stress was calculated as the ratio of this increment to \(R_{p0.2}\). The absorbed tensile energy per unit volume was obtained by integrating the engineering stress--strain curve, with strain expressed in dimensionless form. The integration endpoint was set to the total elongation reported in the formal test report. Trapezoidal integration was used, with linear interpolation where necessary. The engineering strain at peak stress and the stress values at representative strains were extracted from the original curves.
