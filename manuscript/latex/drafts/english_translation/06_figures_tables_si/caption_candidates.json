@@ -1,0 +1,223 @@
+{
+  "status": "DRAFT_REVIEW",
+  "source_commit": "39d7e0d5639596a597c328e692441282575266b4",
+  "scope": "13 main figures, 3 main tables, 2 supplementary figures, 6 supplementary tables. Caption replacements only after author approval; no modification of figure files, tables, source TeX, float layouts, labels or approved body text.",
+  "captions": [
+    {
+      "display": "Fig. 1",
+      "label": "fig:framework",
+      "source_path": "manuscript/latex/figures/fig1/fig1_framework.tex",
+      "source_blob": "21486d321f26fb793c0c930f7f8b7a660bbd8fd1",
+      "original_caption_tex": "Workflow for multi-objective composition screening and laser-cladding validation of Fe--Co--Ni--Cr--Al--Ti alloys. $T_1$--$T_4$ are the Pareto objectives; $T_5$ denotes applicability-domain support for candidate review.",
+      "candidate_caption_tex": "Workflow for multi-objective composition screening and experimental validation of laser-clad Fe--Co--Ni--Cr--Al--Ti alloys. $T_1$--$T_4$ are the Pareto objectives, while $T_5$ assesses applicability domain support for candidate selection.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 2",
+      "label": "fig:descriptor_feature",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig2.tex",
+      "source_blob": "07e46f4e134ad8aa454167454cb56a17be2c3105",
+      "original_caption_tex": "Shared descriptor pool and task-specific feature selection. O1, descriptor assembly; O2 and O3, Spearman correlation pruning ($\\tau=0.95$ and 0.975, respectively); O4, ExtraTrees importance ranking; O5, GA-style multi-objective pilot search. Numbers indicate retained features.",
+      "candidate_caption_tex": "Shared descriptor pool and task-specific feature selection. O1, descriptor assembly; O2 and O3, Spearman correlation pruning ($\\tau=0.95$ and 0.975, respectively); O4, ExtraTrees feature importance ranking; O5, GA-style multi-objective pilot search. Numbers indicate the retained features.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 3",
+      "label": "fig:model_benchmark",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig3.tex",
+      "source_blob": "ac102ee604a1866c283b576e5a0e10eedda1c2dd",
+      "original_caption_tex": "Benchmark scores of the candidate models for the six prediction tasks. Red and grey bars denote selected and comparator models, respectively. The phase-risk panel uses micro-averaged PR-AUC. RF, random forest; ET, ExtraTrees; HGB, HistGradientBoosting; GBM, GradientBoosting; LogReg-L2, L2-regularized logistic regression; SVC, support-vector classifier; KNN, k-nearest neighbors; GNB, Gaussian naive Bayes; ovr, one-vs-rest.",
+      "candidate_caption_tex": "Selection scores of candidate models for the six prediction tasks. Red and gray bars indicate the selected models and other candidate models, respectively. The primary evaluation metric for the phase-risk task is micro-averaged PR-AUC. RF, random forest; ET, ExtraTrees; HGB, HistGradientBoosting; GBM, GradientBoosting; LogReg-L2, L2-regularized logistic regression; SVC, support vector classifier; KNN, k-nearest neighbors; GNB, Gaussian naive Bayes; ovr, one-vs-rest.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 4",
+      "label": "fig:data_task_role",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v3/fig4.tex",
+      "source_blob": "7dc6200150258794828b2f01354dfa46c1e6dd38",
+      "original_caption_tex": "Dataset coverage and property distributions. (a) Composition and derived descriptors; thin lines, shaded bands and thick lines denote individual records, task-level coverage and central trends, respectively. (b) Mechanical property distributions and classification thresholds (dashed lines). (c) Phase-label counts and co-occurrence.",
+      "candidate_caption_tex": "Dataset coverage and property distributions. (a) Composition and derived descriptors. Thin lines represent individual records, shaded bands indicate interquartile ranges and thick lines represent median profiles. (b) Mechanical property distributions with classification thresholds indicated by dashed lines. (c) Phase label counts and co-occurrence.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 5",
+      "label": "fig:feature_optimization_gain",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig5.tex",
+      "source_blob": "c3aa9b0fa094030d23055629fd8949dedeb2a24c",
+      "original_caption_tex": "Model performance before and after feature selection. Bars show the baseline metric (FS0) and out-of-fold gain; numbers indicate descriptor reduction. Metrics: $R^2$ (hardness regression), PR-AUC (binary classification) and micro PR-AUC (multilabel phase classification).",
+      "candidate_caption_tex": "Model performance before and after feature optimization. Bars show the baseline metric (FS0) and the improvement in out-of-fold performance. Numbers indicate the reduction in descriptor count. The evaluation metrics are $R^2$ for hardness regression, PR-AUC for binary classification and micro-averaged PR-AUC for multilabel phase classification.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 6",
+      "label": "fig:surrogate_oof_diagnostics",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig6.tex",
+      "source_blob": "5c09f45d2a03b0be4a1a9085bf90dab128b3b5a8",
+      "original_caption_tex": "Out-of-fold performance of the six surrogate models. (a) Hardness regression and residuals; (b1--b5) ROC curves, precision--recall curves, calibration, predicted score distributions and confusion matrices of the four mechanical-property classifiers, respectively; (c) multi-label phase classification.",
+      "candidate_caption_tex": "Out-of-fold performance of the six surrogate models. (a) Hardness predictions and residuals. (b1--b5) ROC curves, precision--recall curves, calibration curves, predicted score distributions and confusion matrices of the four mechanical property classifiers, respectively. (c) Multilabel phase classification.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 7",
+      "label": "fig:shap_descriptor_attribution",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v5/fig7.tex",
+      "source_blob": "42dfec6e7f8b469afae2a5cd608a60fd761f3262",
+      "original_caption_tex": "SHAP analysis of material descriptors. (a) Relative feature importance across six prediction tasks; (b) contrasting strength and ductility responses to atomic radius standard deviation and corresponding SHAP distributions; (c) representative descriptor dependence; (d) phase-specific feature importance. Grey regions in the dependence maps indicate ranges outside the fitted trends.",
+      "candidate_caption_tex": "SHAP analysis of material descriptors. (a) Relative feature importance across the six prediction tasks. (b) Contrasting strength and ductility predictions in response to atomic radius standard deviation, with the corresponding SHAP distributions. (c) Representative SHAP dependence maps. (d) Phase-specific feature importance. Gray regions in the dependence maps indicate ranges outside the fitted trends.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 8",
+      "label": "fig:candidate_prioritization",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v3/fig8.tex",
+      "source_blob": "a5ce4148dfea7cbb58ae53756f0eebacbc86853f",
+      "original_caption_tex": "Distribution of candidate compositions. (a) Mean screening score $S_{1-4}$; (b) first three Pareto fronts; (c) applicability-domain support $T_5$. A--D mark validation compositions; black and red outlines indicate near-domain and out-of-domain status, respectively. $C_1^*$ and $C_2^*$ are composition-derived display coordinates.",
+      "candidate_caption_tex": "Distribution of candidate compositions. (a) Mean screening score $S_{1-4}$. (b) First three Pareto fronts. (c) Applicability domain support ($T_5$). A--D denote the validation compositions. Black and red outlines indicate near-domain and out-of-domain status, respectively. $C_1^*$ and $C_2^*$ are coordinates derived from alloy compositions.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 9",
+      "label": "fig:validation_evidence_heatmap",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_layout_v2/fig9.tex",
+      "source_blob": "866bc5c6413587a461653ea9552bd793aa7696e8",
+      "original_caption_tex": "Screening scores and experimental results for alloys A--D. (a) $T_1$--$T_5$ scores; (b) middle-layer microhardness (HV0.2, mean $\\pm$ standard deviation, ten indentations per alloy); (c) room-temperature engineering stress--strain curves; (d) XRD patterns.",
+      "candidate_caption_tex": "Screening scores and experimental results for alloys A--D. (a) $T_1$--$T_5$ scores. (b) Middle-layer Vickers microhardness (HV$_{0.2}$, mean $\\pm$ standard deviation of ten indentations per alloy). (c) Room-temperature engineering stress--strain curves. (d) XRD patterns.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Table 1",
+      "label": "tab:task_releases",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/sections/03_materials_methods.tex",
+      "source_blob": "1a7ce53b6b727031a9e07c810ad0944b51e558bc",
+      "original_caption_tex": "Task releases and selected surrogate model configurations.",
+      "candidate_caption_tex": "Prediction tasks and selected surrogate model configurations.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Table 2",
+      "label": "tab:vc_reference_profiles",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/sections/03_materials_methods.tex",
+      "source_blob": "1a7ce53b6b727031a9e07c810ad0944b51e558bc",
+      "original_caption_tex": "Weight coefficients of the five screening indicators for different reference profiles.",
+      "candidate_caption_tex": "Weights assigned to the five screening scores for each reference profile.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Table 3",
+      "label": "tab:validation_compositions",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/sections/04_results_discussion.tex",
+      "source_blob": "fa6f0471f0a3e127b85d3528d42ccf8411d3a8dd",
+      "original_caption_tex": "Nominal compositions, Pareto ranks, validation roles, applicability-domain status and evidence scores of the four core validation candidates.",
+      "candidate_caption_tex": "Nominal compositions, Pareto ranks, validation roles, applicability domain status and screening scores of alloys A--D.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 10",
+      "label": "fig:alloy_d_microstructure_fracture_eds",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/sections/04_results_discussion.tex",
+      "source_blob": "fa6f0471f0a3e127b85d3528d42ccf8411d3a8dd",
+      "original_caption_tex": "Microstructure, fracture morphology and elemental distribution of alloy D. (a, a1) Low- and high-magnification dendritic micrographs; (b, b1) necking and fracture morphology; (c) SEM image and EDS maps; (d) heatmap of within-channel robust deviations from median EDS signals along the normalized scan position.",
+      "candidate_caption_tex": "Microstructure, fracture morphology and elemental distribution of alloy D. (a, a1) Low- and high-magnification SEM micrographs of the dendritic microstructure. (b, b1) Necking and fracture morphology. (c) SEM image and EDS elemental maps. (d) Heatmap of within-channel robust deviations from median EDS signals along the normalized scan position.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 11",
+      "label": "fig:alloy_b_microstructure_fracture_eds",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/sections/04_results_discussion.tex",
+      "source_blob": "fa6f0471f0a3e127b85d3528d42ccf8411d3a8dd",
+      "original_caption_tex": "Microstructure, fracture morphology and elemental distribution of alloy B. (a, a1) Low- and high-magnification SEM micrographs; (b, b1) low- and high-magnification fractographs; (c) SEM image and EDS maps; (d) heatmap of within-channel robust deviations from median EDS signals within the first approximately 6.96 $\\mu$m of the line scan.",
+      "candidate_caption_tex": "Microstructure, fracture morphology and elemental distribution of alloy B. (a, a1) Low- and high-magnification SEM micrographs. (b, b1) Low- and high-magnification fractographs. (c) SEM image and EDS elemental maps. (d) Heatmap of within-channel robust deviations from median EDS signals within the first approximately 6.96 $\\mu$m of the line scan.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 12",
+      "label": "fig:alloy_c_microstructure_fracture_eds",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/sections/04_results_discussion.tex",
+      "source_blob": "fa6f0471f0a3e127b85d3528d42ccf8411d3a8dd",
+      "original_caption_tex": "Microstructure, fracture morphology and elemental distribution of alloy C. (a, a1) Low- and high-magnification SEM micrographs; (b, b1) low- and high-magnification fractographs; (c) SEM image and EDS maps; (d) heatmap of within-channel robust deviations from median EDS signals within an approximately 6.96 $\\mu$m digitized window from the scan origin.",
+      "candidate_caption_tex": "Microstructure, fracture morphology and elemental distribution of alloy C. (a, a1) Low- and high-magnification SEM micrographs. (b, b1) Low- and high-magnification fractographs. (c) SEM image and EDS elemental maps. (d) Heatmap of within-channel robust deviations from median EDS signals within an approximately 6.96 $\\mu$m digitized window from the scan origin.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. 13",
+      "label": "fig:alloy_a_microstructure_fracture_eds",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/sections/04_results_discussion.tex",
+      "source_blob": "fa6f0471f0a3e127b85d3528d42ccf8411d3a8dd",
+      "original_caption_tex": "Microstructure, fracture morphology and elemental distribution of alloy A. (a, a1) Low- and high-magnification SEM micrographs; (b, b1) low- and high-magnification fractographs; (c) SEM image and EDS maps; (d) heatmap of within-channel robust deviations from median EDS signals within the first approximately 6.96 $\\mu$m of the line scan.",
+      "candidate_caption_tex": "Microstructure, fracture morphology and elemental distribution of alloy A. (a, a1) Low- and high-magnification SEM micrographs. (b, b1) Low- and high-magnification fractographs. (c) SEM image and EDS elemental maps. (d) Heatmap of within-channel robust deviations from median EDS signals within the first approximately 6.96 $\\mu$m of the line scan.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Table S1",
+      "label": "tab:si_element",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/supplementary_information.tex",
+      "source_blob": "7af6abd55216ca82f7d5d81644d37b06c7f58292",
+      "original_caption_tex": "Selected elemental properties used for Fe--Co--Ni--Cr--Al--Ti descriptors.",
+      "candidate_caption_tex": "Selected elemental properties used to construct descriptors for Fe--Co--Ni--Cr--Al--Ti alloys.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Table S2",
+      "label": "tab:si_proxies",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/supplementary_information.tex",
+      "source_blob": "7af6abd55216ca82f7d5d81644d37b06c7f58292",
+      "original_caption_tex": "Composition-derived mechanism-related descriptors.",
+      "candidate_caption_tex": "Composition-derived mechanism-related proxy descriptors.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. S1",
+      "label": "fig:si_spearman",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/supplementary_information.tex",
+      "source_blob": "7af6abd55216ca82f7d5d81644d37b06c7f58292",
+      "original_caption_tex": "Task-specific Spearman rank-correlation maps of representative descriptors: (a1) HV regression, (a2) HV-high, (b1) UTS-high, (b2) YS-high, (c) EL-good, and (d) phase-risk. The upper triangles report Spearman coefficients; the lower triangles show bubble correlations with sizes proportional to $|\\rho|$. Colours indicate correlation magnitude and sign, and significance stars denote FDR-adjusted statistical support.",
+      "candidate_caption_tex": "Spearman rank-correlation maps of representative descriptors for the six prediction tasks: (a1) HV regression, (a2) HV-high, (b1) UTS-high, (b2) YS-high, (c) EL-good and (d) phase-risk. The upper triangles show Spearman correlation coefficients, while the bubble sizes in the lower triangles are proportional to their absolute values ($|\\rho|$). Colors indicate the magnitude and sign of the correlations. Asterisks indicate statistical support after false discovery rate (FDR) correction.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Table S3",
+      "label": "tab:si_sensitivity",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/supplementary_information.tex",
+      "source_blob": "7af6abd55216ca82f7d5d81644d37b06c7f58292",
+      "original_caption_tex": "Controlled model-family sensitivity check.",
+      "candidate_caption_tex": "Controlled model-family sensitivity check.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Table S4",
+      "label": "tab:si_windows",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/supplementary_information.tex",
+      "source_blob": "7af6abd55216ca82f7d5d81644d37b06c7f58292",
+      "original_caption_tex": "Composition constraints of the initial and narrower chemical windows.",
+      "candidate_caption_tex": "Composition constraints for the initial and narrower windows.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Table S5",
+      "label": "tab:si_ad",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/supplementary_information.tex",
+      "source_blob": "7af6abd55216ca82f7d5d81644d37b06c7f58292",
+      "original_caption_tex": "Applicability-domain score and reference-profile penalty.",
+      "candidate_caption_tex": "Applicability-domain scores and penalties used in reference-profile scoring.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Table S6",
+      "label": "tab:si_chem",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/supplementary_information.tex",
+      "source_blob": "7af6abd55216ca82f7d5d81644d37b06c7f58292",
+      "original_caption_tex": "Chemical soft-penalty windows.",
+      "candidate_caption_tex": "Reference windows and coefficients for the chemical composition penalty.",
+      "status": "DRAFT_REVIEW"
+    },
+    {
+      "display": "Fig. S2",
+      "label": "fig:si_shap_complete",
+      "source_path": "manuscript/latex/drafts/condensed_20261209/revision_20261215/R09_integration/fig7_supplementary_original.tex",
+      "source_blob": "eae92a2c74ae2ce79be3bf033c4751a488504010",
+      "original_caption_tex": "Complete SHAP analysis of the six prediction tasks. (a) HV regression; (b) HV-high; (c) UTS-high; (d) YS-high; (e) EL-good; (f) phase-risk. Each panel shows feature importance, contribution distributions and representative dependence plots.",
+      "candidate_caption_tex": "SHAP analysis of the six prediction tasks: (a) HV regression, (b) HV-high, (c) UTS-high, (d) YS-high, (e) EL-good and (f) phase-risk. Each panel shows feature importance, SHAP value distributions and representative dependence plots.",
+      "status": "DRAFT_REVIEW"
+    }
+  ]
+}
