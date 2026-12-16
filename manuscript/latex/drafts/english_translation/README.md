@@ -1,6 +1,6 @@
 # HEA_v7 英文翻译工作区
 
-建立日期：2026-12-16。状态：SOURCE_LOCKED / SECTIONS_2_TO_4_APPROVED / CAPTIONS_V2_APPROVED / SI_COMPLETE_REVIEW_WAIVED / FRONTMATTER_INTRO_REVIEW。
+建立日期：2026-12-16。状态：SOURCE_LOCKED / SECTIONS_2_TO_4_APPROVED / CAPTIONS_V2_APPROVED / SI_COMPLETE_REVIEW_WAIVED / FRONTMATTER_INTRO_V3_REVIEW / STATIC_CONSISTENCY_AUDITED。
 
 ## 权限与来源
 - 工作分支：translation/hea-v7-english-20261216；参考中文稿：codex/condensed-r01-r09-400dpi-20261215 @ 39d7e0d5639596a597c328e692441282575266b4。作者于 2026-12-16 明确确认 R09 Text V2 为翻译底稿，活动源文件位于 `manuscript/latex/drafts/condensed_20261209/`。主文为四章结构；暂存目录名称不改，实际章节编号以 translation_status.csv 为准。不要自动换用 master。
@@ -22,3 +22,6 @@
 
 ## SI delivery exception (2026-12-16)
 作者明确要求一次完成 SI 并上传、不再逐节审核。S1–S5 完整英文稿及审计见 06_figures_tables_si/SI_completion_record.md；24 项精简 V2 图表题已批准。正文第 2–4 章仍按原批准稿锁定。摘要、Introduction 尚需最终校准，未授权合并主稿。图内标注调整仍仅为建议，最终编译、英文 xr 交叉引用与排版检查留待独立整合分支。
+
+## Final reviewer-oriented audit (2026-12-16)
+V3 abstract and Introduction candidates are staged separately; all earlier drafts and approved text are retained. `reviewer_readability_and_consistency_audit.md` records novelty positioning, reader path, 12 prioritized reviewer issues and static source/label checks. Author approval of exact V3 wording and any proposed body corrections remains necessary before Codex integration. No independent peer review, model retraining, bibliography compile or PDF build performed.
