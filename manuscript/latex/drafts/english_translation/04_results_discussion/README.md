@@ -1,7 +1,5 @@
-# 3.1–3.5 — 英文译稿暂存
+# 3. Results and Discussion
 
-状态：NOT_STARTED。尚未翻译。
-
-锁定来源：`manuscript/latex/drafts/condensed_20261209/sections/04_results_discussion.tex`；commit：`39d7e0d5639596a597c328e692441282575266b4`；blob：`fa6f0471f0a3e127b85d3528d42ccf8411d3a8dd`。
-
-保留 draft_en.tex、approved_en.tex、source_trace.md、review.md 的分离管理；不覆盖中文主稿。
+- 3.1–3.3 DRAFT_REVIEW: `03_1_to_03_3_draft_en.tex`.
+- 3.4 and 3.5 remain to translate.
+- Preserve the locked Chinese source and all figures; see source_trace.md and 03_1_to_03_3_review.md.
