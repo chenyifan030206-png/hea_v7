@@ -1,7 +1,5 @@
-# Figures/Tables/SI — 英文译稿暂存
+# Figures/Tables/SI — 英文审核暂存
 
-状态：NOT_STARTED。尚未翻译。
+CAPTIONS_DRAFT_REVIEW / SI_PROSE_NOT_STARTED. `caption_candidates.json` contains all 24 caption candidates with original text, label, source path and source blob. `figure_table_review.md` records annotation/terminology issues and integration boundaries. Caption candidates and graphic label suggestions require author review. No source floats, images, table entries or approved prose changed. SI S1–S5 text translation remains pending.
 
-锁定来源：`manuscript/latex/drafts/condensed_20261209/supplementary_information.tex`；commit：`39d7e0d5639596a597c328e692441282575266b4`；blob：`7af6abd55216ca82f7d5d81644d37b06c7f58292`。图表另须按锁定主文及实际活动 wrapper 逐一确认。
-
-保留 draft_en.tex、approved_en.tex、source_trace.md、review.md 的分离管理；不覆盖中文主稿。
+Locked source commit: 39d7e0d5639596a597c328e692441282575266b4.
