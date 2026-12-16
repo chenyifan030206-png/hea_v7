@@ -73,3 +73,7 @@ description: Translate the author-approved Chinese HEA_v7 Fe-Co-Ni-Cr-Al-Ti lase
 运行辅助扫描：`python scripts/lint_translation.py translated.tex [--source original.tex]`。脚本只给候选警告和结构差异，不替代科学审阅。硬性阻断：事实/数字/单位错误、引用错位、样品或指标错误、证据升级、标记丢失、未解决的术语歧义。语言建议由作者审阅。最终编译 PDF 检查公式、表格、参考文献和跨栏排版。
 
 参考资料：`references/corpus-report.md`、`references/section-guide.md`、`references/terminology.csv`、`references/sources.md`。外部文献用于表达校准，不自动添加进论文参考文献。
+
+## 8. Plain-language translation (author instruction, 2026-12-16)
+
+Use plain, direct academic English, retaining field-specific terms. Simplify wording, not scientific content. Before editing a paragraph, identify its scientific claims, materials, evidence, conditions, comparative direction, quantitative results, evidence level and argumentative role; after editing, check that each item is retained. Do not collapse strength--ductility synergy, balance and trade-off into one concept, omit candidate roles, lose causal/comparative context, turn measured results into study objectives, or alter model versus experiment distinctions. Split or combine sentences for clarity only. No fixed word-reduction target. Use actual R09 Text V2 numbering (2.1 framework, 2.2--2.6 methods, 3.1--3.5 results/discussion, 4 conclusions); previous numbering is historical. Preserve reviewed versions; disclose and separately stage any fidelity corrections before exact-wording approval.
