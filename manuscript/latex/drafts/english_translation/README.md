@@ -1,6 +1,6 @@
 # HEA_v7 英文翻译工作区
 
-建立日期：2026-12-16。状态：SOURCE_LOCKED / V2_1_AND_SECTIONS_2_1_TO_2_3_DRAFT_REVIEW。
+建立日期：2026-12-16。状态：SOURCE_LOCKED / SECTIONS_2_TO_4_APPROVED / CAPTIONS_DRAFT_REVIEW / SI_PENDING / FRONTMATTER_INTRO_REVIEW。
 
 ## 权限与来源
 - 工作分支：translation/hea-v7-english-20261216；参考中文稿：codex/condensed-r01-r09-400dpi-20261215 @ 39d7e0d5639596a597c328e692441282575266b4。作者于 2026-12-16 明确确认 R09 Text V2 为翻译底稿，活动源文件位于 `manuscript/latex/drafts/condensed_20261209/`。主文为四章结构；暂存目录名称不改，实际章节编号以 translation_status.csv 为准。不要自动换用 master。
