@@ -1,0 +1,7 @@
+source,ref_or_locator,use,verification
+PR70,4333522df1a19caa922c409e70b08d3908d929f4,full manuscript audit and Han counts,previous full source review
+PR71,cc5075226dbecea7fd89ba45012e7c307cdeef0c,latest Abstract V4 and copy baseline,PR metadata and source/diff verified this turn
+PR69,9146d133b9196a212efafa0788b171aec9ad1bfd,DBCA mechanism plan,README fetched this turn; separate historical branch
+repository management,manuscript/REPOSITORY_MANAGEMENT.md,protected paths and draft conventions,read this turn
+13 publication PDFs,previous full-manuscript review table,comparative page counts and organization,prior audit carried forward; not independently reopened this turn
+copy initialization,4459d01e96fca251a1405907d65ef3a73c6c1e17,independent source copies,read-back blob and content checks passed

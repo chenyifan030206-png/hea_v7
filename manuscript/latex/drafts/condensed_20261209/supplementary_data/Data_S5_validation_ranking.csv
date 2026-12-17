@@ -1,0 +1,5 @@
+alloy,source_candidate_id_or_row,nominal_at_percent_string,REP_rank,best_profile,pareto_front_rank,consensus_score,O1_hardness_benefit,O2_strength_threshold,O3_ductility_safety,O4_phase_safety,O5_applicability_boundary,chemistry_soft_penalty,OOD_warning
+A,CAND_28842,Fe22Co21Ni32Cr16Al4Ti5,430,ductility_safe,0,0.0,0.5407590432891876,0.4569974303221981,0.7510311655794953,0.9786716742439218,0.35,0.05277777777777775,out_of_domain
+B,CAND_46825,Fe25Co19Ni23Cr23Al4Ti6,1,phase_safe,0,1.75,0.8441622191473941,0.9450319562495881,0.3486064439612572,0.9786716742439218,0.75,0.0,near_domain
+C,CAND_41073,Fe24Co20Ni23Cr23Al4Ti6,7,phase_safe,0,1.71,0.7115569611912762,0.9556137576596165,0.3959544046913092,0.9786716742439218,0.75,0.0,near_domain
+D,CAND_13154,Fe20Co16Ni34Cr24Al4Ti2,614,ductility_safe,0,0.0,0.43442050471107596,0.2921987217500165,0.9713052645450353,0.9329182315345589,0.35,0.359375,out_of_domain

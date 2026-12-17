@@ -1,0 +1,23 @@
+alloy,basis,descriptor,reported_value
+D,measured area(s),实际Ti（at.%）,1.90–2.05
+B,measured area(s),实际Ti（at.%）,7.97
+A,measured area(s),实际Ti（at.%）,3.82–4.52
+D,measured area(s),实际Al+Ti（at.%）,5.61–5.98
+B,measured area(s),实际Al+Ti（at.%）,12.05
+A,measured area(s),实际Al+Ti（at.%）,7.49–7.56
+D,measured area(s),实际Fe（at.%）,22.32–22.96
+B,measured area(s),实际Fe（at.%）,29.32
+A,measured area(s),实际Fe（at.%）,28.69–33.35
+D,measured area(s),代表测区尺寸错配（%）,3.62
+B,measured area(s),代表测区尺寸错配（%）,5.14
+A,measured area(s),代表测区尺寸错配（%）,4.19
+D,measured area(s),VEC,8.040–8.054
+A,measured area(s),VEC,8.019–8.099
+B,nominal composition,Fe/Co atomic ratio,1.316
+C,nominal composition,Fe/Co atomic ratio,1.200
+B,nominal composition,Al+Ti (at.%),10
+C,nominal composition,Al+Ti (at.%),10
+B,nominal composition,Atomic radius std. (pm),6.082
+C,nominal composition,Atomic radius std. (pm),6.085
+B,nominal composition,Shear modulus std. (GPa),21.909
+C,nominal composition,Shear modulus std. (GPa),21.921

@@ -1,0 +1,7 @@
+task_line,target_type,sample_count,unique_composition_count,feature_count,source_path,evidence_line,distinct_canonical_formula,distinct_fingerprint_1e_3
+HV regression,regression,530,377,50,data/releases/performance_hv_regression.csv,T1,377,377
+HV-high,binary,530,377,120,data/releases/performance_hv_high_cls.csv,T1,377,377
+YS-high,binary,1067,395,135,data/releases/performance_ys_high_cls.csv,T2,395,395
+UTS-high,binary,538,238,137,data/releases/performance_uts_high_cls.csv,T2,238,238
+EL-good,binary,617,253,62,data/releases/performance_elong_good_cls.csv,T3,253,253
+phase-risk,multilabel,4957,2563,148,data/releases/phase_risk_internal.csv,T4,1670,1588

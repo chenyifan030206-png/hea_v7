@@ -1,0 +1,7 @@
+\subsection{Pareto dominance and reference-profile scoring}
+\label{subsec:si_pareto_definition}
+对于任意两个候选 $a$ 和 $b$，若 $T_k(a)\geq T_k(b)$ 对所有 $k=1,\ldots,4$ 均成立，且至少一项目标满足 $T_k(a)>T_k(b)$，则候选 $a$ 支配候选 $b$。四项目标均采用得分越高越有利的评价方向。依次提取前三层非支配前沿，分别赋予 Pareto rank 0、1 和 2，其余候选统一标记为 rank 3。$T_5$ 在后续评分中提供模型适用域信息。
+
+正文式~\eqref{main-eq:vc_percentile_rank} 中，$x_i$ 为候选 $i$ 的某项预测响应，$N=75\,885$ 为候选库中的记录数，$\operatorname{rank}_{\mathrm{avg}}$ 表示对相同数值赋予平均秩的排序运算。正文式~\eqref{main-eq:vc_objective_scores} 中，$\widehat{HV}_i$ 为连续硬度预测值，$p_{\mathrm{HV},i}$、$p_{\mathrm{YS},i}$、$p_{\mathrm{UTS},i}$ 和 $p_{\mathrm{EL},i}$ 分别为对应性能阈值的预测概率，相风险惩罚为 $q_{\mathrm{phase},i}=0.45p_{\mathrm{B2},i}+0.35p_{\mathrm{Laves},i}+0.20p_{\sigma,i}$。
+
+五组参考权重方案见正文 Table~\ref{main-tab:vc_reference_profiles}。Balanced strong-tough 侧重各项性能和相兼容性的均衡表现；high-strength 提高硬度及强度指标的权重；ductility-safe 和 phase-safe 分别强调延性安全与相兼容性；boundary-exploration 提高适用域指标的权重。正文式~\eqref{main-eq:vc_profile_score} 中，$w_{p,k}$ 为参考权重方案 $p$ 对指标 $T_k$ 的权重，$P_i$ 为综合惩罚项。评分由加权响应、最小相对得分修正和综合惩罚构成。正文式~\eqref{main-eq:vc_penalty} 中，$C_i$ 为化学成分惩罚，$p_{\mathrm{AD},i}$ 为适用域惩罚，$I_{\mathrm{gate},i}$ 为竞争相风险预警指示量（预警时取1，否则取0），$m_i$ 为缺失评价指标的数量。

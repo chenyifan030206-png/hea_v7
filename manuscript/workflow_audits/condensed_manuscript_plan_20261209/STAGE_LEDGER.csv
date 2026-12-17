@@ -1,0 +1,13 @@
+stage,scope,status,authorization,next_gate
+P0,baseline and isolated compile,COPY_INITIALIZED,copy approved by author,baseline and asset review
+P1,framework and methods,NOT_STARTED,pending separate text approval,author review
+P2,4.1 and 4.2,NOT_STARTED,pending separate text approval,author review
+P3,4.3 SHAP,NOT_STARTED,pending separate text approval,author review
+P4,4.4 selection,NOT_STARTED,pending separate text approval,author review
+P5-G,4.5 shared entrance,NOT_STARTED,pending separate text approval,author review
+P5-D,4.5 D,NOT_STARTED,pending separate text approval,author review
+P5-B,4.5 B,NOT_STARTED,pending separate text approval,author review
+P5-C,4.5 C,NOT_STARTED,pending separate text approval,author review
+P5-A,4.5 A,NOT_STARTED,pending separate text approval,author review
+P6,Introduction Abstract Conclusions,NOT_STARTED,pending separate text approval,author review
+P7,SI and final build,NOT_STARTED,pending review and asset approval,author final approval

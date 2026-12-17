@@ -1,0 +1,22 @@
+V2_label_or_topic,V3_destination,source,action
+spearman_pruning,1,sections/03_materials_methods.tex,retain
+selection_score,2,sections/03_materials_methods.tex,retain
+parsimony_bonus,2,sections/03_materials_methods.tex,substitute 0.02/N_feat directly
+vc_percentile_rank,3,sections/03_materials_methods.tex,retain
+vc_objective_scores,4,sections/03_materials_methods.tex,retain T1-T4
+vc_profile_score,5,sections/03_materials_methods.tex,retain
+vc_penalty,6,sections/03_materials_methods.tex,retain
+primary_metric_mean,S10,supplementary_information.tex,seed mean
+seed_stability,S11,supplementary_information.tex,sample deviation
+r2_score,S12,supplementary_information.tex,R squared
+precision_recall,S13,supplementary_information.tex,precision and recall
+prauc_score,S14,supplementary_information.tex,AP
+micro_precision,S15,supplementary_information.tex,pooled precision
+micro_recall,S16,supplementary_information.tex,pooled recall
+micro_prauc,S17,supplementary_information.tex,pooled AP
+vc_window_deviation,S18,supplementary_information.tex,window deviation
+vc_perturbed_score,S19-S21,supplementary_information.tex,weights and fixed sensitivity penalty and score
+vc_consensus_score,S22-S23,supplementary_information.tex,frequency and consensus
+Fig4,pending,../DBCA_EXECUTION.md,archived grouping
+Fig6d,pending,../chat_handoff_20261210/PENDING_AND_TRACE.md,aggregation provenance
+EDS,pending,../sections/04_results_discussion.tex,scale and scan coordinate units

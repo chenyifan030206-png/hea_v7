@@ -1,0 +1,73 @@
+alloy,region,element,value,unit,basis,instrument_report
+A,A1-M1,Fe,26.47,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Fe,28.685711973219203,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Co,17.63,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Co,18.104574425506094,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Ni,28.21,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Ni,29.08772833456781,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Cr,14.29,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Cr,16.632496697455334,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Al,1.4,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Al,3.1402000297942294,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Ti,3.44,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-M1,Ti,4.349288539457304,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-M1.docx
+A,A1-X,Fe,28.09,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Fe,29.356420341017937,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Co,17.35,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Co,17.182056925738067,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Ni,29.52,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Ni,29.353692381858902,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Cr,14.75,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Cr,16.556056643643736,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Al,1.4,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Al,3.0282866330564047,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Ti,3.71,wt.%,Integrated spectrum,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,A1-X,Ti,4.523487074684938,at.%,Six-metal renormalized excluding C,manuscript/latex/exp/20260722-DUAN1/EDS/A1-X.docx
+A,Area387 Live Map1,Fe,33.35,at.%,2026-11-23 report p. 8,manuscript/latex/figures/sem/A/Element.docx
+A,Area387 Live Map1,Co,14.86,at.%,2026-11-23 report p. 8,manuscript/latex/figures/sem/A/Element.docx
+A,Area387 Live Map1,Ni,27.38,at.%,2026-11-23 report p. 8,manuscript/latex/figures/sem/A/Element.docx
+A,Area387 Live Map1,Cr,16.86,at.%,2026-11-23 report p. 8,manuscript/latex/figures/sem/A/Element.docx
+A,Area387 Live Map1,Al,3.74,at.%,2026-11-23 report p. 8,manuscript/latex/figures/sem/A/Element.docx
+A,Area387 Live Map1,Ti,3.82,at.%,2026-11-23 report p. 8,manuscript/latex/figures/sem/A/Element.docx
+D,D2-M1,Al,1.89,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Ti,1.78,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Cr,23.0,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Fe,22.65,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Co,15.84,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Ni,34.84,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Fe,22.315228894908962,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Co,14.788108656280434,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Ni,32.65925795963106,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Cr,24.337417958437555,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Al,3.854007267659299,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-M1,Ti,2.045979263082683,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-M1.docx
+D,D2-X1,Al,1.93,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Ti,1.78,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Cr,22.54,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Fe,22.87,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Co,16.3,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Ni,34.58,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Fe,22.53258718129238,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Co,15.21797323633296,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Ni,32.416409621747086,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Cr,23.851315221685933,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Al,3.935680092504967,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X1,Ti,2.0460346464366697,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X1.docx
+D,D2-X2,Al,1.82,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Ti,1.65,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Cr,22.74,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Fe,23.28,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Co,16.0,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Ni,34.51,wt.%,instrument wt.%,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Fe,22.960385361197638,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Co,14.953418761984741,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Ni,32.38442447646586,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Cr,24.087968922610465,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Al,3.715225427497355,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+D,D2-X2,Ti,1.898577050243935,at.%,derived 6-metal renormalization,manuscript/latex/exp/20261014-DUAN/20261014-DUAN/EDS/D2-X2.docx
+B,representative measured area,Fe,29.32,at.%,reported atomic percent,20261203 Element.docx
+B,representative measured area,Co,16.65,at.%,reported atomic percent,20261203 Element.docx
+B,representative measured area,Ni,18.22,at.%,reported atomic percent,20261203 Element.docx
+B,representative measured area,Cr,23.76,at.%,reported atomic percent,20261203 Element.docx
+B,representative measured area,Al,4.08,at.%,reported atomic percent,20261203 Element.docx
+B,representative measured area,Ti,7.97,at.%,reported atomic percent,20261203 Element.docx

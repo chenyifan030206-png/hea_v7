@@ -1,0 +1,2 @@
+# R07 first pass
+4e8bc1a5f15f10dcde849861aa10fc365e12de9f: 66 main, 10 SI, 71 union. No deletion/replacement yet. Protect six existing coauthor candidates; author affiliations and claim fit pending. Target 48–52 main. R05 evidence determines retention. Abstract and approved sections unchanged. Existing bibliography 146 entries remains untouched.

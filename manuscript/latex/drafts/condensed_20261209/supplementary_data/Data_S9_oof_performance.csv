@@ -1,0 +1,46 @@
+figure,task,metric,approved_value,existing_csv_check,aggregation,records,status
+6(a1),HV regression,R2,.811,0.811363250352235,"Mean existing prediction over two seeds per sample, then metric",530,READ_ONLY_NUMERIC_CHECK
+6(a1),HV regression,MAE_HV,59.5,59.51695030323448,"Mean existing prediction over two seeds per sample, then metric",530,READ_ONLY_NUMERIC_CHECK
+6(a1),HV regression,RMSE_HV,92.4,92.37873432749547,"Mean existing prediction over two seeds per sample, then metric",530,READ_ONLY_NUMERIC_CHECK
+6(a1),HV regression,Spearman,.907,0.9069975115166851,"Mean existing prediction over two seeds per sample, then metric",530,READ_ONLY_NUMERIC_CHECK
+6,HV-high,PR_AUC,.943,0.9431453428202213,Mean existing score over two seeds; threshold >=0.5,530,READ_ONLY_NUMERIC_CHECK
+6,HV-high,precision,.903,0.9027777777777778,Mean existing score over two seeds; threshold >=0.5,530,READ_ONLY_NUMERIC_CHECK
+6,HV-high,recall,.818,0.8176100628930818,Mean existing score over two seeds; threshold >=0.5,530,READ_ONLY_NUMERIC_CHECK
+6,HV-high,Brier,,0.0611175944695176,Mean existing score over two seeds; threshold >=0.5,530,READ_ONLY_NUMERIC_CHECK
+6,HV-high,TN,,357,Mean existing score over two seeds; threshold >=0.5,530,READ_ONLY_NUMERIC_CHECK
+6,HV-high,FP,,14,Mean existing score over two seeds; threshold >=0.5,530,READ_ONLY_NUMERIC_CHECK
+6,HV-high,FN,,29,Mean existing score over two seeds; threshold >=0.5,530,READ_ONLY_NUMERIC_CHECK
+6,HV-high,TP,130,130,Mean existing score over two seeds; threshold >=0.5,530,READ_ONLY_NUMERIC_CHECK
+6,HV-high,positive_records,159,159,Mean existing score over two seeds; threshold >=0.5,530,READ_ONLY_NUMERIC_CHECK
+6,HV-high,negative_records,,371,Mean existing score over two seeds; threshold >=0.5,530,READ_ONLY_NUMERIC_CHECK
+6,YS-high,PR_AUC,.866,0.8661328228923177,Mean existing score over two seeds; threshold >=0.5,1067,READ_ONLY_NUMERIC_CHECK
+6,YS-high,precision,.811,0.8110749185667753,Mean existing score over two seeds; threshold >=0.5,1067,READ_ONLY_NUMERIC_CHECK
+6,YS-high,recall,.773,0.7732919254658385,Mean existing score over two seeds; threshold >=0.5,1067,READ_ONLY_NUMERIC_CHECK
+6,YS-high,Brier,,0.08944909354905231,Mean existing score over two seeds; threshold >=0.5,1067,READ_ONLY_NUMERIC_CHECK
+6,YS-high,TN,,687,Mean existing score over two seeds; threshold >=0.5,1067,READ_ONLY_NUMERIC_CHECK
+6,YS-high,FP,,58,Mean existing score over two seeds; threshold >=0.5,1067,READ_ONLY_NUMERIC_CHECK
+6,YS-high,FN,,73,Mean existing score over two seeds; threshold >=0.5,1067,READ_ONLY_NUMERIC_CHECK
+6,YS-high,TP,,249,Mean existing score over two seeds; threshold >=0.5,1067,READ_ONLY_NUMERIC_CHECK
+6,YS-high,positive_records,,322,Mean existing score over two seeds; threshold >=0.5,1067,READ_ONLY_NUMERIC_CHECK
+6,YS-high,negative_records,,745,Mean existing score over two seeds; threshold >=0.5,1067,READ_ONLY_NUMERIC_CHECK
+6,UTS-high,PR_AUC,.860,0.8604336654521473,Mean existing score over two seeds; threshold >=0.5,538,READ_ONLY_NUMERIC_CHECK
+6,UTS-high,precision,.834,0.8344370860927153,Mean existing score over two seeds; threshold >=0.5,538,READ_ONLY_NUMERIC_CHECK
+6,UTS-high,recall,.778,0.7777777777777778,Mean existing score over two seeds; threshold >=0.5,538,READ_ONLY_NUMERIC_CHECK
+6,UTS-high,Brier,,0.09636208872266036,Mean existing score over two seeds; threshold >=0.5,538,READ_ONLY_NUMERIC_CHECK
+6,UTS-high,TN,,351,Mean existing score over two seeds; threshold >=0.5,538,READ_ONLY_NUMERIC_CHECK
+6,UTS-high,FP,,25,Mean existing score over two seeds; threshold >=0.5,538,READ_ONLY_NUMERIC_CHECK
+6,UTS-high,FN,,36,Mean existing score over two seeds; threshold >=0.5,538,READ_ONLY_NUMERIC_CHECK
+6,UTS-high,TP,,126,Mean existing score over two seeds; threshold >=0.5,538,READ_ONLY_NUMERIC_CHECK
+6,UTS-high,positive_records,,162,Mean existing score over two seeds; threshold >=0.5,538,READ_ONLY_NUMERIC_CHECK
+6,UTS-high,negative_records,,376,Mean existing score over two seeds; threshold >=0.5,538,READ_ONLY_NUMERIC_CHECK
+6,EL-good,PR_AUC,.852,0.852258859833809,Mean existing score over two seeds; threshold >=0.5,617,READ_ONLY_NUMERIC_CHECK
+6,EL-good,precision,.761,0.7613293051359517,Mean existing score over two seeds; threshold >=0.5,617,READ_ONLY_NUMERIC_CHECK
+6,EL-good,recall,.816,0.8155339805825242,Mean existing score over two seeds; threshold >=0.5,617,READ_ONLY_NUMERIC_CHECK
+6,EL-good,Brier,.149,0.14900448029568322,Mean existing score over two seeds; threshold >=0.5,617,READ_ONLY_NUMERIC_CHECK
+6,EL-good,TN,,229,Mean existing score over two seeds; threshold >=0.5,617,READ_ONLY_NUMERIC_CHECK
+6,EL-good,FP,79,79,Mean existing score over two seeds; threshold >=0.5,617,READ_ONLY_NUMERIC_CHECK
+6,EL-good,FN,,57,Mean existing score over two seeds; threshold >=0.5,617,READ_ONLY_NUMERIC_CHECK
+6,EL-good,TP,,252,Mean existing score over two seeds; threshold >=0.5,617,READ_ONLY_NUMERIC_CHECK
+6,EL-good,positive_records,,309,Mean existing score over two seeds; threshold >=0.5,617,READ_ONLY_NUMERIC_CHECK
+6,EL-good,negative_records,308,308,Mean existing score over two seeds; threshold >=0.5,617,READ_ONLY_NUMERIC_CHECK
+6(d),phase-risk,micro_PR_AUC,.932,0.9315955222820005,Existing per-sample scores averaged over seeds; micro pools all labels; macro averages label AP,4957,AGGREGATION_LAYERS_DIFFER
