@@ -1,0 +1,9 @@
+alloy,target_panel_not_necessarily_exact,candidate_or_source,magnification_scale,observation_and_limit,sha256
+A,"13a,a1",raw data/A1-01.tif,42× / 200 μm,低倍边界全貌，不是 A 高倍细纹证据,63c14af473244dbb718509e2eaae864e3da913c3711e7d35cbf29ce93ddf6a83
+B,"11a,a1",raw data/B1-11.tif,1000× / 10 μm,局部连续腐蚀网络，仅作候选视场,de95032320317f88ca56298f0b8a5046a6928b9182b1c58175a77668ac1ebcae
+B,"11a,a1",20261014-DUAN/20261014-DUAN/B2-5.tif,SE2 15 kV 3000× / 3 μm,局部网络状衬度与坑，未核到冻结图裁切边界,486589edeed0dbae8e6a9882796f06fe19797f2d4b9b890c5699c32be8d891c1
+C,"12a,a1",20261014-DUAN/20261014-DUAN/C2-3.tif,SE2 15 kV 3000× / 3 μm,细长腐蚀凹陷与细密衬度，不能判为凝固裂纹或未熔粉,4f9b3c151b4712ae7a17991a22906e5c60110e35664489981cf2f51c9c043937
+B,"11b,b1",20260911-DUAN(1)/20260911-DUAN/B2-0.tif,50× / 200 μm,粗糙颗粒状表面与局部暗区，低倍不能判起裂、未熔合或解理,05834c663e931adab5803efd5c4785d2b93c68fbfe63bbe9176b798db8d2b00a
+C,"12b,b1",断口c.webp（标注拼图）,50× / 200 μm；150× / 100 μm,与 V3 p.17 视觉对应；台阶、撕裂棱和局部韧窝状纹理；未匹配无标记 TIFF,
+B/C/D,11/12/10 a,20261014-DUAN 概览原图组,SE2 200× / 50 μm,可见蚀坑或线状轮廓；不支持胞尺度排序，具体裁切关系未核,
+A/D,"13/10 b,b1",未建立原始图到冻结图裁切关系,未核,保留为来源缺口，不用文献孔长大替代本组断口证据,

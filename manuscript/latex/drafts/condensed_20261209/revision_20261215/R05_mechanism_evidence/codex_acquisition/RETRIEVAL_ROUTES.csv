@@ -1,0 +1,47 @@
+id,attempt,date,initial_public_url,HTTP,file_result
+E01,E01,2026-12-15,https://www.nature.com/articles/s41467-025-56710-3.pdf,200,valid PDF
+E02,E02,2026-12-15,https://www.nature.com/articles/s41467-023-43563-x.pdf,200,valid PDF
+E03,E03,2026-12-15,https://link.springer.com/content/pdf/10.1007/s44210-023-00023-x.pdf,200,valid PDF
+E04,E04,2026-12-15,https://par.nsf.gov/servlets/purl/10553130,503,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E04,E04b,2026-12-15,https://par.nsf.gov/servlets/purl/10553130,503,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E04,E04c,2026-12-15,https://research.birmingham.ac.uk/en/publications/f00119e6-bd11-4ff7-9ef6-946b7fc5d85d,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E05,E05,2026-12-15,https://zhugroup.gatech.edu/paper/NM18.pdf,200,valid PDF
+E06,E06,2026-12-15,https://mdpi-res.com/d_attachment/materials/materials-13-02209/article_deploy/materials-13-02209.pdf,200,valid PDF
+E06,E06a,2026-12-15,https://www.mdpi.com/1996-1944/13/10/2209/pdf,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E06,E06b,2026-12-15,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7287792/fullTextXML,503,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E06,E06c,2026-12-15,https://pmc.ncbi.nlm.nih.gov/articles/PMC7287792/pdf/materials-13-02209.pdf,200,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E07,E07,2026-12-15,https://www.nature.com/articles/s41467-019-13311-1.pdf,200,valid PDF
+E09,E09,2026-12-15,https://www.tandfonline.com/doi/pdf/10.1080/21663831.2016.1153004,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E10,E10,2026-12-15,https://www.nature.com/articles/s41467-025-59988-5.pdf,200,valid PDF
+E11,E11,2026-12-15,https://link.springer.com/content/pdf/10.1007/s11666-024-01902-4.pdf,200,valid PDF
+E12,E12,2026-12-15,https://esag.harvard.edu/rice/020_RiceTracey_DuctileVoid_JMPS69.pdf,503,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E12,E12b,2026-12-15,https://esag.harvard.edu/rice/020_RiceTracey_DuctileVoid_JMPS69.pdf,503,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E13,E13,2026-12-15,https://groups.seas.harvard.edu/hutchinson/papers/pardoen_extended_model.pdf,200,valid PDF
+E14,E14,2026-12-15,https://zhugroup.gatech.edu/paper/AM23a.pdf,200,valid PDF
+E15,E15,2026-12-15,https://www.sciencedirect.com/science/article/pii/S1359645416305481,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E15,E15a,2026-12-15,https://infoscience.epfl.ch/bitstreams/53767cac-7d6d-43aa-95d2-818d350deb9b/download,200,valid PDF
+E16,E16,2026-12-15,https://www.sciencedirect.com/science/article/abs/pii/S0079642502000038,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E17,E17,2026-12-15,https://www.sciencedirect.com/science/article/pii/S1359645415000476,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E17,E17a,2026-12-15,https://www.sciencedirect.com/science/article/am/pii/S1359645415000476,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+WJ15,E17b,2026-12-15,https://s3.amazonaws.com/WJ-www.aws.org/supplement/WJ_2015_12_s374.pdf,200,valid PDF
+E18,E18,2026-12-15,https://www.sciencedirect.com/science/article/pii/S2214860421000798,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E18,E18a,2026-12-15,https://www.osti.gov/servlets/purl/1829823,503,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E18,E18b,2026-12-15,https://www.osti.gov/servlets/purl/1785289,503,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E18,E18c,2026-12-15,https://www.osti.gov/servlets/purl/1829823,503,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E18,E18d,2026-12-15,https://www.osti.gov/servlets/purl/1834633,503,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+E18,E18e,2026-12-15,https://www.osti.gov/pages/servlets/purl/1829823,503,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+K39,K39,2026-12-15,https://arxiv.org/pdf/1705.07874,200,valid PDF
+K42,K42,2026-12-15,https://pubs.aip.org/aip/jap/article/109/10/103505/157151/Effect-of-the-valence-electron-concentration-on-the,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+K42,K42a,2026-12-15,https://ira.lib.polyu.edu.hk/bitstream/10397/4976/1/Guo_Effect_valence_electron.pdf,200,valid PDF
+K50,K50,2026-12-15,https://www.nature.com/articles/s43246-024-00542-z.pdf,200,valid PDF
+K53,K53,2026-12-15,https://www.nature.com/articles/s41598-021-85430-z.pdf,200,valid PDF
+K54,K54,2026-12-15,https://link.springer.com/content/pdf/10.1007/s12598-024-02628-6.pdf,200,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+K56,K56,2026-12-15,https://link.springer.com/content/pdf/10.1007/s40195-021-01252-y.pdf,200,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+K56,K56b,2026-12-15,https://link.springer.com/article/10.1007/s40195-021-01252-y,200,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+K63,K63,2026-12-15,https://www.tandfonline.com/doi/pdf/10.1080/21663831.2026.2713459,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+K63,K63_oa0,2026-12-15,https://www.tandfonline.com/doi/pdf/10.1080/21663831.2026.2713459?needAccess=true,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+K65,K65,2026-12-15,https://mdpi-res.com/d_attachment/coatings/coatings-14-01068/article_deploy/coatings-14-01068.pdf,200,valid PDF
+K65,K65b,2026-12-15,https://www.mdpi.com/2079-6412/14/8/1068,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用
+K68,K68,2026-12-15,https://www.nature.com/articles/s41524-019-0151-x.pdf,200,valid PDF
+K69,K69,2026-12-15,https://www.nature.com/articles/s41524-025-01910-0.pdf,200,valid PDF
+KM81,KM81,2026-12-15,https://www.sciencedirect.com/science/article/pii/0001616081901127,403,非 PDF 响应/访问未成功；仅对应此次路径，并非全站不可用

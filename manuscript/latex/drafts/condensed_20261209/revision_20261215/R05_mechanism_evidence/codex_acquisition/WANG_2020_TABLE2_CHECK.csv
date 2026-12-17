@@ -1,0 +1,5 @@
+id,source_locator,unit,design_Ti,interdendrite_Ti,dendrite_Ti,crosscheck
+T1,E06 p.7 Table 2,at.%,2.44,15.78,0.96,Co/Cr/Fe/Ni/Ti：设计 24.44/24.44/24.44/24.44/2.44；枝晶间 24.90/15.43/13.45/30.44/15.78；枝晶 23.48/26.00/26.65/23.17/0.96，原列和100.26，保留原值
+T2,E06 p.7 Table 2,at.%,6.98,16.80,3.66,Ti 列核对
+T3,E06 p.7 Table 2,at.%,11.11,18.24,8.15,Ti 列核对
+T4,E06 p.7 Table 2,at.%,14.89,19.42,13.10,Ti 列核对
