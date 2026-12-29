@@ -852,3 +852,8 @@ Additional relevant folders found:
 - `manuscript/workflow_audits/_ml_manuscript_data_package_v1/`
 
 No requested source file/folder was not found.
+
+
+## 2026-12-29 — JAC source and supporting data
+
+The two source files in `manuscript/submission/jac/` use the existing submission figures. The Introduction now cites Liao et al. and the data availability statement links to [DATABASE](https://github.com/chenyifan030206-png/DATABASE/tree/8e3782c9854fd503436a6b5a6a9b08b91b32443d). See `manuscript/workflow_audits/jac_intro_data_20261229/` for source mapping and build checks. The existing submission ZIP, protected manuscript, models and experimental records are unchanged.

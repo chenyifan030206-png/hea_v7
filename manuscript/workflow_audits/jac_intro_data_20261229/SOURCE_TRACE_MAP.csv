@@ -1,0 +1,17 @@
+output,source,check
+Introduction,manuscript/latex/drafts/english_final/sections/01_introduction.tex,Review through Liu retained except time marker
+Introduction and references.bib,https://doi.org/10.1016/j.jallcom.2026.187111,Liao2026JAC numbered 23
+main.tex,Author-supplied main(1).tex and manuscript(2).pdf,Author declarations checked against PDF
+references.bib,manuscript/latex/bib/references.bib,Existing entries retained
+Data availability,https://github.com/chenyifan030206-png/DATABASE/tree/8e3782c9854fd503436a6b5a6a9b08b91b32443d,Fixed snapshot and scope
+alloys.csv,manuscript/latex/drafts/condensed_20261209/supplementary_data//Data_S5_validation_ranking.csv,A-D scores and applicability
+alloys.csv,manuscript/latex/drafts/condensed_20261209/supplementary_data//Data_S15_mechanical_properties.csv,Mechanical properties
+elemental_properties.csv,manuscript/latex/drafts/condensed_20261209/supplementary_data//Data_S1_element_properties.csv,Six alloying elements
+nominal_descriptors.csv,manuscript/latex/drafts/condensed_20261209/supplementary_data//Data_S17_composition_descriptors.csv,Selected descriptors of A-D
+feature_selection.csv,manuscript/latex/drafts/condensed_20261209/supplementary_data//Data_S2_selected_features.csv,Task-specific input order
+feature_selection.csv,manuscript/latex/drafts/condensed_20261209/supplementary_data//Data_S3_descriptor_manifest.csv,Descriptor inventory
+composition_coverage.csv,manuscript/workflow_audits/s4_1_dataset_architecture_fig4_20260608/Fig4_source_mechanism_coordinates_by_task.csv,Grouped six-element coverage
+hv_regression.csv,manuscript/latex/drafts/s4_1_surrogate_performance_diagnostics_20260603/S4_1_HV_REGRESSION_OOF_PREDICTIONS.csv,Mean out-of-fold predictions
+Binary task tables,manuscript/latex/drafts/s4_1_surrogate_performance_diagnostics_20260603/S4_1_BINARY_OOF_PREDICTIONS.csv,Mean out-of-fold predictions
+phase_risk.csv,manuscript/latex/drafts/s4_1_surrogate_performance_diagnostics_20260603/S4_1_PHASE_RISK_OOF_PREDICTIONS.csv,Nine labels
+Evaluation metrics,manuscript/latex/drafts/condensed_20261209/supplementary_data//Data_S9_oof_performance.csv,Recalculated against reported scores
