@@ -1,0 +1,575 @@
+%% Copyright 2007-2024 Elsevier Ltd
+%%
+%% This file is part of the 'Elsarticle Bundle'.
+%% ---------------------------------------------
+%%
+%% It may be distributed under the conditions of the LaTeX Project Public
+%% License, either version 1.3 of this license or (at your option) any
+%% later version.  The latest version of this license is in
+%%    http://www.latex-project.org/lppl.txt
+%% and version 1.3 or later is part of all distributions of LaTeX
+%% version 1999/12/01 or later.
+%%
+%% The list of all files belonging to the 'Elsarticle Bundle' is
+%% given in the file `manifest.txt'.
+%%
+%% Template article for Elsevier's document class `elsarticle'
+%% with numbered style bibliographic references
+\documentclass[final,5p,times,nopreprintline]{elsarticle}
+
+
+
+
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{stfloats}
+\usepackage{placeins}
+
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  linktoc=all,
+  pdfauthor={YiFan Chen,Mei Ping Wu,Hong Lin Wang,Shi Luo,Xiaojin Miao},
+  pdftitle={Machine learning-assisted multi-objective composition design of laser-clad Fe--Co--Ni--Cr--Al--Ti alloys for strength--ductility synergy}
+}
+
+\usepackage{caption}
+\captionsetup[figure]{name=Fig.,labelsep=period}
+\captionsetup[table]{name=Table,labelsep=period}
+
+\setlength{\emergencystretch}{1.5em}
+
+
+
+
+\makeatletter
+\RequirePackage{etoolbox}
+\newcommand{\ArticleFrontHeadingFont}{\fontencoding{T1}\fontfamily{qtm}\selectfont}
+\newcommand{\ArticleFrontLeft}{.23\textwidth}
+\newcommand{\ArticleFrontGap}{.04\textwidth}
+\newcommand{\ArticleFrontRight}{\dimexpr\textwidth-\ArticleFrontLeft-\ArticleFrontGap\relax}
+\newcommand{\ArticleFrontHeading}[1]{%
+  \noindent{\ArticleFrontHeadingFont\bfseries #1}\par
+  \kern3pt\hrule height .35pt\kern6pt
+}
+\newcommand{\ArticleFrontSetup}[1]{%
+  \hsize=#1\relax
+  \linewidth=\hsize
+  \parindent=0pt \parskip=0pt
+  \normalfont\normalsize
+}
+\NewDocumentCommand{\ArticleFrontKeywordSep}{g}{\unskip\par\noindent\ignorespaces}
+\RenewDocumentEnvironment{abstract}{+b}{%
+  \global\setbox\absbox=\vtop{%
+    \ArticleFrontSetup{\ArticleFrontRight}%
+    \ArticleFrontHeading{ABSTRACT}%
+    \noindent\ignorespaces#1\unskip\par
+  }%
+}{}
+\RenewDocumentEnvironment{keyword}{+b}{%
+  \global\setbox\keybox=\vtop{%
+    \ArticleFrontSetup{\ArticleFrontLeft}%
+    \ArticleFrontHeading{ARTICLE INFO}%
+    \raggedright
+    \let\sep\ArticleFrontKeywordSep
+    \noindent Keywords:\par
+    \noindent\ignorespaces#1\unskip\par
+  }%
+}{}
+\patchcmd{\MaketitleBox}
+  {\ifvoid\absbox\else\unvbox\absbox\par\vskip10pt\fi
+   \ifvoid\keybox\else\unvbox\keybox\par\vskip10pt\fi}
+  {\hbox to\textwidth{\box\keybox\kern\ArticleFrontGap\box\absbox}\vskip10pt}
+  {}
+  {\PackageError{frontmatter}{Unsupported elsarticle title box}{Check the elsarticle class version.}}
+\makeatother
+
+
+
+\journal{Journal of Alloys and Compounds}
+
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{1}
+\setcounter{totalnumber}{5}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.65}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.85}
+\setcounter{dbltopnumber}{2}
+\renewcommand{\dbltopfraction}{0.95}
+\renewcommand{\dblfloatpagefraction}{0.88}
+\setlength{\floatsep}{9pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
+\setlength{\dblfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{10pt plus 2pt minus 2pt}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{10pt plus 2pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\setlength{\@dblfptop}{0pt}
+\setlength{\@dblfpsep}{10pt plus 2pt}
+\setlength{\@dblfpbot}{0pt plus 1fil}
+\makeatother
+
+\begin{document}
+
+\begin{frontmatter}
+
+
+
+\title{Machine learning-assisted multi-objective composition design of laser-clad Fe--Co--Ni--Cr--Al--Ti alloys for strength--ductility synergy}
+
+\author[inst1,inst2]{YiFan Chen}
+\author[inst1,inst2]{Mei Ping Wu}
+\author[inst1,inst2]{Hong Lin Wang}
+\author[inst1,inst2]{Shi Luo}
+\author[inst1,inst2]{Xiaojin Miao\corref{cor1}}
+\ead{miaoxiaojin126@126.com}
+\affiliation[inst1]{organization={School of Mechanical Engineering, Jiangnan University},
+  addressline={No.1800, Lihu Avenue},city={Wuxi City},state={Jiangsu},postcode={214122},country={PR China}}
+\affiliation[inst2]{organization={Jiangsu Key Laboratory of Advanced Food Manufacturing Equipment and Technology (Jiangnan University)},
+  country={PR China}}
+\cortext[cor1]{Corresponding author at: School of Mechanical Engineering, Jiangnan University,
+  No.1800, Lihu Avenue, Wuxi City, Jiangsu, 214122, PR China.}
+
+\begin{abstract}
+Initial strengthening alone cannot ensure a favorable strength--ductility balance in laser-clad Fe--Co--Ni--Cr--Al--Ti alloys. To guide composition design, we defined six independent prediction tasks for hardness, strength, ductility and phase risk using a shared descriptor pool and heterogeneous literature data. Task-specific feature optimization increased the out-of-fold \(R^2\) for hardness regression from 0.787 to 0.811, with PR-AUC values of 0.852--0.943 for the four mechanical property classifiers. Pareto non-dominated sorting and applicability domain assessment guided the selection of four alloys with distinct validation roles from 75,885 candidate composition records. The measured hardness and total elongation rankings agreed with the corresponding screening scores, whereas the strength rankings differed. Alloy C differed from B only by a nominal 1~at.\% Fe-to-Co substitution. Its microhardness decreased by 14.82\%, ultimate tensile strength increased by 21.02\% and total elongation rose from 0.60\% to 8.69\%. The alloy designed for strength--ductility balance (Fe\(_{22}\)\hspace{0pt}Co\(_{21}\)\hspace{0pt}Ni\(_{32}\)\hspace{0pt}Cr\(_{16}\)\hspace{0pt}Al\(_4\)\hspace{0pt}Ti\(_5\)) achieved a yield strength of 665.19~MPa, an ultimate tensile strength of 1040.35~MPa and a total elongation of 26.61\% in the as-deposited condition. All four alloys exhibited predominantly face-centered cubic (FCC) diffraction peaks. SHAP analysis and microstructural characterization suggest that the Ti content measured in the deposits is closely related to initial strengthening. Solidification substructures, local elemental partitioning and microstructural continuity help explain post-yield load-bearing capacity and damage accommodation.
+\end{abstract}
+
+\begin{keyword}
+High-entropy alloys \sep Machine learning \sep Laser cladding \sep Multi-objective screening \sep 316L stainless steel
+\end{keyword}
+
+\end{frontmatter}
+
+
+\section{Introduction}
+\label{sec:introduction}
+
+Structural alloys for aerospace and energy applications require high strength and reliable performance in service. Increasing resistance to dislocation motion generally improves strength, but excessively strong or unevenly distributed barriers can cause strain localization and reduce ductility. Improving strength while retaining ductility therefore remains a major challenge in alloy design. Recent studies have made progress by controlling the interactions between strengthening phases and the matrix. Jiang et al.~\cite{Jiang2017_UltrastrongSteel} introduced a high density of nanoprecipitates with minimal lattice misfit into martensitic steel, achieving a strength of approximately 2.2~GPa with good ductility. Li et al.~\cite{Li2023_Ductile2GPaSteels} developed a hierarchical substructure in medium-Mn steel, achieving an ultimate tensile strength above 2.2~GPa and a uniform elongation above 20\%. These studies highlight the need to combine increased resistance to dislocation motion with sustained work hardening to delay strain localization. This requires coordinated control of the solid-solution matrix, secondary phases and deformation microstructure, placing greater demands on the flexibility of alloy composition and microstructure design.
+
+High-entropy alloys (HEAs) contain multiple principal elements and offer a wide composition space in which solid-solution properties and phase constitution can be tailored by varying the constituent elements and their contents~\cite{Yeh2004_HEA,Cantor2004_Equiatomic}. Differences in atomic size and elastic properties generate local stress fields that impede dislocation glide, resulting in solid-solution strengthening~\cite{Varvenne2016_StrengtheningFCC}. Local chemical order and heterogeneity in composition or microstructure can alter dislocation motion and strain partitioning, thereby affecting the strength--ductility balance~\cite{Li2019_LCOStrengthening,Chen2024_ChemicalMicrostructuralHeterogeneity}. Suitable precipitates provide further strengthening, while deformation-induced phase transformations can help retain ductility in some metastable alloys~\cite{He2016_PrecipitationHEA,Li2016_TRIPHEA}. Together, these strengthening and deformation mechanisms allow mechanical properties to be tailored over a wide range. In particular, variations in Al and Ti contents can change the phase constitution and mechanical behavior of HEAs~\cite{Wu2022_CoCrFeNiAlTiCodoping}. Composition design must therefore account for strengthening as well as the effects of phase constitution on plastic deformation.
+
+Fe--Co--Ni--Cr--Al--Ti is a representative HEA system for studying the effects of Al and Ti alloying. Fe, Co, Ni and Cr form the main solid solution. Adding Al and Ti affects the stability of the face-centered cubic (FCC) matrix and the formation of ordered phases. Joseph et al.~\cite{Joseph2022_AlTiWindow} combined thermodynamic calculations with experiments to investigate \(\gamma^\prime\) (L1\(_2\)) precipitation strengthening in Al--Co--Cr--Fe--Ni--Ti alloys. They found that the Al/Ti ratio affected the \(\gamma/\gamma^\prime\) phase field and yield strength. Kaspar et al.~\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi} observed the formation of an Al- and Ti-rich B2 phase in laser-deposited Al--Co--Cr--Fe--Ni--Ti alloys as the Al and Ti contents increased. Gerdt et al.~\cite{Gerdt2025_AlCoCrFeNiTiLDED} further compared the tensile behavior of alloys with different phase constitutions and found that B2 formation reduced ductility in the alloys studied. The Al/Ti ratio thus influences both \(\gamma^\prime\) precipitation strengthening and the formation of competing phases such as B2. The contents of other elements and the processing conditions also play important roles in phase formation.
+
+Laser cladding locally melts the alloy feedstock and substrate surface to form a metallurgically bonded deposit after solidification. It has been used for alloy coating preparation and surface modification. Localized heat input and rapid heating and cooling often produce fine cellular or dendritic microstructures~\cite{Liu2023_DED_PBF_Microstructure}. Chao et al.~\cite{Chao2017_DirectLaserCladding} deposited Al\(_x\)CoCrFeNi on 253MA stainless steel and observed a transition from FCC to FCC + body-centered cubic (BCC) and then to BCC structures with increasing Al content. The cellular substructures and thermal stability also varied with composition. In addition to the inherent phase formation tendencies of the alloy, melt pool flow and solidification affect both the microstructure and quality of the deposit. Jie et al.~\cite{Jie2025_FeMnCoCrPorosity} used multiphysics simulations and X-ray micro-computed tomography to study Fe\(_{50}\)Mn\(_{30}\)Co\(_{10}\)Cr\(_{10}\) HEA coatings. Increasing the laser energy density from 44.44 to 74.07~J/mm\(^2\) reduced the porosity from 10.75\% to 1.39\%. Differences in thermophysical properties between the alloy and substrate can cause stress concentrations during solidification and cooling, increasing cracking susceptibility~\cite{Du2021_LaserCladdingCracking}. Wang et al.~\cite{Wang2026_FeCoCrNiAlTiCrackMitigation} modified the composition of FeCoCrNiAl\(_{0.5}\)Ti\(_{0.5}\) coatings by adding Ti6Al4V, reducing elemental segregation and cracking susceptibility. The coating containing 70~wt.\% Ti6Al4V retained an average microhardness of 554~HV\(_{0.2}\). These studies show that alloy composition affects phase constitution and strengthening. It also influences deposit quality through elemental partitioning and microstructural evolution during solidification, complicating the design of laser-clad alloys for strength--ductility balance.
+
+The large composition space of the Fe--Co--Ni--Cr--Al--Ti system makes it difficult to assess competing design objectives through individual cladding experiments. Machine learning offers an alternative by establishing composition--property relationships from existing materials data. Wen et al.~\cite{Wen2019_HEAML} combined a surrogate model with experimental design to develop Al--Co--Cr--Cu--Fe--Ni alloys with hardness approximately 10\% higher than the maximum value in the original training dataset after seven experiments. Rao et al.~\cite{Rao2022_MLHEADiscovery} integrated active learning, theoretical calculations and experimental validation to explore millions of possible compositions. They prepared and characterized 17 new alloys and identified two high-entropy Invar alloys with low thermal expansion. Sohail et al.~\cite{Sohail2025_FeNiCoAlTaML} used domain knowledge to guide the machine learning design of FeNiCoAlTa alloys, achieving a yield strength of approximately 1.8~GPa and a uniform elongation of 25\%. Liu et al.~\cite{Liu2025_MLCladdingStrengthDuctility} combined strength and ductility prediction with multi-objective genetic optimization and used laser cladding and mechanical testing to examine the relationship between predicted and measured properties. More recently, Liao et al.~\cite{Liao2026JAC} combined two-step feature selection, Bayesian optimization and the non-dominated sorting genetic algorithm II (NSGA-II) to design as-cast transition-metal high-entropy alloys. Two of the designed alloys achieved ultimate tensile strengths of 1540.9 and 1464.6~MPa, with elongations of 8.0\% and 15.1\%, respectively. However, studies of HEAs and multi-principal-element alloys (MPEAs) often report hardness, tensile properties and phase constitution for different sets of compositions and processing conditions. Restricting the analysis to alloys with all these measurements would discard much of the available information. Even when several properties can be predicted for a candidate, the amount of supporting data may differ across the composition space. In laser-clad alloys, a further question is whether compositions favored for their hardness retain sufficient ductility to sustain an increase in tensile stress after yielding.
+
+In this study, we used the available literature records for each of six prediction tasks and selected descriptors separately for each task from a shared pool. We combined the predictions into four screening objectives for hardness, strength, ductility and phase compatibility. Pareto non-dominated sorting retained compositions with different combinations of these properties. We then considered model applicability and the stability of candidate rankings under changes in the weights assigned to the design objectives. Four Fe--Co--Ni--Cr--Al--Ti alloys were deposited on 316L stainless steel under identical laser cladding conditions. We selected alloy A for a balance of strength and ductility and alloy D for ductility. Alloy B ranked first among the representative candidates. To examine the response to a small change in nominal composition, we selected alloy C, in which 1~at.\% Co replaced Fe relative to B. We compared the hardness and room-temperature tensile behavior of the four deposits and examined their phase constitution, solidification microstructures, elemental distributions and fracture surfaces to assess how initial strengthening and the subsequent increase in stress after yielding varied with composition.
+
+\section{Materials and Methods}
+\label{sec:materials-methods}
+
+\subsection{Multi-objective screening framework}
+\label{sec:framework}
+
+Fig.~\ref{fig:framework} illustrates the framework for multi-objective composition screening and experimental validation by laser cladding. Based on literature data on HEAs and MPEAs, six independent prediction tasks were defined for hardness, strength, ductility and phase constitution. Surrogate models were developed through task-specific feature optimization using a shared descriptor pool. SHapley Additive exPlanations (SHAP) was used to evaluate the contribution of individual material descriptors to model predictions.
+
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width=34209792sp,height=23800041sp,keepaspectratio]{Fig01.pdf}
+    \caption{Framework for multi-objective composition screening and laser cladding validation.}
+    \label{fig:framework}
+\end{figure*}
+
+
+Based on the model outputs, Pareto non-dominated sorting was performed with four objectives: hardness score (\(T_1\)), strength-threshold score (\(T_2\)), ductility score (\(T_3\)) and phase-compatibility score (\(T_4\)). The applicability-domain score (\(T_5\)), reference design preferences and compositional differences were further considered when selecting representative alloys. The selected alloys were fabricated by laser cladding. Microstructural characterization and mechanical testing were then carried out to examine how solidification microstructures relate to the strength--ductility balance at different alloy compositions.
+
+\subsection{Data collection and task definition}
+\label{subsec:data_task_definition}
+
+Task-specific datasets were compiled from published studies on HEAs and MPEAs. Given the differences in alloy composition, processing states, test conditions and phase labeling among studies~\cite{Zhao2025_HEAMachineLearningReview}, all compositions were expressed in atomic fractions. The collected data included hardness, yield strength, ultimate tensile strength, elongation and phase constitution. The original literature sources were retained along with the corresponding processing states and test conditions.
+
+Six independent tasks were defined according to their prediction targets. HV regression predicts continuous hardness values, whereas HV-high, YS-high, UTS-high and EL-good use binary labels based on the corresponding property thresholds. The phase-risk task adopts multilabel classification with nine non-mutually exclusive phase labels. Table~\ref{tab:task_releases} lists the dataset sizes, label definitions and model configurations for each task. The treatment of phase labels is described in Supplementary Information S2.
+
+\begin{table*}[!t]
+\centering
+\caption{Prediction tasks and selected surrogate models.}
+\label{tab:task_releases}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrp{0.19\textwidth}rp{0.17\textwidth}p{0.25\textwidth}@{}}
+\toprule
+Task & Records & Target definition & Selected features & Selected model & Key parameters \\
+\midrule
+HV regression & 530 & HV = 94.7--1183.0 & 50 & ET regressor & \(n=140\), min leaf 1, no bootstrap \\
+HV-high & 530 & HV $\geq$ 586 & 120 & RF classifier & \(n=120\), balanced \\
+YS-high & 1,067 & YS $\geq$ 1170 MPa & 135 & RF classifier & \(n=120\), balanced \\
+UTS-high & 538 & UTS $\geq$ 1344 MPa & 137 & RF classifier & \(n=120\), balanced \\
+EL-good & 617 & EL $\geq$ 27.5\% & 62 & RF classifier & \(n=120\), balanced \\
+phase-risk & 4,957 & Nine phase labels & 148 & ovr-RF classifier & \(n=100\), balanced \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\subsection{Descriptor construction and feature selection}
+\label{subsec:descriptor_feature}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=16515072sp,height=14260194sp,keepaspectratio]{Fig02.pdf}
+\caption{Shared descriptor pool and task-specific feature selection (O1--O5).}
+\label{fig:descriptor_feature}
+\end{figure}
+
+
+Elemental contents alone are insufficient to describe lattice distortion, phase formation tendencies and differences in processing conditions in MPEAs. A shared descriptor pool was constructed using elemental physical properties, thermodynamic data and phase stability information~\cite{Dunn2020_Matbench,Qi2022_HEAIntermetallicML}. Features related to processing and test conditions were also included~\cite{Liu2025_LaserCladPhaseML}.
+
+As shown in Fig.~\ref{fig:descriptor_feature}, the descriptor pool covers five categories: composition, physical properties, thermodynamics, mechanism-related proxies, and processing and test conditions. Physical descriptors use weighted statistics of elemental properties to capture differences in atomic size, electronic structure and elastic properties. Mechanism-related proxy descriptors were constructed to describe the relationship between Al/Ti alloying and phase selection. Supplementary Information S1 provides the descriptor definitions, calculation methods and which descriptors were enabled for use in the models.
+
+Given the differences in dataset size and label type across the six tasks, feature optimization was performed separately for each task using the shared descriptor pool~\cite{Zhang2020_PhaseDescriptorSelection}. In Fig.~\ref{fig:descriptor_feature}, O1 assembles task-specific feature tables. O2 and O3 remove correlated features using the Spearman rank correlation coefficient, according to the following criterion:
+
+\begin{equation}|r_s(x_i,x_j)|>\tau,\label{eq:spearman_pruning}\end{equation}
+
+where \(\tau\) is the correlation pruning threshold, set to 0.95 for O2 and 0.975 for O3. O4 ranks features by importance using ExtraTrees. For EL-good, O5 performs GA-style multi-objective feature selection based on feature importance, descriptor group coverage and subset size.
+
+Feature importance-based selection retained 50 features for HV regression and 120 for HV-high. Correlation pruning retained 135 features for YS-high and 137 for UTS-high. The final subsets for EL-good and phase-risk contained 62 and 148 features, respectively. These feature subsets remained fixed during subsequent model comparison, surrogate model training and candidate prediction. Further details of the selection methods and parameters are provided in Supplementary Information S1. Supplementary Fig.~S1 shows the correlations among representative descriptors.
+
+\subsection{Surrogate modeling and evaluation}
+\label{subsec:surrogate_model}
+
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=\textwidth,height=0.55\textheight,keepaspectratio]{Fig03.pdf}
+\caption{Selection scores of candidate models for the six prediction tasks.}
+\label{fig:model_benchmark}
+\end{figure*}
+
+
+Surrogate models were trained and compared separately for each task using the selected feature subsets. A selection score was used to rank combinations of feature subsets and models, taking into account predictive performance, stability across data splits and the number of features:
+
+\begin{equation}
+S_{\mathrm{selection}}
+= \overline{M}_{\mathrm{primary}}
+- 0.15\,\sigma_{\mathrm{seeds}}
++ \frac{0.02}{N_{\mathrm{feat}}}
+\label{eq:selection_score}
+\end{equation}
+
+The mean and sample standard deviation of the primary evaluation metric were calculated from three-fold cross-validation results obtained with two fixed random seeds. \(N_{\mathrm{feat}}\) is the number of features. The coefficient of determination (\(R^2\)) was used for HV regression. The four mechanical property classifiers were evaluated using PR-AUC in the form of average precision (AP), while the phase-risk task used micro-averaged PR-AUC across all nine phase labels. Details of the evaluation metrics are provided in Supplementary Information S2, with reference to~\cite{Saito2015_PrecisionRecall} for classification metrics.
+
+Seven models were compared for continuous hardness prediction: Ridge, ElasticNet, random forest, ExtraTrees, HistGradientBoosting, k-nearest neighbors and support vector regression. Eight candidate models were evaluated for the four binary classification tasks, including tree ensembles, support vector machines, logistic regression, k-nearest neighbors and Gaussian naive Bayes. For phase-risk, six base classifiers were compared using a one-vs-rest strategy for multilabel classification.
+
+Based on the results in Fig.~\ref{fig:model_benchmark}, ExtraTrees was selected for HV regression and random forest for the four mechanical property classification tasks. The phase-risk task adopted one-vs-rest random forest (ovr-RF)~\cite{Breiman2001_RandomForests,Geurts2006_ExtraTrees}. The selected model configurations are listed in Table~\ref{tab:task_releases}. Supplementary Information S2 presents the model-family sensitivity check and its results.
+
+Missing values were filled by median imputation in all frozen models, without additional feature standardization. HV regression used three-fold cross-validation with a standard K-fold splitter. The four binary classification tasks used stratified three-fold cross-validation. The probability outputs of the classifiers were retained for subsequent assessment of mechanical property thresholds and phase compatibility.
+
+During model comparison, the primary metric was calculated separately for each random seed. The mean and standard deviation were then used for model selection. For the final out-of-fold evaluation, predictions for each sample were first averaged across the two seeds, followed by calculation of the mechanical property prediction metrics and overall micro-averaged PR-AUC for phase-risk.
+
+\subsection{Composition screening and selection}
+\label{subsec:vc_prioritization}
+
+The elemental content ranges for the Fe--Co--Ni--Cr--Al--Ti system were set by considering the proportions of the principal elements and the effects of Al and Ti on phase formation~\cite{Li2022_DomainConstrainedHEA,Zeng2022_ConstrainedHEAInverseDesign}. Three additional constraints, Al+Ti, Al/Ti and Ni/(Al+Ti), were imposed to control the alloying level and elemental ratios.
+
+A total of 75,884 six-component compositions satisfying these constraints were generated at intervals of 1~at.\%. The addition of an equiatomic Fe\(_{25}\)Co\(_{25}\)Ni\(_{25}\)Cr\(_{25}\) reference composition brought the candidate pool to 75,885 unique composition records. A narrower composition window containing 30,271 six-component compositions was also defined to examine the composition ranges of the experimental candidates. All four validation compositions were selected from the full candidate pool. Alloy D lies outside the narrower window and was retained as the ductility-prioritized candidate. The composition constraints are given in Supplementary Information S3.
+
+Using the feature construction methods described above, predictions were obtained from the frozen models under zero-dilution conditions. These included continuous hardness predictions, probabilities of meeting the thresholds for hardness, yield strength, ultimate tensile strength and elongation, as well as the phase-risk penalty derived from the multilabel predictions. All responses were normalized using empirical percentile ranks:
+
+\begin{equation}
+\label{eq:vc_percentile_rank}
+R(x_i)=\frac{\operatorname{rank}_{\mathrm{avg}}(x_i)}{N},
+\end{equation}
+
+where \(N=75\,885\) and tied values are assigned their average rank. Four screening objectives were then defined from the prediction outputs:
+
+\begin{equation}
+\label{eq:vc_objective_scores}
+\begin{aligned}
+T_{1,i} &= \frac{R(\widehat{HV}_i)+R(p_{\mathrm{HV},i})}{2},\\
+T_{2,i} &= \frac{R(p_{\mathrm{YS},i})+R(p_{\mathrm{UTS},i})}{2},\\
+T_{3,i} &= R(p_{\mathrm{EL},i}),\\
+T_{4,i} &= 1-R(q_{\mathrm{phase},i}).
+\end{aligned}
+\end{equation}
+
+\(T_1\) combines the continuous hardness prediction with the probability of high hardness. \(T_2\) combines the probabilities of meeting the yield strength and ultimate tensile strength thresholds. \(T_3\) reflects the predicted tendency to meet the elongation threshold. \(T_4\) assesses phase compatibility based on the predicted risks of B2, Laves and \(\sigma\) phases, with respective weights of 0.45, 0.35 and 0.20 in the phase-risk penalty. \(T_5\) describes the degree of applicability domain support. Its category mapping and evaluation method are given in Supplementary Information S3.
+
+\begin{table*}[!tp]
+\centering
+\caption{Screening score weights for each reference profile.}
+\label{tab:vc_reference_profiles}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Reference profile & $T_1$ & $T_2$ & $T_3$ & $T_4$ & $T_5$ \\
+\midrule
+Balanced strong-tough & 0.28 & 0.24 & 0.22 & 0.18 & 0.08 \\
+High-strength & 0.38 & 0.26 & 0.12 & 0.16 & 0.08 \\
+Ductility-safe & 0.22 & 0.18 & 0.32 & 0.18 & 0.10 \\
+Phase-safe & 0.22 & 0.18 & 0.18 & 0.32 & 0.10 \\
+Boundary-exploration & 0.26 & 0.20 & 0.18 & 0.16 & 0.20 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+Pareto non-dominated sorting was performed on all candidate compositions using \(T_1\)--\(T_4\) as objectives. The first three non-dominated fronts were assigned ranks 0, 1 and 2, respectively. All remaining candidates were assigned rank 3. Five reference profiles were then defined to compare candidate responses under different property preferences and levels of applicability domain support. The corresponding weights are listed in Table~\ref{tab:vc_reference_profiles}.
+
+The overall score of candidate \(i\) under reference profile \(p\) is defined as
+
+\begin{equation}
+\label{eq:vc_profile_score}
+S_{i,p}=\sum_{k=1}^{5}w_{p,k}T_{k,i}
++0.03\min_k\left(\frac{T_{k,i}}{w_{p,k}}\right)-P_i,
+\end{equation}
+
+where \(w\) is the weight assigned to each screening score and \(P\) is the combined penalty, defined as
+
+\begin{equation}
+\label{eq:vc_penalty}
+P_i=0.12C_i+p_{\mathrm{AD},i}+0.10I_{\mathrm{gate},i}+0.05m_i,
+\end{equation}
+
+The combined penalty comprises penalties for chemical composition, applicability domain status, competing-phase risk alerts and missing indicators. Candidates were ranked by their overall scores under each reference profile, yielding 379,425 candidate--profile records from the 75,885 original candidates.
+
+To assess ranking stability, 200 random weight perturbations were performed for each reference profile. The frequency with which each candidate appeared in the top 20, 50 and 100 was recorded. The median rank, interquartile range and consensus score were also calculated. Four alloys (A--D) were selected for different validation roles based on their Pareto ranks, rankings under the reference profiles, consensus scores and compositional differences. Details of the penalties, applicability domain mapping, weight perturbation and overall ranking are provided in Supplementary Information S3.
+
+\subsection{Laser cladding and characterization}
+\label{subsec:laser_validation}
+
+Based on the multi-objective screening results, four nominal Fe--Co--Ni--Cr--Al--Ti compositions (A--D) were selected for laser cladding. Their compositions are listed in Table~\ref{tab:validation_compositions}. Multi-track, multilayer alloy deposits were fabricated on 316L stainless steel substrates measuring \(200\times200\times5\)~mm. All four alloys were prepared using the same process settings: a laser power of 1800~W, a scanning speed of 5~mm/s and three deposited layers, with a deposit thickness of at least 6~mm. Specimens were cut for phase analysis, microstructural characterization, microhardness measurements and room-temperature tensile tests. Microstructural observations and hardness measurements focused mainly on the middle region of the deposits.
+
+The phase constitution of the as-deposited alloys was examined by X-ray diffraction (XRD) using Cu K\(\alpha\) radiation at 40~kV and 40~mA. The \(2\theta\) scan ranged from \(10^\circ\) to \(90^\circ\), with a step size of approximately \(0.01945^\circ\). Cross-sectional specimens were ground, polished and etched twice for 30~s each in a mixture of hydrochloric and nitric acids with a volume ratio of 3:1. Optical microscopy (OM) and scanning electron microscopy (SEM) were used to observe melt pool boundaries, interlayer remelting regions and the solidification microstructure in the middle layer.
+
+The distributions of Fe, Co, Ni, Cr, Al and Ti were examined by energy-dispersive X-ray spectroscopy (EDS). Elemental maps of representative solidification regions and signal variations along the scan paths were used to compare elemental partitioning between dendrite cores and interdendritic regions. Robust deviations from the median signal of each elemental channel were displayed as heatmaps. Local quantitative compositions were expressed in atomic percentages normalized over the six metallic elements.
+
+Vickers microhardness was measured under a load of 0.2~kgf (1.961~N). Ten valid indentations per alloy were used to calculate the mean hardness, sample standard deviation and coefficient of variation. Dog-bone-shaped tensile specimens with a thickness of 1.5~mm and a cross-sectional width of 2~mm were prepared by wire electrical discharge machining. One formal tensile test was conducted for each alloy at room temperature, with a crosshead speed of 0.8~mm/min. The 0.2\% proof strength (\(R_{p0.2}\)), ultimate tensile strength (UTS) and total elongation were obtained from the formal test reports. Fracture surfaces were examined by SEM.
+
+The post-yield engineering stress increment was defined as the difference between UTS and \(R_{p0.2}\). The relative increase in load-bearing stress was calculated as the ratio of this increment to \(R_{p0.2}\). The absorbed tensile energy per unit volume was obtained by integrating the engineering stress--strain curve, with strain expressed in dimensionless form. The integration endpoint was set to the total elongation reported in the formal test report. Trapezoidal integration was used, with linear interpolation where necessary. The engineering strain at peak stress and the stress values at representative strains were extracted from the original curves.
+
+\FloatBarrier
+
+\section{Results and Discussion}
+\label{sec:results-discussion}
+
+\subsection{Dataset coverage and characteristics}
+\label{subsec:data_task_role}
+
+\begin{figure*}[!t]
+    \centering
+    \includegraphics[width=\textwidth,height=0.82\textheight,keepaspectratio]{Fig04.pdf}
+    \caption{Dataset characteristics: (a) composition coverage; (b) mechanical property distributions and classification thresholds; (c) phase label counts and co-occurrence.}
+    \label{fig:data_task_role}
+\end{figure*}
+
+
+Fig.~\ref{fig:data_task_role} summarizes the characteristics of the six prediction datasets in terms of composition coverage, mechanical property distributions and phase label distributions.
+
+The parallel-coordinate plot in Fig.~\ref{fig:data_task_role}(a) shows the distribution of each dataset in the multidimensional composition space~\cite{Rickman2018_ParallelCoordinates}. The coordinates include the contents of Fe, Co, Ni, Cr, Al and Ti, along with Al+Ti, Al/Ti and Ni/(Al+Ti), which describe the alloying level. After normalization by quantile ranges, the median values of Fe, Co and Cr in some datasets are concentrated at the lower end of the corresponding axes, whereas more composition profiles extend toward higher values of Ni, Ti and Al+Ti. The six tasks have distinct median profiles and interquartile ranges. The hardness, phase-risk and ultimate tensile strength datasets contain 377, 2563 and 238 distinct nominal compositions, respectively, showing uneven coverage of different properties and phase information across the composition space. Separate modeling allows each task to use the available labels in the literature data. The shared descriptor pool helps relate the outputs of different models.
+
+As shown in Fig.~\ref{fig:data_task_role}(b), the hardness and strength data cover wide ranges, with relatively few records at the upper ends of their distributions. Hardness ranges from 94.7 to 1183.0~HV, with 30.0\% of the records meeting the working threshold of 586~HV. The working thresholds for yield strength and ultimate tensile strength are 1170 and 1344~MPa, respectively. Both are above the medians of their respective distributions, with positive class proportions of 30.2\% and 30.1\%. By comparison, the ductility threshold of 27.5\% corresponds to the median elongation, giving a positive class proportion of 50.1\%. Continuous hardness regression thus describes variations in hardness, while the high-hardness and high-strength classifiers focus on identifying candidates at the upper ends of the property distributions. The ductility classifier independently screens candidates according to their predicted ductility.
+
+Fig.~\ref{fig:data_task_role}(c) further shows the distribution and co-occurrence of phase labels. Among the 4957 phase-risk records, SS, BCC and FCC have 4090, 2465 and 2106 positive records, respectively. In contrast, ordered and intermetallic phase labels such as B2, Laves, L1\(_2\) and \(\sigma\) account for only 9.0\%, 4.2\%, 3.6\% and 1.3\% of the records, respectively. The connecting lines within the circular plot indicate the co-occurrence of different phase labels in the same record. Although solid-solution-related labels are more common, the dataset also retains information on the coexistence of ordered and intermetallic phases. For Fe--Co--Ni--Cr alloys containing Al and Ti, distinguishing the predictions for solid solutions from those for competing phases helps assess the phase compatibility of candidate compositions. These differences in composition coverage and label distribution provide a basis for comparing model performance and the ability of the models to identify different property levels and phases.
+
+\subsection{Model performance}
+\label{subsec:surrogate_performance}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=16515072sp,height=8572917sp,keepaspectratio]{Fig05.pdf}
+\caption{Model performance gains and descriptor reduction after feature optimization (FS0: baseline).}
+\label{fig:feature_optimization_gain}
+\end{figure}
+
+
+Fig.~\ref{fig:feature_optimization_gain} compares model performance and the number of descriptors before and after feature optimization. All six tasks achieved higher primary evaluation scores with fewer input descriptors. For hardness regression, feature optimization reduced the number of descriptors from 180 to 50 and increased \(R^2\) from 0.787 to 0.811. The ductility classifier retained only 62 descriptors, with its PR-AUC increasing from 0.834 to 0.852. The phase-risk task retained more descriptors and achieved an increase in micro-averaged PR-AUC from 0.924 to 0.932. These results indicate that different prediction tasks require different material information. Task-specific feature optimization improves predictive performance with fewer input features.
+
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=34210250sp,height=26514877sp,keepaspectratio]{Fig06.pdf}
+\caption{Out-of-fold model performance: (a) hardness predictions and residuals; (b1--b5) ROC curves, precision--recall curves, calibration curves, predicted score distributions and confusion matrices; (c) multilabel phase classification.}
+\label{fig:surrogate_oof_diagnostics}
+\end{figure*}
+
+
+In Fig.~\ref{fig:surrogate_oof_diagnostics}(a), most hardness predictions fall within the range of 200--800~HV and are distributed along the ideal diagonal. The marginal distributions of the predicted and measured values are in good agreement. As hardness increases, the predictions become more dispersed. The fitted line falls below the ideal diagonal in the high-hardness region, indicating that the model tends to underestimate some high-hardness samples. The mean absolute error (MAE) and root mean square error (RMSE) are 59.5 and 92.4~HV, respectively. The Spearman rank correlation coefficient reaches 0.907, indicating that the model captures continuous variations in hardness and ranks samples well.
+
+As shown in Fig.~\ref{fig:surrogate_oof_diagnostics}(b1, b2), the ROC curve for HV-high is closest to the upper-left corner, and its precision--recall curve maintains high precision over a wide recall range, with a PR-AUC of 0.943. YS-high and UTS-high show similar curves, with PR-AUC values of 0.866 and 0.860, respectively, indicating comparable performance in identifying high-strength alloys. By contrast, the ROC curve for EL-good is generally lower, with a PR-AUC of 0.852. For all four tasks, precision drops as recall approaches 1, reflecting the trade-off between identifying more positive samples and limiting false classifications.
+
+The calibration curve for HV-high lies close to the ideal diagonal in Fig.~\ref{fig:surrogate_oof_diagnostics}(b3, b4). Its predicted probabilities for the two classes are mainly concentrated near opposite ends of the probability range, with a Brier score of 0.061. EL-good shows larger calibration deviations and greater overlap between the probability distributions of the two classes, with a Brier score of 0.149. At a classification threshold of 0.5 (Fig.~\ref{fig:surrogate_oof_diagnostics}(b5)), HV-high correctly identifies 96.2\% of the negative samples. EL-good identifies 81.6\% of the positive samples but misclassifies 79 of the 308 negative records as positive. These results show that the high-hardness and high-strength classifiers perform well in identifying samples that meet the property thresholds, whereas high-ductility samples are more difficult to identify. The ductility predictions therefore need to be considered separately during composition screening.
+
+The phase-risk model achieves a micro-averaged PR-AUC of 0.932 and a micro-averaged ROC-AUC of 0.975 (Fig.~\ref{fig:surrogate_oof_diagnostics}(c)). However, predictive performance varies across phase labels. The PR-AUC values for SS, FCC and BCC all exceed 0.960, whereas those for B2, Laves and \(\sigma\) are 0.666, 0.578 and 0.269, respectively. A comparison of label frequencies and PR-AUC values shows that less common phases are generally more difficult to identify. Although B2 occurs more frequently than Laves and \(\sigma\), its predictive performance remains below that of the common solid-solution-related labels. Assessment of phase compatibility should therefore consider the predicted responses and classification performance of individual competing phases in addition to the overall model performance.
+
+\subsection{SHAP analysis}
+\label{subsec:shap_descriptor_attribution}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth,height=0.79\textheight,keepaspectratio]{Fig07.pdf}
+\caption{SHAP analysis: (a) relative feature importance; (b) SHAP dependence and distributions for atomic radius standard deviation; (c) representative descriptor dependence; (d) phase-specific feature importance.}
+\label{fig:shap_descriptor_attribution}
+\end{figure*}
+
+
+SHAP was used to examine how the six prediction tasks depend on material properties by evaluating the contribution of each descriptor to the model output~\cite{Lundberg2017_SHAP}. Feature importance is expressed as the mean absolute SHAP value. Fig.~\ref{fig:shap_descriptor_attribution}(a) compares the main descriptors across the six tasks using relative importance normalized within each task. The SHAP calculation method, complete feature attribution results and dependence analysis are provided in Supplementary Information~S5 (Supplementary Fig.~S2).
+
+As shown in Fig.~\ref{fig:shap_descriptor_attribution}(a), descriptors related to atomic size and elastic properties make relatively large contributions to hardness and strength predictions. The main descriptors for continuous hardness regression are FCC stabilizer sum, BCC/B2 stabilizer sum and shear modulus standard deviation. The high-hardness classifier relies more on the distributions of atomic and metallic radii. Atomic radius standard deviation ranks first in UTS-high, YS-high and EL-good, indicating that the predictions of different mechanical properties are sensitive to size differences among the constituent elements.
+
+Fig.~\ref{fig:shap_descriptor_attribution}(b) further shows how strength and ductility predictions respond differently to atomic radius standard deviation. As this descriptor increases, its SHAP contribution to YS-high changes from negative to positive and gradually stabilizes, whereas its contribution to EL-good generally decreases, with local increases over some intervals. The contrast in the direction of SHAP contributions is evident around 6--9~pm. Atomic radius standard deviation thus contributes differently to the two predictions, both of which need to be considered during composition screening.
+
+In Fig.~\ref{fig:shap_descriptor_attribution}(c), the contribution of shear modulus standard deviation to continuous hardness prediction initially increases and then decreases. The contribution of metallic radius standard deviation to high-hardness classification generally increases, while that of melting point standard deviation to ductility classification is mainly negative at higher values. Melting point standard deviation and melting point range rank second and third in EL-good, respectively (Fig.~\ref{fig:shap_descriptor_attribution}(a)). These results indicate that ductility prediction is sensitive not only to differences in atomic size but also to the thermophysical properties of the constituent elements. The corresponding differences in mechanical behavior are examined later in relation to the microstructures and elemental distributions of the laser-clad alloys.
+
+The feature attribution results for individual phase labels reveal differences in the material information relevant to phase selection (Fig.~\ref{fig:shap_descriptor_attribution}(d)). FCC predictions depend mainly on valence electron concentration and mean atomic radius, while B2 predictions are sensitive to Ni\(\times\)Al, Al content and Ni/(Al+Ti). The main descriptors for Laves involve differences in cohesive energy, whereas those for \(\sigma\) include Fe content and mean shear modulus. Valence electron concentration is related to the empirical formation tendencies of FCC and BCC solid solutions~\cite{Guo2011_VEC}. The attribution results for competing phases reflect the dependence of the model on different compositional and physical descriptors. These differences, together with the contrasting dependence of strength and ductility predictions on material properties, motivate screening based on hardness, strength, ductility and phase compatibility. This allows candidates with different property advantages to be retained within the same composition space.
+
+\subsection{Pareto fronts and candidate selection}
+\label{subsec:candidate_prioritization}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=34209792sp,height=9579275sp,keepaspectratio]{Fig08.pdf}
+\caption{Distribution of candidate compositions: (a) mean screening score $S_{1-4}$; (b) Pareto fronts; (c) applicability domain support ($T_5$).}
+\label{fig:candidate_prioritization}
+\end{figure*}
+
+
+Following the analysis of how each prediction task responds to material properties, the combinations of different property objectives were examined across the candidate composition space. Multi-objective alloy design requires consideration of both property improvements and material design constraints~\cite{Khatamsaz2023_ConstrainedMOBO}. To visualize the distribution of candidate compositions, the 75,885 nominal composition records were mapped onto the two-dimensional C\(_1\)*--C\(_2\)* coordinates in Fig.~\ref{fig:candidate_prioritization} using centered log-ratio transformation, standardization and principal component analysis~\cite{Greenacre2021_CompositionalData}. The mean screening scores of the four objectives, Pareto ranks and applicability domain support are displayed separately on these coordinates. Details of the coordinate transformation and visualization parameters are provided in Supplementary Information S3.
+
+Fig.~\ref{fig:candidate_prioritization}(a) uses the arithmetic mean of \(T_1\)--\(T_4\), denoted by \(S_{1-4}\), to represent the overall screening response of each candidate. Candidates with high scores form continuous distributions across several composition regions. The \(S_{1-4}\) values of B and C are 0.779 and 0.761, respectively, compared with 0.682 for A and 0.658 for D. The higher mean scores of B and C mainly come from their hardness and strength scores, whereas D favors ductility. Alloy A has hardness and strength scores between those of B/C and D, as well as relatively high ductility and phase-compatibility scores. These candidates therefore represent different combinations of property objectives.
+
+As shown in Fig.~\ref{fig:candidate_prioritization}(b), Pareto non-dominated sorting based on the four objectives assigns 978, 1217 and 1401 of the 75,885 candidates to ranks 0, 1 and 2, respectively. The remaining 72,289 candidates belong to rank 3 or subsequent fronts and are grouped together. Candidates on the first three fronts extend across several composition regions, reflecting the non-dominated combinations of different objectives within the constrained composition space~\cite{Moitzi2024_TradeoffAlloys}. Alloys A--D lie on the first Pareto front. Although A and D have lower mean scores than B and C, alloy A has the same phase-compatibility score as B and C and a higher ductility score. Alloy D has the highest \(T_3\) among the four candidates. Pareto non-dominated sorting thus retains candidates with different property advantages despite differences in their mean scores.
+
+Fig.~\ref{fig:candidate_prioritization}(c) shows clear regional differences in applicability domain support across the candidate space. The candidate pool contains 12,927 near-domain, 50,388 out-of-domain and 12,570 extreme out-of-domain records. Near-domain candidates account for 17.0\% of the entire pool, but only 124 records (12.7\%) on the first Pareto front. Distribution shifts in materials data can affect model generalization to new composition regions~\cite{Li2023_MaterialsDistributionShift}. It is therefore important to consider the applicability domain status when examining the actual responses of different non-dominated candidates. Among the four experimental candidates, B and C are classified as near-domain with a \(T_5\) score of 0.750, whereas A and D are out-of-domain with a score of 0.350. The four candidates thus cover different levels of model applicability.
+
+\begin{table*}[!t]
+\centering
+\caption{Nominal compositions and screening results of alloys A--D.}
+\label{tab:validation_compositions}
+\small
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X c >{\raggedright\arraybackslash}p{0.24\textwidth} c *{5}{r}@{}}
+\toprule
+Alloy & \shortstack[l]{Nominal composition\\(at.\%)} & \shortstack{Pareto\\rank} & Validation role & Domain & \(T_1\) & \(T_2\) & \(T_3\) & \(T_4\) & \(T_5\) \\
+\midrule
+A & Fe22Co21Ni32Cr16Al4Ti5 & 0 & Strength--ductility balance & OOD & 0.541 & 0.457 & 0.751 & 0.979 & 0.350 \\
+B & Fe25Co19Ni23Cr23Al4Ti6 & 0 & Primary & ND & 0.844 & 0.945 & 0.349 & 0.979 & 0.750 \\
+C & Fe24Co20Ni23Cr23Al4Ti6 & 0 & Local composition perturbation & ND & 0.712 & 0.956 & 0.396 & 0.979 & 0.750 \\
+D & Fe20Co16Ni34Cr24Al4Ti2 & 0 & Ductility-prioritized & OOD & 0.434 & 0.292 & 0.971 & 0.933 & 0.350 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+The overall candidate ranking was obtained by considering the Pareto ranks, reference profile scores and weight perturbation results. Details of the scoring and ranking methods are provided in Supplementary Information S3. Alloy B ranked first in the overall ranking of representative candidates and was therefore selected as the primary candidate. Within its composition neighborhood, alloy C was selected for local composition perturbation by replacing 1~at.\% Fe with Co while keeping the nominal contents of the other elements unchanged. Alloy C ranked seventh overall. Further consideration of the property objectives and compositional differences led to the selection of D for ductility and A for lower competing-phase risk. Alloy A has the same \(T_4\) score as B and C but a higher \(T_3\) score. Its hardness and strength scores are also higher than those of D, making it suitable for validating a strength--ductility balance that also accounts for phase compatibility. Table~\ref{tab:validation_compositions} lists the nominal compositions, Pareto ranks, validation roles and \(T_1\)--\(T_5\) scores of the four candidates.
+
+The four compositions were selected for laser cladding experiments. Comparisons between different design priorities, together with the local composition perturbation, were used to further examine the relationships among alloy composition, solidification microstructure and actual strength--ductility behavior.
+
+\subsection{Experimental validation and strength--ductility mechanisms}
+\label{subsec:composition-transfer-phase-constitution}
+
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=34209792sp,height=22444994sp,keepaspectratio]{Fig09.pdf}
+\caption{Screening scores and experimental results for alloys A--D: (a) $T_1$--$T_5$ scores; (b) middle-layer Vickers microhardness (mean $\pm$ SD, ten indentations per alloy); (c) engineering stress--strain curves; (d) XRD patterns.}
+\label{fig:validation_evidence_heatmap}
+\end{figure*}
+
+
+To examine the actual properties of alloys with different design priorities under laser cladding conditions, Fig.~\ref{fig:validation_evidence_heatmap} summarizes the screening scores, microhardness measurements, room-temperature tensile results and XRD patterns of the four alloys. Alloy D prioritizes ductility. Alloy B has high hardness and strength scores. Alloy C was selected to examine the property response within the composition neighborhood of B. Alloy A was selected to balance strengthening, ductility and phase compatibility.
+
+As shown in Fig.~\ref{fig:validation_evidence_heatmap}(b, c), the microhardness values of B, C, A and D are 472.60 \(\pm\) 3.19, 402.54 \(\pm\) 24.15, 376.77 \(\pm\) 8.98 and 311.58 \(\pm\) 16.82~HV\(_{0.2}\), respectively, following the ranking of \(T_1\). Total elongation decreases in the order of D (42.83\%), A (26.61\%), C (8.69\%) and B (0.60\%), which also agrees with the ranking of \(T_3\). In contrast, the measured yield strength and ultimate tensile strength do not follow the ranking of \(T_2\). Although \(T_2\) reflects model support for meeting the strength thresholds, the actual ultimate tensile strength also depends on the ability of the material to sustain load after yielding. The post-yield engineering stress increments of D, B, C and A are 333.63, 94.77, 318.59 and 375.16~MPa, respectively. Alloy B has the highest microhardness but an ultimate tensile strength of only 740.93~MPa. Alloy A achieves both the highest yield strength (665.19~MPa) and ultimate tensile strength (1040.35~MPa) among the four alloys.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{Fig10.pdf}
+\caption{Microstructure and fracture morphology of alloy D: (a, a1) SEM micrographs; (b, b1) necking and fractography; (c) SEM image and EDS maps; (d) robust deviations from median EDS signals along the normalized scan position.}
+\label{fig:alloy_d_microstructure_fracture_eds}
+\end{figure*}
+
+Fig.~\ref{fig:validation_evidence_heatmap}(d) shows that the main diffraction peaks of all four alloys correspond to the FCC (111), (200) and (220) planes, with no distinct strong diffraction peaks attributable to BCC/B2. This agrees with the design strategy of considering phase compatibility during composition screening. Despite their similar main crystal structures, the four alloys differ in hardness and tensile behavior. The relationships among initial strengthening, post-yield stress increase and damage accommodation are therefore further examined in terms of the actual compositions, solidification microstructures, elemental distributions and fracture morphologies.
+
+As the ductility-prioritized candidate, alloy D has the lowest Ti alloying level among the four alloys, with a nominal Al+Ti content of 6~at.\%. In multi-principal-element FCC solid solutions, the local volume misfit caused by solute atoms and the interaction of this misfit with the elastic stress fields of dislocations can alter the energy barriers to dislocation glide~\cite{Varvenne2016_StrengtheningFCC}. In laser-deposited alloys with low Al and Ti contents and a nearly single-phase FCC microstructure, increasing the Ti content also produces appreciable solid-solution strengthening~\cite{Kaspar2023_LaserCladdedAlCoCrFeNiTi}. The Ti content in the three EDS measurement regions of D ranges from 1.90 to 2.05~at.\%, with a total Al+Ti content of 5.61--5.98~at.\%. The atomic size mismatch parameter in the representative region is 3.62\%. Compared with the nominal composition, the Fe content increases by 2.32--2.96 percentage points, but the Ni and Co contents decrease. These compositional changes are consistent with the mixing of the 316L substrate material into the melt pool. The valence electron concentration (VEC) calculated from the actual compositions ranges from 8.040 to 8.054, in agreement with the main FCC diffraction features~\cite{Guo2011_VEC}.
+
+Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(a, a1) shows that the middle layer of D consists mainly of columnar dendrites growing along a preferred direction. The wide, continuous dendrite cores are separated by narrow, elongated and tortuous interdendritic regions. The SEM image and EDS maps of the same area in Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(c) show relatively high Ni and Co signals within the dendrite cores, whereas the Ti signal is stronger along the interdendritic regions. During rapid solidification, the advance of the solidification front and solute transport jointly affect local elemental partitioning~\cite{Ren2023_RapidSolidification}. Even at a low Ti alloying level, elemental partitioning during solidification can lead to pronounced Ti enrichment in interdendritic regions~\cite{Wang2020_CoCrFeNiTiCladding}. At several positions in Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(d), the increased Ti signal is accompanied by lower Fe and Cr signals, further revealing chemical differences between solidification regions in D.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{Fig11.pdf}
+\caption{Microstructure and fracture morphology of alloy B: (a, a1) SEM micrographs; (b, b1) fractographs; (c) SEM image and EDS maps; (d) robust deviations from median EDS signals (first 6.96 $\mu$m).}
+\label{fig:alloy_b_microstructure_fracture_eds}
+\end{figure*}
+
+The low Ti content measured in D corresponds to its lower microhardness and yield strength, favoring the onset of plastic deformation. As deformation proceeds, local chemical variations in the interdendritic regions can alter the resistance to dislocation glide across adjacent solidification regions, providing conditions for dislocation interactions and storage~\cite{Liu2023_DED_PBF_Microstructure}. Sustained work hardening helps compensate for the loss of load-bearing capacity caused by the reduction in cross-sectional area during tension, thereby delaying plastic instability~\cite{MaWu2019_HeterogeneityStrengthDuctility}. The engineering stress of D reaches 543, 648 and 708~MPa at strains of approximately 10\%, 20\% and 30\%, respectively. The maximum tensile stress is not reached until a strain of approximately 35.34\%. The combination of continuous dendrite cores and local chemical barriers in the interdendritic regions helps sustain dislocation glide and stress growth over a wide strain range.
+
+After reaching its peak tensile stress, alloy D continues to deform plastically, reaching a total elongation of 42.83\%. This corresponds to the pronounced necking observed in Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(b). The high-magnification fractograph shows fine dimples distributed across the fracture surface, together with tearing ridges between pore-like cavities (Fig.~\ref{fig:alloy_d_microstructure_fracture_eds}(b1)). These features indicate that local damage develops along with plastic flow of the surrounding metal. During tension, local hydrostatic tensile stress promotes microvoid growth, while the metallic ligaments between adjacent voids accommodate strain through plastic deformation until deformation becomes localized and the voids coalesce~\cite{RiceTracey1969_VoidGrowth,Pardoen2000_VoidCoalescence}. In alloy D, the continuous dendrite cores provide space for plastic deformation, which, together with the low initial resistance to dislocation glide, allows extensive plastic deformation to continue as damage develops. The absorbed tensile energy per unit volume reaches 265.63~MJ/m\(^3\), the highest among the four alloys.
+
+Compared with D, alloy B, which ranked first overall, has a higher level of Al and Ti alloying. In its representative EDS measurement region, the Ti and Al+Ti contents reach 7.97 and 12.05~at.\%, respectively. The atomic size mismatch parameter increases to 5.14\%. The greater local size mismatch and higher Ti content provide a compositional basis for increasing resistance to dislocation glide in the solid solution.
+
+Fig.~\ref{fig:alloy_b_microstructure_fracture_eds}(a, a1) shows a solidification microstructure dominated by closely packed cellular dendrites. The interdendritic regions extend in different directions and connect at several dendrite junctions. EDS maps reveal stronger Ti signals along some interdendritic regions, whereas the adjacent dendrite cores show relatively high Fe and Cr signals (Fig.~\ref{fig:alloy_b_microstructure_fracture_eds}(c)). Along the line scan between approximately 2.4 and 3.4~\(\mu\)m, the Ni and Co signals increase while the Fe and Cr signals decrease. A stronger Ti signal is also observed between approximately 2.7 and 3.2~\(\mu\)m (Fig.~\ref{fig:alloy_b_microstructure_fracture_eds}(d)). Solute partitioning between solidification regions can produce local chemical environments with different resistance to dislocation glide at length scales larger than the atomic scale~\cite{Liu2023_DED_PBF_Microstructure}. Unlike the interdendritic regions extending along the oriented dendrites in D, the local chemical barriers in B extend in multiple directions, increasing the need for deformation compatibility between adjacent regions.
+
+The microhardness of B is approximately 51.7\% higher than that of D, and its yield strength increases from 384.23 to 646.16~MPa. However, the engineering stress reaches its maximum at a strain of only approximately 0.598\%. The post-yield engineering stress increment is only 28.4\% of that of D. Compared with D, B gains 261.93~MPa in yield strength but loses 238.86~MPa in post-yield stress increment, resulting in an increase of only 23.07~MPa in ultimate tensile strength. The higher initial resistance to plastic deformation thus increases hardness and yield strength, but the limited plastic strain restricts the stress increase after yielding.
+
+This difference is also reflected in the fracture morphology of B. The relatively flat fracture surface in Fig.~\ref{fig:alloy_b_microstructure_fracture_eds}(b) contrasts with the pronounced necking of D. At higher magnification, tearing ridges are mainly observed around irregular and nearly circular cavities (Fig.~\ref{fig:alloy_b_microstructure_fracture_eds}(b1)). The geometry and connectivity of defects, as well as their orientation relative to the loading direction, can affect local stress distributions and damage evolution~\cite{Choo2021_LPBF316LFracture}. In the presence of local chemical barriers around the cellular dendrites in B, plastic deformation and load redistribution near these cavities require greater local resistance to be overcome. The limited capacity for plastic deformation and damage accommodation is reflected in a total elongation of only 0.60\% and an absorbed tensile energy per unit volume of 2.73~MJ/m\(^3\).
+
+Alloy C differs from B in nominal composition only by the replacement of 1~at.\% Fe with Co. The Fe/Co atomic ratio decreases from 1.316 to 1.200, while the total Al+Ti content remains at 10~at.\%. The atomic radius standard deviations calculated from the nominal compositions of B and C are 6.082 and 6.085~pm, respectively. The corresponding shear modulus standard deviations are 21.909 and 21.921~GPa. These physical descriptors therefore change only slightly. After normalization of the atomic fractions of the six metallic elements, the Ti contents obtained from the three local EDS spectra of C are 5.09, 5.81 and 3.73~at.\%, all lower than that measured in the representative region of B. Together with the small difference in nominal composition, these local measurements indicate that the actual property response to a local composition change also needs to be examined in relation to the local chemistry and solidification microstructure of the deposits.
+
+\begin{figure*}[!tp]
+\centering
+\includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{Fig12.pdf}
+\caption{Microstructure and fracture morphology of alloy C: (a, a1) SEM micrographs; (b, b1) fractographs; (c) SEM image and EDS maps; (d) robust deviations from median EDS signals (6.96 $\mu$m digitized window).}
+\label{fig:alloy_c_microstructure_fracture_eds}
+\end{figure*}
+
+In Fig.~\ref{fig:alloy_c_microstructure_fracture_eds}(a), the solidification microstructure of C gradually changes from oriented columnar dendrites in the lower region to closely packed cellular and nearly equiaxed dendrites. When constitutional undercooling ahead of the solid--liquid interface becomes sufficient for nucleation, the competitive growth of newly formed structures can restrict the growth of the original columnar structures, promoting a transition from columnar to equiaxed solidification morphologies~\cite{Zhao2024_CoCrNiCET}. Some dendrite cores in Fig.~\ref{fig:alloy_c_microstructure_fracture_eds}(a1) remain continuous along similar directions, whereas the interdendritic regions change direction as the solidification morphology varies. Particle-like and crack-like discontinuities are also visible in some areas. Compared with the predominantly near-equiaxed cellular dendrites in B, C retains more continuous oriented dendrite cores in some regions and develops local microstructural barriers with different orientations.
+
+Figs.~\ref{fig:alloy_c_microstructure_fracture_eds}(c, d) show stronger Ni and Ti signals along some interdendritic regions in C, with varying Fe and Cr signals at adjacent positions. The Fe and Cr signals increase between approximately 2.2 and 2.7~\(\mu\)m, whereas the Ni, Ti and Al signals are relatively high between approximately 5.0 and 5.5~\(\mu\)m. Differences in solidification morphology and local elemental partitioning result in different constraints on dislocation glide across these regions. The microhardness of C is 14.82\% lower than that of B. Its hardness coefficient of variation increases from 0.67\% to 6.00\%, consistent with the variations in local microstructure and chemistry.
+
+The lower initial resistance to plastic deformation and the partially continuous dendrite cores in C leave room for plastic slip to extend across the microstructure. Chemical partitioning in the interdendritic regions also provides local barriers that can promote dislocation interactions~\cite{Liu2023_DED_PBF_Microstructure}. As the engineering strain increases from approximately 1\% to 2\%, the engineering stress of C increases by 63.52~MPa, compared with 40.30~MPa for A and 19.07~MPa for D over the same strain interval. At a strain of approximately 8\%, the engineering stress of C reaches 892.73~MPa, exceeding the 881.06~MPa of A. This rapid increase in stress during the early stages of deformation results in a post-yield engineering stress increment of 318.59~MPa. The ultimate tensile strength is 21.02\% higher than that of B.
+
+However, the engineering stress of C reaches its maximum at a strain of approximately 8.50\%. The local microstructural discontinuities in Fig.~\ref{fig:alloy_c_microstructure_fracture_eds}(a, a1) increase the need for deformation compatibility between adjacent regions. The local stress state around damaged regions can also affect microvoid growth and the load-bearing capacity of the remaining material~\cite{RiceTracey1969_VoidGrowth,Choo2021_LPBF316LFracture}. Unlike the relatively flat fracture surface of B, that of C shows distinct step-like features, with relatively continuous tearing ridges and fine dimples between adjacent fracture regions (Fig.~\ref{fig:alloy_c_microstructure_fracture_eds}(b, b1)). These features reflect more extensive local plastic deformation. The total elongation increases to 8.69\%, and the absorbed tensile energy per unit volume reaches 68.90~MJ/m\(^3\), approximately 25.2 times that of B. Nevertheless, the capacity to sustain load and accommodate damage remains well below that of D.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{Fig13.pdf}
+\caption{Microstructure and fracture morphology of alloy A: (a, a1) SEM micrographs; (b, b1) fractographs; (c) SEM image and EDS maps; (d) robust deviations from median EDS signals (first 6.96 $\mu$m).}
+\label{fig:alloy_a_microstructure_fracture_eds}
+\end{figure*}
+
+The changes in hardness and elongation from B to C agree with the decrease in \(T_1\) from 0.844 to 0.712 and the increase in \(T_3\) from 0.349 to 0.396, respectively. This comparison further indicates that, at relatively high alloying levels, improving the strength--ductility balance requires coordinating local barriers to dislocation glide with continuous regions for plastic deformation. This allows initial strengthening to be combined with sustained load bearing after yielding.
+
+Alloy A was selected to balance strengthening and ductility. Its actual Ti alloying level lies between those of D and B. Across the three EDS measurement regions, the Ti and Al+Ti contents range from 3.82 to 4.52~at.\% and from 7.49 to 7.56~at.\%, respectively. The atomic size mismatch parameter in the representative region is 4.19\%, and the VEC ranges from 8.019 to 8.099. The measured Ti content and atomic size mismatch can contribute to the initial resistance to dislocation glide. However, A exhibits a higher yield strength than B despite its lower microhardness, indicating that other barriers to dislocation glide within the solidification microstructure also need to be considered.
+
+Fig.~\ref{fig:alloy_a_microstructure_fracture_eds}(a) shows the coexistence of columnar and cellular dendrites in the middle layer of A. At higher magnification, closely spaced, oriented striations can be observed within the continuous dendrite cores, with fine cellular substructures in some regions. Tortuous interdendritic regions separate the adjacent dendrite cores (Fig.~\ref{fig:alloy_a_microstructure_fracture_eds}(a1)). The EDS maps show stronger Ti signals in bands along the interdendritic regions, accompanied by stronger Al signals at some locations. In contrast, the adjacent dendrite cores exhibit relatively high Fe and Cr signals (Fig.~\ref{fig:alloy_a_microstructure_fracture_eds}(c)). This spatial distribution is similar to the elemental partitioning of Ni, Ti and Al relative to Fe and Cr reported in related laser-clad Fe--Co--Ni--Cr--Al--Ti alloys~\cite{Yu2024_FeCoCrNiAlTiLaserCladding}. Fig.~\ref{fig:alloy_a_microstructure_fracture_eds}(d) further shows that stronger Ti signals are accompanied by lower Fe and Cr signals along some sections of the scan.
+
+Barriers to dislocation glide in solidification microstructures can arise from atomic-scale solute misfit, cellular boundaries and local chemical variations at larger length scales. Solidification cell boundaries can impede dislocation motion and increase the likelihood of interactions between dislocations and internal microstructural barriers~\cite{Wang2018_Hierarchical316L}. Chemical variations between cells further affect the local resistance to dislocation glide across different solidification regions~\cite{Liu2023_DED_PBF_Microstructure}. The fine substructures within dendrite cores and Ti partitioning in the interdendritic regions of A suggest that barriers to dislocation glide exist at different length scales, providing additional microstructural contributions to initial strengthening. Compared with D, A has approximately 20.9\% higher microhardness and approximately 73.1\% higher yield strength, reaching 665.19~MPa.
+
+These local barriers are also relevant to dislocation storage during subsequent deformation. In solidification substructures with solute partitioning, interactions between moving dislocations and microstructural boundaries can promote dislocation accumulation and reactions between intersecting dislocations. When sufficient space for slip remains within these regions, dislocation multiplication and storage can continue over a wide range of plastic strain~\cite{Wang2018_Hierarchical316L,Guo2025_CellDislocation}. The coexistence of continuous dendrite cores and fine substructures in A provides conditions for barriers at different length scales to contribute to initial strengthening and subsequent dislocation storage. At the same time, the continuous regions allow plastic deformation to extend into adjacent areas.
+
+As shown in Fig.~\ref{fig:validation_evidence_heatmap}(c), the engineering stress of A continues to increase until it reaches its maximum at a strain of approximately 24.32\%. The post-yield engineering stress increment is 375.16~MPa, approximately 3.96 times that of B. Compared with B, the yield strength of A increases by only 19.03~MPa, whereas its post-yield stress increment increases by 280.39~MPa. The latter accounts for approximately 93.6\% of the difference in ultimate tensile strength between the two alloys. Although C exhibits a faster initial increase in stress, A sustains stress growth over a wider strain range and ultimately reaches a tensile strength of 1040.35~MPa. The combination of barriers to dislocation glide at different length scales and continuous regions for plastic deformation helps explain the initial strengthening and sustained load-bearing capacity of A.
+
+Alloy A retains some plastic deformation capacity after reaching its maximum tensile stress, with a final total elongation of 26.61\%. The tortuous fracture surface, dimples of different sizes and continuous tearing ridges in Fig.~\ref{fig:alloy_a_microstructure_fracture_eds}(b, b1) indicate that local damage develops alongside considerable plastic flow in the surrounding load-bearing material. The absorbed tensile energy per unit volume reaches 246.34~MJ/m\(^3\), approximately 3.58 times that of C and 92.7\% of that of D. Alloy A thus achieves an ultimate tensile strength approximately 44.9\% higher than that of D while retaining a similar capacity for tensile energy absorption.
+
+The microstructures and mechanical responses of the four alloys indicate that the actual Ti alloying level and local misfit are closely related to initial strengthening. Elemental partitioning, solidification substructures and microstructural continuity further affect post-yield stress growth and damage accommodation. Alloys D and B illustrate the different mechanical responses associated with low initial resistance to dislocation glide and a high level of strengthening, respectively. Alloy C exhibits a larger post-yield stress increment than B following the local composition change. In alloy A, the intermediate actual Ti content, fine substructures within dendrite cores and local chemical variations in the interdendritic regions provide barriers to dislocation glide at different length scales. Meanwhile, the continuous dendrite cores retain space for plastic deformation, resulting in a favorable balance between strength and ductility. Together with the main FCC diffraction features and the screening scores \(T_3\) and \(T_4\), the experimental results reflect the design strategy of balancing strengthening, ductility and phase compatibility.
+
+\FloatBarrier
+
+\section{Conclusions}
+\label{sec:conclusions}
+
+A composition design method combining material property descriptors, machine learning and multi-objective screening was developed to achieve strength--ductility synergy in laser-clad Fe--Co--Ni--Cr--Al--Ti alloys. Experimental characterization was used to examine the relationship between solidification microstructure and mechanical properties in alloys selected for different design priorities. The main conclusions are as follows:
+
+(1) Six independent prediction tasks were established to account for differences in the compositional coverage of mechanical property and phase data. Task-specific feature subsets improved model performance with fewer input descriptors. For hardness regression, feature optimization reduced the number of descriptors from 180 to 50 and increased the out-of-fold \(R^2\) from 0.787 to 0.811. The PR-AUC values for the high-hardness, yield strength, ultimate tensile strength and ductility classifiers reached 0.943, 0.866, 0.860 and 0.852, respectively. The multilabel phase-risk model achieved a micro-averaged PR-AUC of 0.932. These models provide predictions for the combined assessment of mechanical properties and phase compatibility.
+
+(2) SHAP analysis revealed different relationships between material properties and the predictions of strengthening and ductility. As the atomic radius standard deviation increases, its contribution to the yield strength classifier increases and gradually stabilizes, whereas its contribution to the ductility classifier generally decreases. Considering the model responses to differences in atomic size and elastic properties, electronic structure and elemental combinations, hardness, strength, ductility and phase compatibility were used as screening objectives. Of the 75,885 candidate composition records, 978 were assigned to the first Pareto front. Four alloys with different design priorities were selected by further considering their applicability domain status, retaining candidates with different overall scores but distinct property advantages.
+
+(3) The rankings of measured hardness and total elongation agreed with those of \(T_1\) and \(T_3\), respectively, whereas the measured strength rankings differed from that of \(T_2\). Alloy B exhibited the highest microhardness (472.60 \(\pm\) 3.19~HV\(_{0.2}\)), but its limited post-yield stress increment restricted its ultimate tensile strength. Compared with B, alloy C differed in nominal composition only by the replacement of 1~at.\% Fe with Co. The post-yield engineering stress increment increased from 94.77 to 318.59~MPa. The ultimate tensile strength and total elongation increased to 896.69~MPa and 8.69\%, respectively. These results show that neighboring compositions can exhibit distinct solidification microstructures and mechanical behavior. The final load-bearing capacity depends on both the level of initial strengthening and the ability to sustain plastic deformation.
+
+(4) All four alloys exhibited predominantly FCC diffraction peaks. Their differences in strength and ductility were closely related to the actual alloying level, the spatial distribution of barriers to dislocation glide within the solidification microstructure and the capacity for damage accommodation. The alloy selected for strength--ductility balance, Fe\(_{22}\)\hspace{0pt}Co\(_{21}\)\hspace{0pt}Ni\(_{32}\)\hspace{0pt}Cr\(_{16}\)\hspace{0pt}Al\(_{4}\)\hspace{0pt}Ti\(_{5}\), achieved a yield strength of 665.19~MPa and an ultimate tensile strength of 1040.35~MPa in the as-deposited condition while retaining a total elongation of 26.61\%. The intermediate actual Ti content, fine substructures within dendrite cores and local chemical variations in the interdendritic regions provide barriers to dislocation glide at different length scales, contributing to initial strengthening and subsequent dislocation storage. The continuous dendrite cores also retain space for sustained plastic deformation and damage accommodation. These results highlight an important route to improving the strength--ductility balance of laser-clad multi-principal-element alloys: combine strengthening at different microstructural length scales with sufficient space for plastic deformation, and account for phase compatibility.
+
+\section*{CRediT authorship contribution statement}
+
+\textbf{YiFan Chen:} Writing -- original draft, Methodology, Software, Data curation, Formal analysis, Investigation, Visualization. \textbf{Mei Ping Wu:} Supervision, Project administration. \textbf{Hong Lin Wang:} Investigation, Formal analysis. \textbf{Shi Luo:} Investigation, Data curation. \textbf{Xiaojin Miao:} Writing -- review \& editing, Supervision, Project administration, Funding acquisition.
+
+\section*{Data availability}
+
+The nominal compositions, screening scores and mechanical properties of alloys A--D, together with the elemental properties, selected descriptors, composition coverage summaries and out-of-fold predictions with their observed targets, are available at \href{https://github.com/chenyifan030206-png/DATABASE/tree/8e3782c9854fd503436a6b5a6a9b08b91b32443d}{GitHub (DATABASE, version \texttt{8e3782c})}. The release does not include the complete literature training tables, fitted models or full candidate rankings.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+
+During the preparation of this work, the authors used ChatGPT (OpenAI) to assist with English language polishing and Codex (OpenAI) to assist with \LaTeX{} formatting. The authors reviewed and edited the content as needed and take full responsibility for the content of the published article.
+
+\renewcommand{\bibfont}{\normalsize}
+\bibliographystyle{elsarticle-num}
+\bibliography{references}
+\end{document}
